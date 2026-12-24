@@ -1,0 +1,57 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The 12-coin problem: three balance weighings | Alex K. Chen</title><meta name="description" content="An archived solution to the twelve-coin balance puzzle, with a separate verified correction and state count."><style>:root{color-scheme:light dark;font:16px/1.6 system-ui,sans-serif;color:#213d37;background:#f5f6ee}body{max-width:760px;margin:0 auto;padding:clamp(1rem,4vw,3rem)}a{color:#176a68}h1,h2{font-family:Georgia,serif;line-height:1.13}h1{font-size:clamp(2rem,5.5vw,3.5rem);margin:.3em 0}h2{font-size:1.55rem;margin:1.5em 0 .6em}small,.sub{color:#657b71}header{border-bottom:1px solid #c7d3c8;padding:1.5rem 0}pre{font:inherit;white-space:pre-wrap;overflow-wrap:anywhere;background:#fff;border:1px solid #c7d3c8;border-radius:12px;padding:1rem}aside{border-left:4px solid #228d7c;background:#e0eee4;padding:1rem}li{margin:.55rem 0}@media(prefers-color-scheme:dark){:root{background:#14231e;color:#e6eee7}a{color:#92dec4}small,.sub{color:#b2c9bd}pre{background:#1b3029;border-color:#3f594e}aside{background:#213c33}header{border-color:#3f594e}}</style></head><body><nav><a href="../index.html#projects">← Hackathons/Projects</a></nav><header><p class="sub">Mathematical notes · archived solution</p><h1>The 12-coin problem: three balance weighings</h1><p>Alex K. Chen</p></header><h2>Problem</h2><p>Among 12 coins, at most one may be counterfeit. The counterfeit can be either heavier or lighter than a genuine coin. Can three balance-scale weighings identify the counterfeit and its direction of deviation, or establish that all coins are genuine?</p><h2>Original solution</h2><p class="sub">Transcribed from the original answer; greeting, personal correspondence and course details omitted.</p><pre>Assume we have 3 sets of 4 elements each.
+
+A = (1234), B = (5678), C = (WXYZ)
+
+|A U B U C| = 12 as desired.
+
+Step 1:
+
+Compare (1234) with (5678).
+
+If (1234) &gt; (5678), proceed to 2a.
+If (1234) &lt; (5678), switch symbols used for 1234 with symbols used for 5678,
+proceed to 2a.
+If (1234) == (5678), need only compare WXYZ, proceed to 2b.
+
+======
+
+Step 2a:
+
+We move (56) to left and (3) to right. (and omit (248) for further
+comparison). compare (156) with (3N7). (N is a normal element from set C).
+
+Case 1: If (156) == (3N7), one of (248) is unusual. Either 8 is light or
+(one of (24) is heavy). Step 3: Compare 2 and 4.
+
+If 2 &lt; 4, 4 heavy
+If 4 &lt; 2, 2 heavy
+If 2 == 4, 8 light
+
+
+Case 2: If (156) &gt; (3N7), 1 is heavy or 7 is light with (356) normal because
+they are moved without changing inequality. Step 3: Compare either 1 or 7
+with normal.
+
+If 1 != N, 1 unusual.
+If 7 != N, 7 unusual.
+
+
+Case 3: If (156) &lt; (3N7), one of (356) is unusual. Either 3 is heavy or (one
+of (56) is light). Step 3: Compare 5 and 6.
+
+If 5 &lt; 6, 5 light.
+If 6 &lt; 5, 6 light.
+If 5 == 6, 3 heavy.
+
+Step 2b:
+
+Compare W and X. Then compare X and Y (step 3).
+
+If (W != X) &amp;&amp; (X == Y), W unusual.
+If (W != X) &amp;&amp; (X != Y), X unusual.
+If (W == X) &amp;&amp; (X == Y), Z unusual.
+
+It is interesting to note that there are 25 possible pathways. We have
+exhausted all possible outcomes for 3^3 (with the exception of one middle
+path with two choices instead of 3). This middle path is counted twice and
+so the number of possible pathways is 3^3 - 2*1 = 25.</pre><h2>Separate verification and correction</h2><aside><strong>Exhaustive check:</strong> The original unbalanced branch is valid for all 16 cases in which the first weighing tips. The balanced branch identifies W or X but omits the case Y is counterfeit, and the all-balanced path cannot distinguish Z-heavy, Z-light, and no counterfeit. Counting each heavy/light possibility separately, the original identifies 20 of 25 states; the correction below identifies all 25.</aside><ol><li>If the first weighing balances, coins 1–8 are genuine. Compare WXY against 123.</li><li>If that also balances, compare Z with coin 1. A heavier or lighter Z is counterfeit; balance means all coins are genuine.</li><li>If WXY is heavier, exactly one of W, X or Y is heavy. Compare W and X: the heavier one is counterfeit, or Y is heavy if they balance.</li><li>If WXY is lighter, exactly one of W, X or Y is light. Compare W and X: the lighter one is counterfeit, or Y is light if they balance.</li></ol><p>There are 12 × 2 + 1 = 25 possible states. Three ternary measurements have 3³ = 27 potential outcome strings. Exhaustive enumeration of the corrected decision tree gives 25 distinct reachable strings, each associated with exactly one state; two strings are impossible. This verification is a later editorial check, not part of the original answer.</p></body></html>
