@@ -19,7 +19,7 @@ The page updates in a minute or two. Refresh it if you still see the old words.
 | How I think — interests and values | [i-care-about.md](https://github.com/InquilineKea/alexkchen/edit/main/content/i-care-about.md) |
 | Work — original papers and research questions | [research.md](https://github.com/InquilineKea/alexkchen/edit/main/content/research.md) |
 | Library, with its notes | [library.md](https://github.com/InquilineKea/alexkchen/edit/main/content/library.md) |
-| Elsewhere | [online.md](https://github.com/InquilineKea/alexkchen/edit/main/content/online.md) |
+| Online | [online.md](https://github.com/InquilineKea/alexkchen/edit/main/content/online.md) |
 | Machine room, with the AI-made pages | [machine-room.md](https://github.com/InquilineKea/alexkchen/edit/main/content/machine-room.md) |
 
 The How I think tab combines the two editable personal sections above; old `#care` links still work. The Work tab combines the three Work source files above. Old `#hackathons` and `#research` links still open Work. The AI-drafted sketches and proposals from those files are shown in the Machine room; the original notes remain editable. The Map tab builds itself from the notes in Library and Machine room.
