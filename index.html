@@ -17,6 +17,7 @@
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="The name Alex K. Chen over stars, with an aurora rising from two brain wave traces along a planet's horizon" />
+<script>if(location.protocol==="https:"){let a=location.origin+location.pathname.replace(/index\.html$/,"");document.querySelector("link[rel=canonical]").href=a;document.querySelector("meta[property='og:url']").content=a}</script>
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <script>window.__content = Object.fromEntries(["home.md","hackathons.md","projects.md","how-i-operate.md","i-care-about.md","research.md","library.md","online.md","machine-room.md"].map((f) => [f, location.protocol === 'file:' ? null : fetch('content/' + f, { cache: 'no-cache' }).then((r) => (r.ok ? r.text() : null)).catch(() => null)]))</script>
@@ -1035,7 +1036,7 @@ if (!skip) {
   Object.values(SPEC).forEach((spec, i) => { const md = texts[i]; if (!md || /^\s*<(!doctype|html)/i.test(md)) return; const keep = JSON.stringify(data); try { apply(data, spec, md) } catch (e) { console.warn('content: kept the built-in text for', spec.title, e); Object.assign(data, JSON.parse(keep)) } })
   get('homepage-text').textContent = JSON.stringify(data.home); get('notes-data').textContent = JSON.stringify(data.notes)
 }
-if (location.hostname.endsWith('.github.io')) for (const id of ['homepage-text', 'notes-data']) get(id).textContent = get(id).textContent.replaceAll('https://inquilinekea.github.io/alexkchen/', new URL('.', location.href).href)
+if (location.protocol.startsWith('http')) for (const id of ['homepage-text', 'notes-data']) get(id).textContent = get(id).textContent.replaceAll('https://inquilinekea.github.io/alexkchen/', new URL('.', location.href).href)
 const run = document.createElement('script'); run.type = 'module'; run.textContent = get('app').textContent; document.body.append(run)
 </script>
 <script>addEventListener("pointerdown",()=>document.documentElement.dataset.ptr="",!0);addEventListener("keydown",()=>delete document.documentElement.dataset.ptr,!0)</script>
