@@ -11,7 +11,7 @@
 
 ## Line under the heading
 
-I like to learn abstract terms in algebraic topology/higher order message passing/dynamical systems/network science to apply them to the flows of everything I learned. I like to think of how Ghrist/Gromov/Pappilon/Gabriel Peyre/Geometric Intelligence people view the every discipline on different axis.
+I like to learn abstract terms in algebraic topology/higher order message passing/dynamical systems/network science to apply them to the flows of everything I learned. I like to think of how Ghrist/Gromov/Papillon/Gabriel Peyre/Geometric Intelligence people view the every discipline on different axis.
 
 ## Controlled access to possibility
 

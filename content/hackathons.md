@@ -63,7 +63,7 @@ What it says did not fully work: “Some Spotify response windows were dominated
 
 ## Line under the Hackathons heading
 
-One of my main passions (beyond breadth/serendipity/”why diversity is all you need”) is about getting the human brain out of drowsiness for constant flow, peak performance, and grace (important for getting the brain to properly adapt to AI).
+One of my main passions (beyond breadth/serendipity/“why diversity is all you need”) is about getting the human brain out of drowsiness for constant flow, peak performance, and grace (important for getting the brain to properly adapt to AI).
 
 ## Where the brain-state work started
 
