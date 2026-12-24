@@ -166,6 +166,87 @@ main a:not(.row,.btn,.tiles a,.lit a) { text-decoration-thickness: 1px; text-und
 .front-shelf{border-bottom:1px solid var(--line);}
 @media(max-width:760px){.field .in{min-height:0;padding-block:24px 25px;}.field>.world{width:86px;right:12px;opacity:.20;}.field .in>*{max-width:100%;}.field.wide .in>*{max-width:100%;}}
 </style>
+<style id="amber-architecture">
+/* Warm black / amber interface inspired by Human Revolution's visual language.
+   Only presentation is changed; scientific graphics retain their original palettes. */
+:root {
+  --bg:#0d0b08; --ink:#f3ede1; --soft:#c1b39d; --link:#f0bc65;
+  --line:#d9ab6142; --panel:#1c1812; --amber:#e7b35b;
+  --background:36 24% 4%; --foreground:39 43% 93%;
+  --popover:32 23% 11%; --popover-foreground:39 43% 93%;
+  --accent:34 31% 21%; --accent-foreground:40 53% 94%;
+  --muted:34 23% 15%; --muted-foreground:38 24% 72%;
+  --border:36 28% 35%; --input:36 26% 55%; --ring:39 76% 66%;
+  --primary:39 74% 64%; --primary-foreground:36 24% 4%;
+  --secondary:34 25% 17%; --secondary-foreground:39 43% 93%;
+  --card:34 25% 10%; --card-foreground:39 43% 93%; --radius:3px;
+}
+html {background:#0d0b08}
+body {color:var(--ink)}
+.space {
+  background:
+    radial-gradient(65vmax 42vmax at 83% 0%,#b27b3033,transparent 72%),
+    radial-gradient(52vmax 48vmax at 8% 83%,#72502625,transparent 72%),
+    #0d0b08;
+}
+.space canvas {opacity:.70}
+.top {
+  background:linear-gradient(110deg,#18140e,#0d0b08 70%);
+  border-bottom:1px solid #bc884b70;
+}
+.brand {color:#f1cc88}
+.bar [role=tab] {color:var(--soft)!important}
+.bar [role=tab] i {background:#ab8751;border-radius:1px;transform:rotate(45deg)}
+.bar [role=tab]:hover i {transform:rotate(45deg) scale(1.12)}
+.bar [role=tab][data-state=active] {
+  color:#ffda92!important; border-bottom:2px solid var(--amber);
+  background:linear-gradient(0deg,#a977331f,transparent)!important;
+}
+.bar [role=tab][data-state=active] i {background:#f0bc65;transform:rotate(45deg)}
+.sbtn {border-radius:3px}
+.sbtn:hover {background:#30241a}
+.hero {
+  background:
+    linear-gradient(125deg,transparent 0 60%,#e5b35e0d 60% 60.25%,transparent 60.25% 100%),
+    linear-gradient(55deg,transparent 0 77%,#e5b35e09 77% 77.2%,transparent 77.2% 100%);
+  border-color:var(--line);
+}
+.hero h1 {color:#f7dfb2}
+.hero h1 small,.aurora .fine {color:var(--soft)}
+.hero .horizon {opacity:.68}
+.sky-btn {background:#1b150fba;border-radius:3px}
+.field {border-color:var(--line)}
+.field h2,.band>h2,.aurora h2,.dishband h2 {color:#f1cf97}
+.band>h2::after {content:"";display:block;width:60px;height:2px;margin-top:8px;background:linear-gradient(90deg,var(--amber),transparent)}
+.hack,.flood {
+  --k:var(--ink);
+  color:var(--ink);
+  background:linear-gradient(140deg,#2a2115,#191610 68%,#13110e);
+  border:1px solid #c48e464d;
+  border-top:3px solid #c18d4a;
+  border-radius:3px 3px 12px 3px;
+}
+.hack .when {color:#e7b35b}
+.hack .art {color:var(--c)}
+.hack .btn,.btn,.btn.big {color:#15100a;background:#e7b35b;border-radius:3px}
+.hack .path span {background:#e9d8ba;color:#1d150e}
+.hack .path .hot span {background:#8b372a;color:#fff4e4}
+.claims>div,.tiles a {
+  background:linear-gradient(140deg,#211b12,#15120e);
+  border:1px solid #c48e4652;
+  border-radius:3px 3px 9px 3px;
+}
+.tiles a:hover,.tiles a:focus-visible{border-color:#f0bc65}
+.tiles b {color:#f0dfc4}
+.row,.links li,.fold>div {border-color:var(--line)}
+.row:hover .row-t {color:var(--link)}
+.find input {border-color:#a6804a}
+.paths button {border-radius:2px}
+.chips.plain button,.paths button {box-shadow:inset 0 0 0 1px #a6804a}
+.chips.plain button[data-state=on],.paths button[aria-pressed=true] {background:var(--amber);color:#15100a}
+footer {border-color:var(--line)}
+@media (max-width:760px) {.hero {background:none}}
+</style>
 </head>
 <body>
 <style>html{background:#070912}</style><div id="root"><section style="padding:26px 5vw;background:#070912;color:#eef1ff"><h1>Alex K. Chen (minimal catalytic unit)</h1><p>I am drawn to complex systems, surprise, latent reservoirs/bursts, polychromic objectives, human/AI symbiosis (eg cyborgism), and like to maximize my catalytic/resonant surface area for bursting. I historically shined on Quora, where Adam d’Angelo has said I am important for the site. Themes from 5 years of Quora questions.</p></section></div>
