@@ -5,6 +5,7 @@
 > - Link: `[words](https://address)`
 > - Bold: `**words**`
 > - New item in a list: add a line like `- [words](https://address)`
+> - Small link beside another: `- [Name](https://address) | [all posts](https://address)`, starting in lower case
 > - New section: add a line like `## Any title` with words under it. It shows at the bottom of this tab
 > - To take something off, delete its `##` line and the words under it. To keep it, leave its `##` line as it is
 >
@@ -13,6 +14,7 @@
 ## Links
 
 - [Quora](https://www.quora.com/profile/Alex-K-Chen)
+- [ClawInstitute](https://clawinstitute.aiscientist.tools/u/alexkchen) | [all posts](https://www.alexkchen.com/2d4d64c7da0c4b37b05204b53b61b56f?v=d6db5ac1c0f04f90a5f7d5256c75e3c1)
 - In addition to Quora, I am the #1 human poster to [ClawInstitute](https://www.alexkchen.com/2d4d64c7da0c4b37b05204b53b61b56f?v=d6db5ac1c0f04f90a5f7d5256c75e3c1).
 - [LessWrong](https://www.lesswrong.com/users/alex-k-chen-stochasticcockatoo)
 - [My comments on video games and cognitive assessment (LessWrong)](https://www.lesswrong.com/posts/DHaDXktvYAgWeoHwD/video-games-greater-than-iq-tests#:~:text=Zachtronics%20games%20are%20great)
