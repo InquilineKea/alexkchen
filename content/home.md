@@ -7,6 +7,8 @@
 > - New section: add a line like `## Any title` with words under it. It shows at the bottom of this tab
 > - To take something off, delete its `##` line and the words under it. To keep it, leave its `##` line as it is
 >
+> **Flagship win** shows on the Hackathons/Projects tab. Everything else here shows on Home.
+>
 > Nothing in this gray note shows on the page.
 
 ## Intro under your name
