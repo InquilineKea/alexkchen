@@ -7,6 +7,8 @@
 > - New section: add a line like `## Any title` with words under it. It shows at the bottom of this tab
 > - To take something off, delete its `##` line and the words under it. To keep it, leave its `##` line as it is
 >
+> **Flagship win** shows on the Hackathons/Projects tab. Everything else here shows on Home.
+>
 > Nothing in this gray note shows on the page.
 
 ## Intro under your name
@@ -15,11 +17,11 @@ I am drawn to high expressiveness, adaptive stochastic resonance, surprise, late
 
 ## Recurring interests
 
-While I am known for my uniquely high breadth/betweenness centrality, some of my more recurrent interests are in categorizing all forms of computational/agentic diversity, the dopaminergic system, brain health/”cognitive control”, seeing the unseen, ontologies for scientific/agent diversity, entropy, and pre-paradigmatic disciplines.
+While I am known for my uniquely high breadth/betweenness centrality, some of my more recurrent interests are in categorizing all forms of computational/agentic diversity, the dopaminergic system, brain health/“cognitive control”, seeing the unseen, ontologies for scientific/agent diversity, entropy, and pre-paradigmatic disciplines.
 
 ## Catalytic cores
 
-(I like to create catalytic cores for bursts - I also like to formalize catalytic cores in alternative frameworks from the point of network science/Ghrist/Pappilon-language)
+(I like to create catalytic cores for bursts - I also like to formalize catalytic cores in alternative frameworks from the point of network science/Ghrist/Papillon-language)
 
 ## Flagship win
 
@@ -31,7 +33,7 @@ I historically shined on [Quora](http://quora.com/Alex-K-Chen), where Adam d’A
 
 ## Core belief
 
-My core belief is that improving the human brain (by reducing all the “dumb factors that limit it”/reducing the amount of time the brain spends in “down states” + maintaining brain health & energy) is the best route to preventing human disempowerment (either by humans themselves, microplastics/pollution/noise/”group thinking”, the default mode network, or by AI). I also care for enhanced neuromodulation for cognitive control (some of the famous authors in cognitive control include David Badre and Wilma [the Agile Mind]).
+My core belief is that improving the human brain (by reducing all the “dumb factors that limit it”/reducing the amount of time the brain spends in “down states” + maintaining brain health & energy) is the best route to preventing human disempowerment (either by humans themselves, microplastics/pollution/noise/“group thinking”, the default mode network, or by AI). I also care for enhanced neuromodulation for cognitive control (some of the famous authors in cognitive control include David Badre and Wilma [the Agile Mind]).
 
 ## Attention residual
 
