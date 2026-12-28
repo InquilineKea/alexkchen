@@ -166,6 +166,40 @@
       "coverAlt": "A helper T cell with its surface proteins enlarged"
     },
     {
+      "key": "rheos",
+      "title": "Rheos",
+      "url": "https://inquilinekea.github.io/rheos/",
+      "code": "https://github.com/InquilineKea/rheos",
+      "description": "Compare published skin measurements by age and site, then simulate how skin stretches and recovers. A teaching tool, not a skin score.",
+      "extraLinks": [],
+      "family": "molecular",
+      "kind": "Teaching model",
+      "evidence": "Published measurements and an illustrative mechanics model.",
+      "status": "Page reachable",
+      "lastPush": "2026-12-13",
+      "showcaseTier": "spotlight",
+      "summary": "Compare published skin measurements by age and site, then pull skin apart layer by layer and stretch it. A teaching tool, not a skin score.",
+      "cover": "img/apps/rheos.webp",
+      "coverAlt": "A block of skin with its layers separated"
+    },
+    {
+      "key": "thymus-sim",
+      "title": "Thymus tissue simulator",
+      "url": "https://inquilinekea.github.io/thymus-sim/",
+      "code": "https://github.com/InquilineKea/thymus-sim",
+      "description": "Zoom from the whole organ into a lobule and watch T cells get trained, tested and mostly discarded. A schematic, not measured tissue.",
+      "extraLinks": [],
+      "family": "neural",
+      "kind": "Teaching model",
+      "evidence": "Cellular schematic or educational simulation.",
+      "status": "Page reachable",
+      "lastPush": "2026-12-26",
+      "showcaseTier": "spotlight",
+      "summary": "Zoom from the whole organ into a lobule and watch T cells get trained, tested and mostly discarded. A schematic.",
+      "cover": "img/apps/thymus-sim.webp",
+      "coverAlt": "The two lobes of the thymus with vessels running through them"
+    },
+    {
       "key": "fedichev-aging-3d",
       "title": "Fedichev Aging 3D",
       "url": "https://inquilinekea.github.io/fedichev-aging-3d/",
@@ -177,7 +211,7 @@
       "evidence": "Illustrative model; not a clinical prediction.",
       "status": "Page reachable",
       "lastPush": "2026-12-13",
-      "showcaseTier": "spotlight",
+      "showcaseTier": "antigravity",
       "buildTool": "Antigravity (owner identified)",
       "summary": "Peter Fedichev’s dynamics of aging as a landscape: age the system, push it, and see when it stops coming back. Not an individual prediction.",
       "cover": "img/apps/fedichev-aging-3d.webp",
@@ -200,11 +234,56 @@
       "evidence": "Controlled threshold examples plus exploratory dynamics; not fitted to recorded data.",
       "status": "Page reachable",
       "lastPush": null,
-      "showcaseTier": "spotlight",
+      "showcaseTier": "antigravity",
       "summary": "Add random noise to an image too faint to see and find the amount that makes it appear. Then hear it.",
+      "buildTool": "Antigravity (owner identified)",
       "cover": "img/apps/stochastic-resonance-lab.webp",
-      "coverAlt": "A faint hidden face, and the same face revealed by noise",
-      "buildTool": "Antigravity (owner identified)"
+      "coverAlt": "A faint hidden face, and the same face revealed by noise"
+    },
+    {
+      "key": "rejuvenation-landscape-public",
+      "title": "The Rejuvenation Landscape — Schrödinger Bridges Across Biological Tipping Points",
+      "url": "https://inquilinekea.github.io/rejuvenation-landscape-public/",
+      "code": "https://github.com/InquilineKea/rejuvenation-landscape-public",
+      "description": "Interactive stochastic resilience models and competing recovery/failure pathways, with first-passage probability, time-resolved fate curves and numerical grid refinement. A synthetic dynamical model, not a clinical prediction.",
+      "extraLinks": [
+        {
+          "label": "First-passage laboratory",
+          "url": "https://inquilinekea.github.io/rejuvenation-landscape-public/fate.html"
+        },
+        {
+          "label": "Original app",
+          "url": "https://rejuvenation-landscape.cloud.run/"
+        }
+      ],
+      "family": "molecular",
+      "kind": "Research model",
+      "evidence": "Illustrative model; not a clinical prediction.",
+      "status": "Page reachable",
+      "lastPush": "2026-12-28",
+      "showcaseTier": "antigravity",
+      "summary": "Push a synthetic cell population back across an aging tipping point and see whether it stays young. Not a clinical prediction.",
+      "buildTool": "Antigravity original (owner identified); distinct reviewed public GitHub edition",
+      "cover": "img/apps/rejuvenation-landscape-public.webp",
+      "coverAlt": "Arrows flowing toward two stable cell states, with the tipping point between them"
+    },
+    {
+      "key": "mathogenesis-picbreeder",
+      "title": "Mathogenesis Picbreeder",
+      "url": "https://mathogenesis-picbreeder.cloud.run/",
+      "code": null,
+      "description": "Breed patterns by picking the ones you like. Children blend their parents, saved patterns are still there when you come back, and a family tree records every step. The pattern operators are named after real mathematics.",
+      "extraLinks": [],
+      "family": "systems",
+      "kind": "Research prototype",
+      "evidence": "The operators are hand-made wave formulas inspired by the mathematics they are named after.",
+      "status": "Page reachable",
+      "lastPush": null,
+      "showcaseTier": "antigravity",
+      "summary": "Breed living patterns. Pick the parents you like, cross them, and follow the family tree they grow into.",
+      "buildTool": "Antigravity (owner identified)",
+      "cover": "img/apps/mathogenesis-picbreeder.webp",
+      "coverAlt": "Two bred patterns, a green spiral and a striped weave, each with a network drawn over it"
     },
     {
       "key": "biomolecule-atlas",
@@ -247,21 +326,6 @@
       "summary": "See when two mutations add up and when they don’t, using public FAS and COMPASS data."
     },
     {
-      "key": "rheos",
-      "title": "Rheos",
-      "url": "https://inquilinekea.github.io/rheos/",
-      "code": "https://github.com/InquilineKea/rheos",
-      "description": "Compare published skin measurements by age and site, then simulate how skin stretches and recovers. A teaching tool, not a skin score.",
-      "extraLinks": [],
-      "family": "molecular",
-      "kind": "Teaching model",
-      "evidence": "Published measurements and an illustrative mechanics model.",
-      "status": "Page reachable",
-      "lastPush": "2026-12-13",
-      "showcaseTier": "selected",
-      "summary": "Compare published skin measurements by age and site, then simulate stretch and recovery. A teaching tool, not a skin score."
-    },
-    {
       "key": "ev-atlas",
       "title": "EV Atlas",
       "url": "https://inquilinekea.github.io/ev-atlas/",
@@ -300,21 +364,6 @@
       "lastPush": "2026-12-28",
       "showcaseTier": "selected",
       "summary": "1,048 gene records linked to cognition studies, brain development and a clickable cortical neuron. Not a personal prediction."
-    },
-    {
-      "key": "thymus-sim",
-      "title": "Thymus tissue simulator",
-      "url": "https://inquilinekea.github.io/thymus-sim/",
-      "code": "https://github.com/InquilineKea/thymus-sim",
-      "description": "Zoom from the whole organ into a lobule and watch T cells get trained, tested and mostly discarded. A schematic, not measured tissue.",
-      "extraLinks": [],
-      "family": "neural",
-      "kind": "Teaching model",
-      "evidence": "Cellular schematic or educational simulation.",
-      "status": "Page reachable",
-      "lastPush": "2026-12-26",
-      "showcaseTier": "selected",
-      "summary": "Zoom from the whole organ into a lobule and watch T cells get trained, tested and mostly discarded. A schematic."
     },
     {
       "key": "swarm-topology-atlas",
@@ -385,31 +434,6 @@
       "lastPush": "2026-12-26",
       "showcaseTier": "selected",
       "summary": "Four experiments in order without a leader: clumping swimmers, un-mixing mixtures, self-stirring crystals and half-synced oscillators."
-    },
-    {
-      "key": "rejuvenation-landscape-public",
-      "title": "The Rejuvenation Landscape — Schrödinger Bridges Across Biological Tipping Points",
-      "url": "https://inquilinekea.github.io/rejuvenation-landscape-public/",
-      "code": "https://github.com/InquilineKea/rejuvenation-landscape-public",
-      "description": "Interactive stochastic resilience models and competing recovery/failure pathways, with first-passage probability, time-resolved fate curves and numerical grid refinement. A synthetic dynamical model, not a clinical prediction.",
-      "extraLinks": [
-        {
-          "label": "First-passage laboratory",
-          "url": "https://inquilinekea.github.io/rejuvenation-landscape-public/fate.html"
-        },
-        {
-          "label": "Original Antigravity edition",
-          "url": "https://rejuvenation-landscape.cloud.run/"
-        }
-      ],
-      "family": "molecular",
-      "kind": "Research model",
-      "evidence": "Illustrative model; not a clinical prediction.",
-      "status": "Page reachable",
-      "lastPush": "2026-12-28",
-      "showcaseTier": "selected",
-      "summary": "Push a synthetic cell population across an aging tipping point and see whether rejuvenation holds. Not a clinical prediction.",
-      "buildTool": "Antigravity original (owner identified); distinct reviewed public GitHub edition"
     },
     {
       "key": "gerolean",
@@ -544,7 +568,7 @@
       "status": "Page reachable",
       "lastPush": "2026-12-28",
       "showcaseTier": "selected",
-      "summary": "What could intercept those products? An interim lab notebook that lists its failures too."
+      "summary": "What could intercept those products? A working lab notebook, still in progress."
     },
     {
       "key": "cga-dopamine-semiquinone-hat",
@@ -682,35 +706,34 @@
       "summary": "A team rover steered by EEG. Reported on calibration replay, not an independent test."
     },
     {
-      "key": "mathogenesis-picbreeder",
-      "title": "Mathogenesis Picbreeder",
-      "url": "https://mathogenesis-picbreeder.cloud.run/",
-      "code": null,
-      "description": "Breed images by picking the ones you like, with operators inspired by named mathematics. An early version: two-parent children do not always resemble their parents, and some of its scores are still being fixed.",
-      "extraLinks": [],
-      "family": "systems",
-      "kind": "Research prototype",
-      "evidence": "The pattern operators are inspired by named mathematics, not implementations of it.",
-      "status": "Page reachable",
-      "lastPush": null,
-      "showcaseTier": "archive",
-      "summary": "Breed images by picking the ones you like. An early version whose inheritance is still being fixed.",
-      "buildTool": "Antigravity (owner identified)"
-    },
-    {
       "key": "biologicalresilienceobservatory",
       "title": "Resilience Observatory",
       "url": "https://inquilinekea.github.io/biologicalresilienceobservatory/dist/",
       "code": "https://github.com/InquilineKea/biologicalresilienceobservatory",
-      "description": "Explore how damage, repair and limited resources trade off in a made-up cell. Every number is illustrative, so it says nothing about real people.",
+      "description": "Compare how the same stress plays out at full and reduced food supply, for young and older reserves. The dose response is partly fitted to published mouse and rat kidney studies; everything beyond those points is a projection.",
       "extraLinks": [],
       "family": "molecular",
       "kind": "Research model",
-      "evidence": "Illustrative model; not a clinical prediction.",
+      "evidence": "Partly fitted to published rodent kidney data; not a clinical prediction.",
       "status": "Page reachable",
       "lastPush": "2026-12-28",
-      "showcaseTier": "archive",
-      "summary": "How damage, repair and limited resources trade off in a made-up cell. Every number is illustrative."
+      "showcaseTier": "selected",
+      "summary": "When does eating less protect a cell, and when does it backfire? A model compared with mouse and rat kidney studies. Not dietary advice."
+    },
+    {
+      "key": "protein-policy-lab",
+      "title": "Protein Policy Lab",
+      "url": "https://inquilinekea.github.io/protein-policy-lab/",
+      "code": "https://github.com/InquilineKea/protein-policy-lab",
+      "description": "Three experiments: live Q-learning on trypsin specificity, a published 935-mutation stability scan of Gβ1, and saved proposals from two sequence models for OGG1 and NQO1.",
+      "extraLinks": [],
+      "family": "molecular",
+      "kind": "Research prototype",
+      "evidence": "Real sequences and published measurements; the model proposals have not been measured in a lab.",
+      "status": "Page reachable",
+      "lastPush": "2026-08-23",
+      "showcaseTier": "selected",
+      "summary": "Watch a small learning agent redesign trypsin, replay a 935-mutation stability scan, and see what a trained protein model would change in OGG1 and NQO1. Untested in a lab."
     },
     {
       "key": "cognitive-phase-space-observatory",
@@ -726,21 +749,6 @@
       "lastPush": "2026-12-15",
       "showcaseTier": "archive",
       "summary": "A map of 28 scientific minds across 22 styles of thinking. Subjective scores, not a ranking."
-    },
-    {
-      "key": "protein-policy-lab",
-      "title": "Protein Policy Lab",
-      "url": "https://inquilinekea.github.io/protein-policy-lab/",
-      "code": "https://github.com/InquilineKea/protein-policy-lab",
-      "description": "Trypsin reinforcement learning and Gβ1 protein stability scans. A computational research workbench.",
-      "extraLinks": [],
-      "family": "molecular",
-      "kind": "Research prototype",
-      "evidence": "Research and computational model; see source methods.",
-      "status": "Page reachable",
-      "lastPush": "2026-08-23",
-      "showcaseTier": "archive",
-      "summary": "Reinforcement learning on trypsin and stability scans of Gβ1."
     },
     {
       "key": "neuron-explorer",
@@ -857,7 +865,7 @@
       "fedichev-aging-3d",
       "neuron-explorer"
     ],
-    "archiveCount": 10,
+    "archiveCount": 7,
     "criteria": "Owner priorities first; then visitor-facing tools with clear tasks and live public entry points. Reachability is not proof of scientific completeness, validation, or flawless performance."
   },
   "bundles": [
@@ -865,10 +873,10 @@
       "id": "aging-dynamics",
       "family": "molecular",
       "tier": "selected",
-      "title": "Aging as a tipping point",
-      "intro": "What it would take to come back, and whether you would stay there.",
+      "title": "Aging and resilience",
+      "intro": "How much a body can take, and how well it comes back.",
       "keys": [
-        "rejuvenation-landscape-public",
+        "biologicalresilienceobservatory",
         "gerolean"
       ]
     },

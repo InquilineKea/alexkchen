@@ -1,5 +1,5 @@
 // Writes project-index.html from project-index.json. Edit the JSON, then run: node tools/project-index.mjs
-// showcaseTier: flagship (large picture), spotlight (picture), selected (card), archive (folded list at the end).
+// showcaseTier: flagship (large picture), spotlight (picture), antigravity (picture, own section), selected (card), archive (folded list at the end).
 // A bundle shows several selected projects as one card. Every project keeps its own #project-<key> link.
 import { readFileSync, writeFileSync } from 'node:fs'
 const root = new URL('../', import.meta.url), at = f => new URL(f, root)
@@ -20,18 +20,14 @@ const picture = (p, size, eager) => `<article class="card pic ${size}" ${attrs(p
 const plain = p => `<article class="card plain" ${attrs(p)}><h3>${ext(p.url, esc(p.title))}</h3><p>${esc(p.summary)}</p>${foot(p)}</article>`
 const row = p => `<li class="card row" ${attrs(p)}><h4>${ext(p.url, esc(p.title))}</h4><p>${esc(p.summary)}</p>${foot(p)}</li>`
 const bundle = b => `<section class="bundle" id="group-${b.id}"><h3>${esc(b.title)}</h3><p>${esc(b.intro)}</p><ul>${b.keys.map(k => row(byKey[k])).join('')}</ul></section>`
-// Curated owner-identified originals; the audited public Rejuvenation edition remains a distinct link.
-const antigravity = (data.antigravityCollection || []).map(a => {
-  const p = byKey[a.key], art = p.cover ? `<a class="ag-cover" href="${esc(a.original)}"><img src="${esc(p.cover)}" alt="${esc(p.coverAlt)}" width="960" height="640" loading="lazy"></a>` : '';
-  const title = a.key === 'rejuvenation-landscape-public' ? 'The Rejuvenation Landscape — original edition' : a.title;
-  const others = a.reviewedPublicEdition ? ext(a.reviewedPublicEdition,'Reviewed public GitHub edition') : a.key === 'stochastic-resonance-lab' ? ext('https://stochastic-resonance-lab.cloud.run/#music','Music mode') : '';
-  return `<article class="ag-card">${art}<div class="ag-body"><h3>${ext(a.original,esc(title))}</h3><p>${esc(p.summary || p.description)}</p><div class="links">${others}<a href="research-connections.html#route-${esc(a.route)}">Related research route</a><a href="#project-${esc(a.key)}">Catalog record</a></div></div></article>`
-}).join('');
+// Antigravity apps open at the original; a separate reviewed edition keeps its own link.
+const originals = Object.fromEntries((data.antigravityCollection || []).map(a => [a.key, a]))
+const antigravity = p => { const a = originals[p.key] || {}, extra = (p.extraLinks || []).filter(e => e.url !== a.original); return picture({ ...p, url: a.original || p.url, extraLinks: a.reviewedPublicEdition ? [{ label: 'Reviewed edition', url: a.reviewedPublicEdition }, ...extra] : extra }, 'antigravity') }
 const family = f => {
   const cards = tier('selected').filter(p => p.family === f.id && !bundled.has(p.key)), groups = data.bundles.filter(b => b.family === f.id)
   return `<section class="group family" id="${f.id}"><h2>${esc(f.name)}</h2><p class="intro">${esc(f.description)}</p><div class="grid">${cards.map(plain).join('')}</div>${groups.length ? `<div class="bundles">${groups.map(bundle).join('')}</div>` : ''}</section>`
 }
-const archive = tier('archive'), shown = [...tier('flagship'), ...tier('spotlight'), ...data.families.flatMap(f => [...tier('selected').filter(p => p.family === f.id && !bundled.has(p.key)), ...data.bundles.filter(b => b.family === f.id).flatMap(b => b.keys.map(k => byKey[k]))]), ...archive]
+const archive = tier('archive'), shown = [...tier('flagship'), ...tier('spotlight'), ...tier('antigravity'), ...data.families.flatMap(f => [...tier('selected').filter(p => p.family === f.id && !bundled.has(p.key)), ...data.bundles.filter(b => b.family === f.id).flatMap(b => b.keys.map(k => byKey[k]))]), ...archive]
 if (shown.length !== N || new Set(shown).size !== N) throw new Error(`the page would show ${shown.length} of ${N} projects`)
 const ld = { '@context': 'https://schema.org', '@type': 'CollectionPage', '@id': SITE + 'project-index.html#page', url: SITE + 'project-index.html', name: TITLE, description: DESC, isPartOf: { '@type': 'WebSite', '@id': SITE + '#website', url: SITE, name: 'Alex K. Chen' }, mainEntity: { '@type': 'ItemList', name: 'Public scientific projects and code', numberOfItems: N, itemListElement: shown.map((p, i) => ({ '@type': 'ListItem', position: i + 1, item: { '@type': 'CreativeWork', name: p.title, url: p.url, description: p.description || p.summary } })) }, inLanguage: 'en' }
 
@@ -41,7 +37,7 @@ main{max-width:1160px;margin:auto;padding:clamp(1rem,3vw,2.2rem) clamp(1rem,4vw,
 .mast{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:.6rem 2rem;margin-bottom:1.3rem}.mast>div{max-width:60ch}.back{font-size:.88rem}h1{font-size:clamp(2.1rem,5.2vw,3.5rem);letter-spacing:-.05em;line-height:1;margin:.7rem 0 .6rem}.lede{margin:0;color:var(--muted);font-size:1.04rem}
 .filters{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1.3fr) minmax(0,1fr) auto;gap:.5rem;margin:0 0 .4rem}label span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}input,select,button{font:inherit;font-size:1rem;width:100%;min-width:0;min-height:44px;border:1px solid #aab6ac;border-radius:8px;background:var(--card);color:var(--ink);padding:.5rem .7rem}button{cursor:pointer;color:var(--accent);font-weight:600}#result{margin:.2rem 0 1rem;font-size:.86rem;color:var(--muted);min-height:1.3em}
 .group{scroll-margin-top:1rem;margin-top:2.8rem}.group:first-of-type{margin-top:0}h2{font-size:clamp(1.45rem,2.6vw,1.95rem);line-height:1.15;letter-spacing:-.035em;margin:0 0 .25rem}.intro{margin:0 0 1rem;color:var(--muted)}
-.flagships,.spotlights,.grid,.bundles{display:grid;gap:1rem}.flagships{grid-template-columns:repeat(2,minmax(0,1fr))}.spotlights{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:1rem}.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.bundles{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:1rem;align-items:start}.bundles>:only-child{grid-column:1/-1}
+.flagships,.spotlights,.fours,.grid,.bundles{display:grid;gap:1rem}.flagships,.fours{grid-template-columns:repeat(2,minmax(0,1fr))}.spotlights{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:1rem}.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.bundles{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:1rem;align-items:start}.bundles>:only-child{grid-column:1/-1}
 .card{min-width:0;scroll-margin-top:1rem}.pic,.plain,.bundle{background:var(--card);border:1px solid var(--edge);border-radius:12px;min-width:0}.pic{overflow:hidden;display:flex;flex-direction:column}.cover{display:block;aspect-ratio:3/2;background:#0f1c24;overflow:hidden}.cover img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .4s}.pic:hover .cover img{transform:scale(1.025)}.body{padding:1rem 1.1rem 1.05rem;display:flex;flex-direction:column;flex:1}
 h3{font-size:1.08rem;line-height:1.28;letter-spacing:-.015em;margin:0;overflow-wrap:anywhere}.flagship h3{font-size:1.5rem;letter-spacing:-.03em}.card h3 a,.card h4 a{text-decoration:none}.card h3 a:hover,.card h4 a:hover{text-decoration:underline}.card p{margin:.35rem 0 .6rem;font-size:.94rem}.flagship p{font-size:1.02rem}.plain{padding:.95rem 1.05rem;display:flex;flex-direction:column}
 .links{margin-top:auto;display:flex;flex-wrap:wrap;gap:.2rem .95rem;font-size:.84rem;align-items:baseline}.links>a,.more summary{padding:.2rem 0}.more summary{cursor:pointer;color:var(--muted)}.more[open]{flex-basis:100%;order:9}.card .more p{font-size:.86rem;color:var(--muted);margin:.2rem 0 0}
@@ -49,10 +45,10 @@ h3{font-size:1.08rem;line-height:1.28;letter-spacing:-.015em;margin:0;overflow-w
 .shelf{margin-top:3rem;border-top:1px solid var(--edge);padding-top:1rem}.shelf>summary{cursor:pointer;font-weight:600;color:var(--muted);padding:.5rem 0}.shelf ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 2rem}
 .card:target{outline:3px solid #be8936;outline-offset:3px;border-radius:12px}.foot{margin-top:2rem;padding-top:1rem;border-top:1px solid var(--edge);font-size:.84rem;color:var(--muted)}.foot p{max-width:75ch;margin:.3rem 0}
 @media(max-width:900px){.spotlights,.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.bundles{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:640px){.flagships,.spotlights,.grid,.shelf ul{grid-template-columns:minmax(0,1fr)}.filters{grid-template-columns:repeat(2,minmax(0,1fr))}.filters label:first-child{grid-column:1/-1}.filters button{grid-column:1/-1}.filters.quiet button{display:none}.flagship h3{font-size:1.3rem}.links>a,.more summary{padding:.45rem 0}}
- .map-cta{display:inline-block;background:#e1ebdf;border:1px solid #c6d8c3;padding:.62rem .85rem;border-radius:9px;font-weight:750;text-decoration:none;color:#245b52;margin:.3rem 0}.ag-panel{margin:1.8rem 0;padding:1rem;border:1px solid var(--edge);border-radius:12px;background:#f0f4eb}.ag-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem}.ag-card{min-width:0;border:1px solid var(--edge);border-radius:9px;background:var(--card);overflow:hidden}.ag-body{padding:.85rem}.ag-cover{display:block;aspect-ratio:3/2;background:#0f1c24;overflow:hidden}.ag-cover img{width:100%;height:100%;object-fit:cover;display:block}.ag-card p{font-size:.88rem}.ag-card h3{overflow-wrap:anywhere}@media(max-width:640px){.ag-grid{grid-template-columns:1fr}} @media(prefers-reduced-motion:reduce){.cover img{transition:none}}`
+@media(max-width:640px){.flagships,.fours,.spotlights,.grid,.shelf ul{grid-template-columns:minmax(0,1fr)}.filters{grid-template-columns:repeat(2,minmax(0,1fr))}.filters label:first-child{grid-column:1/-1}.filters button{grid-column:1/-1}.filters.quiet button{display:none}.flagship h3{font-size:1.3rem}.links>a,.more summary{padding:.45rem 0}}
+ .map-cta{display:inline-block;background:#e1ebdf;border:1px solid #c6d8c3;padding:.62rem .85rem;border-radius:9px;font-weight:750;text-decoration:none;color:#245b52;margin:.3rem 0}@media(prefers-reduced-motion:reduce){.cover img{transition:none}}`
 
-const js = `(()=>{const form=document.querySelector('#filters'),q=document.querySelector('#search'),f=document.querySelector('#family'),a=document.querySelector('#availability'),status=document.querySelector('#result'),shelf=document.querySelector('.shelf'),cards=[...document.querySelectorAll('.card')],boxes=[...document.querySelectorAll('.bundle,.flagships,.spotlights,.group')];
+const js = `(()=>{const form=document.querySelector('#filters'),q=document.querySelector('#search'),f=document.querySelector('#family'),a=document.querySelector('#availability'),status=document.querySelector('#result'),shelf=document.querySelector('.shelf'),cards=[...document.querySelectorAll('.card')],boxes=[...document.querySelectorAll('.bundle,.flagships,.spotlights,.fours,.group')];
 const text=new Map(cards.map(c=>[c,(c.dataset.search+' '+c.textContent+' '+(c.closest('.bundle')?.querySelector('h3').textContent||'')).toLowerCase()]));
 function apply(){const terms=q.value.toLowerCase().trim().split(/\\s+/).filter(Boolean),on=!!(terms.length||f.value||a.value);let n=0;for(const c of cards){const ok=terms.every(t=>text.get(c).includes(t))&&(!f.value||c.dataset.family===f.value)&&(!a.value||c.dataset.status===a.value);c.hidden=!ok;if(ok)n++}for(const b of boxes)b.hidden=!b.querySelector('.card:not([hidden])');const s=shelf.querySelector('.card:not([hidden])');shelf.hidden=!s;shelf.open=on&&!!s;form.classList.toggle('quiet',!on);status.textContent=on?(n?n+' of '+cards.length+' projects match.':'No project matches. Try a shorter word.'):''}
 function reveal(){const t=location.hash.length>1&&document.getElementById(decodeURIComponent(location.hash.slice(1)));if(!t)return;if(t.hidden||t.closest('[hidden]')){form.reset();apply()}const d=t.closest('details');if(d)d.open=true;t.scrollIntoView()}
@@ -78,7 +74,7 @@ ${css}
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
 </head>
 <body><main>
-<header class="mast"><div><a class="back" href="./#machine">← Alex K. Chen / Machine room</a><h1>Scientific project index</h1><p class="lede">Ponds, cells, molecules and stars you can open, poke and turn over in your browser.</p></div><a class="map-cta" href="research-connections.html">Explore the interactive research map →</a></header>
+<header class="mast"><div><a class="back" href="./#machine">← Alex K. Chen / Machine room</a><h1>Scientific project index</h1><p class="lede">Ponds, cells, molecules and stars you can open, poke and turn over in your browser.</p></div><a class="map-cta" href="research-connections.html">See how they connect →</a></header>
 <form class="filters quiet" id="filters" role="search" autocomplete="off"><label><span>Find a project</span><input id="search" type="search" placeholder="Search ${N} projects, e.g. dopamine"></label><label><span>Subject</span><select id="family"><option value="">All subjects</option>${data.families.map(f => `<option value="${f.id}">${esc(f.name)}</option>`).join('')}</select></label><label><span>Where it opens</span><select id="availability"><option value="">Anywhere</option><option value="Page reachable">Opens in the browser</option><option value="Repository only">Code only</option><option value="External / not checked">On another site</option></select></label><button type="reset">Clear</button></form>
 <p id="result" role="status" aria-live="polite"></p><noscript><p>Search needs JavaScript. Every project is still listed below.</p></noscript>
 <section class="group" id="featured" aria-label="Featured projects"><div class="flagships">
@@ -86,7 +82,7 @@ ${tier('flagship').map((p, i) => picture(p, 'flagship', i < 2)).join('\n')}
 </div><div class="spotlights">
 ${tier('spotlight').map(p => picture(p, 'spotlight')).join('\n')}
 </div></section>
-<section class="ag-panel" aria-labelledby="ag-title"><h2 id="ag-title">Scientific dynamics with Antigravity</h2><p class="intro">Four public originals, identified by their creator. The Rejuvenation original and reviewed public GitHub edition are separate links; computational and prototype limitations remain.</p><div class="ag-grid">${antigravity}</div></section>
+<section class="group" id="antigravity"><h2>Built with Antigravity</h2><p class="intro">Four worlds with rules you can push on: aging, rejuvenation, noise and evolving patterns.</p><div class="fours">${tier('antigravity').map(antigravity).join('\n')}</div></section>
 ${data.families.map(family).join('\n')}
 <details class="shelf" id="more"><summary>${archive.length} more projects: games, sketches and source code</summary><ul>
 ${archive.map(row).join('\n')}
@@ -98,4 +94,4 @@ ${js}
 </script></body></html>
 `
 writeFileSync(at('project-index.html'), html)
-console.log(`${N} projects: ${['flagship', 'spotlight', 'selected', 'archive'].map(t => tier(t).length + ' ' + t).join(', ')}`)
+console.log(`${N} projects: ${['flagship', 'spotlight', 'antigravity', 'selected', 'archive'].map(t => tier(t).length + ' ' + t).join(', ')}`)
