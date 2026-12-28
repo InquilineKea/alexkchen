@@ -5,7 +5,7 @@
 > - Link: `[words](https://address)`
 > - Bold: `**words**`
 > - New item in a list: add a line like `- [words](https://address)`
-> - A project can also have a few words and its code: `- [name](https://address): what it is [Code](https://github.com/…)`. Lines under Visualizations show in the Machine room, in the order they have here, so move a line to move the project
+> - A project can also have a few words and its code: `- [name](https://address): what it is [Code](https://github.com/…)`. A second link can go just before the Code one, like `[Simulation, in progress](https://address)`. Lines under Visualizations show in the Machine room, in the order they have here, so move a line to move the project
 > - Under Visualizations, end a line with `(top)` for a large one with a picture, or `(game)` for Games and experiments. The picture is `img/apps/` plus the last word of the address, like `img/apps/ProtistAquarium.webp`. Without one, it shows just the words
 > - New section: add a line like `## Any title` with words under it. It shows at the bottom of this tab
 > - To take something off, delete its `##` line and the words under it. To keep it, leave its `##` line as it is
@@ -23,7 +23,7 @@
 - [Adductome Atlas](https://inquilinekea.github.io/bioadductomics-atlas/): An illustrated reference to protein, DNA and RNA damage, with 3D molecules and more than two dozen research tools. [Code](https://github.com/InquilineKea/bioadductomics-atlas) (top)
 - [ProtistAquarium](https://inquilinekea.github.io/ProtistAquarium/): A living freshwater microcosm. Follow protists, stir the water and watch microscopic life interact. Runs in your browser. [Code](https://github.com/InquilineKea/ProtistAquarium) (top)
 - [MicrobiomeSimulator](https://inquilinekea.github.io/MicrobiomeSimulator/): Follow bacterial families through a simulated colon and compare diets. Runs in your browser. Illustrative, not a clinical prediction. [Code](https://github.com/InquilineKea/MicrobiomeSimulator) (top)
-- [Immune Simulator](https://inquilinekea.github.io/immune-simulator/): A 3D immune system game. Pilot immune cells through living tissue, or follow one response from the airway to a lymph node and back through the blood. Needs a browser with 3D graphics. [Code](https://github.com/InquilineKea/immune-simulator) (top)
+- [Immune Cell Atlas](https://inquilinekea.github.io/immune-simulator/#cells/helper): Turn 79 immune and tissue cells in 3D and select their surface proteins, 82 in all, to see what each one does. The proteins are enlarged and color-coded. Needs a browser with 3D graphics. [Simulation, in progress](https://inquilinekea.github.io/immune-simulator/) [Code](https://github.com/InquilineKea/immune-simulator) (top)
 - [Rheos](https://inquilinekea.github.io/rheos/): Compare published skin measurements by age and site, then simulate how skin stretches and recovers. A teaching tool, not a skin score. [Code](https://github.com/InquilineKea/rheos)
 - [Biomolecule Atlas](https://inquilinekea.github.io/biomolecule-atlas/): 53 small molecules in 3D, from steroid hormones and bile acids to plant estrogens, with reaction maps and sourced rates. For research and teaching, not medical advice. [Code](https://github.com/InquilineKea/biomolecule-atlas)
 - [SNc–MSN Dopamine Simulator](https://inquilinekea.github.io/snc-msn-dopamine-simulator/): Stimulate a dopamine neuron and watch the striatal neuron it talks to respond, down to a single spine. A model, not a recording. [Code](https://github.com/InquilineKea/snc-msn-dopamine-simulator)
