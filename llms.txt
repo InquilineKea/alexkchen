@@ -11,12 +11,12 @@ Who wrote what: in Library, each note says whether it is by hand or part AI. Eve
 - [Home](https://thealexkchen.github.io/content/home.md): who Alex is, recurring interests, core belief
 - [Online](https://thealexkchen.github.io/content/online.md): profiles, email, conferences, communities and groups
 - [Hackathons](https://thealexkchen.github.io/content/hackathons.md): case studies with their limits
-- [Projects](https://thealexkchen.github.io/content/projects.md): notebooks and prototypes
+- [Projects](https://thealexkchen.github.io/content/projects.md): notebooks, prototypes, and the visualizations shown in Machine room
 - [How I think](https://thealexkchen.github.io/content/how-i-operate.md): temperament and how Alex works
 - [What I care about](https://thealexkchen.github.io/content/i-care-about.md): interests and values
 - [Research](https://thealexkchen.github.io/content/research.md): papers and research questions
 - [Library](https://thealexkchen.github.io/content/library.md): notes and favorite books
-- [Machine room](https://thealexkchen.github.io/content/machine-room.md): AI-made pages and AI conversations
+- [Machine room](https://thealexkchen.github.io/content/machine-room.md): research notebooks, AI-made pages and AI conversations
 - [Questions](https://thealexkchen.github.io/content/questions.md): questions from Alex’s Quora archive
 
 ## Papers and notebooks on this site

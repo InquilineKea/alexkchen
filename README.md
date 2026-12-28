@@ -16,7 +16,7 @@ The page updates in a minute or two. Refresh it if you still see the old words.
 | --- | --- |
 | Home | [home.md](https://github.com/thealexkchen/thealexkchen.github.io/edit/main/content/home.md) |
 | Work — hackathon case studies | [hackathons.md](https://github.com/thealexkchen/thealexkchen.github.io/edit/main/content/hackathons.md) |
-| Work — prototypes and project links | [projects.md](https://github.com/thealexkchen/thealexkchen.github.io/edit/main/content/projects.md) |
+| Work — prototypes and project links, and the Visualizations in Machine room | [projects.md](https://github.com/thealexkchen/thealexkchen.github.io/edit/main/content/projects.md) |
 | How I think — temperament | [how-i-operate.md](https://github.com/thealexkchen/thealexkchen.github.io/edit/main/content/how-i-operate.md) |
 | How I think — interests and values | [i-care-about.md](https://github.com/thealexkchen/thealexkchen.github.io/edit/main/content/i-care-about.md) |
 | Work — original papers and research questions | [research.md](https://github.com/thealexkchen/thealexkchen.github.io/edit/main/content/research.md) |
