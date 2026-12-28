@@ -27,6 +27,7 @@
 - [Thymus tissue simulator](https://inquilinekea.github.io/thymus-sim/): Zoom from the whole organ into a lobule and watch T cells get trained, tested and mostly discarded. A schematic, not measured tissue. [Code](https://github.com/InquilineKea/thymus-sim) (AI-made)
 - [Neuron Explorer](https://inquilinekea.github.io/neuron-explorer/): Fly inside a nerve cell among its proteins and organelles, ride a motor protein and set off a spike. Needs a browser with 3D graphics. [Code](https://github.com/InquilineKea/neuron-explorer) (AI-made)
 - [SNc–MSN Dopamine Simulator](https://inquilinekea.github.io/snc-msn-dopamine-simulator/): Stimulate a dopamine neuron and watch the striatal neuron it talks to respond, down to a single spine. A model, not a recording. [Code](https://github.com/InquilineKea/snc-msn-dopamine-simulator) (AI-made)
+- [Dopamine Neuron Sim](https://inquilinekea.github.io/dopamine-neuron-sim/): The research version of the SNc–MSN simulator, with neuron shapes traced from real cells (from ModelDB) and the experiments run on it. A model, not a recording. [Code](https://github.com/InquilineKea/dopamine-neuron-sim) (AI-made)
 - [Dopamine lab](https://inquilinekea.github.io/dopamine-lab/): Follow dopamine and its oxidation products as they react and spread through a model neuron. Preliminary, not peer reviewed. [Code](https://github.com/InquilineKea/dopamine-lab) (AI-made)
 - [Dopamine detox notebook](https://inquilinekea.github.io/da-detox-qc/): A lab notebook of quantum chemistry runs on what could intercept reactive dopamine products. Interim, and its failures are listed too. [Code](https://github.com/InquilineKea/da-detox-qc) (AI-made)
 - [DFT choices explorer](https://inquilinekea.github.io/cga-dopamine-semiquinone-hat/): Every method and assumption behind one calculation: chlorogenic acid handing a hydrogen to a dopamine radical. [Code](https://github.com/InquilineKea/cga-dopamine-semiquinone-hat) (AI-made)
@@ -53,4 +54,4 @@
 
 ## Unverified Claude sketch: Kagome-Weyl toy
 
-🤖 **Invented what-if:** **[Twisted Kagome–Weyl Hyperlattice](https://claude.ai/artifact/X1bTs9VueGqmyChSNpoFQn)** (AI-made). It starts from real kagome magnets, then adds twists, many-body terms and a sheaf that are made up. No known material combines all its parts.
+🤖 **Invented what-if:** **[Twisted Kagome–Weyl Hyperlattice](https://claude.ai/artifact/X1bTs9VueGqmyChSNpoFQn)**. It starts from real kagome magnets, then adds twists, many-body terms and a sheaf that are made up. No known material combines all its parts.
