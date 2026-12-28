@@ -189,7 +189,12 @@
       "url": "https://stochastic-resonance-lab.cloud.run/",
       "code": null,
       "description": "Add noise to a signal too weak to cross a threshold and see when the noise helps it through. Compares controlled threshold examples with exploratory adaptive models, after Bart Kosko’s work on adaptive stochastic resonance.",
-      "extraLinks": [],
+      "extraLinks": [
+        {
+          "label": "Music mode",
+          "url": "https://stochastic-resonance-lab.cloud.run/#music"
+        }
+      ],
       "family": "systems",
       "kind": "Research model",
       "evidence": "Controlled threshold examples plus exploratory dynamics; not fitted to recorded data.",
@@ -198,7 +203,8 @@
       "showcaseTier": "spotlight",
       "summary": "Add random noise to an image too faint to see and find the amount that makes it appear. Then hear it.",
       "cover": "img/apps/stochastic-resonance-lab.webp",
-      "coverAlt": "A faint hidden face, and the same face revealed by noise"
+      "coverAlt": "A faint hidden face, and the same face revealed by noise",
+      "buildTool": "Antigravity (owner identified)"
     },
     {
       "key": "biomolecule-atlas",
@@ -392,7 +398,7 @@
           "url": "https://inquilinekea.github.io/rejuvenation-landscape-public/fate.html"
         },
         {
-          "label": "Original app",
+          "label": "Original Antigravity edition",
           "url": "https://rejuvenation-landscape.cloud.run/"
         }
       ],
@@ -402,7 +408,8 @@
       "status": "Page reachable",
       "lastPush": "2026-12-28",
       "showcaseTier": "selected",
-      "summary": "Push a synthetic cell population across an aging tipping point and see whether rejuvenation holds. Not a clinical prediction."
+      "summary": "Push a synthetic cell population across an aging tipping point and see whether rejuvenation holds. Not a clinical prediction.",
+      "buildTool": "Antigravity original (owner identified); distinct reviewed public GitHub edition"
     },
     {
       "key": "gerolean",
@@ -687,7 +694,8 @@
       "status": "Page reachable",
       "lastPush": null,
       "showcaseTier": "archive",
-      "summary": "Breed images by picking the ones you like. An early version whose inheritance is still being fixed."
+      "summary": "Breed images by picking the ones you like. An early version whose inheritance is still being fixed.",
+      "buildTool": "Antigravity (owner identified)"
     },
     {
       "key": "biologicalresilienceobservatory",
@@ -849,7 +857,7 @@
       "fedichev-aging-3d",
       "neuron-explorer"
     ],
-    "archiveCount": 28,
+    "archiveCount": 10,
     "criteria": "Owner priorities first; then visitor-facing tools with clear tasks and live public entry points. Reachability is not proof of scientific completeness, validation, or flawless performance."
   },
   "bundles": [
@@ -917,5 +925,33 @@
         "kagome-weyl"
       ]
     }
-  ]
+  ],
+  "antigravityCollection": [
+    {
+      "key": "fedichev-aging-3d",
+      "title": "Fedichev Aging 3D",
+      "original": "https://inquilinekea.github.io/fedichev-aging-3d/",
+      "route": "resilience"
+    },
+    {
+      "key": "rejuvenation-landscape-public",
+      "title": "The Rejuvenation Landscape",
+      "original": "https://rejuvenation-landscape.cloud.run/",
+      "reviewedPublicEdition": "https://inquilinekea.github.io/rejuvenation-landscape-public/",
+      "route": "resilience"
+    },
+    {
+      "key": "stochastic-resonance-lab",
+      "title": "Stochastic Resonance Lab",
+      "original": "https://stochastic-resonance-lab.cloud.run/",
+      "route": "collective"
+    },
+    {
+      "key": "mathogenesis-picbreeder",
+      "title": "Mathogenesis Picbreeder",
+      "original": "https://mathogenesis-picbreeder.cloud.run/",
+      "route": "geometry"
+    }
+  ],
+  "antigravityProvenance": "Owner identified all four; original public entry points HTTP checked December 28, 2026. Associated scientific route memberships remain editorial."
 }

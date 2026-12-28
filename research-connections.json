@@ -1,7 +1,7 @@
 {
   "source": "project-index.json",
   "method": "Editorial thematic paths through the existing project catalog. Membership describes shared subject or method, not measured scientific agreement or causal inference.",
-  "projectCount": 47,
+  "projectCount": 49,
   "routeCount": 10,
   "routes": [
     {
@@ -237,6 +237,14 @@
         {
           "key": "cognitive-phase-space-observatory",
           "purpose": "Explore an explicitly subjective map of thinking styles"
+        },
+        {
+          "key": "stochastic-resonance-lab",
+          "purpose": "Explore noise-dependent response as a dynamical concept; this is an interactive prototype, not evidence of collective-system performance."
+        },
+        {
+          "key": "mathogenesis-picbreeder",
+          "purpose": "Explore compositional operators and evolving computational forms: an open-ended generative-mathematics neighbor to rule-based systems."
         }
       ]
     },
@@ -269,6 +277,10 @@
         {
           "key": "manifold-flight",
           "purpose": "Play with navigation in curved spaces"
+        },
+        {
+          "key": "mathogenesis-picbreeder",
+          "purpose": "Explore compositional-operator and neuro-topological evolution; a generative-mathematics experiment, not a measured physical lattice."
         }
       ]
     },
@@ -301,6 +313,10 @@
         {
           "key": "swarm-topology-atlas",
           "purpose": "Compare responsive agent-network coordination models"
+        },
+        {
+          "key": "stochastic-resonance-lab",
+          "purpose": "Explore how noise influences response in an interactive resonance prototype, including its music mode; not a validated neural feedback experiment."
         }
       ]
     },
@@ -336,5 +352,125 @@
         }
       ]
     }
-  ]
+  ],
+  "network": {
+    "edgeDefinition": "Two editorial routes connected only when they contain identical project records; edge weight is the exact number of shared project IDs, not measured biological or mathematical similarity.",
+    "edges": [
+      {
+        "a": "redox",
+        "b": "genetics",
+        "projects": [
+          "nqo1-molecular-rescue-atlas-public"
+        ],
+        "count": 1,
+        "id": "redox-genetics"
+      },
+      {
+        "a": "redox",
+        "b": "neuron",
+        "projects": [
+          "dopamine-lab"
+        ],
+        "count": 1,
+        "id": "redox-neuron"
+      },
+      {
+        "a": "redox",
+        "b": "resilience",
+        "projects": [
+          "bioadductomics-atlas"
+        ],
+        "count": 1,
+        "id": "redox-resilience"
+      },
+      {
+        "a": "genetics",
+        "b": "neuron",
+        "projects": [
+          "genes-encoding-brain-proteins",
+          "spine-neck-tortuosity"
+        ],
+        "count": 2,
+        "id": "genetics-neuron"
+      },
+      {
+        "a": "neuron",
+        "b": "agency",
+        "projects": [
+          "neuron-explorer",
+          "aurora"
+        ],
+        "count": 2,
+        "id": "neuron-agency"
+      },
+      {
+        "a": "cells",
+        "b": "collective",
+        "projects": [
+          "adaptive-world-engine"
+        ],
+        "count": 1,
+        "id": "cells-collective"
+      },
+      {
+        "a": "cells",
+        "b": "worlds",
+        "projects": [
+          "protistaquarium",
+          "microbiomesimulator",
+          "adaptive-world-engine"
+        ],
+        "count": 3,
+        "id": "cells-worlds"
+      },
+      {
+        "a": "resilience",
+        "b": "matrix",
+        "projects": [
+          "rheos"
+        ],
+        "count": 1,
+        "id": "resilience-matrix"
+      },
+      {
+        "a": "collective",
+        "b": "geometry",
+        "projects": [
+          "mathogenesis-picbreeder"
+        ],
+        "count": 1,
+        "id": "collective-geometry"
+      },
+      {
+        "a": "collective",
+        "b": "agency",
+        "projects": [
+          "swarm-topology-atlas",
+          "cognitive-phase-space-observatory",
+          "stochastic-resonance-lab"
+        ],
+        "count": 3,
+        "id": "collective-agency"
+      },
+      {
+        "a": "collective",
+        "b": "worlds",
+        "projects": [
+          "adaptive-world-engine"
+        ],
+        "count": 1,
+        "id": "collective-worlds"
+      },
+      {
+        "a": "geometry",
+        "b": "worlds",
+        "projects": [
+          "stellargcm",
+          "planet-climate-lab"
+        ],
+        "count": 2,
+        "id": "geometry-worlds"
+      }
+    ]
+  }
 }
