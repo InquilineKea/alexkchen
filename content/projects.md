@@ -36,6 +36,8 @@
 - [Adaptive World Engine](https://inquilinekea.github.io/adaptive-world-engine/): Build small worlds out of rules: artificial life, growing tissue, regenerating flatworms and evolving agents. Needs a browser with 3D graphics. [Code](https://github.com/InquilineKea/adaptive-world-engine) (AI-made)
 - [Manifold Flight Combat](https://inquilinekea.github.io/manifold-flight/): Dogfight in WWII planes over curved surfaces, or fly out through a map of the Milky Way. Needs a browser with 3D graphics. [Code](https://github.com/InquilineKea/manifold-flight) (AI-made)
 - [Cognitive Phase Space Observatory](https://inquilinekea.github.io/cognitive-phase-space-observatory/): A map of 28 scientific minds across 22 styles of thinking. The scores are subjective, and it is not a ranking. [Code](https://github.com/InquilineKea/cognitive-phase-space-observatory) (AI-made)
+- [Biomolecule Atlas](https://inquilinekea.github.io/biomolecule-atlas/): 53 small molecules in 3D, from steroid hormones and bile acids to plant estrogens, with reaction maps and sourced rates. For research and teaching, not medical advice. [Code](https://github.com/InquilineKea/biomolecule-atlas) (AI-made)
+- [Resilience Observatory](https://inquilinekea.github.io/biologicalresilienceobservatory/dist/): Explore how damage, repair and limited resources trade off in a made-up cell. Every number is illustrative, so it says nothing about real people. [Code](https://github.com/InquilineKea/biologicalresilienceobservatory) (AI-made)
 
 ## Aurora demo
 
