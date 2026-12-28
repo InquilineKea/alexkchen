@@ -1,0 +1,679 @@
+{
+  "checked": "2026-12-28T20:49:08.802833+00:00",
+  "projectCount": 47,
+  "families": [
+    {
+      "id": "molecular",
+      "name": "Molecular biology and interventions",
+      "description": "Chemistry, genetic perturbation, repair, aging and tissue mechanics."
+    },
+    {
+      "id": "neural",
+      "name": "Brain and cellular networks",
+      "description": "Neural signals, cognition, cellular communication and living microcosms."
+    },
+    {
+      "id": "systems",
+      "name": "Mathematical dynamics and orchestration",
+      "description": "Complexity, physical models, agent systems, and game-like experiments."
+    }
+  ],
+  "projects": [
+    {
+      "key": "bioadductomics-atlas",
+      "title": "Adductome Atlas",
+      "url": "https://inquilinekea.github.io/bioadductomics-atlas/",
+      "code": "https://github.com/InquilineKea/bioadductomics-atlas",
+      "description": "An illustrated reference to protein, DNA and RNA damage, with 3D molecules and more than two dozen research tools.",
+      "extraLinks": [],
+      "family": "molecular",
+      "kind": "Evidence atlas",
+      "evidence": "Published annotations or datasets; computational layers distinguished from experimental evidence.",
+      "status": "Page reachable",
+      "lastPush": "2026-12-28"
+    },
+    {
+      "key": "protistaquarium",
+      "title": "ProtistAquarium",
+      "url": "https://inquilinekea.github.io/ProtistAquarium/",
+      "code": "https://github.com/InquilineKea/ProtistAquarium",
+      "description": "A living freshwater microcosm. Follow protists, stir the water and watch microscopic life interact. Runs in your browser.",
+      "extraLinks": [],
+      "family": "neural",
+      "kind": "Teaching model",
+      "evidence": "Cellular schematic or educational simulation.",
+      "status": "Page reachable",
+      "lastPush": "2026-12-26"
+    },
+    {
+      "key": "microbiomesimulator",
+      "title": "MicrobiomeSimulator",
+      "url": "https://inquilinekea.github.io/MicrobiomeSimulator/",
+      "code": "https://github.com/InquilineKea/MicrobiomeSimulator",
+      "description": "Follow bacterial families through a simulated colon and compare diets. Runs in your browser. Illustrative, not a clinical prediction.",
+      "extraLinks": [],
+      "family": "neural",
+      "kind": "Teaching model",
+      "evidence": "Cellular schematic or educational simulation.",
+      "status": "Page reachable",
+      "lastPush": "2026-12-26"
+    },
+    {
+      "key": "ev-atlas",
+      "title": "EV Atlas",
+      "url": "https://inquilinekea.github.io/ev-atlas/",
+      "code": "https://github.com/InquilineKea/ev-atlas",
+      "description": "A cell-biological explorer of extracellular particles: 68 catalog entries, animated endosomal ESCRT and ectosome routes, membrane topology and classification under MISEV2023, measured 2,950-protein fraction proteomics, and independent CD9/CD63 trafficking and marker evidence.",
+      "extraLinks": [
+        {
+          "label": "Marker evidence laboratory",
+          "url": "https://inquilinekea.github.io/ev-atlas/?tab=markers"
+        }
+      ],
+      "family": "neural",
+      "kind": "Evidence atlas",
+      "evidence": "Curated classification, experimental proteomics and marker evidence; visual models are illustrative.",
+      "status": "Page reachable",
+      "lastPush": "2026-12-28"
+    },
+    {
+      "key": "immune-simulator",
+      "title": "Immune Cell Atlas",
+      "url": "https://inquilinekea.github.io/immune-simulator/#cells/helper",
+      "code": "https://github.com/InquilineKea/immune-simulator",
+      "description": "Turn 79 immune and tissue cells in 3D and select their surface proteins, 82 in all, to see what each one does. The proteins are enlarged and color-coded. Needs a browser with 3D graphics.",
+      "extraLinks": [
+        {
+          "label": "Simulation, in progress",
+          "url": "https://inquilinekea.github.io/immune-simulator/"
+        }
+      ],
+      "family": "neural",
+      "kind": "Teaching model",
+      "evidence": "Cellular schematic or educational simulation.",
+      "status": "Page reachable",
+      "lastPush": "2026-12-28"
+    },
+    {
+      "key": "rheos",
+      "title": "Rheos",
+      "url": "https://inquilinekea.github.io/rheos/",
+      "code": "https://github.com/InquilineKea/rheos",
+      "description": "Compare published skin measurements by age and site, then simulate how skin stretches and recovers. A teaching tool, not a skin score.",
+      "extraLinks": [],
+      "family": "molecular",
+      "kind": "Teaching model",
+      "evidence": "Published measurements and an illustrative mechanics model.",
+      "status": "Page reachable",
+      "lastPush": "2026-12-13"
+    },
+    {
+      "key": "biomolecule-atlas",
+      "title": "Biomolecule Atlas",
+      "url": "https://inquilinekea.github.io/biomolecule-atlas/",
+      "code": "https://github.com/InquilineKea/biomolecule-atlas",
+      "description": "Explore 103 molecules and their reaction networks in 3D, with sourced kinetics, archived quantum chemistry, matched redox/protonation and solvent comparisons, spin and geometry changes, and normal-mode overlap. Computational results are distinguished from experimental measurements.",
+      "extraLinks": [
+        {
+          "label": "Quantum response atlas",
+          "url": "https://inquilinekea.github.io/biomolecule-atlas/?tab=quantum"
+        }
+      ],
+      "family": "molecular",
+      "kind": "Evidence atlas",
+      "evidence": "Published annotations or datasets; computational layers distinguished from experimental evidence.",
+      "status": "Page reachable",
+      "lastPush": "2026-12-28"
+    },
+    {
+      "key": "nqo1-molecular-rescue-atlas-public",
+      "title": "NQO1 Molecular Rescue Atlas",
+      "url": "https://inquilinekea.github.io/nqo1-molecular-rescue-atlas-public/full/",
+      "code": "https://github.com/InquilineKea/nqo1-molecular-rescue-atlas-public",
+      "description": "AI-assisted computational investigation of NQO1 P187S, with atom-level dimer and ligand exploration, 17 molecular-dynamics replicas, 56 mapped static poses, FAD geometry, pocket/degron contacts, and time-resolved cofactor coupling. Includes cross-seed disagreement and validation limitations; computational leads, not proven therapies.",
+      "extraLinks": [
+        {
+          "label": "Cofactor coupling observatory",
+          "url": "https://inquilinekea.github.io/nqo1-molecular-rescue-atlas-public/full/cofactor-coupling.html"
+        }
+      ],
+      "family": "molecular",
+      "kind": "Computational research",
+      "evidence": "Computational investigation, not a validated therapeutic intervention.",
+      "status": "Page reachable",
+      "lastPush": "2026-12-28"
+    },
+    {
+      "key": "molecular-epistasis-lab-public",
+      "title": "Molecular Epistasis Laboratory",
+      "url": "https://inquilinekea.github.io/molecular-epistasis-lab-public/",
+      "code": "https://github.com/InquilineKea/molecular-epistasis-lab-public",
+      "description": "An experimental and mathematical workbench for factorial genetic perturbations: additive and nonadditive interactions, Walsh decompositions, fractional-factorial sampling, splice-response grids, and context-dependent sign reversals in public FAS and COMPASS datasets.",
+      "extraLinks": [
+        {
+          "label": "Context topology lab",
+          "url": "https://inquilinekea.github.io/molecular-epistasis-lab-public/context.html"
+        }
+      ],
+      "family": "molecular",
+      "kind": "Evidence atlas",
+      "evidence": "Public experimental perturbation data with explicit model assumptions.",
+      "status": "Page reachable",
+      "lastPush": "2026-12-28"
+    },
+    {
+      "key": "genes-encoding-brain-proteins",
+      "title": "Genes Encoding Brain Proteins — Intelligence & Dendritic Complexity",
+      "url": "https://inquilinekea.github.io/genes-encoding-brain-proteins/",
+      "code": "https://github.com/InquilineKea/genes-encoding-brain-proteins",
+      "description": "A public, evidence-linked atlas with 1,048 source gene records, measured-cognition GWAS (including East Asian studies), a clickable cortical neuron and dendritic cable model, developmental BrainSpan RNA, gene and protein architecture, HAR/TF annotations, ortholog conservation and dN/dS, as well as measured neuronal turnover, compartment annotations, SRSF1 perturbation evidence and oxidation-sensitive sequence chemistry. Distinct sources and missingness are labeled; not personal or causal intelligence predictions.",
+      "extraLinks": [
+        {
+          "label": "Integrated evidence landscape",
+          "url": "https://inquilinekea.github.io/genes-encoding-brain-proteins/comparison.html"
+        }
+      ],
+      "family": "neural",
+      "kind": "Evidence atlas",
+      "evidence": "Source-linked gene associations, cell measurements and annotations; not personal or causal prediction.",
+      "status": "Page reachable",
+      "lastPush": "2026-12-28"
+    },
+    {
+      "key": "swarm-topology-atlas",
+      "title": "Swarm Topology Atlas",
+      "url": "https://inquilinekea.github.io/swarm-topology-atlas/",
+      "code": "https://github.com/InquilineKea/swarm-topology-atlas",
+      "description": "Interactive agent-network topology, OpenAI and Hugging Face delegation models, and the Caltech CoMO learning mechanism. Simulate task graphs, race conditions, queues, lock deadlock and outages; compute Hodge flows, controllability, non-normal response, policy phase diagrams and matched robustness benchmarks. Synthetic coordination experiments, not measured LLM behavior.",
+      "extraLinks": [
+        {
+          "label": "Swarm control atlas",
+          "url": "https://inquilinekea.github.io/swarm-topology-atlas/control.html"
+        }
+      ],
+      "family": "systems",
+      "kind": "Research model",
+      "evidence": "Synthetic simulations and numerical models; not measurements of deployed LLM behavior.",
+      "status": "Page reachable",
+      "lastPush": "2026-12-28"
+    },
+    {
+      "key": "snc-msn-dopamine-simulator",
+      "title": "SNc–MSN Dopamine Simulator",
+      "url": "https://inquilinekea.github.io/snc-msn-dopamine-simulator/",
+      "code": "https://github.com/InquilineKea/snc-msn-dopamine-simulator",
+      "description": "Stimulate a dopamine neuron and watch the striatal neuron it talks to respond, down to a single spine. A model, not a recording.",
+      "extraLinks": [],
+      "family": "neural",
+      "kind": "Research model",
+      "evidence": "Mechanistic or spatial simulation, not recorded neural activity.",
+      "status": "Page reachable",
+      "lastPush": "2026-12-26"
+    },
+    {
+      "key": "dopamine-neuron-sim",
+      "title": "Dopamine Neuron Sim",
+      "url": "https://inquilinekea.github.io/dopamine-neuron-sim/",
+      "code": "https://github.com/InquilineKea/dopamine-neuron-sim",
+      "description": "The research version of the SNc–MSN simulator, with neuron shapes traced from real cells (from ModelDB) and the experiments run on it. A model, not a recording.",
+      "extraLinks": [],
+      "family": "neural",
+      "kind": "Research model",
+      "evidence": "Mechanistic or spatial simulation, not recorded neural activity.",
+      "status": "Page reachable",
+      "lastPush": "2026-12-28"
+    },
+    {
+      "key": "dopamine-lab",
+      "title": "Dopamine lab",
+      "url": "https://inquilinekea.github.io/dopamine-lab/",
+      "code": "https://github.com/InquilineKea/dopamine-lab",
+      "description": "Follow dopamine and its oxidation products as they react and spread through a model neuron. Preliminary, not peer reviewed.",
+      "extraLinks": [],
+      "family": "neural",
+      "kind": "Research model",
+      "evidence": "Mechanistic or spatial simulation, not recorded neural activity.",
+      "status": "Page reachable",
+      "lastPush": "2026-12-28"
+    },
+    {
+      "key": "kagome-bands",
+      "title": "Twisted Kagome Moiré Bands",
+      "url": "https://claude.ai/artifact/7p7v4DmRRdQBzQqwxQBfxV",
+      "code": null,
+      "description": "Twist two sheets of corner-sharing triangles and see where electrons almost stop moving. Works out the electron energies in your browser. A model, not a measured material.",
+      "extraLinks": [],
+      "family": "systems",
+      "kind": "Physical simulation",
+      "evidence": "Idealized physics model; not a measured physical specimen or forecast.",
+      "status": "External / not checked",
+      "lastPush": null
+    },
+    {
+      "key": "planet-climate-lab",
+      "title": "Planet Climate Lab",
+      "url": "https://inquilinekea.github.io/planet-climate-lab/",
+      "code": "https://github.com/InquilineKea/planet-climate-lab",
+      "description": "A small climate model on a globe. Move the continents, change the star or slow the planet’s spin, and watch the weather settle.",
+      "extraLinks": [],
+      "family": "systems",
+      "kind": "Physical simulation",
+      "evidence": "Idealized physics model; not a measured physical specimen or forecast.",
+      "status": "Page reachable",
+      "lastPush": "2026-12-28"
+    },
+    {
+      "key": "stellargcm",
+      "title": "StellarGCM / Stellar Observatory",
+      "url": "https://inquilinekea.github.io/StellarGCM/",
+      "code": "https://github.com/InquilineKea/StellarGCM",
+      "description": "Explore stellar rotation, oblate Roche geometry, gravity darkening, temperature distributions and how surface appearance and continuum spectra change with viewing inclination. Includes 14 stellar presets, resolved disks, rotational velocity kernels and luminosity consistency checks.",
+      "extraLinks": [
+        {
+          "label": "Stellar observatory",
+          "url": "https://inquilinekea.github.io/StellarGCM/web/observatory.html"
+        }
+      ],
+      "family": "systems",
+      "kind": "Physical simulation",
+      "evidence": "Idealized physics model; not a measured physical specimen or forecast.",
+      "status": "Page reachable",
+      "lastPush": "2026-12-28"
+    },
+    {
+      "key": "biologicalresilienceobservatory",
+      "title": "Resilience Observatory",
+      "url": "https://inquilinekea.github.io/biologicalresilienceobservatory/dist/",
+      "code": "https://github.com/InquilineKea/biologicalresilienceobservatory",
+      "description": "Explore how damage, repair and limited resources trade off in a made-up cell. Every number is illustrative, so it says nothing about real people.",
+      "extraLinks": [],
+      "family": "molecular",
+      "kind": "Research model",
+      "evidence": "Illustrative model; not a clinical prediction.",
+      "status": "Page reachable",
+      "lastPush": "2026-12-28"
+    },
+    {
+      "key": "thymus-sim",
+      "title": "Thymus tissue simulator",
+      "url": "https://inquilinekea.github.io/thymus-sim/",
+      "code": "https://github.com/InquilineKea/thymus-sim",
+      "description": "Zoom from the whole organ into a lobule and watch T cells get trained, tested and mostly discarded. A schematic, not measured tissue.",
+      "extraLinks": [],
+      "family": "neural",
+      "kind": "Teaching model",
+      "evidence": "Cellular schematic or educational simulation.",
+      "status": "Page reachable",
+      "lastPush": "2026-12-26"
+    },
+    {
+      "key": "active-matter-lab",
+      "title": "Active matter lab",
+      "url": "https://inquilinekea.github.io/active-matter-lab/",
+      "code": "https://github.com/InquilineKea/active-matter-lab",
+      "description": "Four experiments in order without a leader: swimmers that clump, mixtures that un-mix, a liquid crystal that stirs itself, and oscillators half in sync.",
+      "extraLinks": [],
+      "family": "systems",
+      "kind": "Physical simulation",
+      "evidence": "Idealized physics model; not a measured physical specimen or forecast.",
+      "status": "Page reachable",
+      "lastPush": "2026-12-26"
+    },
+    {
+      "key": "cognitive-phase-space-observatory",
+      "title": "Cognitive Phase Space Observatory",
+      "url": "https://inquilinekea.github.io/cognitive-phase-space-observatory/",
+      "code": "https://github.com/InquilineKea/cognitive-phase-space-observatory",
+      "description": "A map of 28 scientific minds across 22 styles of thinking. The scores are subjective, and it is not a ranking.",
+      "extraLinks": [],
+      "family": "neural",
+      "kind": "Research prototype",
+      "evidence": "Subjective descriptors, not a ranking of people.",
+      "status": "Page reachable",
+      "lastPush": "2026-12-15"
+    },
+    {
+      "key": "da-detox-qc",
+      "title": "Dopamine detox notebook",
+      "url": "https://inquilinekea.github.io/da-detox-qc/",
+      "code": "https://github.com/InquilineKea/da-detox-qc",
+      "description": "A lab notebook of quantum chemistry runs on what could intercept reactive dopamine products. Interim, and its failures are listed too.",
+      "extraLinks": [],
+      "family": "molecular",
+      "kind": "Computational research",
+      "evidence": "Computational investigation, not a validated therapeutic intervention.",
+      "status": "Page reachable",
+      "lastPush": "2026-12-28"
+    },
+    {
+      "key": "cga-dopamine-semiquinone-hat",
+      "title": "DFT choices explorer",
+      "url": "https://inquilinekea.github.io/cga-dopamine-semiquinone-hat/",
+      "code": "https://github.com/InquilineKea/cga-dopamine-semiquinone-hat",
+      "description": "Every method and assumption behind one calculation: chlorogenic acid handing a hydrogen to a dopamine radical.",
+      "extraLinks": [],
+      "family": "molecular",
+      "kind": "Computational research",
+      "evidence": "Computational investigation, not a validated therapeutic intervention.",
+      "status": "Page reachable",
+      "lastPush": "2026-12-17"
+    },
+    {
+      "key": "gerolean",
+      "title": "GeroLean — Fedichev, Formal Gerophysics and Automated Aging Theory Discovery",
+      "url": "https://thealexkchen.github.io/#read/gerolean",
+      "code": null,
+      "description": "",
+      "extraLinks": [],
+      "family": "molecular",
+      "kind": "Theory notebook",
+      "evidence": "Formal and conceptual work; not a clinical prediction.",
+      "status": "External / not checked",
+      "lastPush": null
+    },
+    {
+      "key": "rejuvenation-landscape-public",
+      "title": "The Rejuvenation Landscape — Schrödinger Bridges Across Biological Tipping Points",
+      "url": "https://inquilinekea.github.io/rejuvenation-landscape-public/",
+      "code": "https://github.com/InquilineKea/rejuvenation-landscape-public",
+      "description": "Interactive stochastic resilience models and competing recovery/failure pathways, with first-passage probability, time-resolved fate curves and numerical grid refinement. A synthetic dynamical model, not a clinical prediction.",
+      "extraLinks": [
+        {
+          "label": "First-passage laboratory",
+          "url": "https://inquilinekea.github.io/rejuvenation-landscape-public/fate.html"
+        }
+      ],
+      "family": "molecular",
+      "kind": "Research model",
+      "evidence": "Illustrative model; not a clinical prediction.",
+      "status": "Page reachable",
+      "lastPush": "2026-12-28"
+    },
+    {
+      "key": "neuron-explorer",
+      "title": "Neuron Explorer",
+      "url": "https://inquilinekea.github.io/neuron-explorer/",
+      "code": "https://github.com/InquilineKea/neuron-explorer",
+      "description": "Fly inside a nerve cell among its proteins and organelles, ride a motor protein and set off a spike. Needs a browser with 3D graphics.",
+      "extraLinks": [],
+      "family": "neural",
+      "kind": "Game / experiment",
+      "evidence": "Interactive educational depiction, not a literal cell recording.",
+      "status": "Page reachable",
+      "lastPush": "2026-12-13"
+    },
+    {
+      "key": "amazon-rainforest-macaw",
+      "title": "Amazon Flight",
+      "url": "https://inquilinekea.github.io/amazon-rainforest-macaw/",
+      "code": "https://github.com/InquilineKea/amazon-rainforest-macaw",
+      "description": "A macaw simulator. Fly a macaw, a black kite or a hornbill down an Amazon river, past clay licks, changing weather and a river city.",
+      "extraLinks": [],
+      "family": "systems",
+      "kind": "Game / experiment",
+      "evidence": "Browser experience; simplified or invented world dynamics.",
+      "status": "Page reachable",
+      "lastPush": "2026-12-27"
+    },
+    {
+      "key": "manifold-flight",
+      "title": "Manifold Flight Combat",
+      "url": "https://inquilinekea.github.io/manifold-flight/",
+      "code": "https://github.com/InquilineKea/manifold-flight",
+      "description": "Dogfight in WWII planes over curved surfaces, or fly out through a map of the Milky Way. Needs a browser with 3D graphics.",
+      "extraLinks": [],
+      "family": "systems",
+      "kind": "Game / experiment",
+      "evidence": "Browser experience; simplified or invented world dynamics.",
+      "status": "Page reachable",
+      "lastPush": "2026-12-13"
+    },
+    {
+      "key": "adaptive-world-engine",
+      "title": "Adaptive World Engine",
+      "url": "https://inquilinekea.github.io/adaptive-world-engine/",
+      "code": "https://github.com/InquilineKea/adaptive-world-engine",
+      "description": "Build small worlds out of rules: artificial life, growing tissue, regenerating flatworms and evolving agents. Needs a browser with 3D graphics.",
+      "extraLinks": [],
+      "family": "systems",
+      "kind": "Game / experiment",
+      "evidence": "Browser experience; simplified or invented world dynamics.",
+      "status": "Page reachable",
+      "lastPush": "2026-12-13"
+    },
+    {
+      "key": "dopamine-redox-chemistry",
+      "title": "Dopamine redox chemistry",
+      "url": "https://inquilinekea.github.io/dopamine-redox-chemistry/",
+      "code": "https://github.com/InquilineKea/dopamine-redox-chemistry",
+      "description": "Quantum chemistry of reactive dopamine products, matched donor comparisons and the raw calculation archive.",
+      "extraLinks": [],
+      "family": "molecular",
+      "kind": "Computational research",
+      "evidence": "Computational investigation, not a validated therapeutic intervention.",
+      "status": "Page reachable",
+      "lastPush": "2026-12-21"
+    },
+    {
+      "key": "fedichev-aging-3d",
+      "title": "Fedichev Aging 3D",
+      "url": "https://inquilinekea.github.io/fedichev-aging-3d/",
+      "code": "https://github.com/InquilineKea/fedichev-aging-3d",
+      "description": "Explore a minimal mathematical aging model, robustness tests and a Sugarscape sandbox. A model, not an individual aging prediction.",
+      "extraLinks": [],
+      "family": "molecular",
+      "kind": "Research model",
+      "evidence": "Illustrative model; not a clinical prediction.",
+      "status": "Page reachable",
+      "lastPush": "2026-12-13"
+    },
+    {
+      "key": "freespace-twistronics",
+      "title": "Freespace Twistronics",
+      "url": "https://inquilinekea.github.io/freespace-twistronics/",
+      "code": "https://github.com/InquilineKea/freespace-twistronics",
+      "description": "Optical skyrmions, moiré supertopologies and twisted patterns.",
+      "extraLinks": [],
+      "family": "systems",
+      "kind": "Physical simulation",
+      "evidence": "Idealized physics model; not a measured physical specimen or forecast.",
+      "status": "Page reachable",
+      "lastPush": "2026-11-21"
+    },
+    {
+      "key": "protein-policy-lab",
+      "title": "Protein Policy Lab",
+      "url": "https://inquilinekea.github.io/protein-policy-lab/",
+      "code": "https://github.com/InquilineKea/protein-policy-lab",
+      "description": "Trypsin reinforcement learning and Gβ1 protein stability scans. A computational research workbench.",
+      "extraLinks": [],
+      "family": "molecular",
+      "kind": "Research prototype",
+      "evidence": "Research and computational model; see source methods.",
+      "status": "Page reachable",
+      "lastPush": "2026-08-23"
+    },
+    {
+      "key": "scienceclaw-hackathon-2026",
+      "title": "ScienceClaw collagen research",
+      "url": "https://inquilinekea.github.io/scienceclaw-hackathon-2026/",
+      "code": "https://github.com/InquilineKea/scienceclaw-hackathon-2026",
+      "description": "A multiscale model of oxidative collagen crosslinks, connecting molecular chemistry to network, cell and tissue mechanics.",
+      "extraLinks": [],
+      "family": "molecular",
+      "kind": "Research prototype",
+      "evidence": "Research and computational model; see source methods.",
+      "status": "Page reachable",
+      "lastPush": "2026-12-24"
+    },
+    {
+      "key": "scienceclaw-responsive-atlas-2026",
+      "title": "ScienceClaw responsive atlas",
+      "url": "https://inquilinekea.github.io/scienceclaw-responsive-atlas-2026/",
+      "code": "https://github.com/InquilineKea/scienceclaw-responsive-atlas-2026",
+      "description": "A companion visualization mirror for the collagen network study, with selection-responsive animations and source provenance.",
+      "extraLinks": [],
+      "family": "molecular",
+      "kind": "Research prototype",
+      "evidence": "Research and computational model; see source methods.",
+      "status": "Page reachable",
+      "lastPush": "2026-11-01"
+    },
+    {
+      "key": "collagen-note",
+      "title": "Same Initial Stiffness, Different Collagen-Network Relaxation",
+      "url": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/matched-stiffness-collagen-network-relaxation-h100-results/",
+      "code": null,
+      "description": "",
+      "extraLinks": [],
+      "family": "molecular",
+      "kind": "Research notebook",
+      "evidence": "Research notebook; consult the source for methods and limitations.",
+      "status": "External / not checked",
+      "lastPush": null
+    },
+    {
+      "key": "collagen-index",
+      "title": "Living Collagen Matter research index",
+      "url": "https://humanavianaisymbiosis.wordpress.com/research-index/",
+      "code": null,
+      "description": "",
+      "extraLinks": [],
+      "family": "molecular",
+      "kind": "Research notebook",
+      "evidence": "Research notebook; consult the source for methods and limitations.",
+      "status": "External / not checked",
+      "lastPush": null
+    },
+    {
+      "key": "hydroxyproline",
+      "title": "Hydroxyproline force-field benchmark: AMBER vs CHARMM in collagen (AI-run)",
+      "url": "https://claude.ai/artifact/FRzZuGKfrxThfTKqkWqgFK",
+      "code": null,
+      "description": "",
+      "extraLinks": [],
+      "family": "molecular",
+      "kind": "Research notebook",
+      "evidence": "Research notebook; consult the source for methods and limitations.",
+      "status": "External / not checked",
+      "lastPush": null
+    },
+    {
+      "key": "aurora",
+      "title": "Aurora — live neurofeedback demo",
+      "url": "https://openbci-neurofeedback-demo.stochasticcockatoo.chatgpt.site/neurofeedback_aurora?demo=1",
+      "code": null,
+      "description": "2-channel EEG-driven audiovisual feedback, artifact gating and adaptive learning. Demo mode needs no headset.",
+      "extraLinks": [],
+      "family": "neural",
+      "kind": "Prototype",
+      "evidence": "Proof-of-concept; not an independently validated diagnostic or neurofeedback outcome.",
+      "status": "External / not checked",
+      "lastPush": null
+    },
+    {
+      "key": "neurover",
+      "title": "neurover — HackUMass",
+      "url": "https://devpost.com/software/brainrover-7f361v",
+      "code": null,
+      "description": "Team prototype: BrainBit EEG controlled a physical rover. The team reported calibration-replay performance; not an independent test.",
+      "extraLinks": [],
+      "family": "neural",
+      "kind": "Prototype",
+      "evidence": "Proof-of-concept; not an independently validated diagnostic or neurofeedback outcome.",
+      "status": "External / not checked",
+      "lastPush": null
+    },
+    {
+      "key": "autimented",
+      "title": "Autimented Reality — Harvard DreamHack",
+      "url": "https://github.com/leonkoech/AutismDetector",
+      "code": "https://github.com/leonkoech/AutismDetector",
+      "description": "Team prototype adjusting VR/AR scenes with gaze signals; not validated sensory-overload detection.",
+      "extraLinks": [],
+      "family": "neural",
+      "kind": "Prototype",
+      "evidence": "Proof-of-concept; not an independently validated diagnostic or neurofeedback outcome.",
+      "status": "External / not checked",
+      "lastPush": null
+    },
+    {
+      "key": "kagome-weyl",
+      "title": "Twisted Kagome–Weyl Hyperlattice",
+      "url": "https://claude.ai/artifact/X1bTs9VueGqmyChSNpoFQn",
+      "code": null,
+      "description": "Invented visual what-if based on real kagome magnets; no established material combines all its parts.",
+      "extraLinks": [],
+      "family": "systems",
+      "kind": "Unverified sketch",
+      "evidence": "Invented what-if; not an established material.",
+      "status": "External / not checked",
+      "lastPush": null
+    },
+    {
+      "key": "aldh5a1-qm",
+      "title": "ALDH5A1 quantum chemistry and MD",
+      "url": "https://github.com/InquilineKea/aldh5a1-qm",
+      "code": "https://github.com/InquilineKea/aldh5a1-qm",
+      "description": "QM-cluster and MD study of aldehyde oxidation vs aldehyde-mediated inhibition in human ALDH5A1 (SSADH): inputs, structures, transition states, frequencies, report",
+      "extraLinks": [],
+      "family": "molecular",
+      "kind": "Research code",
+      "evidence": "Computational investigation, not a validated therapeutic intervention.",
+      "status": "Repository only",
+      "lastPush": "2026-12-28"
+    },
+    {
+      "key": "hyp-pucker-benchmark-continuation",
+      "title": "Hydroxyproline force-field benchmark",
+      "url": "https://github.com/InquilineKea/hyp-pucker-benchmark-continuation",
+      "code": "https://github.com/InquilineKea/hyp-pucker-benchmark-continuation",
+      "description": "Completed hydroxyproline force-field benchmark: full 73/73 DFT ledger plus 200 ns explicit-water pucker MD — extends scienceclaw-hackathon-2026 PR #12",
+      "extraLinks": [],
+      "family": "molecular",
+      "kind": "Research code",
+      "evidence": "Research and computational model; see source methods.",
+      "status": "Repository only",
+      "lastPush": "2026-12-28"
+    },
+    {
+      "key": "quinone-atlas",
+      "title": "Quinone atlas — source code",
+      "url": "https://github.com/InquilineKea/quinone-atlas",
+      "code": "https://github.com/InquilineKea/quinone-atlas",
+      "description": "Standalone quinone explorer with 3D structures, redox reaction maps and source-qualified kinetics.",
+      "extraLinks": [],
+      "family": "molecular",
+      "kind": "Research code",
+      "evidence": "Repository-only research code; no live demo claimed.",
+      "status": "Repository only",
+      "lastPush": "2026-12-28"
+    },
+    {
+      "key": "spectral-routing-lab",
+      "title": "Spectral routing lab",
+      "url": "https://github.com/InquilineKea/spectral-routing-lab",
+      "code": "https://github.com/InquilineKea/spectral-routing-lab",
+      "description": "Public source code and research material.",
+      "extraLinks": [],
+      "family": "systems",
+      "kind": "Research code",
+      "evidence": "Synthetic simulations and numerical models; not measurements of deployed LLM behavior.",
+      "status": "Repository only",
+      "lastPush": "2026-12-26"
+    },
+    {
+      "key": "spine-neck-tortuosity",
+      "title": "Dendritic spine-neck tortuosity",
+      "url": "https://github.com/InquilineKea/spine-neck-tortuosity",
+      "code": "https://github.com/InquilineKea/spine-neck-tortuosity",
+      "description": "Dendritic spine neck: when does tortuosity change a signal? Passive cable + diffusion + biophysics, with measured H01 human connectome necks. Reproducible notebook.",
+      "extraLinks": [],
+      "family": "neural",
+      "kind": "Research code",
+      "evidence": "Mechanistic or spatial simulation, not recorded neural activity.",
+      "status": "Repository only",
+      "lastPush": "2026-12-26"
+    }
+  ]
+}

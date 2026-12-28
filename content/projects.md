@@ -50,6 +50,13 @@
 - [Manifold Flight Combat](https://inquilinekea.github.io/manifold-flight/): Dogfight in WWII planes over curved surfaces, or fly out through a map of the Milky Way. Needs a browser with 3D graphics. [Code](https://github.com/InquilineKea/manifold-flight) (game)
 - [Adaptive World Engine](https://inquilinekea.github.io/adaptive-world-engine/): Build small worlds out of rules: artificial life, growing tissue, regenerating flatworms and evolving agents. Needs a browser with 3D graphics. [Code](https://github.com/InquilineKea/adaptive-world-engine) (game)
 
+- [Dopamine redox chemistry](https://inquilinekea.github.io/dopamine-redox-chemistry/): Quantum chemistry of reactive dopamine products, matched donor comparisons and the raw calculation archive. [Code](https://github.com/InquilineKea/dopamine-redox-chemistry)
+- [Fedichev Aging 3D](https://inquilinekea.github.io/fedichev-aging-3d/): Explore a minimal mathematical aging model, robustness tests and a Sugarscape sandbox. A model, not an individual aging prediction. [Code](https://github.com/InquilineKea/fedichev-aging-3d)
+- [Freespace Twistronics](https://inquilinekea.github.io/freespace-twistronics/): Optical skyrmions, moiré supertopologies and twisted patterns. [Code](https://github.com/InquilineKea/freespace-twistronics)
+- [Protein Policy Lab](https://inquilinekea.github.io/protein-policy-lab/): Trypsin reinforcement learning and Gβ1 protein stability scans. A computational research workbench. [Code](https://github.com/InquilineKea/protein-policy-lab)
+- [ScienceClaw collagen research](https://inquilinekea.github.io/scienceclaw-hackathon-2026/): A multiscale model of oxidative collagen crosslinks, connecting molecular chemistry to network, cell and tissue mechanics. [Code](https://github.com/InquilineKea/scienceclaw-hackathon-2026)
+- [ScienceClaw responsive atlas](https://inquilinekea.github.io/scienceclaw-responsive-atlas-2026/): A companion visualization mirror for the collagen network study, with selection-responsive animations and source provenance. [Code](https://github.com/InquilineKea/scienceclaw-responsive-atlas-2026)
+
 ## Aurora demo
 
 **🌌 [Aurora — live neurofeedback demo](https://openbci-neurofeedback-demo.stochasticcockatoo.chatgpt.site/neurofeedback_aurora?demo=1)** — 2-channel EEG driving generative music and visuals in a closed loop. Alpha reward, peak alpha frequency, aperiodic (χ) exponent, EMG artifact gating that freezes feedback rather than lying to you, and a small RL loop that learns which pitch/light combinations work for *you*. Runs in a browser; demo mode needs no headset.
