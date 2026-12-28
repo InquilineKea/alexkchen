@@ -42,3 +42,7 @@ The How I think tab combines the two editable personal sections above; old `#car
 - Resting the mouse on a link to a note shows a small card with how the note starts. It is read from the note's own file, so there is nothing extra to write.
 - **Your EEG in the aurora** reads a Muse or an OpenBCI Cyton in the visitor's own browser. It works in Chrome and Edge, and nothing is saved or sent. Link straight to it with `#eeg`, to a question with `#ask` and to two notes with `#collide`.
 - `llms.txt` lists these files for AIs and other readers that don't run code. They read the same files, so there is nothing extra to update.
+
+### Research Fieldbook
+
+[17 guided public experiments](https://thealexkchen.github.io/guided-experiments.html) share precise entry points, steps, evidence boundaries and related works. Generate the static guide with `node tools/guided-experiments.mjs`. Progress and notes remain browser-local.

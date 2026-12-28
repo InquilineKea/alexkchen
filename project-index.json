@@ -25,7 +25,16 @@
       "url": "https://inquilinekea.github.io/ProtistAquarium/",
       "code": "https://github.com/InquilineKea/ProtistAquarium",
       "description": "A living freshwater microcosm. Follow protists, stir the water and watch microscopic life interact. Runs in your browser.",
-      "extraLinks": [],
+      "extraLinks": [
+        {
+          "label": "Fieldbook experiment",
+          "url": "https://thealexkchen.github.io/guided-experiments.html#pond"
+        },
+        {
+          "label": "Six guided experiences",
+          "url": "https://inquilinekea.github.io/ProtistAquarium/about.html"
+        }
+      ],
       "family": "neural",
       "kind": "Teaching model",
       "evidence": "Cellular schematic or educational simulation.",
@@ -38,18 +47,31 @@
     },
     {
       "key": "bioadductomics-atlas",
-      "title": "Adductome Atlas",
+      "title": "Adductome Atlas: Molecular Damage Encyclopedia",
       "url": "https://inquilinekea.github.io/bioadductomics-atlas/",
       "code": "https://github.com/InquilineKea/bioadductomics-atlas",
-      "description": "An illustrated reference to protein, DNA and RNA damage, with 3D molecules and more than two dozen research tools.",
-      "extraLinks": [],
+      "description": "Source-linked molecular damage encyclopedia: 355 protein catalogue records, 137 DNA and 30 RNA records, 490 reference entries and 41 interactive research tools. Chemical identity and evidence categories remain distinct from estimates of biological damage.",
+      "extraLinks": [
+        {
+          "label": "Fieldbook experiment",
+          "url": "https://thealexkchen.github.io/guided-experiments.html#damage"
+        },
+        {
+          "label": "Chemistry × residue map",
+          "url": "https://inquilinekea.github.io/bioadductomics-atlas/#map-explorer"
+        },
+        {
+          "label": "Compare molecules",
+          "url": "https://inquilinekea.github.io/bioadductomics-atlas/#compare-records"
+        }
+      ],
       "family": "molecular",
       "kind": "Evidence atlas",
       "evidence": "Published annotations or datasets; computational layers distinguished from experimental evidence.",
       "status": "Page reachable",
       "lastPush": "2026-12-28",
       "showcaseTier": "flagship",
-      "summary": "An encyclopedia of what damages proteins, DNA and RNA, with 3D molecules and more than two dozen research tools.",
+      "summary": "Trace chemical modifications of proteins, DNA and RNA with 355 searchable protein records, a chemistry-by-residue map, side-by-side comparisons and 41 research tools.",
       "cover": "img/apps/bioadductomics-atlas.webp",
       "coverAlt": "3D view of a glucosepane crosslink in the atlas"
     },
@@ -59,7 +81,16 @@
       "url": "https://inquilinekea.github.io/snc-msn-dopamine-simulator/",
       "code": "https://github.com/InquilineKea/snc-msn-dopamine-simulator",
       "description": "Stimulate a dopamine neuron and watch the striatal neuron it talks to respond, down to a single spine. A model, not a recording.",
-      "extraLinks": [],
+      "extraLinks": [
+        {
+          "label": "Fieldbook experiment",
+          "url": "https://thealexkchen.github.io/guided-experiments.html#circuit"
+        },
+        {
+          "label": "Review guide",
+          "url": "https://inquilinekea.github.io/snc-msn-dopamine-simulator/review-guide.html"
+        }
+      ],
       "family": "neural",
       "kind": "Research model",
       "evidence": "Mechanistic or spatial simulation, not recorded neural activity.",
@@ -77,6 +108,18 @@
       "code": "https://github.com/InquilineKea/nqo1-molecular-rescue-atlas-public",
       "description": "AI-assisted computational investigation of NQO1 P187S, with atom-level dimer and ligand exploration, 17 molecular-dynamics replicas, 56 mapped static poses, FAD geometry, pocket/degron contacts, and time-resolved cofactor coupling. Includes cross-seed disagreement and validation limitations; computational leads, not proven therapies.",
       "extraLinks": [
+        {
+          "label": "Fieldbook experiment",
+          "url": "https://thealexkchen.github.io/guided-experiments.html#rescue"
+        },
+        {
+          "label": "Guided introduction",
+          "url": "https://inquilinekea.github.io/nqo1-molecular-rescue-atlas-public/"
+        },
+        {
+          "label": "Contact-intervention atlas",
+          "url": "https://inquilinekea.github.io/nqo1-molecular-rescue-atlas-public/full/contact-intervention.html"
+        },
         {
           "label": "Cofactor coupling observatory",
           "url": "https://inquilinekea.github.io/nqo1-molecular-rescue-atlas-public/full/cofactor-coupling.html"
@@ -98,7 +141,16 @@
       "url": "https://inquilinekea.github.io/dopamine-neuron-sim/",
       "code": "https://github.com/InquilineKea/dopamine-neuron-sim",
       "description": "The research version of the SNc–MSN simulator, with neuron shapes traced from real cells (from ModelDB) and the experiments run on it. A model, not a recording.",
-      "extraLinks": [],
+      "extraLinks": [
+        {
+          "label": "Fieldbook experiment",
+          "url": "https://thealexkchen.github.io/guided-experiments.html#neuron"
+        },
+        {
+          "label": "Review guide",
+          "url": "https://inquilinekea.github.io/dopamine-neuron-sim/review-guide.html"
+        }
+      ],
       "family": "neural",
       "kind": "Research model",
       "evidence": "Mechanistic or spatial simulation, not recorded neural activity.",
@@ -115,7 +167,12 @@
       "url": "https://inquilinekea.github.io/dopamine-lab/",
       "code": "https://github.com/InquilineKea/dopamine-lab",
       "description": "Follow dopamine and its oxidation products as they react and spread through a model neuron. Preliminary, not peer reviewed.",
-      "extraLinks": [],
+      "extraLinks": [
+        {
+          "label": "Fieldbook experiment",
+          "url": "https://thealexkchen.github.io/guided-experiments.html#dopamine"
+        }
+      ],
       "family": "neural",
       "kind": "Research model",
       "evidence": "Mechanistic or spatial simulation, not recorded neural activity.",
@@ -205,7 +262,12 @@
       "url": "https://inquilinekea.github.io/fedichev-aging-3d/",
       "code": "https://github.com/InquilineKea/fedichev-aging-3d",
       "description": "Explore a minimal mathematical aging model, robustness tests and a Sugarscape sandbox. A model, not an individual aging prediction.",
-      "extraLinks": [],
+      "extraLinks": [
+        {
+          "label": "Fieldbook experiment",
+          "url": "https://thealexkchen.github.io/guided-experiments.html#fedichev"
+        }
+      ],
       "family": "molecular",
       "kind": "Research model",
       "evidence": "Illustrative model; not a clinical prediction.",
@@ -247,6 +309,10 @@
       "code": "https://github.com/InquilineKea/rejuvenation-landscape-public",
       "description": "Interactive stochastic resilience models and competing recovery/failure pathways, with first-passage probability, time-resolved fate curves and numerical grid refinement. A synthetic dynamical model, not a clinical prediction.",
       "extraLinks": [
+        {
+          "label": "Fieldbook experiment",
+          "url": "https://thealexkchen.github.io/guided-experiments.html#recovery"
+        },
         {
           "label": "First-passage laboratory",
           "url": "https://inquilinekea.github.io/rejuvenation-landscape-public/fate.html"
@@ -293,6 +359,10 @@
       "description": "Explore 103 molecules and their reaction networks in 3D, with sourced kinetics, archived quantum chemistry, matched redox/protonation and solvent comparisons, spin and geometry changes, and normal-mode overlap. Computational results are distinguished from experimental measurements.",
       "extraLinks": [
         {
+          "label": "Fieldbook experiment",
+          "url": "https://thealexkchen.github.io/guided-experiments.html#modes"
+        },
+        {
           "label": "Quantum response atlas",
           "url": "https://inquilinekea.github.io/biomolecule-atlas/?tab=quantum"
         }
@@ -312,6 +382,10 @@
       "code": "https://github.com/InquilineKea/molecular-epistasis-lab-public",
       "description": "An experimental and mathematical workbench for factorial genetic perturbations: additive and nonadditive interactions, Walsh decompositions, fractional-factorial sampling, splice-response grids, and context-dependent sign reversals in public FAS and COMPASS datasets.",
       "extraLinks": [
+        {
+          "label": "Fieldbook experiment",
+          "url": "https://thealexkchen.github.io/guided-experiments.html#factorial"
+        },
         {
           "label": "Context topology lab",
           "url": "https://inquilinekea.github.io/molecular-epistasis-lab-public/context.html"
@@ -333,6 +407,10 @@
       "description": "A cell-biological explorer of extracellular particles: 68 catalog entries, animated endosomal ESCRT and ectosome routes, membrane topology and classification under MISEV2023, measured 2,950-protein fraction proteomics, and independent CD9/CD63 trafficking and marker evidence.",
       "extraLinks": [
         {
+          "label": "Fieldbook experiment",
+          "url": "https://thealexkchen.github.io/guided-experiments.html#vesicles"
+        },
+        {
           "label": "Marker evidence laboratory",
           "url": "https://inquilinekea.github.io/ev-atlas/?tab=markers"
         }
@@ -352,6 +430,10 @@
       "code": "https://github.com/InquilineKea/genes-encoding-brain-proteins",
       "description": "A public, evidence-linked atlas with 1,048 source gene records, measured-cognition GWAS (including East Asian studies), a clickable cortical neuron and dendritic cable model, developmental BrainSpan RNA, gene and protein architecture, HAR/TF annotations, ortholog conservation and dN/dS, as well as measured neuronal turnover, compartment annotations, SRSF1 perturbation evidence and oxidation-sensitive sequence chemistry. Distinct sources and missingness are labeled; not personal or causal intelligence predictions.",
       "extraLinks": [
+        {
+          "label": "Fieldbook experiment",
+          "url": "https://thealexkchen.github.io/guided-experiments.html#proteins"
+        },
         {
           "label": "Integrated evidence landscape",
           "url": "https://inquilinekea.github.io/genes-encoding-brain-proteins/comparison.html"
@@ -373,6 +455,14 @@
       "description": "Interactive agent-network topology, OpenAI and Hugging Face delegation models, and the Caltech CoMO learning mechanism. Simulate task graphs, race conditions, queues, lock deadlock and outages; compute Hodge flows, controllability, non-normal response, policy phase diagrams and matched robustness benchmarks. Synthetic coordination experiments, not measured LLM behavior.",
       "extraLinks": [
         {
+          "label": "Fieldbook experiment",
+          "url": "https://thealexkchen.github.io/guided-experiments.html#swarm"
+        },
+        {
+          "label": "Visual swarm harness",
+          "url": "https://inquilinekea.github.io/swarm-topology-atlas/harness.html"
+        },
+        {
           "label": "Swarm control atlas",
           "url": "https://inquilinekea.github.io/swarm-topology-atlas/control.html"
         }
@@ -383,7 +473,7 @@
       "status": "Page reachable",
       "lastPush": "2026-12-28",
       "showcaseTier": "selected",
-      "summary": "Wire up a team of agents, break it with outages and deadlocks, and see which networks hold. Synthetic, not measured AI behavior."
+      "summary": "Watch a persistent coordinator dispatch and retire temporary workers; compare task protocols, queues, outages and robustness. Synthetic, not measured AI behavior."
     },
     {
       "key": "planet-climate-lab",
@@ -407,6 +497,10 @@
       "code": "https://github.com/InquilineKea/StellarGCM",
       "description": "Explore stellar rotation, oblate Roche geometry, gravity darkening, temperature distributions and how surface appearance and continuum spectra change with viewing inclination. Includes 14 stellar presets, resolved disks, rotational velocity kernels and luminosity consistency checks.",
       "extraLinks": [
+        {
+          "label": "Fieldbook experiment",
+          "url": "https://thealexkchen.github.io/guided-experiments.html#transit"
+        },
         {
           "label": "Stellar observatory",
           "url": "https://inquilinekea.github.io/StellarGCM/web/observatory.html"
@@ -546,7 +640,12 @@
       "url": "https://inquilinekea.github.io/dopamine-redox-chemistry/",
       "code": "https://github.com/InquilineKea/dopamine-redox-chemistry",
       "description": "Quantum chemistry of reactive dopamine products, matched donor comparisons and the raw calculation archive.",
-      "extraLinks": [],
+      "extraLinks": [
+        {
+          "label": "Fieldbook experiment",
+          "url": "https://thealexkchen.github.io/guided-experiments.html#redox"
+        }
+      ],
       "family": "molecular",
       "kind": "Computational research",
       "evidence": "Computational investigation, not a validated therapeutic intervention.",

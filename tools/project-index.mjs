@@ -74,7 +74,7 @@ ${css}
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
 </head>
 <body><main>
-<header class="mast"><div><a class="back" href="./#machine">← Alex K. Chen / Machine room</a><h1>Scientific project index</h1><p class="lede">Ponds, cells, molecules and stars you can open, poke and turn over in your browser.</p></div><a class="map-cta" href="research-connections.html">See how they connect →</a></header>
+<header class="mast"><div><a class="back" href="./#machine">← Alex K. Chen / Machine room</a><h1>Scientific project index</h1><p class="lede">Ponds, cells, molecules and stars you can open, poke and turn over in your browser.</p></div><div><a class="map-cta" href="guided-experiments.html">Try guided experiments →</a><br><a href="research-connections.html">See how they connect →</a></div></header>
 <form class="filters quiet" id="filters" role="search" autocomplete="off"><label><span>Find a project</span><input id="search" type="search" placeholder="Search ${N} projects, e.g. dopamine"></label><label><span>Subject</span><select id="family"><option value="">All subjects</option>${data.families.map(f => `<option value="${f.id}">${esc(f.name)}</option>`).join('')}</select></label><label><span>Where it opens</span><select id="availability"><option value="">Anywhere</option><option value="Page reachable">Opens in the browser</option><option value="Repository only">Code only</option><option value="External / not checked">On another site</option></select></label><button type="reset">Clear</button></form>
 <p id="result" role="status" aria-live="polite"></p><noscript><p>Search needs JavaScript. Every project is still listed below.</p></noscript>
 <section class="group" id="featured" aria-label="Featured projects"><div class="flagships">
@@ -87,7 +87,7 @@ ${data.families.map(family).join('\n')}
 <details class="shelf" id="more"><summary>${archive.length} more projects: games, sketches and source code</summary><ul>
 ${archive.map(row).join('\n')}
 </ul></details>
-<footer class="foot"><p>Models are not measurements, and prototypes are not validated interventions. Each project’s Evidence line says what it rests on. No personal genome data appears here.</p><p><a href="research-connections.html">See how the projects connect</a> · <a href="visualizations.html">Visualizations by other people</a> · <a href="project-index.json">This list as data</a> · <a href="./#machine">Machine room</a></p></footer>
+<footer class="foot"><p>Models are not measurements, and prototypes are not validated interventions. Each project’s Evidence line says what it rests on. No personal genome data appears here.</p><p><a href="guided-experiments.html">Research Fieldbook</a> · <a href="research-connections.html">See how the projects connect</a> · <a href="visualizations.html">Visualizations by other people</a> · <a href="project-index.json">This list as data</a> · <a href="./#machine">Machine room</a></p></footer>
 </main>
 <script>
 ${js}
