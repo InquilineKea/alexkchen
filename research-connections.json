@@ -1,0 +1,340 @@
+{
+  "source": "project-index.json",
+  "method": "Editorial thematic paths through the existing project catalog. Membership describes shared subject or method, not measured scientific agreement or causal inference.",
+  "projectCount": 47,
+  "routeCount": 10,
+  "routes": [
+    {
+      "id": "redox",
+      "title": "Reactive chemistry to molecular damage",
+      "family": "molecular",
+      "intro": "Follow the chemistry of oxidation, then ask what a molecular intervention might change. These projects use different models and conditions; their results are not a single therapeutic validation.",
+      "steps": [
+        {
+          "key": "biomolecule-atlas",
+          "purpose": "Start with molecular identity, structure and redox chemistry"
+        },
+        {
+          "key": "quinone-atlas",
+          "purpose": "Follow quinone reaction maps and kinetics"
+        },
+        {
+          "key": "dopamine-redox-chemistry",
+          "purpose": "Inspect calculated donor and reaction comparisons"
+        },
+        {
+          "key": "da-detox-qc",
+          "purpose": "Trace successes and failures in the computational notebook"
+        },
+        {
+          "key": "cga-dopamine-semiquinone-hat",
+          "purpose": "Inspect a specific DFT hydrogen-transfer calculation"
+        },
+        {
+          "key": "nqo1-molecular-rescue-atlas-public",
+          "purpose": "Ask how an oxidoreductase's conformation and cofactor geometry change"
+        },
+        {
+          "key": "aldh5a1-qm",
+          "purpose": "Compare another aldehyde-processing enzyme in quantum and molecular models"
+        },
+        {
+          "key": "bioadductomics-atlas",
+          "purpose": "Explore chemical damage products"
+        },
+        {
+          "key": "dopamine-lab",
+          "purpose": "View spatial chemistry in a modeled neuron"
+        }
+      ]
+    },
+    {
+      "id": "genetics",
+      "title": "Variant, protein and functional response",
+      "family": "neural",
+      "intro": "Compare perturbation landscapes and protein structure with evidence from genetic and neuronal studies. Separate statistical association, predicted molecular consequence and measured phenotype.",
+      "steps": [
+        {
+          "key": "genes-encoding-brain-proteins",
+          "purpose": "Inspect gene and protein evidence with source-specific annotations"
+        },
+        {
+          "key": "molecular-epistasis-lab-public",
+          "purpose": "Compare nonadditive effects in public factorial and sequence datasets"
+        },
+        {
+          "key": "protein-policy-lab",
+          "purpose": "Explore computational protein perturbations and stability scans"
+        },
+        {
+          "key": "nqo1-molecular-rescue-atlas-public",
+          "purpose": "Inspect conformation, ligand geometry and replicate dynamics"
+        },
+        {
+          "key": "spine-neck-tortuosity",
+          "purpose": "Connect microanatomical variation with passive biophysical models"
+        }
+      ]
+    },
+    {
+      "id": "neuron",
+      "title": "From neuronal anatomy to electrical and chemical signaling",
+      "family": "neural",
+      "intro": "Travel across scales: whole-neuron location, synaptic geometry, signals and chemistry. Model outputs and traced anatomy are different evidence types.",
+      "steps": [
+        {
+          "key": "genes-encoding-brain-proteins",
+          "purpose": "Find proteins and their neuronal or developmental context"
+        },
+        {
+          "key": "neuron-explorer",
+          "purpose": "Orient yourself in a modeled cell"
+        },
+        {
+          "key": "spine-neck-tortuosity",
+          "purpose": "Test how measured neck geometries interact with passive cable and diffusion models"
+        },
+        {
+          "key": "dopamine-neuron-sim",
+          "purpose": "Explore research-model neuronal morphologies"
+        },
+        {
+          "key": "snc-msn-dopamine-simulator",
+          "purpose": "Compare modeled signaling between dopaminergic and striatal neurons"
+        },
+        {
+          "key": "dopamine-lab",
+          "purpose": "Follow modeled oxidation products and diffusion"
+        },
+        {
+          "key": "aurora",
+          "purpose": "Contrast neuronal models with measured EEG input and prototype feedback"
+        }
+      ]
+    },
+    {
+      "id": "cells",
+      "title": "Cell communication, sorting and miniature ecologies",
+      "family": "neural",
+      "intro": "Inspect individual cells and their machinery, then move toward interacting cell populations. Illustrative ecologies are not experimental reconstructions.",
+      "steps": [
+        {
+          "key": "ev-atlas",
+          "purpose": "Inspect vesicle formation, protein markers and experimental fraction evidence"
+        },
+        {
+          "key": "immune-simulator",
+          "purpose": "Find cell identities and surface-protein roles"
+        },
+        {
+          "key": "thymus-sim",
+          "purpose": "Watch a simplified tissue-level selection process"
+        },
+        {
+          "key": "protistaquarium",
+          "purpose": "Explore interacting microscopic organisms"
+        },
+        {
+          "key": "microbiomesimulator",
+          "purpose": "Experiment with illustrative microbial communities"
+        },
+        {
+          "key": "adaptive-world-engine",
+          "purpose": "Construct rule-based interacting systems"
+        }
+      ]
+    },
+    {
+      "id": "resilience",
+      "title": "Damage, recovery and aging landscapes",
+      "family": "molecular",
+      "intro": "Use chemistry and mechanics to motivate state-space models of resilience. The aging simulations are synthetic, not predictions of treatment response or personal lifespan.",
+      "steps": [
+        {
+          "key": "bioadductomics-atlas",
+          "purpose": "Start with molecular damage classes"
+        },
+        {
+          "key": "rheos",
+          "purpose": "Examine age- and site-specific skin mechanics"
+        },
+        {
+          "key": "biologicalresilienceobservatory",
+          "purpose": "Explore illustrative resource constraints and damage repair"
+        },
+        {
+          "key": "rejuvenation-landscape-public",
+          "purpose": "Compare stochastic recovery/failure pathways"
+        },
+        {
+          "key": "fedichev-aging-3d",
+          "purpose": "Inspect a mathematical aging model and robustness"
+        },
+        {
+          "key": "gerolean",
+          "purpose": "Read a formal theory notebook"
+        }
+      ]
+    },
+    {
+      "id": "matrix",
+      "title": "From molecular forces to tissue mechanics",
+      "family": "molecular",
+      "intro": "Inspect the chain from molecular force-field assumptions to network relaxation. Read each notebook's parameterization and scope before comparing numeric results.",
+      "steps": [
+        {
+          "key": "hydroxyproline",
+          "purpose": "Read a collagen force-field comparison"
+        },
+        {
+          "key": "hyp-pucker-benchmark-continuation",
+          "purpose": "Inspect the public benchmark continuation and its DFT/MD ledger"
+        },
+        {
+          "key": "scienceclaw-hackathon-2026",
+          "purpose": "Explore the multiscale crosslink model"
+        },
+        {
+          "key": "scienceclaw-responsive-atlas-2026",
+          "purpose": "Inspect the linked selection-responsive visualization"
+        },
+        {
+          "key": "collagen-note",
+          "purpose": "Read the matched-stiffness relaxation study"
+        },
+        {
+          "key": "collagen-index",
+          "purpose": "Find the related research index"
+        },
+        {
+          "key": "rheos",
+          "purpose": "Compare with skin mechanical measurements and simulations"
+        }
+      ]
+    },
+    {
+      "id": "collective",
+      "title": "Coordination, flows and emergent order",
+      "family": "systems",
+      "intro": "Compare synthetic coordination systems by topology, local rules and dynamic behavior. Similar mathematics does not imply biological or organizational equivalence.",
+      "steps": [
+        {
+          "key": "active-matter-lab",
+          "purpose": "Explore collective patterns generated by local dynamics"
+        },
+        {
+          "key": "adaptive-world-engine",
+          "purpose": "Build systems from explicit rules"
+        },
+        {
+          "key": "swarm-topology-atlas",
+          "purpose": "Experiment with task-graph coordination, delays and failure"
+        },
+        {
+          "key": "spectral-routing-lab",
+          "purpose": "Find related spectral routing source material"
+        },
+        {
+          "key": "cognitive-phase-space-observatory",
+          "purpose": "Explore an explicitly subjective map of thinking styles"
+        }
+      ]
+    },
+    {
+      "id": "geometry",
+      "title": "Geometry, waves and rotation",
+      "family": "systems",
+      "intro": "Change geometry and observe modeled physical consequences: twisted lattices, optical patterns, stellar rotation and curved spaces. Keep hypothetical constructions separate from measured physical systems.",
+      "steps": [
+        {
+          "key": "freespace-twistronics",
+          "purpose": "Inspect twisted optical patterns"
+        },
+        {
+          "key": "kagome-bands",
+          "purpose": "Explore modeled moiré electronic bands"
+        },
+        {
+          "key": "kagome-weyl",
+          "purpose": "Read the unverified exploratory lattice sketch"
+        },
+        {
+          "key": "stellargcm",
+          "purpose": "Compare rotating stellar surfaces and synthetic spectra"
+        },
+        {
+          "key": "planet-climate-lab",
+          "purpose": "Explore modeled planetary climate"
+        },
+        {
+          "key": "manifold-flight",
+          "purpose": "Play with navigation in curved spaces"
+        }
+      ]
+    },
+    {
+      "id": "agency",
+      "title": "Signals, feedback and agency",
+      "family": "neural",
+      "intro": "Start with sensing and control prototypes; compare human-facing interfaces with synthetic mathematical coordination. Prototype status is not equivalent to independent validation.",
+      "steps": [
+        {
+          "key": "aurora",
+          "purpose": "Explore EEG-driven feedback and demo input"
+        },
+        {
+          "key": "neurover",
+          "purpose": "Read about physical EEG-controlled rover prototype"
+        },
+        {
+          "key": "autimented",
+          "purpose": "Inspect an adaptive XR prototype and its limitations"
+        },
+        {
+          "key": "cognitive-phase-space-observatory",
+          "purpose": "Explore subjective thinking-style dimensions"
+        },
+        {
+          "key": "neuron-explorer",
+          "purpose": "Orient in a cellular model"
+        },
+        {
+          "key": "swarm-topology-atlas",
+          "purpose": "Compare responsive agent-network coordination models"
+        }
+      ]
+    },
+    {
+      "id": "worlds",
+      "title": "From planet to cell: simulated worlds",
+      "family": "systems",
+      "intro": "Use scale as a navigation device, not as a claim that the models share calibrated physics. These are exploratory interactive environments.",
+      "steps": [
+        {
+          "key": "stellargcm",
+          "purpose": "Start with stellar surface and disk models"
+        },
+        {
+          "key": "planet-climate-lab",
+          "purpose": "Explore climate and rotation at planetary scale"
+        },
+        {
+          "key": "amazon-rainforest-macaw",
+          "purpose": "Navigate a modeled rainforest environment"
+        },
+        {
+          "key": "protistaquarium",
+          "purpose": "Enter a miniature freshwater ecosystem"
+        },
+        {
+          "key": "microbiomesimulator",
+          "purpose": "Explore schematic gut ecology"
+        },
+        {
+          "key": "adaptive-world-engine",
+          "purpose": "Create worlds using rules"
+        }
+      ]
+    }
+  ]
+}
