@@ -81,11 +81,15 @@
     },
     {
       "key": "snc-msn-dopamine-simulator",
-      "title": "SNc–MSN Dopamine Simulator",
+      "title": "SNc–MSN Dopamine Circuit Explorer",
       "url": "https://inquilinekea.github.io/snc-msn-dopamine-simulator/",
       "code": "https://github.com/InquilineKea/snc-msn-dopamine-simulator",
-      "description": "Stimulate a dopamine neuron and watch the striatal neuron it talks to respond, down to a single spine. A model, not a recording.",
+      "description": "Interactive public circuit demonstration using procedurally generated neuron and spine shapes. Stimulate SNc, observe dopamine release and striatal MSN responses, and compare VMAT2, fusion-pore, pulse-timing and redox controls. Not a specimen reconstruction or recording.",
       "extraLinks": [
+        {
+          "label": "Compare dopamine workbenches",
+          "url": "https://thealexkchen.github.io/dopamine-workbenches.html"
+        },
         {
           "label": "Fieldbook experiment",
           "url": "https://thealexkchen.github.io/guided-experiments.html#circuit"
@@ -101,7 +105,7 @@
       "status": "Page reachable",
       "lastPush": "2026-12-26",
       "showcaseTier": "flagship",
-      "summary": "Stimulate a dopamine neuron and watch the striatal neuron it talks to respond, down to a single spine. A model, not a recording.",
+      "summary": "Circuit-first public demo: generated SNc and striatal neuron anatomy, spike-triggered dopamine release, D1/D2 signaling, vesicle storage and synaptic responses.",
       "cover": "img/apps/snc-msn-dopamine-simulator.webp",
       "coverAlt": "A dopamine neuron linked to a striatal neuron in the simulator"
     },
@@ -141,11 +145,15 @@
     },
     {
       "key": "dopamine-neuron-sim",
-      "title": "Dopamine Neuron Sim",
+      "title": "Dopamine Neuron Research Lab — Reconstructed Cells",
       "url": "https://inquilinekea.github.io/dopamine-neuron-sim/",
       "code": "https://github.com/InquilineKea/dopamine-neuron-sim",
-      "description": "The research version of the SNc–MSN simulator, with neuron shapes traced from real cells (from ModelDB) and the experiments run on it. A model, not a recording.",
+      "description": "Research-reference edition using reconstructed neuronal morphology and archived Phase 1–4 experiments, including dendrite-to-soma voltage, spine plasticity, synaptic renewal, memory selection, timing and local ATP. The separate circuit demo uses generated anatomy and does not automatically receive research updates; these are models, not neural recordings.",
       "extraLinks": [
+        {
+          "label": "Compare dopamine workbenches",
+          "url": "https://thealexkchen.github.io/dopamine-workbenches.html"
+        },
         {
           "label": "Fieldbook experiment",
           "url": "https://thealexkchen.github.io/guided-experiments.html#neuron"
@@ -161,17 +169,21 @@
       "status": "Page reachable",
       "lastPush": "2026-12-28",
       "showcaseTier": "spotlight",
-      "summary": "The research version of the dopamine simulator, with neuron shapes traced from real cells. A model, not a recording.",
+      "summary": "Research edition: ModelDB-traced MSN, layer III pyramidal and SNc cells, cable voltage, spine dynamics, matched perturbations and archived benchmark experiments.",
       "cover": "img/apps/dopamine-neuron-sim.webp",
       "coverAlt": "A traced striatal neuron with glowing synapses"
     },
     {
       "key": "dopamine-lab",
-      "title": "Dopamine lab",
+      "title": "Dopamine Reaction–Diffusion Lab",
       "url": "https://inquilinekea.github.io/dopamine-lab/",
       "code": "https://github.com/InquilineKea/dopamine-lab",
-      "description": "Follow dopamine and its oxidation products as they react and spread through a model neuron. Preliminary, not peer reviewed.",
+      "description": "Finite-volume reaction–diffusion workbench (about 1,000 default-cell volumes, 13 evolving fields), with dopamine handling, transport, firing and source-anchored comparisons of redox buffers. Spatial model with measured parameter anchors and illustrative damage chemistry; not a clinical risk predictor.",
       "extraLinks": [
+        {
+          "label": "Compare dopamine workbenches",
+          "url": "https://thealexkchen.github.io/dopamine-workbenches.html"
+        },
         {
           "label": "Fieldbook experiment",
           "url": "https://thealexkchen.github.io/guided-experiments.html#dopamine"
@@ -183,24 +195,29 @@
       "status": "Page reachable",
       "lastPush": "2026-12-28",
       "showcaseTier": "spotlight",
-      "summary": "Follow dopamine and its oxidation products as they react and spread through a model neuron. Preliminary, not peer reviewed.",
+      "summary": "Spatial chemistry: visualize DA, dopamine quinone, aminochrome, DOPAL, peroxide and redox defense across reconstructed neuronal morphology.",
       "cover": "img/apps/dopamine-lab.webp",
       "coverAlt": "The dopamine reaction map in Dopamine lab"
     },
     {
       "key": "microbiomesimulator",
-      "title": "MicrobiomeSimulator",
+      "title": "Microbiome Simulator — Gut Ecology",
       "url": "https://inquilinekea.github.io/MicrobiomeSimulator/",
       "code": "https://github.com/InquilineKea/MicrobiomeSimulator",
-      "description": "Follow bacterial families through a simulated colon and compare diets. Runs in your browser. Illustrative, not a clinical prediction.",
-      "extraLinks": [],
+      "description": "Offline gut ecology simulator with regional colon views, bacterial and archaeal populations, diet scenarios, simulated 16S/26S read-count sampling, taxon trajectories and metabolite proxies. Illustrative educational model, not an individual or clinical prediction.",
+      "extraLinks": [
+        {
+          "label": "Microbial ecology connection",
+          "url": "https://thealexkchen.github.io/research-connections.html#connection-lab"
+        }
+      ],
       "family": "neural",
       "kind": "Teaching model",
       "evidence": "Cellular schematic or educational simulation.",
       "status": "Page reachable",
       "lastPush": "2026-12-26",
-      "showcaseTier": "spotlight",
-      "summary": "Follow bacterial families through a simulated colon and compare diets. Illustrative, not a clinical prediction.",
+      "showcaseTier": "flagship",
+      "summary": "Explore a spatially simulated colon, track bacterial families, switch diets, compare regional ecology and inspect synthetic marker samples.",
       "cover": "img/apps/MicrobiomeSimulator.webp",
       "coverAlt": "Bacteria in the simulated colon"
     },
@@ -640,11 +657,15 @@
     },
     {
       "key": "dopamine-redox-chemistry",
-      "title": "Dopamine redox chemistry",
+      "title": "Dopamine Redox Chemistry — Electronic Structure",
       "url": "https://inquilinekea.github.io/dopamine-redox-chemistry/",
       "code": "https://github.com/InquilineKea/dopamine-redox-chemistry",
-      "description": "Quantum chemistry of reactive dopamine products, matched donor comparisons and the raw calculation archive.",
+      "description": "Archived electronic-structure calculations of aminochrome, semiquinone, sulfur-donor trapping, radical handoff and adduct reoxidation. Calculated energies rank specified endpoints; not cellular reaction rates or intervention efficacy.",
       "extraLinks": [
+        {
+          "label": "Compare dopamine workbenches",
+          "url": "https://thealexkchen.github.io/dopamine-workbenches.html"
+        },
         {
           "label": "Fieldbook experiment",
           "url": "https://thealexkchen.github.io/guided-experiments.html#redox"
@@ -656,7 +677,7 @@
       "status": "Page reachable",
       "lastPush": "2026-12-21",
       "showcaseTier": "selected",
-      "summary": "Quantum chemistry of dopamine’s reactive products, donor comparisons and the raw calculations."
+      "summary": "Molecular-scale DFT and xTB calculations of reactive dopamine products, donor comparisons, radical transfer and adduct reoxidation. Not a neuron simulator."
     },
     {
       "key": "da-detox-qc",
