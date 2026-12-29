@@ -13,6 +13,10 @@
 
 I like borrowing concepts from algebraic topology, higher-order message passing, dynamical systems, and network science to see structure and flows that a discipline’s own vocabulary can miss. I’m especially interested in how Ghrist, Gromov, Papillon, Gabriel Peyré, and the geometric intelligence community offer different ways of representing the same problems.
 
+## Research papers atlas
+
+[Research Papers Atlas — active reading and saved references](https://thealexkchen.github.io/research-papers.html) A searchable bibliography organized by research field, with proposed scientific explorers and a separate, lower-priority archive of saved references.
+
 ## Controlled access to possibility
 
 [Controlled Access to Possibility — Pseudospectra, Dimensionality, Aging & Intelligence](https://www.alexkchen.com/3fc633681625813790bfc2208e5fea70)
