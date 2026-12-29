@@ -160,3 +160,5 @@ Copied from Notion. Each one also opens as a page: https://thealexkchen.github.i
 - [Mathogenesis | The Grand Mathematical Atlas & Open-Ended Operator Evolution](https://thealexkchen.github.io/content/notes/mathogenesis.md): AI-made
 - [Open-Ended Mathematics: Stanley × Clune × Mandelbrot × Ghrist × Papillon](https://thealexkchen.github.io/content/notes/open-ended-mathematics.md): AI-made
 - [GeroLean — Fedichev, Formal Gerophysics and Automated Aging Theory Discovery](https://thealexkchen.github.io/content/notes/gerolean.md): AI-made
+
+- [Mitochondrial Interior — Cristae and Nanotunnel Flight](https://thealexkchen.github.io/mitochondrial-interior.html): interactive geometric model, electron micrographs, topology, diffusion calculator and primary research shelf.
