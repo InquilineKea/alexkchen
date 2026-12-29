@@ -96,12 +96,13 @@ STOP.forEach(([k, name, sub], i) => {
   if (s !== was) { fs.writeFileSync(P(f), s); console.log('wrote', f); }
 });
 
-// One top menu. The seven shared links come first in one order; a page's own extra links follow it.
-const TOP = [['./', 'Alex K. Chen'], ['project-index.html', 'Projects'], ['research-navigator.html', 'Search'], ['guided-experiments.html', 'Fieldbook'], ['research-workflows.html', 'Workflows'], ['research-connections.html', 'Connections'], ['scientific-reasoning-atlas.html', 'Scientific Reasoning Atlas']];
+// One top menu. The six shared links come first in one order; a page's own extra links follow it.
+const TOP = [['./', 'Alex K. Chen'], ['project-index.html', 'Projects'], ['research-navigator.html', 'Search'], ['guided-experiments.html', 'Fieldbook'], ['research-workflows.html', 'Workflows'], ['research-connections.html', 'Connections']];
+const SHELVED = ['scientific-reasoning-atlas.html']; // kept online, linked only from the project index footer; never put it back in a menu
 for (const k of ['chemical-bias-atlas', 'dendrite-spine-atlas', 'dopamine-workbenches', 'exotic-chemistry', 'exotic-molecular-architectures', 'guided-experiments', 'mnp-atlas', 'open-endedness', 'research-connections', 'research-navigator', 'research-papers', 'research-workflows', 'scientific-reasoning-atlas', 'spiroligomers']) {
   const f = k + '.html'; if (!fs.existsSync(P(f))) continue; let s = read(f); const was = s, m = s.match(/<nav\b[^>]*>[\s\S]*?<\/nav>/); if (!m) { console.warn('no menu in', f); continue; }
   const norm = h => h.replace(/^index\.html(#.*)?$/, './').replace(/^\.\/(?=.)/, '').replace(/^(#.*)?$/, './').replace(/^\.\/#(home|machine)$/, './'), open = m[0].match(/^<nav\b[^>]*>/)[0];
-  const own = [...m[0].matchAll(/<a\b[^>]*?href="?([^" >]+)"?[^>]*>[\s\S]*?<\/a>/g)].filter(a => { const h = /^#/.test(a[1]) ? a[1] : norm(a[1]).replace(/^#(home|machine)$/, './'); return !TOP.some(t => t[0] === h); }).map(a => a[0]);
+  const own = [...m[0].matchAll(/<a\b[^>]*?href="?([^" >]+)"?[^>]*>[\s\S]*?<\/a>/g)].filter(a => { const h = /^#/.test(a[1]) ? a[1] : norm(a[1]).replace(/^#(home|machine)$/, './'); return !TOP.some(t => t[0] === h) && !SHELVED.includes(h); }).map(a => a[0]);
   s = s.replace(m[0], open + TOP.map(([h, t]) => `<a href="${h}"${h === f ? ' aria-current="page"' : ''}>${t}</a>`).join('\n') + (own.length ? '\n' + own.join('\n') : '') + '</nav>');
   s = put(s, 'menu', ['after', '<head>'], '<style>nav a[aria-current=page]{font-weight:700;text-decoration:none;opacity:.75}</style>', f);
   if (s !== was) { fs.writeFileSync(P(f), s); console.log('menu', f); }
