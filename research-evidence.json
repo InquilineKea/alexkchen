@@ -177,7 +177,7 @@
     "interpret": "NACET versus NAC shifts C4 trapping by +6.49 and formal reoxidation by −4.35 kcal/mol. The two rows are different reactions.",
     "limit": "PBE/6-31+G fixed-geometry continuum-water electronic endpoints; no barriers, solution free energy, physiological reaction rates, or therapeutic claim.",
     "source": "https://inquilinekea.github.io/dopamine-redox-chemistry/",
-    "sourceTitle": "Dopamine redox chemistry evidence",
+    "sourceTitle": "After the Catch evidence",
     "scale": "signed"
   },
   {

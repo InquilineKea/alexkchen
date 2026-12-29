@@ -81,13 +81,13 @@
     },
     {
       "key": "snc-msn-dopamine-simulator",
-      "title": "SNc–MSN Dopamine Circuit Explorer",
+      "title": "Spike to Spine",
       "url": "https://inquilinekea.github.io/snc-msn-dopamine-simulator/",
       "code": "https://github.com/InquilineKea/snc-msn-dopamine-simulator",
       "description": "Interactive public circuit demonstration using procedurally generated neuron and spine shapes. Stimulate SNc, observe dopamine release and striatal MSN responses, and compare VMAT2, fusion-pore, pulse-timing and redox controls. Not a specimen reconstruction or recording.",
       "extraLinks": [
         {
-          "label": "Compare dopamine workbenches",
+          "label": "All six dopamine tools",
           "url": "https://thealexkchen.github.io/dopamine-workbenches.html"
         },
         {
@@ -105,9 +105,10 @@
       "status": "Page reachable",
       "lastPush": "2026-12-26",
       "showcaseTier": "flagship",
-      "summary": "Circuit-first public demo: generated SNc and striatal neuron anatomy, spike-triggered dopamine release, D1/D2 signaling, vesicle storage and synaptic responses.",
+      "summary": "Fire one dopamine neuron, watch the dopamine arrive, and see a single spine on the striatal cell respond. The cell shapes are generated.",
       "cover": "img/apps/snc-msn-dopamine-simulator.webp",
-      "coverAlt": "A dopamine neuron linked to a striatal neuron in the simulator"
+      "coverAlt": "A dopamine neuron linked to a striatal neuron in the simulator",
+      "formerly": "SNc–MSN Dopamine Circuit Explorer, SNc–MSN Dopamine Simulator"
     },
     {
       "key": "nqo1-molecular-rescue-atlas-public",
@@ -145,13 +146,13 @@
     },
     {
       "key": "dopamine-neuron-sim",
-      "title": "Dopamine Neuron Research Lab — Reconstructed Cells",
+      "title": "Traced Neurons",
       "url": "https://inquilinekea.github.io/dopamine-neuron-sim/",
       "code": "https://github.com/InquilineKea/dopamine-neuron-sim",
-      "description": "Research-reference edition using reconstructed neuronal morphology and archived Phase 1–4 experiments, including dendrite-to-soma voltage, spine plasticity, synaptic renewal, memory selection, timing and local ATP. The separate circuit demo uses generated anatomy and does not automatically receive research updates; these are models, not neural recordings.",
+      "description": "Research-reference edition using reconstructed neuronal morphology and archived Phase 1–4 experiments, including dendrite-to-soma voltage, spine plasticity, synaptic renewal, memory selection, timing and local ATP. Spike to Spine uses generated anatomy instead and does not automatically receive research updates; these are models, not neural recordings.",
       "extraLinks": [
         {
-          "label": "Compare dopamine workbenches",
+          "label": "All six dopamine tools",
           "url": "https://thealexkchen.github.io/dopamine-workbenches.html"
         },
         {
@@ -169,19 +170,20 @@
       "status": "Page reachable",
       "lastPush": "2026-12-28",
       "showcaseTier": "spotlight",
-      "summary": "Research edition: ModelDB-traced MSN, layer III pyramidal and SNc cells, cable voltage, spine dynamics, matched perturbations and archived benchmark experiments.",
+      "summary": "Dopamine signaling on cell shapes traced from real neurons: a striatal cell, a prefrontal cell and a nigral dopamine neuron, with the archived experiments.",
       "cover": "img/apps/dopamine-neuron-sim.webp",
-      "coverAlt": "A traced striatal neuron with glowing synapses"
+      "coverAlt": "A traced striatal neuron with glowing synapses",
+      "formerly": "Dopamine Neuron Research Lab, Dopamine Neuron Sim"
     },
     {
       "key": "dopamine-lab",
-      "title": "Dopamine Reaction–Diffusion Lab",
+      "title": "Dopamine Rust",
       "url": "https://inquilinekea.github.io/dopamine-lab/",
       "code": "https://github.com/InquilineKea/dopamine-lab",
       "description": "Finite-volume reaction–diffusion workbench (about 1,000 default-cell volumes, 13 evolving fields), with dopamine handling, transport, firing and source-anchored comparisons of redox buffers. Spatial model with measured parameter anchors and illustrative damage chemistry; not a clinical risk predictor.",
       "extraLinks": [
         {
-          "label": "Compare dopamine workbenches",
+          "label": "All six dopamine tools",
           "url": "https://thealexkchen.github.io/dopamine-workbenches.html"
         },
         {
@@ -195,9 +197,10 @@
       "status": "Page reachable",
       "lastPush": "2026-12-28",
       "showcaseTier": "spotlight",
-      "summary": "Spatial chemistry: visualize DA, dopamine quinone, aminochrome, DOPAL, peroxide and redox defense across reconstructed neuronal morphology.",
+      "summary": "Where does dopamine oxidize inside a neuron, and what defends against it? A map of its reactive products across a traced cell.",
       "cover": "img/apps/dopamine-lab.webp",
-      "coverAlt": "The dopamine reaction map in Dopamine lab"
+      "coverAlt": "The dopamine reaction map in Dopamine Rust",
+      "formerly": "Dopamine Reaction–Diffusion Lab, Dopamine Lab"
     },
     {
       "key": "microbiomesimulator",
@@ -661,13 +664,13 @@
     },
     {
       "key": "dopamine-redox-chemistry",
-      "title": "Dopamine Redox Chemistry — Electronic Structure",
+      "title": "After the Catch",
       "url": "https://inquilinekea.github.io/dopamine-redox-chemistry/",
       "code": "https://github.com/InquilineKea/dopamine-redox-chemistry",
       "description": "Archived electronic-structure calculations of aminochrome, semiquinone, sulfur-donor trapping, radical handoff and adduct reoxidation. Calculated energies rank specified endpoints; not cellular reaction rates or intervention efficacy.",
       "extraLinks": [
         {
-          "label": "Compare dopamine workbenches",
+          "label": "All six dopamine tools",
           "url": "https://thealexkchen.github.io/dopamine-workbenches.html"
         },
         {
@@ -681,37 +684,50 @@
       "status": "Page reachable",
       "lastPush": "2026-12-21",
       "showcaseTier": "selected",
-      "summary": "Molecular-scale DFT and xTB calculations of reactive dopamine products, donor comparisons, radical transfer and adduct reoxidation. Not a neuron simulator."
+      "summary": "Something traps a reactive dopamine quinone. Does the product stay safe, or react again? Archived quantum chemistry.",
+      "formerly": "Dopamine Redox Chemistry — Electronic Structure"
     },
     {
       "key": "da-detox-qc",
-      "title": "Dopamine detox notebook",
+      "title": "Quinone Catchers",
       "url": "https://inquilinekea.github.io/da-detox-qc/",
       "code": "https://github.com/InquilineKea/da-detox-qc",
       "description": "A lab notebook of quantum chemistry runs on what could intercept reactive dopamine products. Interim, and its failures are listed too.",
-      "extraLinks": [],
+      "extraLinks": [
+        {
+          "label": "All six dopamine tools",
+          "url": "https://thealexkchen.github.io/dopamine-workbenches.html"
+        }
+      ],
       "family": "molecular",
       "kind": "Computational research",
       "evidence": "Computational investigation, not a validated therapeutic intervention.",
       "status": "Page reachable",
       "lastPush": "2026-12-28",
       "showcaseTier": "selected",
-      "summary": "What could intercept those products? A working lab notebook, still in progress."
+      "summary": "Which small molecules could catch dopamine’s reactive products? A quantum-chemistry lab notebook, still in progress, with its failures listed.",
+      "formerly": "Dopamine detox notebook"
     },
     {
       "key": "cga-dopamine-semiquinone-hat",
-      "title": "DFT choices explorer",
+      "title": "One Hydrogen Jump",
       "url": "https://inquilinekea.github.io/cga-dopamine-semiquinone-hat/",
       "code": "https://github.com/InquilineKea/cga-dopamine-semiquinone-hat",
       "description": "Every method and assumption behind one calculation: chlorogenic acid handing a hydrogen to a dopamine radical.",
-      "extraLinks": [],
+      "extraLinks": [
+        {
+          "label": "All six dopamine tools",
+          "url": "https://thealexkchen.github.io/dopamine-workbenches.html"
+        }
+      ],
       "family": "molecular",
       "kind": "Computational research",
       "evidence": "Computational investigation, not a validated therapeutic intervention.",
       "status": "Page reachable",
       "lastPush": "2026-12-17",
       "showcaseTier": "selected",
-      "summary": "Every method and assumption behind one calculation: chlorogenic acid repairing a dopamine radical."
+      "summary": "One hydrogen moves from chlorogenic acid to a dopamine radical. See every method, assumption and re-check behind that one barrier.",
+      "formerly": "DFT choices explorer"
     },
     {
       "key": "quinone-atlas",
@@ -1013,7 +1029,7 @@
       "family": "molecular",
       "tier": "selected",
       "title": "Dopamine chemistry, calculated",
-      "intro": "The quantum chemistry underneath the dopamine and NQO1 tools. Computational results, not treatments.",
+      "intro": "The quantum chemistry underneath the dopamine and NQO1 tools, from what catches a reactive product to what it does afterwards. Computational results, not treatments.",
       "keys": [
         "dopamine-redox-chemistry",
         "da-detox-qc",
