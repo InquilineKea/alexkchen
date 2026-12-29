@@ -166,3 +166,5 @@ Copied from Notion. Each one also opens as a page: https://thealexkchen.github.i
 - [Mitochondrial Multiverse](https://thealexkchen.github.io/mitochondrial-multiverse.html): interactive synthetic population dynamics and experimentally grounded measurement lab, with comparative aging, redox, lipid remodeling and NUMT research.
 
 - [Dopamine Research Workbenches](https://thealexkchen.github.io/dopamine-workbenches.html): compare generated circuit demo, reconstructed-neuron research lab, spatial kinetics and electronic-structure archive.
+
+- [Living Mitochondrial Network](https://thealexkchen.github.io/mitochondrial-living-network.html): interactive fission/fusion, component metrics, four original published microscopy movies.
