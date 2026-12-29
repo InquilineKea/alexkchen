@@ -1,0 +1,491 @@
+{
+  "description": "Original eLife CC BY article figures. Source URL checked with HTTP 200 and image/jpeg; decoded with Pillow, resized to WebP (no cropping, contrast or annotation changes). Full-resolution source linked separately. All figures in atlas are experimental, some include original study schematic or graph panels. Third-party credited figures linked only.",
+  "records": [
+    {
+      "id": "98458",
+      "fid": "fig4",
+      "holder": "Matsui, Spangler et al.",
+      "license": "CC-BY-4.0",
+      "year": "2024",
+      "doi": "10.7554/eLife.98458",
+      "source": "https://iiif.elifesciences.org/lax:98458%2Felife-98458-fig4-v1.tif/full/full/0/default.jpg",
+      "source_size": {
+        "width": 1890,
+        "height": 1758
+      },
+      "verified_size": [
+        1250,
+        1163
+      ],
+      "display_size": [
+        1250,
+        1163
+      ],
+      "path": "assets/vesicle-ultrastructure/98458-fig4.webp",
+      "bytes": 478218,
+      "sha256": "98b2ca966da07e61ed88ca3c1c564edafbe7044bb11772231f77f30957b11654",
+      "gitsha": "da9f127b6d708c69cd53f95cef9a941bae2be39a",
+      "title": "Cryo-electron tomography imaging of glutamatergic synapses within brain tissue.",
+      "paper": "Cryo-electron tomographic investigation of native hippocampal glutamatergic synapses"
+    },
+    {
+      "id": "00723",
+      "fid": "fig2",
+      "holder": "Watanabe et al.",
+      "license": "CC-BY-3.0",
+      "year": "2013",
+      "doi": "10.7554/eLife.00723",
+      "source": "https://iiif.elifesciences.org/lax/00723%2Felife-00723-fig2-v1.tif/full/full/0/default.jpg",
+      "source_size": {
+        "width": 3510,
+        "height": 4674
+      },
+      "verified_size": [
+        1250,
+        1665
+      ],
+      "display_size": [
+        1201,
+        1600
+      ],
+      "path": "assets/vesicle-ultrastructure/00723-fig2.webp",
+      "bytes": 253660,
+      "sha256": "eac78f3ca14b2ffbc1178285f5afb0b020f6ff1c30446ec7ff22ed29f90d674c",
+      "gitsha": "b4ef1c3d5fa4215d20cbeac9dab852c867a8ca05",
+      "title": "Fusing vesicles are observed 20 ms after stimulation.",
+      "paper": "Ultrafast endocytosis at  Caenorhabditis elegans  neuromuscular junctions"
+    },
+    {
+      "id": "00723",
+      "fid": "fig6",
+      "holder": "Watanabe et al.",
+      "license": "CC-BY-3.0",
+      "year": "2013",
+      "doi": "10.7554/eLife.00723",
+      "source": "https://iiif.elifesciences.org/lax/00723%2Felife-00723-fig6-v1.tif/full/full/0/default.jpg",
+      "source_size": {
+        "width": 4188,
+        "height": 2193
+      },
+      "verified_size": [
+        1250,
+        655
+      ],
+      "display_size": [
+        1250,
+        655
+      ],
+      "path": "assets/vesicle-ultrastructure/00723-fig6.webp",
+      "bytes": 165078,
+      "sha256": "af7d3785ac2f1f047d333c7f9190cc7cd877e2cd030d09aa9331908a34801f99",
+      "gitsha": "84e2c2c3d9e55ffd787802cccab84b1fe4d29eb9",
+      "title": "Endocytosis adjacent to adherens junctions is fast.",
+      "paper": "Ultrafast endocytosis at  Caenorhabditis elegans  neuromuscular junctions"
+    },
+    {
+      "id": "05793",
+      "fid": "fig5",
+      "holder": "Korogod et al.",
+      "license": "CC-BY-4.0",
+      "year": "2015",
+      "doi": "10.7554/eLife.05793",
+      "source": "https://iiif.elifesciences.org/lax/05793%2Felife-05793-fig5-v1.tif/full/full/0/default.jpg",
+      "source_size": {
+        "width": 2625,
+        "height": 4389
+      },
+      "verified_size": [
+        1250,
+        2090
+      ],
+      "display_size": [
+        957,
+        1600
+      ],
+      "path": "assets/vesicle-ultrastructure/05793-fig5.webp",
+      "bytes": 250192,
+      "sha256": "b9c8030096c1aba76613f8cf52fd62a4ce94cd9ad932669cf2f51f995d81adcf",
+      "gitsha": "af9bd659fba71702c461ffd9100deb3f713d0ca5",
+      "title": "Cryo fixation preserves larger numbers of vesicles at the pre-synaptic membrane.",
+      "paper": "Ultrastructural analysis of adult mouse neocortex comparing aldehyde perfusion with cryo fixation"
+    },
+    {
+      "id": "70982",
+      "fid": "fig1",
+      "holder": "Podinovskaia et al.",
+      "license": "CC-BY-4.0",
+      "year": "2021",
+      "doi": "10.7554/eLife.70982",
+      "source": "https://iiif.elifesciences.org/lax/70982%2Felife-70982-fig1-v1.tif/full/full/0/default.jpg",
+      "source_size": {
+        "width": 2300,
+        "height": 2190
+      },
+      "verified_size": [
+        1250,
+        1190
+      ],
+      "display_size": [
+        1250,
+        1190
+      ],
+      "path": "assets/vesicle-ultrastructure/70982-fig1.webp",
+      "bytes": 172516,
+      "sha256": "78388c8e92a033b71993230d86d7280c6c5ee8f53184f4330d20dafa7d7639a7",
+      "gitsha": "e3813a822fb721a60992d6c6c23b0db0ad73fc56",
+      "title": "Rab conversion and completion of endolysosomal stages of endosome maturation can be observed in enlarged endosomes, induced with short nigericin treatment.",
+      "paper": "A novel live-cell imaging assay reveals regulation of endosome maturation"
+    },
+    {
+      "id": "31652",
+      "fid": "fig2",
+      "holder": "Adell et al.",
+      "license": "CC-BY-4.0",
+      "year": "2017",
+      "doi": "10.7554/eLife.31652",
+      "source": "https://iiif.elifesciences.org/lax/31652%2Felife-31652-fig2-v2.tif/full/full/0/default.jpg",
+      "source_size": {
+        "width": 2453,
+        "height": 1828
+      },
+      "verified_size": [
+        1250,
+        932
+      ],
+      "display_size": [
+        1250,
+        932
+      ],
+      "path": "assets/vesicle-ultrastructure/31652-fig2.webp",
+      "bytes": 224148,
+      "sha256": "ed386821f214704f05a8a8f12627aec6f7fa8ee5251bf180c6f10c31515f27ad",
+      "gitsha": "bd88957b22d6508c3a1540cc98fd0a388a60179a",
+      "title": "Correlative light microscopy and electron tomography of perivacuolar MVBs.",
+      "paper": "Recruitment dynamics of ESCRT-III and Vps4 to endosomes and implications for reverse membrane budding"
+    },
+    {
+      "id": "31652",
+      "fid": "fig5",
+      "holder": "Adell et al.",
+      "license": "CC-BY-4.0",
+      "year": "2017",
+      "doi": "10.7554/eLife.31652",
+      "source": "https://iiif.elifesciences.org/lax/31652%2Felife-31652-fig5-v2.tif/full/full/0/default.jpg",
+      "source_size": {
+        "width": 1954,
+        "height": 3211
+      },
+      "verified_size": [
+        1250,
+        2054
+      ],
+      "display_size": [
+        974,
+        1600
+      ],
+      "path": "assets/vesicle-ultrastructure/31652-fig5.webp",
+      "bytes": 176696,
+      "sha256": "7afcb3c233aba0c5b0a9864d5c2619c6ee9246c726de263eb1857328ebf3639e",
+      "gitsha": "749a5d7fadbfbd17c3870d2b9a4c61d86cf86cf9",
+      "title": "Acute cytosolic depletion of Vps4 blocks endosomal traffic to the vacuole and changes the structure of perivacuolar MVBs.",
+      "paper": "Recruitment dynamics of ESCRT-III and Vps4 to endosomes and implications for reverse membrane budding"
+    },
+    {
+      "id": "73062",
+      "fid": "fig2",
+      "holder": "de Rus Jacquet et al.",
+      "license": "CC-BY-4.0",
+      "year": "2021",
+      "doi": "10.7554/eLife.73062",
+      "source": "https://iiif.elifesciences.org/lax/73062%2Felife-73062-fig2-v2.tif/full/full/0/default.jpg",
+      "source_size": {
+        "width": 2337,
+        "height": 1471
+      },
+      "verified_size": [
+        1250,
+        787
+      ],
+      "display_size": [
+        1250,
+        787
+      ],
+      "path": "assets/vesicle-ultrastructure/73062-fig2.webp",
+      "bytes": 119656,
+      "sha256": "8a6a1e5ba54e765aebec58f53d855bd159a2f10b561f4493d763cf24e876040d",
+      "gitsha": "8dd5172396fc2d46d90e4d640247ff0525c50478",
+      "title": "Multivesicular bodies (MVBs) in LRRK2 G2019S astrocytes are smaller than in WT astrocytes.",
+      "paper": "The LRRK2 G2019S mutation alters astrocyte-to-neuron communication via extracellular vesicles and induces neuron atrophy in a human iPSC-derived model of Parkinson’s disease"
+    },
+    {
+      "id": "73062",
+      "fid": "fig3",
+      "holder": "de Rus Jacquet et al.",
+      "license": "CC-BY-4.0",
+      "year": "2021",
+      "doi": "10.7554/eLife.73062",
+      "source": "https://iiif.elifesciences.org/lax/73062%2Felife-73062-fig3-v2.tif/full/full/0/default.jpg",
+      "source_size": {
+        "width": 4173,
+        "height": 5528
+      },
+      "verified_size": [
+        1250,
+        1656
+      ],
+      "display_size": [
+        1208,
+        1600
+      ],
+      "path": "assets/vesicle-ultrastructure/73062-fig3.webp",
+      "bytes": 165220,
+      "sha256": "415314a1ae801022cfabe7edf7c2d37c46f7d861f43258baae0b8c0a1e1fd783",
+      "gitsha": "0b1b6b48ad71c580d513d466666c76fdb8c40845",
+      "title": "The size distribution of extracellular vesicles (EVs) secreted by astrocytes is altered in the LRRK2 G2019S mutant.",
+      "paper": "The LRRK2 G2019S mutation alters astrocyte-to-neuron communication via extracellular vesicles and induces neuron atrophy in a human iPSC-derived model of Parkinson’s disease"
+    },
+    {
+      "id": "101673",
+      "fid": "fig1",
+      "holder": "McAtee, Patel, Hoshino et al.",
+      "license": "CC-BY-4.0",
+      "year": "2026",
+      "doi": "10.7554/eLife.101673",
+      "source": "https://iiif.elifesciences.org/lax:101673%2Felife-101673-fig1-v1.tif/full/full/0/default.jpg",
+      "source_size": {
+        "width": 2205,
+        "height": 2779
+      },
+      "verified_size": [
+        1250,
+        1575
+      ],
+      "display_size": [
+        1250,
+        1575
+      ],
+      "path": "assets/vesicle-ultrastructure/101673-fig1.webp",
+      "bytes": 160968,
+      "sha256": "9bc82509e4149ca138d115effd908938526c8f5ef1dac84e2fe17795e1aa0e08",
+      "gitsha": "72f6a2090c026e2b7c46d77043171abd369a7047",
+      "title": "Exosome markers localize to the base and tips of filopodia in cancer cells and cortical neurons.",
+      "paper": "Secreted exosomes induce filopodia formation"
+    },
+    {
+      "id": "67670",
+      "fid": "fig3",
+      "holder": "Razzauti and Laurent",
+      "license": "CC-BY-4.0",
+      "year": "2021",
+      "doi": "10.7554/eLife.67670",
+      "source": "https://iiif.elifesciences.org/lax/67670%2Felife-67670-fig3-v2.tif/full/full/0/default.jpg",
+      "source_size": {
+        "width": 2075,
+        "height": 3129
+      },
+      "verified_size": [
+        1250,
+        1885
+      ],
+      "display_size": [
+        1061,
+        1600
+      ],
+      "path": "assets/vesicle-ultrastructure/67670-fig3.webp",
+      "bytes": 116384,
+      "sha256": "3f1cbe3b56133fe9286a649657205a8901cd4007ead21d75009f4fb7c78a5199",
+      "gitsha": "a248610e553766c446c2b7226d615883572f83df",
+      "title": "Endogenous ciliary membrane proteins are sorted to ectosomes and exported to AMsh.",
+      "paper": "Ectocytosis prevents accumulation of ciliary cargo in  C. elegans  sensory neurons"
+    },
+    {
+      "id": "69786",
+      "fid": "fig6s4",
+      "holder": "Quidwai et al.",
+      "license": "CC-BY-4.0",
+      "year": "2021",
+      "doi": "10.7554/eLife.69786",
+      "source": "https://iiif.elifesciences.org/lax/69786%2Felife-69786-fig6-figsupp4-v3.tif/full/full/0/default.jpg",
+      "source_size": {
+        "width": 1902,
+        "height": 2739
+      },
+      "verified_size": [
+        1250,
+        1800
+      ],
+      "display_size": [
+        1111,
+        1600
+      ],
+      "path": "assets/vesicle-ultrastructure/69786-fig6s4.webp",
+      "bytes": 222104,
+      "sha256": "c891e5767bec9bb684e59d64600ce1ddc22ae124ae199dcb70217315f2b94b7e",
+      "gitsha": "294c37bcc751f93e25610c4790d89133cf6b02f3",
+      "title": "Retrograde dynein motor mutant has a different ciliary structure defect than  Wdr35  mutants.",
+      "paper": "A WDR35-dependent coat protein complex transports ciliary membrane cargo vesicles to cilia"
+    },
+    {
+      "id": "02184",
+      "fid": "fig2",
+      "holder": "Cashikar et al.",
+      "license": "CC-BY-3.0",
+      "year": "2014",
+      "doi": "10.7554/eLife.02184",
+      "source": "https://iiif.elifesciences.org/lax/02184%2Felife-02184-fig2-v2.tif/full/full/0/default.jpg",
+      "source_size": {
+        "width": 3138,
+        "height": 2945
+      },
+      "verified_size": [
+        1250,
+        1173
+      ],
+      "display_size": [
+        1250,
+        1173
+      ],
+      "path": "assets/vesicle-ultrastructure/02184-fig2.webp",
+      "bytes": 284020,
+      "sha256": "a63efe166a222b411fc9b77ad8fc984dda44819cffceeb8e5bbbfb69290517f8",
+      "gitsha": "a0bb74b6e194f1c7832fb13833344965c757c035",
+      "title": "ESCRT-III filaments form conical spirals on the plasma membrane of cells depleted of Vps4A & Vps4B.",
+      "paper": "Structure of cellular ESCRT-III spirals and their relationship to HIV budding"
+    },
+    {
+      "id": "02184",
+      "fid": "fig3",
+      "holder": "Cashikar et al.",
+      "license": "CC-BY-3.0",
+      "year": "2014",
+      "doi": "10.7554/eLife.02184",
+      "source": "https://iiif.elifesciences.org/lax/02184%2Felife-02184-fig3-v2.tif/full/full/0/default.jpg",
+      "source_size": {
+        "width": 3148,
+        "height": 2930
+      },
+      "verified_size": [
+        1250,
+        1163
+      ],
+      "display_size": [
+        1250,
+        1163
+      ],
+      "path": "assets/vesicle-ultrastructure/02184-fig3.webp",
+      "bytes": 203766,
+      "sha256": "db22f7296d32f871fd50d2373c9b0904dd771a6c3043b518822cad7f52cd8582",
+      "gitsha": "b220e54726cc29184e1ec9b720878b4ecf6d4570",
+      "title": "Structural characteristics of endogenous ESCRT-III spirals.",
+      "paper": "Structure of cellular ESCRT-III spirals and their relationship to HIV budding"
+    },
+    {
+      "id": "31324",
+      "fid": "fig1s1",
+      "holder": "Han et al.",
+      "license": "CC-BY-4.0",
+      "year": "2017",
+      "doi": "10.7554/eLife.31324",
+      "source": "https://iiif.elifesciences.org/lax/31324%2Felife-31324-fig1-figsupp1-v2.tif/full/full/0/default.jpg",
+      "source_size": {
+        "width": 1772,
+        "height": 2009
+      },
+      "verified_size": [
+        1250,
+        1417
+      ],
+      "display_size": [
+        1250,
+        1417
+      ],
+      "path": "assets/vesicle-ultrastructure/31324-fig1s1.webp",
+      "bytes": 206746,
+      "sha256": "f535cab6da38801037a4d6dcc081588c328a1edf8fef7f20d258d872481480f9",
+      "gitsha": "1a632a2dc2943f7ad0e9296b7b1266673430def9",
+      "title": "Cryo-EM of the Vps4 complex.",
+      "paper": "The AAA ATPase Vps4 binds ESCRT-III substrates through a repeating array of dipeptide-binding pockets"
+    },
+    {
+      "id": "95828",
+      "fid": "fig1",
+      "holder": "Visnovitz, Lenzinger, Koncz et al.",
+      "license": "CC-BY-4.0",
+      "year": "2025",
+      "doi": "10.7554/eLife.95828",
+      "source": "https://iiif.elifesciences.org/lax:95828%2Felife-95828-fig1-v1.tif/full/full/0/default.jpg",
+      "source_size": {
+        "width": 2205,
+        "height": 2679
+      },
+      "verified_size": [
+        1250,
+        1519
+      ],
+      "display_size": [
+        1250,
+        1519
+      ],
+      "path": "assets/vesicle-ultrastructure/95828-fig1.webp",
+      "bytes": 426470,
+      "sha256": "97aa3097a8d424236fb11b87ac82966de97884f1ec73c1fb3ddebc80dcccc9e9",
+      "gitsha": "6b3ad515fc5b0f2cfed5ab4b81b3d1232c248fd8",
+      "title": "Transmission electron microscopic detection of the release and extracellular fate of large, multivesicular extracellular vesicles (MV-lEVs) secreted by different cell lines and cells in mouse organs.",
+      "paper": "A ‘torn bag mechanism’ of small extracellular vesicle release via limiting membrane rupture of en bloc released amphisomes (amphiectosomes)"
+    },
+    {
+      "id": "56590",
+      "fid": "fig5",
+      "holder": "Hoffmann-Conaway et al.",
+      "license": "CC-BY-4.0",
+      "year": "2020",
+      "doi": "10.7554/eLife.56590",
+      "source": "https://iiif.elifesciences.org/lax/56590%2Felife-56590-fig5-v2.tif/full/full/0/default.jpg",
+      "source_size": {
+        "width": 5016,
+        "height": 6912
+      },
+      "verified_size": [
+        1250,
+        1722
+      ],
+      "display_size": [
+        1161,
+        1600
+      ],
+      "path": "assets/vesicle-ultrastructure/56590-fig5.webp",
+      "bytes": 277780,
+      "sha256": "02c21172c49e0824684df9a5e5e10dd79c0786ec4a51d77ae5b292d356717cd9",
+      "gitsha": "36f8a82a194a4b4139e7a28a992600386729253b",
+      "title": "Loss of Bassoon leads to the accumulation of autophagic vacuoles and the autophagy-dependent decrease in SV pool size.",
+      "paper": "Parkin contributes to synaptic vesicle autophagy in Bassoon-deficient mice"
+    },
+    {
+      "id": "26403",
+      "fid": "fig7",
+      "holder": "Zhu et al.",
+      "license": "CC-BY-4.0",
+      "year": "2017",
+      "doi": "10.7554/eLife.26403",
+      "source": "https://iiif.elifesciences.org/lax/26403%2Felife-26403-fig7-v2.tif/full/full/0/default.jpg",
+      "source_size": {
+        "width": 1669,
+        "height": 2398
+      },
+      "verified_size": [
+        1250,
+        1796
+      ],
+      "display_size": [
+        1114,
+        1600
+      ],
+      "path": "assets/vesicle-ultrastructure/26403-fig7.webp",
+      "bytes": 112000,
+      "sha256": "d20c76439b00a6dbf504a52d88ac9dab8412e0318438ecd2e303f73affcefb3b",
+      "gitsha": "f3f27dfe6f1ae57102db3cfc9520ebced8a92acc",
+      "title": "Visualization of Ypq1-FKBP ILVs.",
+      "paper": "ESCRTs function directly on the lysosome membrane to downregulate ubiquitinated lysosomal membrane proteins"
+    }
+  ]
+}
