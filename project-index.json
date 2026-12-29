@@ -40,10 +40,19 @@
       "evidence": "Cellular schematic or educational simulation.",
       "status": "Page reachable",
       "lastPush": "2026-12-26",
-      "showcaseTier": "flagship",
+      "showcaseTier": "spotlight",
       "summary": "A pond you can stir. Follow protists as they hunt, graze and drift, and watch the food web react.",
       "cover": "img/apps/ProtistAquarium.webp",
-      "coverAlt": "Glowing protists drifting in the simulated pond"
+      "coverAlt": "Glowing protists drifting in the simulated pond",
+      "effort": {
+        "commits": 12,
+        "days": 2,
+        "hours": 4.5,
+        "first": "2026-12-25",
+        "last": "2026-12-28",
+        "placed": 11.5,
+        "why": "The public history starts with a finished app, so the count is too low. An owner priority."
+      }
     },
     {
       "key": "bioadductomics-atlas",
@@ -74,10 +83,19 @@
       "evidence": "Published annotations or datasets; computational layers distinguished from experimental evidence.",
       "status": "Page reachable",
       "lastPush": "2026-12-28",
-      "showcaseTier": "flagship",
+      "showcaseTier": "spotlight",
       "summary": "Explore 355 core protein records, DNA and RNA lesions, 41 research tools, and a 29-record extension for underrepresented adducts and regulated modifications.",
       "cover": "img/apps/bioadductomics-atlas.webp",
-      "coverAlt": "3D view of a glucosepane crosslink in the atlas"
+      "coverAlt": "3D view of a glucosepane crosslink in the atlas",
+      "effort": {
+        "commits": 26,
+        "days": 2,
+        "hours": 9.7,
+        "first": "2026-12-27",
+        "last": "2026-12-28",
+        "placed": 12,
+        "why": "The public history starts with a finished app, so the count is too low. It has been through more than a dozen numbered releases. An owner priority."
+      }
     },
     {
       "key": "snc-msn-dopamine-simulator",
@@ -104,11 +122,20 @@
       "evidence": "Mechanistic or spatial simulation, not recorded neural activity.",
       "status": "Page reachable",
       "lastPush": "2026-12-26",
-      "showcaseTier": "flagship",
+      "showcaseTier": "selected",
       "summary": "Fire one dopamine neuron, watch the dopamine arrive, and see a single spine on the striatal cell respond. The cell shapes are generated.",
       "cover": "img/apps/snc-msn-dopamine-simulator.webp",
       "coverAlt": "A dopamine neuron linked to a striatal neuron in the simulator",
-      "formerly": "SNc–MSN Dopamine Circuit Explorer, SNc–MSN Dopamine Simulator"
+      "formerly": "SNc–MSN Dopamine Circuit Explorer, SNc–MSN Dopamine Simulator",
+      "effort": {
+        "commits": 9,
+        "days": 3,
+        "hours": 4.7,
+        "first": "2026-12-25",
+        "last": "2026-12-28",
+        "placed": 5.6,
+        "why": "The public history starts with a finished app, so the count is too low."
+      }
     },
     {
       "key": "nqo1-molecular-rescue-atlas-public",
@@ -139,10 +166,19 @@
       "evidence": "Computational investigation, not a validated therapeutic intervention.",
       "status": "Page reachable",
       "lastPush": "2026-12-28",
-      "showcaseTier": "flagship",
+      "showcaseTier": "spotlight",
       "summary": "Turn the P187S enzyme atom by atom, play 17 simulated trajectories and see where a rescue molecule might sit. Computational leads, not proven therapies.",
       "cover": "img/apps/nqo1-molecular-rescue-atlas-public.webp",
-      "coverAlt": "The two chains of the NQO1 dimer with bound cofactors"
+      "coverAlt": "The two chains of the NQO1 dimer with bound cofactors",
+      "effort": {
+        "commits": 10,
+        "days": 1,
+        "hours": 3.7,
+        "first": "2026-12-28",
+        "last": "2026-12-28",
+        "placed": 15,
+        "why": "The public history starts with a finished explorer. The 17 simulation runs behind it came earlier and are not counted."
+      }
     },
     {
       "key": "dopamine-neuron-sim",
@@ -173,7 +209,16 @@
       "summary": "Dopamine signaling on cell shapes traced from real neurons: a striatal cell, a prefrontal cell and a nigral dopamine neuron, with the archived experiments.",
       "cover": "img/apps/dopamine-neuron-sim.webp",
       "coverAlt": "A traced striatal neuron with glowing synapses",
-      "formerly": "Dopamine Neuron Research Lab, Dopamine Neuron Sim"
+      "formerly": "Dopamine Neuron Research Lab, Dopamine Neuron Sim",
+      "effort": {
+        "commits": 19,
+        "days": 4,
+        "hours": 8.7,
+        "first": "2026-12-25",
+        "last": "2026-12-28",
+        "placed": 9,
+        "why": "The public history starts with a finished app, so the count is too low."
+      }
     },
     {
       "key": "dopamine-lab",
@@ -196,11 +241,18 @@
       "evidence": "Mechanistic or spatial simulation, not recorded neural activity.",
       "status": "Page reachable",
       "lastPush": "2026-12-28",
-      "showcaseTier": "spotlight",
+      "showcaseTier": "flagship",
       "summary": "Where does dopamine oxidize inside a neuron, and what defends against it? A map of its reactive products across a traced cell.",
       "cover": "img/apps/dopamine-lab.webp",
       "coverAlt": "The dopamine reaction map in Dopamine Rust",
-      "formerly": "Dopamine Reaction–Diffusion Lab, Dopamine Lab"
+      "formerly": "Dopamine Reaction–Diffusion Lab, Dopamine Lab",
+      "effort": {
+        "commits": 123,
+        "days": 6,
+        "hours": 32.7,
+        "first": "2026-12-13",
+        "last": "2026-12-28"
+      }
     },
     {
       "key": "microbiomesimulator",
@@ -219,10 +271,19 @@
       "evidence": "Cellular schematic or educational simulation.",
       "status": "Page reachable",
       "lastPush": "2026-12-26",
-      "showcaseTier": "flagship",
+      "showcaseTier": "spotlight",
       "summary": "Explore a spatially simulated colon, track bacterial families, switch diets, compare regional ecology and inspect synthetic marker samples.",
       "cover": "img/apps/MicrobiomeSimulator.webp",
-      "coverAlt": "Bacteria in the simulated colon"
+      "coverAlt": "Bacteria in the simulated colon",
+      "effort": {
+        "commits": 3,
+        "days": 1,
+        "hours": 1.9,
+        "first": "2026-12-25",
+        "last": "2026-12-25",
+        "placed": 9.5,
+        "why": "The public history starts with a finished app, so the count is too low. The first public version was already well developed."
+      }
     },
     {
       "key": "immune-simulator",
@@ -241,10 +302,19 @@
       "evidence": "Cellular schematic or educational simulation.",
       "status": "Page reachable",
       "lastPush": "2026-12-28",
-      "showcaseTier": "spotlight",
+      "showcaseTier": "selected",
       "summary": "Turn 79 immune and tissue cells in 3D and select any of 82 surface proteins to see what it does.",
       "cover": "img/apps/helper.webp",
-      "coverAlt": "A helper T cell with its surface proteins enlarged"
+      "coverAlt": "A helper T cell with its surface proteins enlarged",
+      "effort": {
+        "commits": 8,
+        "days": 2,
+        "hours": 2.6,
+        "first": "2026-12-19",
+        "last": "2026-12-27",
+        "placed": 5.5,
+        "why": "Its history is two very large updates, so the count is too low."
+      }
     },
     {
       "key": "rheos",
@@ -258,10 +328,19 @@
       "evidence": "Published measurements and an illustrative mechanics model.",
       "status": "Page reachable",
       "lastPush": "2026-12-13",
-      "showcaseTier": "spotlight",
+      "showcaseTier": "selected",
       "summary": "Compare published skin measurements by age and site, then pull skin apart layer by layer and stretch it. A teaching tool, not a skin score.",
       "cover": "img/apps/rheos.webp",
-      "coverAlt": "A block of skin with its layers separated"
+      "coverAlt": "A block of skin with its layers separated",
+      "effort": {
+        "commits": 4,
+        "days": 3,
+        "hours": 2.0,
+        "first": "2026-12-12",
+        "last": "2026-12-28",
+        "placed": 4,
+        "why": "The public history starts with a finished app, so the count is too low."
+      }
     },
     {
       "key": "thymus-sim",
@@ -275,10 +354,17 @@
       "evidence": "Cellular schematic or educational simulation.",
       "status": "Page reachable",
       "lastPush": "2026-12-26",
-      "showcaseTier": "spotlight",
+      "showcaseTier": "selected",
       "summary": "Zoom from the whole organ into a lobule and watch T cells get trained, tested and mostly discarded. A schematic.",
       "cover": "img/apps/thymus-sim.webp",
-      "coverAlt": "The two lobes of the thymus with vessels running through them"
+      "coverAlt": "The two lobes of the thymus with vessels running through them",
+      "effort": {
+        "commits": 3,
+        "days": 2,
+        "hours": 1.1,
+        "first": "2026-12-25",
+        "last": "2026-12-28"
+      }
     },
     {
       "key": "fedichev-aging-3d",
@@ -301,7 +387,16 @@
       "buildTool": "Antigravity (owner identified)",
       "summary": "Peter Fedichev’s dynamics of aging as a landscape: age the system, push it, and see when it stops coming back. Not an individual prediction.",
       "cover": "img/apps/fedichev-aging-3d.webp",
-      "coverAlt": "The aging model’s stable well and escape barrier at age 80"
+      "coverAlt": "The aging model’s stable well and escape barrier at age 80",
+      "effort": {
+        "commits": 7,
+        "days": 3,
+        "hours": 2.5,
+        "first": "2026-12-12",
+        "last": "2026-12-28",
+        "placed": 4,
+        "why": "Four Antigravity apps are kept together; this one has the longest history."
+      }
     },
     {
       "key": "stochastic-resonance-lab",
@@ -324,7 +419,11 @@
       "summary": "Add random noise to an image too faint to see and find the amount that makes it appear. Then hear it.",
       "buildTool": "Antigravity (owner identified)",
       "cover": "img/apps/stochastic-resonance-lab.webp",
-      "coverAlt": "A faint hidden face, and the same face revealed by noise"
+      "coverAlt": "A faint hidden face, and the same face revealed by noise",
+      "effort": {
+        "placed": 2.5,
+        "why": "No public code history to count."
+      }
     },
     {
       "key": "rejuvenation-landscape-public",
@@ -355,7 +454,16 @@
       "summary": "Push a synthetic cell population back across an aging tipping point and see whether it stays young. Not a clinical prediction.",
       "buildTool": "Antigravity original (owner identified); distinct reviewed public GitHub edition",
       "cover": "img/apps/rejuvenation-landscape-public.webp",
-      "coverAlt": "Arrows flowing toward two stable cell states, with the tipping point between them"
+      "coverAlt": "Arrows flowing toward two stable cell states, with the tipping point between them",
+      "effort": {
+        "commits": 3,
+        "days": 1,
+        "hours": 1.5,
+        "first": "2026-12-28",
+        "last": "2026-12-28",
+        "placed": 3,
+        "why": "The public history starts with a finished app, so the count is too low."
+      }
     },
     {
       "key": "mathogenesis-picbreeder",
@@ -373,7 +481,11 @@
       "summary": "Breed living patterns. Pick the parents you like, cross them, and follow the family tree they grow into.",
       "buildTool": "Antigravity (owner identified)",
       "cover": "img/apps/mathogenesis-picbreeder.webp",
-      "coverAlt": "Two bred patterns, a green spiral and a striped weave, each with a network drawn over it"
+      "coverAlt": "Two bred patterns, a green spiral and a striped weave, each with a network drawn over it",
+      "effort": {
+        "placed": 2,
+        "why": "No public code history to count."
+      }
     },
     {
       "key": "biomolecule-atlas",
@@ -396,8 +508,17 @@
       "evidence": "Published annotations or datasets; computational layers distinguished from experimental evidence.",
       "status": "Page reachable",
       "lastPush": "2026-12-28",
-      "showcaseTier": "selected",
-      "summary": "103 molecules and their reaction networks in 3D, with sourced kinetics and quantum chemistry."
+      "showcaseTier": "spotlight",
+      "summary": "103 molecules and their reaction networks in 3D, with sourced kinetics and quantum chemistry.",
+      "effort": {
+        "commits": 51,
+        "days": 2,
+        "hours": 11.0,
+        "first": "2026-12-27",
+        "last": "2026-12-28"
+      },
+      "cover": "img/apps/biomolecule-atlas.webp",
+      "coverAlt": "The structure of cholesterol"
     },
     {
       "key": "molecular-epistasis-lab-public",
@@ -421,7 +542,16 @@
       "status": "Page reachable",
       "lastPush": "2026-12-28",
       "showcaseTier": "selected",
-      "summary": "See when two mutations add up and when they don’t, using public FAS and COMPASS data."
+      "summary": "See when two mutations add up and when they don’t, using public FAS and COMPASS data.",
+      "effort": {
+        "commits": 15,
+        "days": 1,
+        "hours": 3.3,
+        "first": "2026-12-28",
+        "last": "2026-12-28",
+        "placed": 5,
+        "why": "The public history starts with a finished app, so the count is too low."
+      }
     },
     {
       "key": "ev-atlas",
@@ -445,7 +575,14 @@
       "status": "Page reachable",
       "lastPush": "2026-12-28",
       "showcaseTier": "selected",
-      "summary": "Vesicles and the particles that travel with them: how each is made, marked and sorted, with measured proteomics."
+      "summary": "Vesicles and the particles that travel with them: how each is made, marked and sorted, with measured proteomics.",
+      "effort": {
+        "commits": 26,
+        "days": 1,
+        "hours": 8.5,
+        "first": "2026-12-28",
+        "last": "2026-12-28"
+      }
     },
     {
       "key": "genes-encoding-brain-proteins",
@@ -469,7 +606,14 @@
       "status": "Page reachable",
       "lastPush": "2026-12-28",
       "showcaseTier": "selected",
-      "summary": "1,048 gene records linked to cognition studies, brain development and a clickable cortical neuron. Not a personal prediction."
+      "summary": "1,048 gene records linked to cognition studies, brain development and a clickable cortical neuron. Not a personal prediction.",
+      "effort": {
+        "commits": 17,
+        "days": 1,
+        "hours": 3.5,
+        "first": "2026-12-28",
+        "last": "2026-12-28"
+      }
     },
     {
       "key": "swarm-topology-atlas",
@@ -497,7 +641,14 @@
       "status": "Page reachable",
       "lastPush": "2026-12-28",
       "showcaseTier": "selected",
-      "summary": "Watch a persistent coordinator dispatch and retire temporary workers; compare task protocols, queues, outages and robustness. Synthetic, not measured AI behavior."
+      "summary": "Watch a persistent coordinator dispatch and retire temporary workers; compare task protocols, queues, outages and robustness. Synthetic, not measured AI behavior.",
+      "effort": {
+        "commits": 13,
+        "days": 1,
+        "hours": 5.6,
+        "first": "2026-12-28",
+        "last": "2026-12-28"
+      }
     },
     {
       "key": "planet-climate-lab",
@@ -511,8 +662,17 @@
       "evidence": "Idealized physics model; not a measured physical specimen or forecast.",
       "status": "Page reachable",
       "lastPush": "2026-12-28",
-      "showcaseTier": "selected",
-      "summary": "Move the continents, change the star or slow the planet’s spin, and watch the weather settle."
+      "showcaseTier": "flagship",
+      "summary": "A climate model that runs in your browser. Move the continents, visit Mars or Titan, slow the planet’s spin, and watch the weather settle.",
+      "effort": {
+        "commits": 47,
+        "days": 4,
+        "hours": 19.9,
+        "first": "2026-12-13",
+        "last": "2026-12-28"
+      },
+      "cover": "img/apps/planet-climate-lab.webp",
+      "coverAlt": "A model Earth colored by surface temperature, with wind streaks"
     },
     {
       "key": "stellargcm",
@@ -540,7 +700,14 @@
       "status": "Page reachable",
       "lastPush": "2026-12-28",
       "showcaseTier": "selected",
-      "summary": "Spin a star until it flattens and see how its shape, temperature and spectrum change with your viewing angle."
+      "summary": "Spin a star until it flattens and see how its shape, temperature and spectrum change with your viewing angle.",
+      "effort": {
+        "commits": 28,
+        "days": 1,
+        "hours": 8.8,
+        "first": "2026-12-28",
+        "last": "2026-12-28"
+      }
     },
     {
       "key": "active-matter-lab",
@@ -555,7 +722,14 @@
       "status": "Page reachable",
       "lastPush": "2026-12-26",
       "showcaseTier": "selected",
-      "summary": "Four experiments in order without a leader: clumping swimmers, un-mixing mixtures, self-stirring crystals and half-synced oscillators."
+      "summary": "Four experiments in order without a leader: clumping swimmers, un-mixing mixtures, self-stirring crystals and half-synced oscillators.",
+      "effort": {
+        "commits": 16,
+        "days": 2,
+        "hours": 2.9,
+        "first": "2026-12-25",
+        "last": "2026-12-28"
+      }
     },
     {
       "key": "gerolean",
@@ -570,7 +744,11 @@
       "status": "External / not checked",
       "lastPush": null,
       "showcaseTier": "selected",
-      "summary": "Notes toward stating Fedichev’s theory of aging formally enough for a proof assistant to check."
+      "summary": "Notes toward stating Fedichev’s theory of aging formally enough for a proof assistant to check.",
+      "effort": {
+        "placed": 0,
+        "why": "No code history to count."
+      }
     },
     {
       "key": "scienceclaw-hackathon-2026",
@@ -584,8 +762,17 @@
       "evidence": "Research and computational model; see source methods.",
       "status": "Page reachable",
       "lastPush": "2026-12-24",
-      "showcaseTier": "selected",
-      "summary": "Pull on seven collagen networks and watch where each one breaks. The newest version of the Fracture Atlas, with the study behind it."
+      "showcaseTier": "flagship",
+      "summary": "Pull on seven collagen networks and watch where each one breaks. The newest version of the Fracture Atlas, with the study behind it.",
+      "effort": {
+        "commits": 80,
+        "days": 6,
+        "hours": 22.4,
+        "first": "2026-10-31",
+        "last": "2026-12-28"
+      },
+      "cover": "img/apps/scienceclaw-hackathon-2026.webp",
+      "coverAlt": "The Fracture Atlas with seven collagen network designs"
     },
     {
       "key": "scienceclaw-responsive-atlas-2026",
@@ -600,7 +787,14 @@
       "status": "Page reachable",
       "lastPush": "2026-11-01",
       "showcaseTier": "selected",
-      "summary": "An earlier version of the same Fracture Atlas. The one above is newer."
+      "summary": "An earlier version of the Fracture Atlas in ScienceClaw collagen research.",
+      "effort": {
+        "commits": 2,
+        "days": 2,
+        "hours": 1.0,
+        "first": "2026-11-01",
+        "last": "2026-12-28"
+      }
     },
     {
       "key": "collagen-note",
@@ -615,7 +809,11 @@
       "status": "External / not checked",
       "lastPush": null,
       "showcaseTier": "selected",
-      "summary": "Two networks that start equally stiff but relax differently."
+      "summary": "Two networks that start equally stiff but relax differently.",
+      "effort": {
+        "placed": 0,
+        "why": "No code history to count."
+      }
     },
     {
       "key": "collagen-index",
@@ -630,7 +828,11 @@
       "status": "External / not checked",
       "lastPush": null,
       "showcaseTier": "selected",
-      "summary": "Every write-up in the series, in one place."
+      "summary": "Every write-up in the series, in one place.",
+      "effort": {
+        "placed": 0,
+        "why": "No code history to count."
+      }
     },
     {
       "key": "hydroxyproline",
@@ -645,7 +847,11 @@
       "status": "External / not checked",
       "lastPush": null,
       "showcaseTier": "selected",
-      "summary": "AMBER and CHARMM force fields compared on one collagen building block."
+      "summary": "AMBER and CHARMM force fields compared on one collagen building block.",
+      "effort": {
+        "placed": 0,
+        "why": "No code history to count."
+      }
     },
     {
       "key": "hyp-pucker-benchmark-continuation",
@@ -660,7 +866,14 @@
       "status": "Repository only",
       "lastPush": "2026-12-28",
       "showcaseTier": "selected",
-      "summary": "Code and data for the completed benchmark: 73 of 73 quantum calculations and 200 ns in water."
+      "summary": "Code and data for the completed benchmark: 73 of 73 quantum calculations and 200 ns in water.",
+      "effort": {
+        "commits": 2,
+        "days": 2,
+        "hours": 1.0,
+        "first": "2026-12-24",
+        "last": "2026-12-28"
+      }
     },
     {
       "key": "dopamine-redox-chemistry",
@@ -683,9 +896,18 @@
       "evidence": "Computational investigation, not a validated therapeutic intervention.",
       "status": "Page reachable",
       "lastPush": "2026-12-21",
-      "showcaseTier": "selected",
+      "showcaseTier": "flagship",
       "summary": "Something traps a reactive dopamine quinone. Does the product stay safe, or react again? Archived quantum chemistry.",
-      "formerly": "Dopamine Redox Chemistry — Electronic Structure"
+      "formerly": "Dopamine Redox Chemistry — Electronic Structure",
+      "effort": {
+        "commits": 464,
+        "days": 6,
+        "hours": 42.8,
+        "first": "2026-12-17",
+        "last": "2026-12-28"
+      },
+      "cover": "img/apps/dopamine-redox-chemistry.webp",
+      "coverAlt": "Calculated trapping and reoxidation energies for two sulfur compounds"
     },
     {
       "key": "da-detox-qc",
@@ -706,7 +928,14 @@
       "lastPush": "2026-12-28",
       "showcaseTier": "selected",
       "summary": "Which small molecules could catch dopamine’s reactive products? A quantum-chemistry lab notebook, still in progress, with its failures listed.",
-      "formerly": "Dopamine detox notebook"
+      "formerly": "Dopamine detox notebook",
+      "effort": {
+        "commits": 16,
+        "days": 4,
+        "hours": 6.6,
+        "first": "2026-12-25",
+        "last": "2026-12-28"
+      }
     },
     {
       "key": "cga-dopamine-semiquinone-hat",
@@ -727,7 +956,14 @@
       "lastPush": "2026-12-17",
       "showcaseTier": "selected",
       "summary": "One hydrogen moves from chlorogenic acid to a dopamine radical. See every method, assumption and re-check behind that one barrier.",
-      "formerly": "DFT choices explorer"
+      "formerly": "DFT choices explorer",
+      "effort": {
+        "commits": 8,
+        "days": 4,
+        "hours": 3.4,
+        "first": "2026-12-13",
+        "last": "2026-12-28"
+      }
     },
     {
       "key": "quinone-atlas",
@@ -742,7 +978,14 @@
       "status": "Repository only",
       "lastPush": "2026-12-28",
       "showcaseTier": "selected",
-      "summary": "Quinones in 3D, with redox reaction maps and sourced kinetics. Code only."
+      "summary": "Quinones in 3D, with redox reaction maps and sourced kinetics. Code only.",
+      "effort": {
+        "commits": 21,
+        "days": 1,
+        "hours": 3.6,
+        "first": "2026-12-27",
+        "last": "2026-12-27"
+      }
     },
     {
       "key": "aldh5a1-qm",
@@ -757,7 +1000,14 @@
       "status": "Repository only",
       "lastPush": "2026-12-28",
       "showcaseTier": "selected",
-      "summary": "How an aldehyde can feed or jam the human enzyme ALDH5A1. Quantum chemistry and dynamics, code only."
+      "summary": "How an aldehyde can feed or jam the human enzyme ALDH5A1. Quantum chemistry and dynamics, code only.",
+      "effort": {
+        "commits": 15,
+        "days": 4,
+        "hours": 5.9,
+        "first": "2026-12-24",
+        "last": "2026-12-28"
+      }
     },
     {
       "key": "kagome-bands",
@@ -772,7 +1022,11 @@
       "status": "External / not checked",
       "lastPush": null,
       "showcaseTier": "selected",
-      "summary": "Twist two sheets of corner-sharing triangles and see where electrons almost stop. A model, not a measured material."
+      "summary": "Twist two sheets of corner-sharing triangles and see where electrons almost stop. A model, not a measured material.",
+      "effort": {
+        "placed": 0,
+        "why": "No code history to count."
+      }
     },
     {
       "key": "freespace-twistronics",
@@ -787,7 +1041,14 @@
       "status": "Page reachable",
       "lastPush": "2026-11-21",
       "showcaseTier": "selected",
-      "summary": "The same idea in light: optical skyrmions and moiré patterns."
+      "summary": "Twisted patterns made of light: optical skyrmions and moiré.",
+      "effort": {
+        "commits": 3,
+        "days": 2,
+        "hours": 1.0,
+        "first": "2026-11-20",
+        "last": "2026-12-28"
+      }
     },
     {
       "key": "kagome-weyl",
@@ -802,7 +1063,11 @@
       "status": "External / not checked",
       "lastPush": null,
       "showcaseTier": "selected",
-      "summary": "An invented what-if built from real kagome magnets. No known material combines all its parts."
+      "summary": "An invented what-if built from real kagome magnets. No known material combines all its parts.",
+      "effort": {
+        "placed": 0,
+        "why": "No code history to count."
+      }
     },
     {
       "key": "aurora",
@@ -816,8 +1081,12 @@
       "evidence": "Proof-of-concept; not an independently validated diagnostic or neurofeedback outcome.",
       "status": "External / not checked",
       "lastPush": null,
-      "showcaseTier": "selected",
-      "summary": "Two EEG channels drive music and light in a closed loop. The demo needs no headset."
+      "showcaseTier": "hackathon",
+      "summary": "Two EEG channels drive music and light in a closed loop. The demo needs no headset.",
+      "effort": {
+        "placed": 0,
+        "why": "No code history to count."
+      }
     },
     {
       "key": "autimented",
@@ -831,8 +1100,12 @@
       "evidence": "Proof-of-concept; not an independently validated diagnostic or neurofeedback outcome.",
       "status": "External / not checked",
       "lastPush": null,
-      "showcaseTier": "selected",
-      "summary": "First place, team of four: VR scenes that calm down when your gaze says so. A prototype, not a validated detector."
+      "showcaseTier": "hackathon",
+      "summary": "First place, team of four: VR scenes that calm down when your gaze says so. A prototype, not a validated detector.",
+      "effort": {
+        "placed": 3,
+        "why": "Built by a team of four in a hackathon weekend; first place."
+      }
     },
     {
       "key": "neurover",
@@ -846,8 +1119,12 @@
       "evidence": "Proof-of-concept; not an independently validated diagnostic or neurofeedback outcome.",
       "status": "External / not checked",
       "lastPush": null,
-      "showcaseTier": "selected",
-      "summary": "A team rover steered by EEG. Reported on calibration replay, not an independent test."
+      "showcaseTier": "hackathon",
+      "summary": "A team rover steered by EEG. Reported on calibration replay, not an independent test.",
+      "effort": {
+        "placed": 0,
+        "why": "No code history to count."
+      }
     },
     {
       "key": "biologicalresilienceobservatory",
@@ -862,7 +1139,14 @@
       "status": "Page reachable",
       "lastPush": "2026-12-28",
       "showcaseTier": "selected",
-      "summary": "When does eating less protect a cell, and when does it backfire? A model compared with mouse and rat kidney studies. Not dietary advice."
+      "summary": "When does eating less protect a cell, and when does it backfire? A model compared with mouse and rat kidney studies. Not dietary advice.",
+      "effort": {
+        "commits": 6,
+        "days": 3,
+        "hours": 2.1,
+        "first": "2026-12-26",
+        "last": "2026-12-28"
+      }
     },
     {
       "key": "protein-policy-lab",
@@ -877,7 +1161,14 @@
       "status": "Page reachable",
       "lastPush": "2026-08-23",
       "showcaseTier": "selected",
-      "summary": "Watch a small learning agent redesign trypsin, replay a 935-mutation stability scan, and see what a trained protein model would change in OGG1 and NQO1. Untested in a lab."
+      "summary": "Watch a small learning agent redesign trypsin, replay a 935-mutation stability scan, and see what a trained protein model would change in OGG1 and NQO1. Untested in a lab.",
+      "effort": {
+        "commits": 5,
+        "days": 2,
+        "hours": 2.1,
+        "first": "2026-08-23",
+        "last": "2026-12-28"
+      }
     },
     {
       "key": "cognitive-phase-space-observatory",
@@ -891,8 +1182,15 @@
       "evidence": "Subjective descriptors, not a ranking of people.",
       "status": "Page reachable",
       "lastPush": "2026-12-15",
-      "showcaseTier": "archive",
-      "summary": "A map of 28 scientific minds across 22 styles of thinking. Subjective scores, not a ranking."
+      "showcaseTier": "selected",
+      "summary": "A map of 28 scientific minds across 22 styles of thinking. Subjective scores, not a ranking.",
+      "effort": {
+        "commits": 3,
+        "days": 2,
+        "hours": 1.2,
+        "first": "2026-12-14",
+        "last": "2026-12-28"
+      }
     },
     {
       "key": "neuron-explorer",
@@ -906,8 +1204,15 @@
       "evidence": "Interactive educational depiction, not a literal cell recording.",
       "status": "Page reachable",
       "lastPush": "2026-12-13",
-      "showcaseTier": "archive",
-      "summary": "Fly inside a nerve cell, ride a motor protein and set off a spike."
+      "showcaseTier": "game",
+      "summary": "Fly inside a nerve cell, ride a motor protein and set off a spike.",
+      "effort": {
+        "commits": 9,
+        "days": 2,
+        "hours": 3.6,
+        "first": "2026-12-12",
+        "last": "2026-12-28"
+      }
     },
     {
       "key": "amazon-rainforest-macaw",
@@ -921,8 +1226,15 @@
       "evidence": "Browser experience; simplified or invented world dynamics.",
       "status": "Page reachable",
       "lastPush": "2026-12-27",
-      "showcaseTier": "archive",
-      "summary": "Fly a macaw, kite or hornbill down an Amazon river."
+      "showcaseTier": "game",
+      "summary": "Fly a macaw, kite or hornbill down an Amazon river.",
+      "effort": {
+        "commits": 9,
+        "days": 3,
+        "hours": 3.1,
+        "first": "2026-12-13",
+        "last": "2026-12-28"
+      }
     },
     {
       "key": "manifold-flight",
@@ -936,8 +1248,15 @@
       "evidence": "Browser experience; simplified or invented world dynamics.",
       "status": "Page reachable",
       "lastPush": "2026-12-13",
-      "showcaseTier": "archive",
-      "summary": "Dogfight in WWII planes over curved surfaces, or fly out through the Milky Way."
+      "showcaseTier": "game",
+      "summary": "Dogfight in WWII planes over curved surfaces, or fly out through the Milky Way.",
+      "effort": {
+        "commits": 8,
+        "days": 2,
+        "hours": 2.5,
+        "first": "2026-12-12",
+        "last": "2026-12-28"
+      }
     },
     {
       "key": "adaptive-world-engine",
@@ -951,8 +1270,15 @@
       "evidence": "Browser experience; simplified or invented world dynamics.",
       "status": "Page reachable",
       "lastPush": "2026-12-13",
-      "showcaseTier": "archive",
-      "summary": "Build small worlds out of rules: artificial life, growing tissue and evolving agents."
+      "showcaseTier": "game",
+      "summary": "Build small worlds out of rules: artificial life, growing tissue and evolving agents.",
+      "effort": {
+        "commits": 19,
+        "days": 3,
+        "hours": 5.1,
+        "first": "2026-12-12",
+        "last": "2026-12-28"
+      }
     },
     {
       "key": "spectral-routing-lab",
@@ -966,8 +1292,15 @@
       "evidence": "Synthetic simulations and numerical models; not measurements of deployed LLM behavior.",
       "status": "Repository only",
       "lastPush": "2026-12-26",
-      "showcaseTier": "archive",
-      "summary": "Source code and research material on routing through networks."
+      "showcaseTier": "selected",
+      "summary": "Source code and research material on routing through networks.",
+      "effort": {
+        "commits": 8,
+        "days": 4,
+        "hours": 3.4,
+        "first": "2026-12-12",
+        "last": "2026-12-26"
+      }
     },
     {
       "key": "spine-neck-tortuosity",
@@ -981,103 +1314,32 @@
       "evidence": "Mechanistic or spatial simulation, not recorded neural activity.",
       "status": "Repository only",
       "lastPush": "2026-12-26",
-      "showcaseTier": "archive",
-      "summary": "When does a twisted spine neck change a signal? A notebook with measured human necks."
+      "showcaseTier": "selected",
+      "summary": "When does a twisted spine neck change a signal? A notebook with measured human necks.",
+      "effort": {
+        "commits": 8,
+        "days": 3,
+        "hours": 3.7,
+        "first": "2026-12-12",
+        "last": "2026-12-25"
+      }
     }
   ],
   "showcase": {
     "primaryProjects": [
-      "protistaquarium",
-      "bioadductomics-atlas",
-      "nqo1-molecular-rescue-atlas-public",
       "dopamine-redox-chemistry",
       "dopamine-lab",
-      "dopamine-neuron-sim",
-      "snc-msn-dopamine-simulator"
-    ],
-    "selectedProjects": [
+      "scienceclaw-hackathon-2026",
+      "planet-climate-lab",
+      "nqo1-molecular-rescue-atlas-public",
+      "bioadductomics-atlas",
+      "protistaquarium",
       "biomolecule-atlas",
-      "ev-atlas",
-      "genes-encoding-brain-proteins",
-      "molecular-epistasis-lab-public",
-      "swarm-topology-atlas",
-      "stellargcm",
-      "rejuvenation-landscape-public",
-      "immune-simulator",
       "microbiomesimulator",
-      "active-matter-lab",
-      "fedichev-aging-3d",
-      "neuron-explorer"
+      "dopamine-neuron-sim"
     ],
-    "archiveCount": 7,
-    "criteria": "Owner priorities first; then visitor-facing tools with clear tasks and live public entry points. Reachability is not proof of scientific completeness, validation, or flawless performance."
+    "criteria": "Ordered by the work behind each project: commits, separate days and rough hours, housekeeping left out. Projects whose public history starts late are placed by hand, with the reason in effort.why."
   },
-  "bundles": [
-    {
-      "id": "aging-dynamics",
-      "family": "molecular",
-      "tier": "selected",
-      "title": "Aging and resilience",
-      "intro": "How much a body can take, and how well it comes back.",
-      "keys": [
-        "biologicalresilienceobservatory",
-        "gerolean"
-      ]
-    },
-    {
-      "id": "dopamine-chemistry",
-      "family": "molecular",
-      "tier": "selected",
-      "title": "Dopamine chemistry, calculated",
-      "intro": "The quantum chemistry underneath the dopamine and NQO1 tools, from what catches a reactive product to what it does afterwards. Computational results, not treatments.",
-      "keys": [
-        "dopamine-redox-chemistry",
-        "da-detox-qc",
-        "cga-dopamine-semiquinone-hat",
-        "quinone-atlas",
-        "aldh5a1-qm"
-      ]
-    },
-    {
-      "id": "living-collagen",
-      "family": "molecular",
-      "tier": "selected",
-      "title": "Living collagen",
-      "intro": "One study in several forms, from force fields to tissue.",
-      "keys": [
-        "scienceclaw-hackathon-2026",
-        "scienceclaw-responsive-atlas-2026",
-        "collagen-note",
-        "collagen-index",
-        "hydroxyproline",
-        "hyp-pucker-benchmark-continuation"
-      ]
-    },
-    {
-      "id": "hackathon-builds",
-      "family": "neural",
-      "tier": "selected",
-      "title": "Hackathon builds",
-      "intro": "Prototypes made in a weekend, for brains and bodies.",
-      "keys": [
-        "aurora",
-        "autimented",
-        "neurover"
-      ]
-    },
-    {
-      "id": "twisted-lattices",
-      "family": "systems",
-      "tier": "selected",
-      "title": "Twisted patterns",
-      "intro": "What happens when two regular patterns are laid over each other at an angle.",
-      "keys": [
-        "kagome-bands",
-        "freespace-twistronics",
-        "kagome-weyl"
-      ]
-    }
-  ],
   "antigravityCollection": [
     {
       "key": "fedichev-aging-3d",
@@ -1107,6 +1369,32 @@
   ],
   "antigravityProvenance": "Owner identified all four; original public entry points HTTP checked December 28, 2026. Associated scientific route memberships remain editorial.",
   "atlases": [
+    {
+      "id": "chemistry-and-surroundings",
+      "family": "molecular",
+      "title": "Chemistry and our surroundings",
+      "intro": "Strange molecules, narrow libraries and the plastics that end up in us.",
+      "pages": [
+        {
+          "key": "mnp-atlas",
+          "title": "Micro- & Nanoplastics Atlas",
+          "url": "mnp-atlas.html",
+          "summary": "Measured plastics in human tissue, animals and soil, with each study’s method beside the number."
+        },
+        {
+          "key": "chemical-bias-atlas",
+          "title": "Chemical Bias Atlas",
+          "url": "chemical-bias-atlas.html",
+          "summary": "Why a trillion molecules can still be a narrow chemical world."
+        },
+        {
+          "key": "exotic-chemistry",
+          "title": "Extreme Chemistry Atlas",
+          "url": "exotic-chemistry.html",
+          "summary": "Superionic water, metallic hydrogen, diamond rain and ices between the stars."
+        }
+      ]
+    },
     {
       "id": "inside-mitochondria",
       "family": "molecular",
@@ -1178,32 +1466,6 @@
       ]
     },
     {
-      "id": "chemistry-and-surroundings",
-      "family": "molecular",
-      "title": "Chemistry and our surroundings",
-      "intro": "Strange molecules, narrow libraries and the plastics that end up in us.",
-      "pages": [
-        {
-          "key": "mnp-atlas",
-          "title": "Micro- & Nanoplastics Atlas",
-          "url": "mnp-atlas.html",
-          "summary": "Measured plastics in human tissue, animals and soil, with each study’s method beside the number."
-        },
-        {
-          "key": "chemical-bias-atlas",
-          "title": "Chemical Bias Atlas",
-          "url": "chemical-bias-atlas.html",
-          "summary": "Why a trillion molecules can still be a narrow chemical world."
-        },
-        {
-          "key": "exotic-chemistry",
-          "title": "Extreme Chemistry Atlas",
-          "url": "exotic-chemistry.html",
-          "summary": "Superionic water, metallic hydrogen, diamond rain and ices between the stars."
-        }
-      ]
-    },
-    {
       "id": "physics-and-discovery",
       "family": "systems",
       "title": "Physics and discovery",
@@ -1235,5 +1497,6 @@
         }
       ]
     }
-  ]
+  ],
+  "effortChecked": "2026-12-28"
 }

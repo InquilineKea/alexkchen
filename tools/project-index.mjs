@@ -1,15 +1,20 @@
 // Writes project-index.html from project-index.json. Edit the JSON, then run: node tools/project-index.mjs
-// showcaseTier: flagship (large picture), spotlight (picture), antigravity (picture, own section), selected (card), archive (folded list at the end).
+// Order: within every section, the projects with the most work behind them come first. That is effort.placed when set by hand, otherwise effort.hours (tools/effort.py).
+// showcaseTier: flagship and spotlight (the ten most worked on, with a picture), selected (its subject), antigravity, hackathon, game (their own sections).
+// In a subject, the first six that open in a browser are cards; the rest, and code-only ones, sit in the fold under them.
 // atlases lists the pages hosted on this site itself, in groups; they are searchable but not counted as projects.
-// A bundle shows several selected projects as one card. Every project keeps its own #project-<key> link.
+// Every project keeps its own #project-<key> link.
 import { readFileSync, writeFileSync } from 'node:fs'
 const root = new URL('../', import.meta.url), at = f => new URL(f, root)
 const data = JSON.parse(readFileSync(at('project-index.json'), 'utf8')), P = data.projects, N = P.length
 const byKey = Object.fromEntries(P.map(p => [p.key, p])), SITE = 'https://thealexkchen.github.io/'
 const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
 const ext = (u, t, c = '') => `<a${c} href="${esc(u)}" target="_blank" rel="noopener noreferrer">${t}</a>`
-const tier = t => P.filter(p => p.showcaseTier === t)
-const bundled = new Set(data.bundles.flatMap(b => b.keys))
+const work = p => p.effort?.placed ?? p.effort?.hours ?? 0, byWork = (a, b) => work(b) - work(a)
+const tier = t => P.filter(p => p.showcaseTier === t).sort(byWork)
+// Shown only where the public history covers the whole build.
+const day = d => new Date(d + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' })
+const built = p => { const e = p.effort; return e && e.placed === undefined && e.commits >= 15 && e.days >= 2 ? `<p class="built">${e.commits} commits on ${e.days} days, ${day(e.first)} to ${day(e.last)}</p>` : '' }
 const TITLE = 'Scientific Project Index — Alex K. Chen | Research Atlases & Interactive Simulations'
 const DESC = `Explore ${N} public projects by Alex K. Chen: a living protist aquarium, gut microbiome ecology, molecular damage, six dopamine tools, cell atlases, aging models, climate and stars.`
 
@@ -17,21 +22,20 @@ const attrs = p => `id="project-${p.key}" data-key="${p.key}" data-family="${p.f
 const links = p => [...(p.extraLinks || []).map(e => ext(e.url, esc(e.label))), p.code && p.code !== p.url ? ext(p.code, 'Code') : ''].filter(Boolean).join('')
 const more = p => `<details class="more"><summary>Evidence</summary><p>${p.description && p.description !== p.summary ? esc(p.description) + ' ' : ''}<b>${esc(p.kind)}.</b> ${esc(p.evidence)}${p.formerly ? ` Formerly ${esc(p.formerly)}.` : ''}${p.lastPush ? ` Code updated ${p.lastPush}.` : ''}</p></details>`
 const foot = p => `<div class="links">${links(p)}${more(p)}</div>`
-const picture = (p, size, eager) => `<article class="card pic ${size}" ${attrs(p)}><a class="cover" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="${esc(p.cover)}" alt="${esc(p.coverAlt)}" width="960" height="640" loading="${eager ? 'eager' : 'lazy'}"></a><div class="body"><h3>${ext(p.url, esc(p.title))}</h3><p>${esc(p.summary)}</p>${foot(p)}</div></article>`
-const plain = p => `<article class="card plain" ${attrs(p)}><h3>${ext(p.url, esc(p.title))}</h3><p>${esc(p.summary)}</p>${foot(p)}</article>`
+const picture = (p, size, eager) => `<article class="card pic ${size}" ${attrs(p)}><a class="cover" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="${esc(p.cover)}" alt="${esc(p.coverAlt)}" width="960" height="640" loading="${eager ? 'eager' : 'lazy'}"></a><div class="body"><h3>${ext(p.url, esc(p.title))}</h3><p>${esc(p.summary)}</p>${built(p)}${foot(p)}</div></article>`
+const plain = p => `<article class="card plain" ${attrs(p)}><h3>${ext(p.url, esc(p.title))}</h3><p>${esc(p.summary)}</p>${built(p)}${foot(p)}</article>`
 const row = p => `<li class="card row" ${attrs(p)}><h4>${ext(p.url, esc(p.title))}</h4><p>${esc(p.summary)}</p>${foot(p)}</li>`
-const bundle = b => `<section class="bundle" id="group-${b.id}"><h3>${esc(b.title)}</h3><p>${esc(b.intro)}</p><ul>${b.keys.map(k => row(byKey[k])).join('')}</ul></section>`
 // Antigravity apps open at the original; a separate reviewed edition keeps its own link.
 const originals = Object.fromEntries((data.antigravityCollection || []).map(a => [a.key, a]))
 const antigravity = p => { const a = originals[p.key] || {}, extra = (p.extraLinks || []).filter(e => e.url !== a.original); return picture({ ...p, url: a.original || p.url, extraLinks: a.reviewedPublicEdition ? [{ label: 'Reviewed edition', url: a.reviewedPublicEdition }, ...extra] : extra }, 'antigravity') }
-const family = f => {
-  const cards = tier('selected').filter(p => p.family === f.id && !bundled.has(p.key)), groups = data.bundles.filter(b => b.family === f.id)
-  return `<section class="group family" id="${f.id}"><h2>${esc(f.name)}</h2><p class="intro">${esc(f.description)}</p><div class="grid${cards.length === 2 || cards.length === 4 ? ' two' : ''}">${cards.map(plain).join('')}</div>${groups.length ? `<div class="bundles">${groups.map(bundle).join('')}</div>` : ''}</section>`
-}
+const opens = p => p.status !== 'Repository only', CARDS = 6
+const subject = f => { const all = tier('selected').filter(p => p.family === f.id), cards = all.filter(opens).slice(0, CARDS); return { cards, rest: all.filter(p => !cards.includes(p)) } }
+const fold = (label, list) => list.length ? `<details class="shelf"><summary>${label}</summary><ul>${list.map(row).join('')}</ul></details>` : ''
+const family = f => { const { cards, rest } = subject(f); return `<section class="group family" id="${f.id}"><h2>${esc(f.name)}</h2><p class="intro">${esc(f.description)}</p><div class="grid">${cards.map(plain).join('')}</div>${fold(`${rest.length} more: smaller studies, notes and source code`, rest)}</section>` }
 const atlasPage = b => p => `<li class="card row" id="page-${p.key}" data-family="${b.family}" data-status="Page reachable" data-search="${esc([p.title, p.summary].join(' '))}"><h4><a href="${esc(p.url)}">${esc(p.title)}</a></h4><p>${esc(p.summary)}</p></li>`
 const atlasGroup = b => `<section class="bundle" id="group-${b.id}"><h3>${esc(b.title)}</h3><p>${esc(b.intro)}</p><ul>${b.pages.map(atlasPage(b)).join('')}</ul></section>`
-const atlases = data.atlases || [], pages = atlases.flatMap(b => b.pages).length
-const archive = tier('archive'), shown = [...tier('flagship'), ...tier('spotlight'), ...tier('antigravity'), ...data.families.flatMap(f => [...tier('selected').filter(p => p.family === f.id && !bundled.has(p.key)), ...data.bundles.filter(b => b.family === f.id).flatMap(b => b.keys.map(k => byKey[k]))]), ...archive]
+const atlases = (data.atlases || []), pages = atlases.flatMap(b => b.pages).length
+const shown = [...tier('flagship'), ...tier('spotlight'), ...data.families.flatMap(f => { const { cards, rest } = subject(f); return [...cards, ...rest] }), ...tier('antigravity'), ...tier('hackathon'), ...tier('game')]
 if (shown.length !== N || new Set(shown).size !== N) throw new Error(`the page would show ${shown.length} of ${N} projects`)
 const ld = { '@context': 'https://schema.org', '@type': 'CollectionPage', '@id': SITE + 'project-index.html#page', url: SITE + 'project-index.html', name: TITLE, description: DESC, isPartOf: { '@type': 'WebSite', '@id': SITE + '#website', url: SITE, name: 'Alex K. Chen' }, mainEntity: { '@type': 'ItemList', name: 'Public scientific projects and code', numberOfItems: N, itemListElement: shown.map((p, i) => ({ '@type': 'ListItem', position: i + 1, item: { '@type': 'CreativeWork', name: p.title, url: p.url, description: p.description || p.summary } })) }, inLanguage: 'en' }
 
@@ -46,15 +50,15 @@ main{max-width:1160px;margin:auto;padding:clamp(1rem,3vw,2.2rem) clamp(1rem,4vw,
 h3{font-size:1.08rem;line-height:1.28;letter-spacing:-.015em;margin:0;overflow-wrap:anywhere}.flagship h3{font-size:1.5rem;letter-spacing:-.03em}.card h3 a,.card h4 a{text-decoration:none}.card h3 a:hover,.card h4 a:hover{text-decoration:underline}.card p{margin:.35rem 0 .6rem;font-size:.94rem}.flagship p{font-size:1.02rem}.plain{padding:.95rem 1.05rem;display:flex;flex-direction:column}
 .links{margin-top:auto;display:flex;flex-wrap:wrap;gap:.2rem .95rem;font-size:.84rem;align-items:baseline}.links>a,.more summary{padding:.2rem 0}.more summary{cursor:pointer;color:var(--muted)}.more[open]{flex-basis:100%;order:9}.card .more p{font-size:.86rem;color:var(--muted);margin:.2rem 0 0}
 .bundle{padding:1.05rem 1.15rem .4rem}.bundle>p{margin:.25rem 0 .5rem;color:var(--muted);font-size:.94rem}.bundle ul,.shelf ul{list-style:none;margin:0;padding:0}.row{border-top:1px solid var(--edge);padding:.65rem 0}h4{font-size:.98rem;line-height:1.35;margin:0}.row p{margin:.1rem 0 .15rem;font-size:.9rem}
-.shelf{margin-top:3rem;border-top:1px solid var(--edge);padding-top:1rem}.shelf>summary{cursor:pointer;font-weight:600;color:var(--muted);padding:.5rem 0}.shelf ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 2rem}
+.built{color:var(--accent);font-size:.86rem!important;margin:0 0 .5rem!important}.shelf{margin-top:.9rem}.shelf>summary{cursor:pointer;font-weight:600;color:var(--muted);padding:.5rem 0}.shelf ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 2rem}
 .card:target{outline:3px solid #be8936;outline-offset:3px;border-radius:12px}.foot{margin-top:2rem;padding-top:1rem;border-top:1px solid var(--edge);font-size:.84rem;color:var(--muted)}.foot p{max-width:75ch;margin:.3rem 0}
 @media(max-width:900px){.spotlights,.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.bundles{columns:1}}
 @media(max-width:640px){.flagships,.fours,.spotlights,.grid,.grid.two,.shelf ul{grid-template-columns:minmax(0,1fr)}.filters{grid-template-columns:repeat(2,minmax(0,1fr))}.filters label:first-child{grid-column:1/-1}.filters button{grid-column:1/-1}.filters.quiet button{display:none}.flagship h3{font-size:1.3rem}.links>a,.more summary{padding:.45rem 0}}
  .map-cta{display:inline-block;background:#e1ebdf;border:1px solid #c6d8c3;padding:.62rem .85rem;border-radius:9px;font-weight:750;text-decoration:none;color:#245b52;margin:.3rem 0}@media(prefers-reduced-motion:reduce){.cover img{transition:none}}`
 
-const js = `(()=>{const form=document.querySelector('#filters'),q=document.querySelector('#search'),f=document.querySelector('#family'),a=document.querySelector('#availability'),status=document.querySelector('#result'),shelf=document.querySelector('.shelf'),cards=[...document.querySelectorAll('.card')],boxes=[...document.querySelectorAll('.bundle,.flagships,.spotlights,.fours,.group')];
+const js = `(()=>{const form=document.querySelector('#filters'),q=document.querySelector('#search'),f=document.querySelector('#family'),a=document.querySelector('#availability'),status=document.querySelector('#result'),shelves=[...document.querySelectorAll('.shelf')],cards=[...document.querySelectorAll('.card')],boxes=[...document.querySelectorAll('.bundle,.flagships,.spotlights,.fours,.group')];
 const text=new Map(cards.map(c=>[c,(c.dataset.search+' '+c.textContent+' '+(c.closest('.bundle')?.querySelector('h3').textContent||'')).toLowerCase()]));
-function apply(){const terms=q.value.toLowerCase().trim().split(/\\s+/).filter(Boolean),on=!!(terms.length||f.value||a.value);let n=0;for(const c of cards){const ok=terms.every(t=>text.get(c).includes(t))&&(!f.value||c.dataset.family===f.value)&&(!a.value||c.dataset.status===a.value);c.hidden=!ok;if(ok)n++}for(const b of boxes)b.hidden=!b.querySelector('.card:not([hidden])');const s=shelf.querySelector('.card:not([hidden])');shelf.hidden=!s;shelf.open=on&&!!s;form.classList.toggle('quiet',!on);status.textContent=on?(n?n+' of '+cards.length+' match.':'Nothing matches. Try a shorter word.'):''}
+function apply(){const terms=q.value.toLowerCase().trim().split(/\\s+/).filter(Boolean),on=!!(terms.length||f.value||a.value);let n=0;for(const c of cards){const ok=terms.every(t=>text.get(c).includes(t))&&(!f.value||c.dataset.family===f.value)&&(!a.value||c.dataset.status===a.value);c.hidden=!ok;if(ok)n++}for(const b of boxes)b.hidden=!b.querySelector('.card:not([hidden])');for(const d of shelves){const s=!!d.querySelector('.card:not([hidden])');d.hidden=!s;d.open=on&&s}form.classList.toggle('quiet',!on);status.textContent=on?(n?n+' of '+cards.length+' match.':'Nothing matches. Try a shorter word.'):''}
 function reveal(){const t=location.hash.length>1&&document.getElementById(decodeURIComponent(location.hash.slice(1)));if(!t)return;if(t.hidden||t.closest('[hidden]')){form.reset();apply()}const d=t.closest('details');if(d)d.open=true;t.scrollIntoView()}
 form.addEventListener('input',apply);form.addEventListener('submit',e=>{e.preventDefault();apply()});form.addEventListener('reset',()=>setTimeout(apply,0));addEventListener('hashchange',reveal);apply();reveal()})()`
 
@@ -81,17 +85,16 @@ ${css}
 <header class="mast"><div><a class="back" href="./#machine">← Alex K. Chen / Machine room</a><h1>Scientific project index</h1><p class="lede">Ponds, cells, molecules and stars you can open, poke and turn over in your browser.</p></div><nav aria-label="Ways to explore"><a class="map-cta" href="guided-experiments.html">Try a guided experiment →</a><br><a href="research-workflows.html">Follow a question from start to finish →</a><br><a href="research-navigator.html">Search everything →</a></nav></header>
 <form class="filters quiet" id="filters" role="search" autocomplete="off"><label><span>Find a project</span><input id="search" type="search" placeholder="Search ${N + pages} projects and pages, e.g. dopamine"></label><label><span>Subject</span><select id="family"><option value="">All subjects</option>${data.families.map(f => `<option value="${f.id}">${esc(f.name)}</option>`).join('')}</select></label><label><span>Where it opens</span><select id="availability"><option value="">Anywhere</option><option value="Page reachable">Opens in the browser</option><option value="Repository only">Code only</option><option value="External / not checked">On another site</option></select></label><button type="reset">Clear</button></form>
 <p id="result" role="status" aria-live="polite"></p><noscript><p>Search needs JavaScript. Every project is still listed below.</p></noscript>
-<section class="group" id="featured" aria-label="Featured projects"><div class="flagships">
+<section class="group" id="featured"><h2>The ones with the most work in them</h2><p class="intro">Everything here is ordered by commits, days and hours of building. These ten come first.</p><div class="flagships">
 ${tier('flagship').map((p, i) => picture(p, 'flagship', i < 2)).join('\n')}
 </div><div class="spotlights">
 ${tier('spotlight').map(p => picture(p, 'spotlight')).join('\n')}
 </div></section>
+${data.families.map(family).join('\n')}
 <section class="group" id="antigravity"><h2>Built with Antigravity</h2><p class="intro">Four worlds with rules you can push on: aging, rejuvenation, noise and evolving patterns.</p><div class="fours">${tier('antigravity').map(antigravity).join('\n')}</div></section>
 <section class="group" id="atlases"><h2>Atlases and notebooks on this site</h2><p class="intro">${pages} illustrated pages to read and explore, grouped by what they look at.</p><div class="bundles">${atlases.map(atlasGroup).join('\n')}</div></section>
-${data.families.map(family).join('\n')}
-<details class="shelf" id="more"><summary>${archive.length} more projects: games, sketches and source code</summary><ul>
-${archive.map(row).join('\n')}
-</ul></details>
+<section class="group" id="hackathons"><h2>Hackathon builds</h2><p class="intro">Prototypes made in a weekend, for brains and bodies.</p><div class="grid">${tier('hackathon').map(plain).join('')}</div></section>
+<section class="group" id="more"><h2>Games and flights</h2><p class="intro">Playful experiments, still rough in places.</p>${fold(`Show ${tier('game').length} games`, tier('game'))}</section>
 <footer class="foot"><p>Models are not measurements, and prototypes are not validated interventions. Each project’s Evidence line says what it rests on. No personal genome data appears here.</p><p><a href="guided-experiments.html">Research Fieldbook</a> · <a href="research-connections.html">See how the projects connect</a> · <a href="research-connections.html#research-notebooks">Notebooks</a> · <a href="research-evidence.html">Compare the evidence</a> · <a href="visualizations.html">Visualizations by other people</a> · <a href="project-index.json">This list as data</a> · <a href="./#machine">Machine room</a></p></footer>
 </main>
 <script>
@@ -99,4 +102,4 @@ ${js}
 </script></body></html>
 `
 writeFileSync(at('project-index.html'), html)
-console.log(`${N} projects: ${['flagship', 'spotlight', 'antigravity', 'selected', 'archive'].map(t => tier(t).length + ' ' + t).join(', ')}`)
+console.log(`${N} projects: ${['flagship', 'spotlight', 'selected', 'antigravity', 'hackathon', 'game'].map(t => tier(t).length + ' ' + t).join(', ')}`)
