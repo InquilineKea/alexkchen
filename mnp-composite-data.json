@@ -27,7 +27,7 @@
     "species": "",
     "study": "Milne et al. U.S. protein foods",
     "year": 2024,
-    "n": "See source",
+    "n": 12,
     "method": "Microscopy; spectroscopy subsampling and correction",
     "measurement": "Mean 0.32 MPs/g; reported serving 73±90",
     "value": 0.32,
@@ -36,10 +36,12 @@
     "size": "≥45 µm",
     "geography": "USA",
     "url": "https://doi.org/10.1016/j.envpol.2023.123233",
-    "note": "Milne 2024 Table 1: n=3–12 per product; blank/spectroscopy correction; ≥45 µm only. No significant plant/animal/seafood or brand effect (p=.1 across broad origins); high vs minimal processing p=.0049. Not a clinical ranking. Processing: High.",
+    "note": "Milne 2024 Table 1: n=12 for this product; blank/spectroscopy correction; ≥45 µm only. No significant plant/animal/seafood or brand effect (p=.1 across broad origins); high vs minimal processing p=.0049. Not a clinical ranking. Processing: High. Both tofu and plant-based nugget belong to the study’s highly processed group; a direct contrast is not a processing-level comparison.",
     "kind": "observational",
     "low": null,
-    "high": null
+    "high": null,
+    "stat": "mean",
+    "basis": "per gram food; ≥45 µm measured fraction"
   },
   {
     "id": "milne-protein-2",
@@ -279,7 +281,7 @@
     "species": "",
     "study": "Milne et al. U.S. protein foods",
     "year": 2024,
-    "n": "See source",
+    "n": 7,
     "method": "Microscopy; spectroscopy subsampling and correction",
     "measurement": "Mean 0.03 MPs/g; reported serving 7±3",
     "value": 0.03,
@@ -288,10 +290,12 @@
     "size": "≥45 µm",
     "geography": "USA",
     "url": "https://doi.org/10.1016/j.envpol.2023.123233",
-    "note": "Milne 2024 Table 1: n=3–12 per product; blank/spectroscopy correction; ≥45 µm only. No significant plant/animal/seafood or brand effect (p=.1 across broad origins); high vs minimal processing p=.0049. Not a clinical ranking. Processing: High.",
+    "note": "Milne 2024 Table 1: n=7 for this product; blank/spectroscopy correction; ≥45 µm only. No significant plant/animal/seafood or brand effect (p=.1 across broad origins); high vs minimal processing p=.0049. Not a clinical ranking. Processing: High. Both tofu and plant-based nugget belong to the study’s highly processed group; a direct contrast is not a processing-level comparison.",
     "kind": "observational",
     "low": null,
-    "high": null
+    "high": null,
+    "stat": "mean",
+    "basis": "per gram food; ≥45 µm measured fraction"
   },
   {
     "id": "milne-protein-14",
