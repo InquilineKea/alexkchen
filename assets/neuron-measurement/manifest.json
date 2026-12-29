@@ -1,0 +1,207 @@
+{
+  "schema": "neuron-measurement-image-provenance-v1",
+  "note": "Full published figures shown un-cropped, scaled and converted to WebP. Original scale bars preserved where present; use source full image for pixel measurements. Experimental microscopy, author segmentation and companion graphs per caption; no synthetic images.",
+  "license": "CC BY 4.0",
+  "records": [
+    {
+      "article": "96144",
+      "title": "Volume electron microscopy reveals unique laminar synaptic characteristics in the human entorhinal cortex",
+      "author": "Plaza-Alonso et al.",
+      "date": "2025-01-30T00:00:00Z",
+      "license": "CC-BY-4.0",
+      "fid": "fig13",
+      "label": "Figure 13",
+      "figureTitle": "3D reconstruction of a dendritic segment from focused ion beam FIB/SEM serial images.",
+      "doi": "10.7554/eLife.96144",
+      "source": "https://iiif.elifesciences.org/lax:96144%2Felife-96144-fig13-v2.tif/full/full/0/default.jpg",
+      "original": [
+        2205,
+        2507
+      ],
+      "shape": [
+        1583,
+        1800
+      ],
+      "origHash": "a81eff8866fdf82555b3d3039b5c13fbd528912c161f6773e128af52ec7cfd91",
+      "hash": "0c391a1fb1e5a38a99a513de38e99c0c432a9c7d37a992e6fd6073851fb2419d",
+      "caption": "(A, B) Serial images showing a dendritic segment partially reconstructed (in purple). An asymmetric synapse (in A) on a dendritic spine head and a symmetric synapse (in B) on a shaft are indicated in green and red, respectively. (C) 3D reconstruction of the dendritic segment indicated in (A) and (B). Three dendritic spines receiving asymmetric synapses can be observed, along with a symmetric synapse formed on the dendritic shaft. (D) Snapshot of EspINA software interface displaying the reconstructed dendritic segment. Scale bar (in C): 500 nm in (A, B), 370 nm in (C) and 900 in (D).",
+      "bytes": 291604,
+      "path": "assets/neuron-measurement/96144-fig13.webp"
+    },
+    {
+      "article": "57013",
+      "title": "Three-dimensional synaptic organization of the human hippocampal CA1 field",
+      "author": "Montero-Crespo et al.",
+      "date": "2020-07-21T00:00:00Z",
+      "license": "CC-BY-4.0",
+      "fid": "fig4",
+      "label": "Figure 4",
+      "figureTitle": "Postsynaptic target identification in serial electron microscopy images.",
+      "doi": "10.7554/eLife.57013",
+      "source": "https://iiif.elifesciences.org/lax/57013%2Felife-57013-fig4-v1.tif/full/full/0/default.jpg",
+      "original": [
+        4232,
+        5576
+      ],
+      "shape": [
+        1366,
+        1800
+      ],
+      "origHash": "081282bbb64b5e134a094ce63c50b8326c54d1699a5ef6dfd4b10ecbc20d2881",
+      "hash": "557ebba356320cba956331a53241091b88061b669a0faffada2150d6017f6649",
+      "caption": "(a) A crop from an electron microscopy section obtained by FIB/SEM to illustrate a dendritic shaft (blue) with three dendritic spines (purple) emerging from the shaft (the neck and head have been indicated in one of the spines). A symmetric synapse (SS) on the dendritic shaft is pointed out with an arrowhead. An axospinous asymmetric synapse (AS) (marked with an arrowhead) is established on the head of one of the spines. Another AS is indicated (arrowhead with asterisk); however, the nature of the postsynaptic element where the synapse is established cannot be distinguished in a single section. (b−k) Crops from electron microscopy serial sections to illustrate the nature of the postsynaptic element of the AS (arrowhead with asterisk) in (a). By following up from this AS through the stack of images (the number of the section is indicated in the top right hand corner of each section; 40 nm thickness separation between images), a dendritic spine (purple), whose neck has been labeled emerging from the dendritic shaft (blue), can be unequivocally identified. (l, m) The percentage of axospinous and axodendritic synapses within the AS (l) and SS (m) populations in all layers of CA1. SO: stratum oriens; dSP: deep stratum pyramidale; sSP: superficial stratum pyramidale; SR: stratum radiatum; SLM: stratum lacunosum-moleculare. Scale bar in (k) corresponds to: 1 µm in (a); 500 nm in (b−k).",
+      "bytes": 439962,
+      "path": "assets/neuron-measurement/57013-fig4.webp"
+    },
+    {
+      "article": "48373",
+      "title": "Ultrastructural heterogeneity of layer 4 excitatory synaptic boutons in the adult human temporal lobe neocortex",
+      "author": "Yakoubi et al.",
+      "date": "2019-11-20T00:00:00Z",
+      "license": "CC-BY-4.0",
+      "fid": "fig7",
+      "label": "Figure 7",
+      "figureTitle": "EM tomography of L4 SBs in the TLN.",
+      "doi": "10.7554/eLife.48373",
+      "source": "https://iiif.elifesciences.org/lax/48373%2Felife-48373-fig7-v2.tif/full/full/0/default.jpg",
+      "original": [
+        2046,
+        2479
+      ],
+      "shape": [
+        1486,
+        1800
+      ],
+      "origHash": "bd38ab357a0caefc4f7a0f9283b6906d1755bd731e386d735c8eac1e9ac86fe3",
+      "hash": "ff7f1086cd132df602a8fafc1db1e2d8586c310fb1f4d6601b7bf0519d0fcc77",
+      "caption": "(A) Example of a SB (sb) terminating on a dendritic shaft (sh) with a large, perforated AZ marked by arrowheads. Asterisks indicate ‘docked’ SVs. The two frames point to the MDVs and the circle to the clathrin-coated pit. Scale bar 0.25 µm. (B) Axo-spinous synapse (sb, sp) with a large non-perforated AZ (arrowheads) and an omega-shaped body (asterisk). Scale bar 0.25 µm. (C, D, E, F) Four examples of high-power images of AZs where ‘docked’ SVs or omega-shaped bodies were marked by asterisks. Scale bar 0.1 µm.",
+      "bytes": 615948,
+      "path": "assets/neuron-measurement/48373-fig7.webp"
+    },
+    {
+      "article": "56384",
+      "title": "Ultrastructural comparison of dendritic spine morphology preserved with cryo and chemical fixation",
+      "author": "Tamada et al.",
+      "date": "2020-12-04T00:00:00Z",
+      "license": "CC-BY-4.0",
+      "fid": "fig1",
+      "label": "Figure 1",
+      "figureTitle": "Serial section electron microscopy to compare the sizes of spine heads, their neck lengths and neck widths between cryo and chemically fixed tissue.",
+      "doi": "10.7554/eLife.56384",
+      "source": "https://iiif.elifesciences.org/lax/56384%2Felife-56384-fig1-v2.tif/full/full/0/default.jpg",
+      "original": [
+        1754,
+        2132
+      ],
+      "shape": [
+        1481,
+        1800
+      ],
+      "origHash": "f52e909180ea305de2779f3a96d783da0d988bd583ee728239d12ea8ab96a86d",
+      "hash": "6918f4842c6f21d3669ab0c2e8b80bfdcfb07ab61aa978ac7160cd2afca4ae1f",
+      "caption": "Dendritic spines in chemically fixed (A, B, C) and cryo-fixed (D, E, F) neuropil were reconstructed in 3D from serial electron micrographs. (G) An example of a 3D model showing cross-sections (purple) through the neck region. (H) These models were used to measure head volume, neck length, and average and minimum neck cross-sectional area. The neck cross-sectional area is an average of several neck cross-sectional areas (X1, X2,…, Xn) through the spine neck, and the neck diameter (Y1, Y2,…, Yn) was calculated from these values. (I) Box plot showing a difference in the coefficient of variation (%) of neck diameter for each spine. Plot shows the median, interquartile range with minimum and maximum values (p=0.0012, unpaired, Kolmogorov-Smirnov test).",
+      "bytes": 373202,
+      "path": "assets/neuron-measurement/56384-fig1.webp"
+    },
+    {
+      "article": "34700",
+      "title": "Chronic 2P-STED imaging reveals high turnover of dendritic spines in the hippocampus in vivo",
+      "author": "Pfeiffer et al.",
+      "date": "2018-06-22T00:00:00Z",
+      "license": "CC-BY-4.0",
+      "fid": "fig2",
+      "label": "Figure 2",
+      "figureTitle": "Density of spines on basal dendrites of CA1 pyramidal neurons in vivo.",
+      "doi": "10.7554/eLife.34700",
+      "source": "https://iiif.elifesciences.org/lax/34700%2Felife-34700-fig2-v1.tif/full/full/0/default.jpg",
+      "original": [
+        1476,
+        2420
+      ],
+      "shape": [
+        1098,
+        1800
+      ],
+      "origHash": "62d1f49388e782fac7b1cec7713737838c208f91319c9331c2fcbec71aafe574",
+      "hash": "3eb916eb3e67664d319b1b5d87bf180e05af0d735a8851f60aa4fadf062abfca",
+      "caption": "(A) CA1 basal dendrite imaged with 2P (top) or 2P-STED (bottom) microscopy. Filled arrowheads highlight spines discerned in 2P-STED, but not 2P mode. Open arrowheads indicate spines that could only be visualized in 2P-STED mode as they were otherwise masked by the blurry fluorescence of the dendrite in the 2P image (MIP of two z-sections). (B) Measured spine densities in consecutive 2P and 2P-STED acquisitions of the same dendrites (p<0.0001, paired t-test; n = 82 basal dendrites, 6 mice). (C) Image of a basal dendrite obtained from fixed brain tissue acquired on a confocal STED. (D) Dendritic spine density on basal dendrites in fixed hippocampal tissue (n = 37 basal dendrites, 6 mice). (E) Geometric model to extrapolate the spine density in 3D. Spines cannot be detected when they are inside the ‘blind zone’, depending on the dimensions of the morphology and microscope PSF. (F) Extrapolation of spine density in 3D following the model in (E) for in vivo (black line) and fixed tissue measurements (red line).",
+      "bytes": 138050,
+      "path": "assets/neuron-measurement/34700-fig2.webp"
+    },
+    {
+      "article": "73603",
+      "title": "Environmental enrichment enhances patterning and remodeling of synaptic nanoarchitecture as revealed by STED nanoscopy",
+      "author": "Wegner et al.",
+      "date": "2022-02-23T00:00:00Z",
+      "license": "CC-BY-4.0",
+      "fid": "fig3",
+      "label": "Figure 3",
+      "figureTitle": "Temporal changes of spine head and PSD95 area are weakly positively correlated with a larger variability for control (Ctr) than environmental enrichment (EE) housed mice.",
+      "doi": "10.7554/eLife.73603",
+      "source": "https://iiif.elifesciences.org/lax/73603%2Felife-73603-fig3-v2.tif/full/full/0/default.jpg",
+      "original": [
+        3346,
+        3592
+      ],
+      "shape": [
+        1677,
+        1800
+      ],
+      "origHash": "f44ea881c989d514d5843c9c182c9ffad23f8ec6f5689ff8696986c58276710f",
+      "hash": "595b04f86b4b077df2141b8bf841f1ccdc3a4956feb8223c9f20bed7eb289e80",
+      "caption": "(A, B) Representative sections of spine heads and corresponding PSD95 of time-lapse in vivo two-color stimulated emission depletion (STED) microscopy images for EE (A) and Ctr (B) housed mice at time points of 0, 30, and 60 min. Images are smoothed and shown as maximum intensity projection (MIP). (C) Median ±95% confidence interval (CI) of spine head and PSD95 areas of Ctr (triangle, orange) and EE (square, blue) housed mice over time. (D–G) Normalized changes in spine head and PSD95 area after 30 min (D), 60 min (E), and 120 min (F) time intervals and compiled changes of all time intervals (G). Linear regression lines are dashed (deviation from zero: p < 0.0001) and Pearson’s correlation coefficient r is displayed. Solid lines represent the principal components 1 and 2 (PC1, PC2) of the principal component analysis (PCA) for Ctr (red) and EE (blue), respectively. (H–J) Variance along PC1 and PC2 of normalized changes plotted in (D–G); variance of PC1 (H), PC2 (I), and compiled variance over all time intervals (J) + SEM (unpaired t-test EE vs. Ctr; H: 30 min: p = 0.36, 60 min: *p = 0.045, 120 min: p = 0.40; I: 30 min: *p = 0.027, 60 min: ***p < 0.001, 120 min: p = 0.17; J: PC1: p = 0.063, PC2: ****p < 0.0001). (K, L) Illustration of temporal changes between spine head size and PSD95 area; positive correlation (K): growth and shrinkage of spine head size and area of PSD95 assemblies goes hand-in-hand; negative correlation (L): a growing PSD95 assembly on a shrinking spine and vice versa (K). (C–J) Number of analyzed mice and spines: 4x ♀-mice for EE and 4x ♀-mice for Ctr; number of spines with PSD95 assemblies: EE, t = 0: nSpine/PSD95 = 795, t = 30 min: 326, t = 60 min: 388, t = 120 min: 151; Ctr, t = 0: 634, t = 30 min: 233, t = 60 min: 285, t = 120 min: 189. Time intervals are pooled; for example, Δt = 30 min includes 0–30 and 30–60 min.",
+      "bytes": 219778,
+      "path": "assets/neuron-measurement/73603-fig3.webp"
+    },
+    {
+      "article": "105013",
+      "title": "Non-allometric expansion and enhanced compartmentalization of Purkinje cell dendrites in the human cerebellum",
+      "author": "Busch and Hansel",
+      "date": "2025-04-15T00:00:00Z",
+      "license": "CC-BY-4.0",
+      "fid": "fig2",
+      "label": "Figure 2",
+      "figureTitle": "Human Purkinje cells (PCs) host expanded sites for putative input and spines with complex morphology.",
+      "doi": "10.7554/eLife.105013",
+      "source": "https://iiif.elifesciences.org/lax:105013%2Felife-105013-fig2-v1.tif/full/full/0/default.jpg",
+      "original": [
+        2205,
+        2906
+      ],
+      "shape": [
+        1366,
+        1800
+      ],
+      "origHash": "bc07ef07c5e4ecb287d2b2667cbdc8f4ea959b2b0fbf1dfa310cf959d8b4d432",
+      "hash": "8e690164deb3d9cc20e927d58b330bd150e2d18ae658b035cf3457178101c2b2",
+      "caption": "(A) Example 3D reconstructions of human and mouse spiny dendrites (background removed for clarity) with inset schematic of spine types: thin (solid arrowhead), mushroom (open arrowhead), branched (back-to-back arrowheads), cluster (star). (B) Density of all spines (left) and by spine type in human and mouse (n=15,12 branches; here and below, bars indicate mean). (C) Spine densities by branch location relative to the soma (Student’s paired one-way t-test for proximal vs distal compartments; n=5,4 cells). (D) Spine head diameters of thin and mushroom spines (Student’s t-test; n=2066,1246 spines). (E) Spine neck length by species (Student’s t-test; n=2323,1376 spines). (F) Ratio of spine head volume to volume surrounding the dendrite (Student’s t-test; n=15,12 branches). (G) Spine head diameter by branch location (ANOVA, Tukey’s HSD post hoc; n=345,478, and 424 spines in human, 676,767, and 812 in mouse). (H) Spine to surround ratios by branch location (n=4,4 branches). (I) Example spine cluster with enlarged neck diameter and spine head. (J) Spine cluster density, included in the total density in (B, left). (K) Spine cluster density by branch location, included in the total density in (C, left) (Student’s one-way t-test for proximal vs distal compartments; n=5 individuals). (L) Number of puncta per cluster by branch location (n=46,67, and 76 spines). (M) Spine cluster head volume by branch location (n=46,67, and 76 spines). (N) Spine cluster diameter as a function of puncta number (n=189 spines). Blue points are means by puncta number. (O) Total puncta across spine clusters on each branch segment by location and normalized to the proximal branch (Student’s one-way t-test for proximal vs distal compartments; n=5 individuals).",
+      "bytes": 243632,
+      "path": "assets/neuron-measurement/105013-fig2.webp"
+    },
+    {
+      "article": "63026",
+      "title": "All-trans retinoic acid induces synaptic plasticity in human cortical neurons",
+      "author": "Lenz et al.",
+      "date": "2021-03-30T00:00:00Z",
+      "license": "CC-BY-4.0",
+      "fid": "fig2",
+      "label": "Figure 2",
+      "figureTitle": "All-trans retinoic acid (atRA) induces dendritic spine plasticity in human cortical slices.",
+      "doi": "10.7554/eLife.63026",
+      "source": "https://iiif.elifesciences.org/lax/63026%2Felife-63026-fig2-v1.tif/full/full/0/default.jpg",
+      "original": [
+        5939,
+        4868
+      ],
+      "shape": [
+        1800,
+        1475
+      ],
+      "origHash": "e493194734eb977a1c9c1b9ffd97548eefeecb794351a874c744cd8ea712ef9d",
+      "hash": "3fec8c2ad7829ddaab0544cea09ae7ac0a01c57e3ce151a9ba691be2d7dd9b21",
+      "caption": "(A) Example of dendritic segments of post hoc-labeled superficial (layer 2/3) pyramidal neurons in atRA- (1 µM, 6–10 hr) and vehicle-only-treated slices. Scale bars = 3 µm. (B, C) Group data for spine densities (ncontrol = 14 dendritic segments, natRA = 21 dendritic segments from three samples each; Mann–Whitney test) and spine head sizes (ncontrol = 115 dendritic spines from 14 dendritic segments, natRA = 267 from 21 dendritic segments, three samples each; Mann–Whitney test, U = 8653). (D) Representative images of synaptopodin (Synpo) stained dendritic segments. Scale bar (upper panel) = 5 µm, scale bars (lower panels) = 1 µm. (E–G) Correlation of synaptopodin cluster size and spine head size (E, ncontrol = 84 dendritic spines, natRA = 208 dendritic spines; Spearman r control = 0.73*** and atRA = 0.69***; three data points outside the axis limits in the atRA-treated group), group data of spine head sizes in synaptopodin-positive and -negative spines (F, synaptopodin-positive spines: ncontrol = 84, natRA = 208; synaptopodin-negative spines: ncontrol = 31, natRA = 59; Kruskal–Wallis test followed by Dunn’s multiple comparisons; one data point outside the axis limits in the atRA-treated group of synaptopodin-positive spines), and synaptopodin cluster sizes in atRA- and vehicle-only-treated slices (G, ncontrol = 84, natRA = 208; Mann–Whitney test, U = 3992; three data points outside the axis limits in the atRA-treated group). (H) Electron micrograph of synaptopodin immunogold-labeled spine apparatus (SA). Scale bar = 250 nm. (I, J) Examples and group data of SA (white arrowheads) cross-sectional areas in atRA- and vehicle-only-treated slices (ncontrol = 103, natRA = 114 from three samples each; values were normalized to the mean cross-section area in the vehicle-only-treated group; Mann–Whitney test, U = 3489). Scale bar = 500 nm. Individual data points are indicated by gray dots. Values represent mean ± s.e.m. (ns, non-significant difference, *p<0.05, ***p<0.001).",
+      "bytes": 300032,
+      "path": "assets/neuron-measurement/63026-fig2.webp"
+    }
+  ]
+}
