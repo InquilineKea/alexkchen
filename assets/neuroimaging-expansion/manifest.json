@@ -1,0 +1,336 @@
+{
+  "generated": "2026-12-29",
+  "description": "Licensed primary-study experimental microscopy and companion plates. Display copies downsampled and converted to WebP; no cropping or overlays.",
+  "plates": [
+    {
+      "path": "assets/neuroimaging-expansion/08722-fig1.webp",
+      "article": "08722",
+      "articleTitle": "Localized hypoxia within the subgranular zone determines the early survival of newborn hippocampal granule cells",
+      "authors": "Christina Chatzi, Eric Schnell, Gary L Westbrook",
+      "doi": "10.7554/eLife.08722.003",
+      "label": "Figure 1",
+      "title": "Detection of hypoxia and oxidative stress in SGZ niches of the adult DG.",
+      "license": "CC0-1.0",
+      "url": "https://iiif.elifesciences.org/lax/08722%2Felife-08722-fig1-v2.tif/full/full/0/default.jpg",
+      "original": [
+        1726,
+        1230
+      ],
+      "display": [
+        1400,
+        998
+      ],
+      "bytes": 93982,
+      "sha256": "d712f508241a7bbed4ec9f65e9f2094c65a58984449725b9f3164707925b1362",
+      "lane": "neuro"
+    },
+    {
+      "path": "assets/neuroimaging-expansion/08722-fig3.webp",
+      "article": "08722",
+      "articleTitle": "Localized hypoxia within the subgranular zone determines the early survival of newborn hippocampal granule cells",
+      "authors": "Christina Chatzi, Eric Schnell, Gary L Westbrook",
+      "doi": "10.7554/eLife.08722.005",
+      "label": "Figure 3",
+      "title": "DMOG does not affect the proliferation and differentiation of 3 day old cells in the adult DG.",
+      "license": "CC0-1.0",
+      "url": "https://iiif.elifesciences.org/lax/08722%2Felife-08722-fig3-v2.tif/full/full/0/default.jpg",
+      "original": [
+        2164,
+        1674
+      ],
+      "display": [
+        1400,
+        1083
+      ],
+      "bytes": 81258,
+      "sha256": "f79c77b492e1a0eef9021dd7e6b965ff872e20b3ed8f3e669ea1f7337052fb00",
+      "lane": "neuro"
+    },
+    {
+      "path": "assets/neuroimaging-expansion/08722-fig4.webp",
+      "article": "08722",
+      "articleTitle": "Localized hypoxia within the subgranular zone determines the early survival of newborn hippocampal granule cells",
+      "authors": "Christina Chatzi, Eric Schnell, Gary L Westbrook",
+      "doi": "10.7554/eLife.08722.006",
+      "label": "Figure 4",
+      "title": "Hypoxia mimetic agent DMOG increases early survival of newborn cells in the adult SGZ.",
+      "license": "CC0-1.0",
+      "url": "https://iiif.elifesciences.org/lax/08722%2Felife-08722-fig4-v2.tif/full/full/0/default.jpg",
+      "original": [
+        996,
+        2216
+      ],
+      "display": [
+        629,
+        1400
+      ],
+      "bytes": 85594,
+      "sha256": "0f144d5272a5365aa969d33686438d5bd3fdee8fc41159f4936ac9d7c1e99198",
+      "lane": "neuro"
+    },
+    {
+      "path": "assets/neuroimaging-expansion/59291-fig1.webp",
+      "article": "59291",
+      "articleTitle": "AAV ablates neurogenesis in the adult murine hippocampus",
+      "authors": "Stephen Johnston, Sarah L Parylak ... Matthew Shtrahman",
+      "doi": null,
+      "label": "Figure 1",
+      "title": "rAAV eliminates abDGCs in a dose-dependent manner.",
+      "license": "CC-BY-4.0",
+      "url": "https://iiif.elifesciences.org/lax/59291%2Felife-59291-fig1-v2.tif/full/full/0/default.jpg",
+      "original": [
+        1950,
+        2100
+      ],
+      "display": [
+        1300,
+        1400
+      ],
+      "bytes": 136066,
+      "sha256": "ec355926ba1cbc0b2832dca0f77105f5d248afb16019cdaa49bb52d57e6fdb97",
+      "lane": "neuro"
+    },
+    {
+      "path": "assets/neuroimaging-expansion/59291-fig2.webp",
+      "article": "59291",
+      "articleTitle": "AAV ablates neurogenesis in the adult murine hippocampus",
+      "authors": "Stephen Johnston, Sarah L Parylak ... Matthew Shtrahman",
+      "doi": null,
+      "label": "Figure 2",
+      "title": "Developmental stage determines susceptibility to rAAV-induced cell loss.",
+      "license": "CC-BY-4.0",
+      "url": "https://iiif.elifesciences.org/lax/59291%2Felife-59291-fig2-v2.tif/full/full/0/default.jpg",
+      "original": [
+        1852,
+        2922
+      ],
+      "display": [
+        887,
+        1400
+      ],
+      "bytes": 154566,
+      "sha256": "a465dbd7808f60f6e4d08ac337582a2343c30531a6da781d382d19ac4f449749",
+      "lane": "neuro"
+    },
+    {
+      "path": "assets/neuroimaging-expansion/91263-fig5.webp",
+      "article": "91263",
+      "articleTitle": "Shh from mossy cells contributes to preventing NSC pool depletion after seizure-induced neurogenesis and in aging",
+      "authors": "Hirofumi Noguchi, Jessica Chelsea Arela ... Samuel Pleasure",
+      "doi": null,
+      "label": "Figure 5",
+      "title": "Sonic hedgehog (Shh) from mossy cells maintains neural stem cell (NSC) pool after seizure-induced neurogenesis.",
+      "license": "CC-BY-4.0",
+      "url": "https://iiif.elifesciences.org/lax:91263%2Felife-91263-fig5-v1.tif/full/full/0/default.jpg",
+      "original": [
+        3935,
+        3352
+      ],
+      "display": [
+        1400,
+        1193
+      ],
+      "bytes": 142454,
+      "sha256": "156398415062a11288b2b5293a6a485d7efa81b6883e3461e15529e391224286",
+      "lane": "neuro"
+    },
+    {
+      "path": "assets/neuroimaging-expansion/91263-fig6.webp",
+      "article": "91263",
+      "articleTitle": "Shh from mossy cells contributes to preventing NSC pool depletion after seizure-induced neurogenesis and in aging",
+      "authors": "Hirofumi Noguchi, Jessica Chelsea Arela ... Samuel Pleasure",
+      "doi": null,
+      "label": "Figure 6",
+      "title": "Deletion of <i>Shh</i> in mossy cells increases age-related NSC decline.",
+      "license": "CC-BY-4.0",
+      "url": "https://iiif.elifesciences.org/lax:91263%2Felife-91263-fig6-v1.tif/full/full/0/default.jpg",
+      "original": [
+        3335,
+        2456
+      ],
+      "display": [
+        1400,
+        1031
+      ],
+      "bytes": 159588,
+      "sha256": "db53115017b2818bf016aa84abea8d0eb58d6fdbd082b6eb52389353cb1a2cba",
+      "lane": "neuro"
+    },
+    {
+      "path": "assets/neuroimaging-expansion/70685-fig2.webp",
+      "article": "70685",
+      "articleTitle": "Constitutive deficiency of the neurogenic hippocampal modulator AP2γ promotes anxiety-like behavior and cumulative memory deficits in mice from juvenile to adult periods",
+      "authors": "Eduardo Loureiro-Campos, António Mateus-Pinheiro ... Luísa Pinto",
+      "doi": null,
+      "label": "Figure 2",
+      "title": "AP2γ constitutive and heterozygous deficiency reduces DCX<sup>+</sup> cell population, and the dendritic length of short-DCX<sup>+</sup> cells and its arborization complexity in adult mice.",
+      "license": "CC-BY-4.0",
+      "url": "https://iiif.elifesciences.org/lax/70685%2Felife-70685-fig2-v2.tif/full/full/0/default.jpg",
+      "original": [
+        2583,
+        2423
+      ],
+      "display": [
+        1400,
+        1313
+      ],
+      "bytes": 180456,
+      "sha256": "9b114114fac9ee245a8e9791c0c7299f91bd4487821f7610b32ad929aecc2dea",
+      "lane": "neuro"
+    },
+    {
+      "path": "assets/neuroimaging-expansion/70685-fig2s1.webp",
+      "article": "70685",
+      "articleTitle": "Constitutive deficiency of the neurogenic hippocampal modulator AP2γ promotes anxiety-like behavior and cumulative memory deficits in mice from juvenile to adult periods",
+      "authors": "Eduardo Loureiro-Campos, António Mateus-Pinheiro ... Luísa Pinto",
+      "doi": null,
+      "label": "Figure 2—figure supplement 1",
+      "title": "AP2γ constitutive and heterozygous deficiency does not impact on the morphology of hippocampal granular neurons, both at the juvenile and adult periods.",
+      "license": "CC-BY-4.0",
+      "url": "https://iiif.elifesciences.org/lax/70685%2Felife-70685-fig2-figsupp1-v2.tif/full/full/0/default.jpg",
+      "original": [
+        2983,
+        870
+      ],
+      "display": [
+        1400,
+        408
+      ],
+      "bytes": 38476,
+      "sha256": "ad5d58ee463865ce09c9057a0c341a5c9e135f5ac92a37c127c23cb934e922a2",
+      "lane": "neuro"
+    },
+    {
+      "path": "assets/neuroimaging-expansion/104006-fig2.webp",
+      "article": "104006",
+      "articleTitle": "Psilocin fosters neuroplasticity in iPSC-derived human cortical neurons",
+      "authors": "Malin Schmidt, Anne Hoffrichter ... Philipp Koch",
+      "doi": null,
+      "label": "Figure 2",
+      "title": "Psilocin-induced increase in BDNF level was 5-HT2A-R and PKC- and endocytosis-mediated and induced activation of m-BDNF/TrkB-associated downstream pathway.",
+      "license": "CC-BY-4.0",
+      "url": "https://iiif.elifesciences.org/lax:104006%2Felife-104006-fig2-v1.tif/full/full/0/default.jpg",
+      "original": [
+        2089,
+        2760
+      ],
+      "display": [
+        1060,
+        1400
+      ],
+      "bytes": 158446,
+      "sha256": "3d47fd791f57eecd5aca435c1df89de93d8464119b55ea8ffe97c68d7eeaad06",
+      "lane": "psych"
+    },
+    {
+      "path": "assets/neuroimaging-expansion/104006-fig2s1.webp",
+      "article": "104006",
+      "articleTitle": "Psilocin fosters neuroplasticity in iPSC-derived human cortical neurons",
+      "authors": "Malin Schmidt, Anne Hoffrichter ... Philipp Koch",
+      "doi": null,
+      "label": "Figure 2—figure supplement 1",
+      "title": "Influence of different treatment conditions on BDNF level.",
+      "license": "CC-BY-4.0",
+      "url": "https://iiif.elifesciences.org/lax:104006%2Felife-104006-fig2-figsupp1-v1.tif/full/full/0/default.jpg",
+      "original": [
+        2227,
+        2537
+      ],
+      "display": [
+        1229,
+        1400
+      ],
+      "bytes": 187290,
+      "sha256": "2804dc084147811b6697cf240173ae660f51f111135cf7a7bcfc19f614bdbfb9",
+      "lane": "psych"
+    },
+    {
+      "path": "assets/neuroimaging-expansion/75631-fig4.webp",
+      "article": "75631",
+      "articleTitle": "NPAS4 in the medial prefrontal cortex mediates chronic social defeat stress-induced anhedonia-like behavior and reductions in excitatory synapses",
+      "authors": "Brandon W Hughes, Benjamin M Siemsen ... Makoto Taniguchi",
+      "doi": null,
+      "label": "Figure 4",
+      "title": "NPAS4 regulates chronic social defeat stress (CSDS)-induced reductions in medial prefrontal cortex (mPFC) dendritic spine density and excitatory synaptic transmission.",
+      "license": "CC-BY-4.0",
+      "url": "https://iiif.elifesciences.org/lax:75631%2Felife-75631-fig4-v1.tif/full/full/0/default.jpg",
+      "original": [
+        2097,
+        3274
+      ],
+      "display": [
+        897,
+        1400
+      ],
+      "bytes": 90506,
+      "sha256": "22306c6510e7e810c7333e31c4d22b8a544640423ddb5708dd22812e43aa9ad0",
+      "lane": "psych"
+    },
+    {
+      "path": "assets/neuroimaging-expansion/64041-fig5.webp",
+      "article": "64041",
+      "articleTitle": "Attenuated dopamine signaling after aversive learning is restored by ketamine to rescue escape actions",
+      "authors": "Mingzheng Wu, Samuel Minkowicz ... Yevgenia Kozorovitskiy",
+      "doi": null,
+      "label": "Figure 5",
+      "title": "Local ketamine infusion in mPFC rescues escape behavior and VTA DA activity after LH.",
+      "license": "CC-BY-4.0",
+      "url": "https://iiif.elifesciences.org/lax/64041%2Felife-64041-fig5-v2.tif/full/full/0/default.jpg",
+      "original": [
+        1733,
+        1379
+      ],
+      "display": [
+        1400,
+        1114
+      ],
+      "bytes": 83682,
+      "sha256": "e5efff46b0643f42e488a0c7752aa5ac7aa9ce636b523e7544deaece63dd6ef4",
+      "lane": "psych"
+    },
+    {
+      "path": "assets/neuroimaging-expansion/55456-fig2.webp",
+      "article": "55456",
+      "articleTitle": "Phylogenetic variation in cortical layer II immature neuron reservoir of mammals",
+      "authors": "Chiara La Rosa, Francesca Cavallo ... Luca Bonfanti",
+      "doi": null,
+      "label": "Figure 2",
+      "title": "Occurrence, regional distribution and cell types of layer II DCX+ cells in the mammalian cerebral cortex.",
+      "license": "CC-BY-4.0",
+      "url": "https://iiif.elifesciences.org/lax/55456%2Felife-55456-fig2-v1.tif/full/full/0/default.jpg",
+      "original": [
+        2061,
+        2053
+      ],
+      "display": [
+        1600,
+        1594
+      ],
+      "bytes": 217970,
+      "sha256": "e4a7e317b4376ca4c80fee577ca6b2b1651d1297e5f3ca860d497fa449480cfa",
+      "lane": "neuro"
+    },
+    {
+      "path": "assets/neuroimaging-expansion/55456-fig3.webp",
+      "article": "55456",
+      "articleTitle": "Phylogenetic variation in cortical layer II immature neuron reservoir of mammals",
+      "authors": "Chiara La Rosa, Francesca Cavallo ... Luca Bonfanti",
+      "doi": null,
+      "label": "Figure 3",
+      "title": "Detection of markers for cell division and neuronal maturity/immaturity in cortical layer II of adult mammals.",
+      "license": "CC-BY-4.0",
+      "url": "https://iiif.elifesciences.org/lax/55456%2Felife-55456-fig3-v1.tif/full/full/0/default.jpg",
+      "original": [
+        2055,
+        2154
+      ],
+      "display": [
+        1526,
+        1600
+      ],
+      "bytes": 299846,
+      "sha256": "3bd10c8cbfc8fe2701f19cbb35c58bbc4e4ccce0ec89ec02040780164b03aad1",
+      "lane": "neuro"
+    }
+  ]
+}
