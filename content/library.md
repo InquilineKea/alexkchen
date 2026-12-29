@@ -13,6 +13,8 @@
 
 ## Front shelf
 
+- [Research Papers Atlas — papers I marked as salient](https://thealexkchen.github.io/research-papers.html): A searchable collection of papers I marked to myself as salient over the years, organized by field. Discussion, shared reading, saved citations and suggested context are kept distinct.
+
 - [Favorite Questions on Quora — historical archive](https://thealexkchen.github.io/quora-favorite-questions.html)
 
 - [High-Expressiveness People Atlas](https://thealexkchen.github.io/#read/high-expressiveness-people-atlas)

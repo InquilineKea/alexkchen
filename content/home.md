@@ -43,7 +43,7 @@ My core belief is that improving the human brain (by reducing all the “dumb fa
 
 [📚 My favorite books](https://www.alexkchen.com/Historical-Favorite-Books-Google-Books-3f9633681625814d863fd4645331f223) · [Google Books original](https://books.google.com/books?hl=en&as_coll=0&num=10&uid=109982067040770166048)| [Notes Index — Topics, Questions & Connections](https://www.alexkchen.com/3c263368162581a79b73d51f7bafd478)
 
-[Research Papers Atlas](https://thealexkchen.github.io/research-papers.html) · [Research Connections](https://thealexkchen.github.io/research-connections.html) · [Research Navigator](https://thealexkchen.github.io/research-navigator.html)
+[Research Connections](https://thealexkchen.github.io/research-connections.html) · [Research Navigator](https://thealexkchen.github.io/research-navigator.html)
 
 ## From my question archive
 
