@@ -1,0 +1,346 @@
+{
+  "source": "Covernton et al. (2022) Table 2, rounded published posterior summary means",
+  "doi": "https://doi.org/10.1002/eap.2654",
+  "original_data": "https://doi.org/10.5281/zenodo.5829446",
+  "columns": [
+    "site",
+    "species",
+    "trophic_position",
+    "particles_per_individual",
+    "particles_per_g_wet_digestive_tract_or_bivalve",
+    "particles_per_g_dry_digestive_tract_or_bivalve"
+  ],
+  "rows": [
+    [
+      "Coles Bay",
+      "Manila clam",
+      1.82,
+      0.67,
+      1.03,
+      8.75
+    ],
+    [
+      "Coles Bay",
+      "Blue mussel",
+      1.98,
+      0.78,
+      4.14,
+      105.99
+    ],
+    [
+      "Coles Bay",
+      "Littleneck clam",
+      2.18,
+      0.76,
+      0.96,
+      9.16
+    ],
+    [
+      "Coles Bay",
+      "California sea cucumber",
+      2.48,
+      0.66,
+      10.52,
+      14.44
+    ],
+    [
+      "Coles Bay",
+      "Graceful rock crab",
+      2.56,
+      0.7,
+      1.07,
+      6.39
+    ],
+    [
+      "Coles Bay",
+      "Leather star",
+      2.98,
+      1.22,
+      0.9,
+      5.29
+    ],
+    [
+      "Coles Bay",
+      "English sole",
+      3.03,
+      0.95,
+      1.2,
+      6.07
+    ],
+    [
+      "Coles Bay",
+      "Shiner surfperch",
+      3.13,
+      1.25,
+      3.39,
+      25.22
+    ],
+    [
+      "Coles Bay",
+      "Starry flounder",
+      3.19,
+      1.26,
+      0.96,
+      4.83
+    ],
+    [
+      "Coles Bay",
+      "Copper rockfish",
+      3.2,
+      0.73,
+      0.36,
+      1.46
+    ],
+    [
+      "Elliot Beach",
+      "Blue mussel",
+      2,
+      0.36,
+      2.83,
+      25.14
+    ],
+    [
+      "Elliot Beach",
+      "Orange sea cucumber",
+      2.07,
+      0.4,
+      1.46,
+      8.8
+    ],
+    [
+      "Elliot Beach",
+      "California sea cucumber",
+      2.31,
+      0.28,
+      17.27,
+      1126.15
+    ],
+    [
+      "Elliot Beach",
+      "Manila clam",
+      2.32,
+      0.31,
+      1.26,
+      12.88
+    ],
+    [
+      "Elliot Beach",
+      "Dungeness crab",
+      2.94,
+      0.22,
+      0.28,
+      1.83
+    ],
+    [
+      "Elliot Beach",
+      "Leather star",
+      3.11,
+      0.5,
+      0.12,
+      0.82
+    ],
+    [
+      "Elliot Beach",
+      "Shiner surfperch",
+      3.34,
+      0.52,
+      1.45,
+      9.86
+    ],
+    [
+      "Elliot Beach",
+      "Black rockfish",
+      3.41,
+      0.5,
+      0.11,
+      0.55
+    ],
+    [
+      "Elliot Beach",
+      "Copper rockfish",
+      3.72,
+      0.3,
+      0.04,
+      0.32
+    ],
+    [
+      "Victoria Harbour",
+      "Blue mussel",
+      2,
+      0.81,
+      14.28,
+      403.42
+    ],
+    [
+      "Victoria Harbour",
+      "Orange sea cucumber",
+      2.47,
+      0.84,
+      0.59,
+      4.26
+    ],
+    [
+      "Victoria Harbour",
+      "Dungeness crab",
+      2.67,
+      0.43,
+      0.35,
+      1.87
+    ],
+    [
+      "Victoria Harbour",
+      "Red rock crab",
+      2.84,
+      0.54,
+      0.51,
+      2.95
+    ],
+    [
+      "Victoria Harbour",
+      "Shiner surfperch",
+      3.12,
+      0.92,
+      3.94,
+      23.21
+    ],
+    [
+      "Victoria Harbour",
+      "Black rockfish",
+      3.57,
+      0.8,
+      0.11,
+      0.67
+    ],
+    [
+      "Victoria Harbour",
+      "Copper rockfish",
+      3.72,
+      0.47,
+      0.05,
+      0.35
+    ]
+  ],
+  "study_notes": [
+    {
+      "title": "Covernton et al. 2022",
+      "context": "Field food web · British Columbia",
+      "method": "100–5000 µm; gut/whole bivalve and fish liver; three sites; stable isotope trophic position",
+      "result": "Fish liver TMF 0.53 (95% credible interval 0.17–1.20); no robust gut magnification. Full rockfish stomachs had substantially more detected particles than empty ones. Lower-trophic suspension feeders had high weight-normalized counts.",
+      "limit": "One region and larger particles only; uncertainty includes unity. Not a result for nanoplastics.",
+      "url": "https://doi.org/10.1002/eap.2654"
+    },
+    {
+      "title": "Miller et al. 2020",
+      "context": "Review / meta-analysis",
+      "method": "116 publications including 87 field studies; 411 species, 22,987 individuals",
+      "result": "No consistent increase across trophic levels; herbivores averaged 4.55 particles/individual vs 1.47 for level 3–3.9.",
+      "limit": "Historical studies vary in size window, blank controls, identity and units; particle count per individual is not concentration.",
+      "url": "https://doi.org/10.1371/journal.pone.0240792"
+    },
+    {
+      "title": "Gouin 2020",
+      "context": "Critical evidence synthesis",
+      "method": "Over 800 species, ~87,000 organisms",
+      "result": "Field observation dominated by gastrointestinal particles; regression relationship nearly flat (Fig. 7).",
+      "limit": "Counts per individual, heterogeneous literature; no direct measurement of persistent tissue accumulation for most cases.",
+      "url": "https://doi.org/10.1002/etc.4718"
+    },
+    {
+      "title": "Miller et al. 2023",
+      "context": "Field food web · Great Barrier Reef",
+      "method": "Zooplankton, benthic crustaceans and reef fish at two reefs; FTIR confirmation",
+      "result": "Particles at all levels; no evidence of accumulation across the studied levels or increasing concentration up this reef food web.",
+      "limit": "Local habitat, size and analytical methods; not universal null.",
+      "url": "https://doi.org/10.1016/j.scitotenv.2022.159615"
+    },
+    {
+      "title": "Sui et al. 2025",
+      "context": "Field food web · Sanggou Bay",
+      "method": "Taxa and ambient water/sediment; trait-specific analysis",
+      "result": "Reported TMF 1.42, r=0.417, p<0.01; ambient sources, especially sediment, also important.",
+      "limit": "Positive result in this food web. Without matched exposure and kinetics, cannot isolate trophic transfer as the only cause; do not pool with BC liver estimate.",
+      "url": "https://doi.org/10.1016/j.jhazmat.2025.140050"
+    },
+    {
+      "title": "Li et al. 2025",
+      "context": "Field food web · Bohai Sea",
+      "method": "Commercial fishery organisms; 0.50 ± 0.52 to 2.38 ± 1.41 items/individual",
+      "result": "Reported trophic magnification; environmental habitat, taxonomy and size affected ingestion.",
+      "limit": "Mostly fibers and sub-mm particles. Treat local associations as distinct from other food webs; not an edible-fillet model.",
+      "url": "https://doi.org/10.1016/j.jhazmat.2025.138367"
+    },
+    {
+      "title": "McIlwraith et al. 2021",
+      "context": "Field freshwater fish · Lake Simcoe",
+      "method": "Seven sportfish species, fillet/liver/GI anthropogenic particles and polymer subset",
+      "result": "Detected translocated particles, but no significant trophic-level relationship with total or translocated MP counts per individual.",
+      "limit": "Size-normalized trends differ from counts; freshwater study; no direct proof of exposure route for every particle.",
+      "url": "https://pubs.acs.org/esthag/article/55/18/12372/420467/Evidence-of-Microplastic-Translocation-in-Wild"
+    },
+    {
+      "title": "Farrell & Nelson 2013",
+      "context": "Feeding experiment · mussel→crab",
+      "method": "0.5 µm fluorescent PS microspheres administered via prey",
+      "result": "Crab haemolymph mean 15,033/mL after 24 h and 267/mL by day 21; maximum transfer 0.04% of the amount presented to mussels.",
+      "limit": "Laboratory dosed particles, not ambient field concentrations; declining counts distinguish transfer from lasting magnification.",
+      "url": "https://doi.org/10.1016/j.envpol.2013.01.046"
+    },
+    {
+      "title": "Fraissinet et al. 2024",
+      "context": "Filter-feeding mussels · Italy",
+      "method": "Five farmed mussels; chemical thermal-MS method",
+      "result": "Selected highest nano specimen M3: 187 ng/mg dry at 20–200 nm, 218 ng/mg dry >2.2 µm; not cohort means.",
+      "limit": "Size fractions operational and destructive; matrix/recovery constraints; no particle count conversion.",
+      "url": "https://doi.org/10.1038/s43247-024-01300-2"
+    },
+    {
+      "title": "Van Cauwenberghe & Janssen 2014",
+      "context": "Filter feeders · Germany/France",
+      "method": "Whole soft tissues, pre vs 3 days of clean-water laboratory depuration",
+      "result": "Reported counts decreased in both mussels and oysters.",
+      "limit": "Raman mainly pigment signals; acid digestion destroys fibers and counts may include nonplastic material.",
+      "url": "https://doi.org/10.1016/j.envpol.2014.06.010"
+    },
+    {
+      "title": "Baechler et al. 2019",
+      "context": "Filter feeders · Oregon",
+      "method": "15 sites; Pacific oysters and razor clams",
+      "result": "Reported means 0.35 ± 0.04 and 0.16 ± 0.02 pieces/g tissue; >99% fibers.",
+      "limit": "Subset FTIR, large geographic and seasonal variation; not definitive population-wide comparison.",
+      "url": "https://doi.org/10.1002/lol2.10124"
+    },
+    {
+      "title": "New York bivalve baseline 2023",
+      "context": "Filter feeders · New York",
+      "method": "Eastern oysters and hard clams, 4 sites",
+      "result": "Mean 0.008 particles/g soft wet tissue in oysters; no detected MPs in hard clams.",
+      "limit": "Size cutoff and finite sample determine nondetection; dyes and other materials detected but distinguished.",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0025326X23000565"
+    },
+    {
+      "title": "West Coast seafood 2024",
+      "context": "Edible tissue · US West Coast",
+      "method": "182 individuals across six species; microscopy and subset µFTIR",
+      "result": "180/182 positive for anthropogenic particles; finfish 0.02–1.08 AP/g, pink shrimp 10.68 AP/g vessel vs 7.63 retail.",
+      "limit": "AP includes anthropogenic nonplastic fibers. Retail differences may reflect processing and sampling rather than trophic level.",
+      "url": "https://doi.org/10.3389/ftox.2024.1469995"
+    },
+    {
+      "title": "Kerala shellfish 2020",
+      "context": "Edible shellfish · India",
+      "method": "Shrimp, crab, squid; 100 µm–5 mm window",
+      "result": "Mean 2.7 ± 12 particles/kg wet tissue; no detected particles in edible shrimp for this method.",
+      "limit": "Not zero smaller particles, not comparable with AP-inclusive studies or mass.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33049503/"
+    },
+    {
+      "title": "Edible versus non-edible tissue 2020",
+      "context": "Commercial seafood",
+      "method": "1–5000 µm particles; FTIR; gills/GI/flesh",
+      "result": "Gill and gut particle counts differed from controls; edible finfish flesh did not. Scallops had higher reported levels.",
+      "limit": "Mixed species and particles, limited study; nondetection does not establish absence.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32302891/"
+    }
+  ],
+  "analysis": "Unweighted regression ln(Y) on TP with site intercepts. Descriptive secondary analysis of model estimates, not independent raw data or inferential test; original fish-liver TMF 0.53 (0.17–1.20)."
+}
