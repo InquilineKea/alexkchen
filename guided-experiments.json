@@ -615,6 +615,102 @@
         "title": "A projection is not the entire physical object",
         "url": "research-evidence.html?bridge=observation#bridges"
       }
+    },
+    {
+      "id": "chemical-bias",
+      "track": "chemistry",
+      "title": "Separate cardinality from chemical support",
+      "project": "Chemical Bias Atlas",
+      "url": "https://thealexkchen.github.io/chemical-bias-atlas.html#evaluation",
+      "source": "https://thealexkchen.github.io/chemical-bias-atlas.html#sources",
+      "kind": "Source-linked notebook + educational model",
+      "time": "6 min",
+      "steps": [
+        "Keep the fictional core-class count fixed and increase building-block choices in the library model.",
+        "Change reachable scaffold support and compare effective diversity with the total draw count.",
+        "Compare random and held-out family test partitions at the same seed; inspect coverage and abstention."
+      ],
+      "look": "More records can saturate narrow support. A model validated on near neighbors does not establish performance on unseen families.",
+      "limit": "Synthetic demos are not measured performance of actual chemical AI models; published dataset snapshots have distinct units.",
+      "related": [
+        "damage",
+        "factorial"
+      ],
+      "evidenceLab": {
+        "case": "adduct",
+        "title": "Same residue, different chemical fate",
+        "question": "Transfer the coverage-versus-count distinction to the curated Adductome Atlas.",
+        "url": "research-evidence.html?case=adduct#workbench"
+      },
+      "bridge": {
+        "id": "coverage",
+        "title": "Counting catalog entries is not measuring abundance",
+        "url": "research-evidence.html?bridge=coverage#bridges"
+      }
+    },
+    {
+      "id": "mitochondria",
+      "track": "neural",
+      "title": "Follow the crista from electron transport to ion gradients",
+      "project": "Mitochondrial Atlas",
+      "url": "https://thealexkchen.github.io/mitochondrial-atlas.html#anatomy",
+      "source": "https://thealexkchen.github.io/mitochondrial-atlas.html#cell-study",
+      "kind": "Source-linked notebook + educational model",
+      "time": "6 min",
+      "steps": [
+        "Select a single crista and apply a pulse; vary the coupling parameter to inspect how its model trajectory changes.",
+        "Change the input from complex I to complex II and compare the idealized ATP-per-electron-pair stoichiometry.",
+        "Switch among Ca²⁺, NCLX and K⁺ transport; inspect MitoSpace and the separate fluorescence/heat caveats."
+      ],
+      "look": "The ETC pumps protons, channels and exchangers move other ions, and model pulses differ from measured optical proxies.",
+      "limit": "Toy dynamics and thermodynamic calculations are not organelle recordings. Fluorescence or TMRM prediction is not direct local temperature or membrane voltage measurement.",
+      "related": [
+        "neuron",
+        "vesicles"
+      ],
+      "evidenceLab": {
+        "case": "protist",
+        "title": "Change the observation before claiming a biological mechanism",
+        "question": "Transfer the observation-versus-mechanism distinction to the separately documented Stentor behavior example.",
+        "url": "research-evidence.html?case=protist#workbench"
+      },
+      "bridge": {
+        "id": "assay-boundary",
+        "title": "Demonstrating an observation is not demonstrating its mechanism",
+        "url": "research-evidence.html?bridge=assay-boundary#bridges"
+      }
+    },
+    {
+      "id": "plant-chemistry",
+      "track": "chemistry",
+      "title": "Trace phylogeny and chemistry as distinct dimensions",
+      "project": "Plant Chemical Evolution",
+      "url": "https://inquilinekea.github.io/biomolecule-atlas/library/plant-metabolites.html#tree",
+      "source": "https://inquilinekea.github.io/biomolecule-atlas/library/plant-metabolites.html#sources",
+      "kind": "Source-linked notebook + educational model",
+      "time": "6 min",
+      "steps": [
+        "Select Ginkgo, cycad and bristlecone pine in the lineage tree; inspect study scope and exact records.",
+        "Choose the C20 GGPP and GPP branches; compare shared precursor routes and aromatic prenylation.",
+        "Compare magnolol versus honokiol or castalagin versus vescalagin, and use the family matrix without equating counts with absence."
+      ],
+      "look": "Shared precursors yield distinct scaffolds; even similar structures and related species can differ in biological chemistry.",
+      "limit": "Selected occurrence records are not a complete chemotaxonomy, abundance ranking, ancestry inference or evidence of medicinal benefit.",
+      "related": [
+        "modes",
+        "extreme-chemistry"
+      ],
+      "evidenceLab": {
+        "case": "adduct",
+        "title": "Same residue, different chemical fate",
+        "question": "Transfer the coverage and structural-identity distinctions to the Adductome Atlas.",
+        "url": "research-evidence.html?case=adduct#workbench"
+      },
+      "bridge": {
+        "id": "coverage",
+        "title": "Counting catalog entries is not measuring abundance",
+        "url": "research-evidence.html?bridge=coverage#bridges"
+      }
     }
   ]
 }
