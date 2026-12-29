@@ -7,6 +7,7 @@
 > - New item in a list: add a line like `- [words](https://address)`
 > - A project can also have a few words and its code: `- [name](https://address): what it is [Code](https://github.com/…)`. A second link can go just before the Code one, like `[Simulation, in progress](https://address)`. Lines under Visualizations show in the Machine room, in the order they have here, so move a line to move the project
 > - Under Visualizations, end a line with `(top)` for a large one with a picture, or `(game)` for Games and experiments. The picture is `img/apps/` plus the last word of the address, like `img/apps/ProtistAquarium.webp`. Without one, it shows just the words
+> - Links work anywhere in those words too, like `see [this one](https://address) first`
 > - To tuck a project under another one, put its line right below and start it with two spaces, like `  - [name](https://address): what it is`
 > - New section: add a line like `## Any title` with words under it. It shows at the bottom of this tab
 > - To take something off, delete its `##` line and the words under it. To keep it, leave its `##` line as it is
