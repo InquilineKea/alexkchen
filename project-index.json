@@ -877,7 +877,7 @@
     },
     {
       "key": "dopamine-redox-chemistry",
-      "title": "After the Catch",
+      "title": "Dopamine Quantum Chemistry",
       "url": "https://inquilinekea.github.io/dopamine-redox-chemistry/",
       "code": "https://github.com/InquilineKea/dopamine-redox-chemistry",
       "description": "Archived electronic-structure calculations of aminochrome, semiquinone, sulfur-donor trapping, radical handoff and adduct reoxidation. Calculated energies rank specified endpoints; not cellular reaction rates or intervention efficacy.",

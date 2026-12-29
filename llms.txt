@@ -167,7 +167,7 @@ Copied from Notion. Each one also opens as a page: https://thealexkchen.github.i
 
 - [Mitochondrial Multiverse](https://thealexkchen.github.io/mitochondrial-multiverse.html): interactive synthetic population dynamics and experimentally grounded measurement lab, with comparative aging, redox, lipid remodeling and NUMT research.
 
-- [Dopamine, from Spike to Electron](https://thealexkchen.github.io/dopamine-workbenches.html): six dopamine tools side by side. Spike to Spine (circuit, generated cells), Traced Neurons (reconstructed cells), Dopamine Rust (reaction and diffusion of oxidation products), After the Catch (quantum chemistry of trapped quinones), Quinone Catchers (lab notebook on what could intercept them), One Hydrogen Jump (every assumption behind one calculation).
+- [Dopamine, from Spike to Electron](https://thealexkchen.github.io/dopamine-workbenches.html): six dopamine tools side by side. Spike to Spine (circuit, generated cells), Traced Neurons (reconstructed cells), Dopamine Rust (reaction and diffusion of oxidation products), Dopamine Quantum Chemistry (what trapped quinones do next), Quinone Catchers (lab notebook on what could intercept them), One Hydrogen Jump (every assumption behind one calculation).
 
 - [Living Mitochondrial Network](https://thealexkchen.github.io/mitochondrial-living-network.html): interactive fission/fusion, component metrics, four original published microscopy movies.
 
