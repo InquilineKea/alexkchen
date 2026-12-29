@@ -1,7 +1,7 @@
 import {norm,organOf,point,range,filterRows,sphere,thresholdFractions,csvEncode} from './mnp-core.js';
 const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const URLS=['mnp-human-data.json','mnp-animal-data.json','mnp-soil-data.json','mnp-method-data.json','mnp-exposure-data.json'];
-const COLORS={Human:'#90c1f2',Animal:'#e3b579',Soil:'#a5d097',Mulch:'#da9b7c',Method:'#b8a8ee',Food:'#eabc79',Wastewater:'#64d9f1'};
+const URLS=['mnp-human-data.json','mnp-animal-data.json','mnp-soil-data.json','mnp-method-data.json','mnp-exposure-data.json','mnp-composite-data.json'];
+const COLORS={Human:'#90c1f2',Animal:'#e3b579',Soil:'#a5d097',Mulch:'#da9b7c',Method:'#b8a8ee',Food:'#eabc79',Wastewater:'#64d9f1',Marine:'#779fe7'};
 const ORG={brain:'Brain and CNS',airway:'Tonsils and upper airway',lung:'Lung and airways',vascular:'Heart, vessels and thrombi',blood:'Blood',liver:'Liver',kidney:'Kidney and urine',gut:'Gut tissues and stool',repro:'Reproductive tissues and fluids',placenta:'Placenta and placental blood',other:'Other tissues / matrices'};
 const unique=x=>[...new Set(x)], fmt=n=>new Intl.NumberFormat('en',{maximumSignificantDigits:6}).format(n);
 const num=x=>Number.isFinite(x)?fmt(x):'—';
@@ -74,7 +74,7 @@ async function init(){
  all=pending.flatMap((r,i)=>r.status==='fulfilled'?r.value:[]);
  const failures=pending.flatMap((r,i)=>r.status==='rejected'?[URLS[i]]:[]);
  const ids=new Set;all=all.filter(r=>{if(!r.id||ids.has(r.id))return false;ids.add(r.id);return true});
- $('loading-note').textContent=failures.length?'Incomplete load: '+failures.join(', ')+'. Counts below represent loaded records only.':'Current inventory: all five published evidence files loaded. Multiple rows can come from the same study; no pooled burden or risk ranking.';
+ $('loading-note').textContent=failures.length?'Incomplete load: '+failures.join(', ')+'. Counts below represent loaded records only.':'Current inventory: all six published evidence files loaded. Multiple rows can come from the same study; no pooled burden or risk ranking.';
  $('n-studies').textContent=unique(all.map(r=>r.url)).length;$('n-records').textContent=all.length;$('n-values').textContent=all.filter(point).length;$('n-polymers').textContent=unique(all.flatMap(r=>r.polymers||[])).length;
  sortOptions('polymer',unique(all.flatMap(r=>r.polymers||[])));sortOptions('method-filter',unique(all.map(r=>r.method)));sortOptions('unit',unique(all.map(r=>r.unit)));
  Object.entries(ORG).forEach(([k,v])=>{option($('organ-select'),k,v);option($('plot-organ'),k,v)});

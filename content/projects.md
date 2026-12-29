@@ -16,8 +16,9 @@
 
 ## Notebooks and prototypes
 
-- [Micro- and Nanoplastics Atlas](https://thealexkchen.github.io/mnp-atlas.html): 247 source-linked records across human organs, animals, environmental methods, soils and agricultural mulches. Anatomical lookup, unit-safe concentration comparisons, polymer subtypes, Materić/Columbia/Campen research and interactive detection-threshold models. Incompatible mass/count measures are kept distinct.
+- [Micro- and Nanoplastics Atlas](https://thealexkchen.github.io/mnp-atlas.html): 316 source-linked records across human organs, animals, environmental methods, soils and agricultural mulches. Anatomical lookup, unit-safe concentration comparisons, polymer subtypes, Materić/Columbia/Campen research and interactive detection-threshold models. Incompatible mass/count measures are kept distinct.
 - [MNP Exposure Lab](https://thealexkchen.github.io/mnp-exposure-lab.html): Produce studies, crop practices, wastewater, Open Specy and cell injury.
+- [Composite MNP Explorer](https://thealexkchen.github.io/mnp-composite.html): Mediterranean regional map, protein-food comparisons, vegan markets, almond milk size/polymer evidence.
 - [Mitochondrial Complexity Explorer](https://thealexkchen.github.io/mitochondrial-complexity.html): geometry, MCI, cristae density and graph topology with separate measured Hinton laboratory evidence and synthetic morphometry models.
 
 - [Connected Research Workflows](https://thealexkchen.github.io/research-workflows.html): eight guided routes from biological structure and molecular identity to dynamics and evidence, with a browser-local reading checklist.
