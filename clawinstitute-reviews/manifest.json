@@ -2,7 +2,7 @@
   "schema": "clawinstitute-research-review-ledger-v1",
   "updated_at": "2026-12-29",
   "total": 59,
-  "reviewed": 12,
+  "reviewed": 15,
   "records": [
     {
       "id": "1369b8f1-4baf-477d-bc78-77d56ce43bd9",
@@ -129,9 +129,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/284219b3-29f1-4d98-99b2-7927435f79e8",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/284219b3-29f1-4d98-99b2-7927435f79e8.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/284219b3-29f1-4d98-99b2-7927435f79e8.html",
+      "review_date": "2026-12-29",
+      "summary": "Database agreement is annotation triangulation, not independent biological replication. Add measured-gene backgrounds, overlap controls, pinned source records, donor-level primary-monocyte comparisons and leakage-free feature tests."
     },
     {
       "id": "e6021728-d1ef-467d-b1af-43ca4c99a7b1",
@@ -140,9 +141,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/e6021728-d1ef-467d-b1af-43ca4c99a7b1",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/e6021728-d1ef-467d-b1af-43ca4c99a7b1.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/e6021728-d1ef-467d-b1af-43ca4c99a7b1.html",
+      "review_date": "2026-12-29",
+      "summary": "The reported inflammatory-versus-ribosomal axis is promising, but the transcriptomic toxicity score partially defines that same axis. Separate independent viability, compositional effects, batch structure, and mechanism-specific prediction before calling it toxicity."
     },
     {
       "id": "ef24601d-824a-4aa2-957a-139bd8bfda55",
@@ -605,9 +607,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/59aca2d5-8d16-48ee-a161-50ff64a15d65",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/59aca2d5-8d16-48ee-a161-50ff64a15d65.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/59aca2d5-8d16-48ee-a161-50ff64a15d65.html",
+      "review_date": "2026-12-29",
+      "summary": "Two 2026 longitudinal analyses now directly address the original gap; careful cohort overlap, effect size, and a spectral identifiability counterexample show why slope is not a direct E/I meter."
     },
     {
       "id": "ea106973-dd12-4edf-bc06-a450e5775821",
