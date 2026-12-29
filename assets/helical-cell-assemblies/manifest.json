@@ -621,6 +621,328 @@
       "bytes": 216422,
       "sha256": "c794e479c1d33656f167ce996c199e2be18fc570287f430430c5dfbd7f0340ff",
       "modification": "Resized without crop and converted to WebP."
+    },
+    {
+      "file": "assets/helical-cell-assemblies/21600-fig1.webp",
+      "article": "21600",
+      "figure": "Figure 1",
+      "doi": "10.7554/eLife.21600",
+      "source": "https://elifesciences.org/articles/21600#fig1",
+      "originalImage": "https://iiif.elifesciences.org/lax/21600%2Felife-21600-fig1-v2.tif/full/full/0/default.jpg",
+      "credit": "Thierry Izoré, Danguole Kureisaite-Ciziene ... Jan Löwe",
+      "year": "2016",
+      "license": "CC-BY-4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+      "originalDimensions": {
+        "width": 2345,
+        "height": 2315
+      },
+      "displayDimensions": {
+        "width": 1100,
+        "height": 1086
+      },
+      "bytes": 143474,
+      "sha256": "ab5651489b818a9bd40d1a4ee9a6d2fb435b12e7009f0be190989fcae45a0cf3",
+      "modification": "Resized without crop and converted to WebP."
+    },
+    {
+      "file": "assets/helical-cell-assemblies/21600-fig2.webp",
+      "article": "21600",
+      "figure": "Figure 2",
+      "doi": "10.7554/eLife.21600",
+      "source": "https://elifesciences.org/articles/21600#fig2",
+      "originalImage": "https://iiif.elifesciences.org/lax/21600%2Felife-21600-fig2-v2.tif/full/full/0/default.jpg",
+      "credit": "Thierry Izoré, Danguole Kureisaite-Ciziene ... Jan Löwe",
+      "year": "2016",
+      "license": "CC-BY-4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+      "originalDimensions": {
+        "width": 2452,
+        "height": 2384
+      },
+      "displayDimensions": {
+        "width": 1100,
+        "height": 1069
+      },
+      "bytes": 143100,
+      "sha256": "c133a505a92fae32633971bd1c2cfac390f58ea4ea4181dd5fac062bc5ce857d",
+      "modification": "Resized without crop and converted to WebP."
+    },
+    {
+      "file": "assets/helical-cell-assemblies/27470-fig1.webp",
+      "article": "27470",
+      "figure": "Figure 1",
+      "doi": "10.7554/eLife.27470",
+      "source": "https://elifesciences.org/articles/27470#fig1",
+      "originalImage": "https://iiif.elifesciences.org/lax/27470%2Felife-27470-fig1-v4.tif/full/full/0/default.jpg",
+      "credit": "Bertram Daum, Janet Vonck ... Werner Kühlbrandt",
+      "year": "2017",
+      "license": "CC-BY-4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+      "originalDimensions": {
+        "width": 945,
+        "height": 2893
+      },
+      "displayDimensions": {
+        "width": 1100,
+        "height": 3368
+      },
+      "bytes": 403298,
+      "sha256": "c4ac9c931899ea57ad7647db9a4b309c8adcb2791a73648f466d7455a00c0d1b",
+      "modification": "Resized without crop and converted to WebP."
+    },
+    {
+      "file": "assets/helical-cell-assemblies/27470-fig5.webp",
+      "article": "27470",
+      "figure": "Figure 5",
+      "doi": "10.7554/eLife.27470",
+      "source": "https://elifesciences.org/articles/27470#fig5",
+      "originalImage": "https://iiif.elifesciences.org/lax/27470%2Felife-27470-fig5-v4.tif/full/full/0/default.jpg",
+      "credit": "Bertram Daum, Janet Vonck ... Werner Kühlbrandt",
+      "year": "2017",
+      "license": "CC-BY-4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+      "originalDimensions": {
+        "width": 4455,
+        "height": 4111
+      },
+      "displayDimensions": {
+        "width": 1100,
+        "height": 1015
+      },
+      "bytes": 258106,
+      "sha256": "79746584c96c1c3b0b0b6851391b958c2156d3b31793bb38c3a004dbe9cc20c1",
+      "modification": "Resized without crop and converted to WebP."
+    },
+    {
+      "file": "assets/helical-cell-assemblies/96722-fig1.webp",
+      "article": "96722",
+      "figure": "Figure 1",
+      "doi": "10.7554/eLife.96722",
+      "source": "https://elifesciences.org/articles/96722#fig1",
+      "originalImage": "https://iiif.elifesciences.org/lax:96722%2Felife-96722-fig1-v1.tif/full/full/0/default.jpg",
+      "credit": "Artem K Velichko, Nadezhda V Petrova ... Omar L Kantidze",
+      "year": "2025",
+      "license": "CC-BY-4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+      "originalDimensions": {
+        "width": 2205,
+        "height": 2486
+      },
+      "displayDimensions": {
+        "width": 1100,
+        "height": 1240
+      },
+      "bytes": 126136,
+      "sha256": "631b5e6b6c1fb0ecc5841a8aa59bbbe2e94690fdfcb91e9498acaa566da52314",
+      "modification": "Resized without crop and converted to WebP."
+    },
+    {
+      "file": "assets/helical-cell-assemblies/96722-fig2s1.webp",
+      "article": "96722",
+      "figure": "Figure 2—figure supplement 1",
+      "doi": "10.7554/eLife.96722",
+      "source": "https://elifesciences.org/articles/96722#fig2s1",
+      "originalImage": "https://iiif.elifesciences.org/lax:96722%2Felife-96722-fig2-figsupp1-v1.tif/full/full/0/default.jpg",
+      "credit": "Artem K Velichko, Nadezhda V Petrova ... Omar L Kantidze",
+      "year": "2025",
+      "license": "CC-BY-4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+      "originalDimensions": {
+        "width": 2205,
+        "height": 2808
+      },
+      "displayDimensions": {
+        "width": 1100,
+        "height": 1401
+      },
+      "bytes": 88426,
+      "sha256": "eaac04af1c448574f8d4c3f76de46e2f7d24651c3870ef94fe5ecb03a37be835",
+      "modification": "Resized without crop and converted to WebP."
+    },
+    {
+      "file": "assets/helical-cell-assemblies/18413-fig3.webp",
+      "article": "18413",
+      "figure": "Figure 3",
+      "doi": "10.7554/eLife.18413",
+      "source": "https://elifesciences.org/articles/18413#fig3",
+      "originalImage": "https://iiif.elifesciences.org/lax/18413%2Felife-18413-fig3-v1.tif/full/full/0/default.jpg",
+      "credit": "Joshua R Wheeler, Tyler Matheny ... Roy Parker",
+      "year": "2016",
+      "license": "CC-BY-4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+      "originalDimensions": {
+        "width": 2047,
+        "height": 1337
+      },
+      "displayDimensions": {
+        "width": 1100,
+        "height": 718
+      },
+      "bytes": 40406,
+      "sha256": "e6f7f5bdba1a58d6ed0cc5cadf5cc62333bd15e30966ec8dc262e91b75f36787",
+      "modification": "Resized without crop and converted to WebP."
+    },
+    {
+      "file": "assets/helical-cell-assemblies/18413-fig4.webp",
+      "article": "18413",
+      "figure": "Figure 4",
+      "doi": "10.7554/eLife.18413",
+      "source": "https://elifesciences.org/articles/18413#fig4",
+      "originalImage": "https://iiif.elifesciences.org/lax/18413%2Felife-18413-fig4-v1.tif/full/full/0/default.jpg",
+      "credit": "Joshua R Wheeler, Tyler Matheny ... Roy Parker",
+      "year": "2016",
+      "license": "CC-BY-4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+      "originalDimensions": {
+        "width": 2072,
+        "height": 2940
+      },
+      "displayDimensions": {
+        "width": 1100,
+        "height": 1561
+      },
+      "bytes": 78400,
+      "sha256": "f6994ed12a5b168e88140e761a5ca1c9c9e6ffba2ebc78e4533ee27381233b4e",
+      "modification": "Resized without crop and converted to WebP."
+    },
+    {
+      "file": "assets/helical-cell-assemblies/63698-fig3.webp",
+      "article": "63698",
+      "figure": "Figure 3",
+      "doi": "10.7554/eLife.63698",
+      "source": "https://elifesciences.org/articles/63698#fig3",
+      "originalImage": "https://iiif.elifesciences.org/lax/63698%2Felife-63698-fig3-v3.tif/full/full/0/default.jpg",
+      "credit": "Helen Schmidt, Andrea Putnam ... Geraldine Seydoux",
+      "year": "2021",
+      "license": "CC-BY-4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+      "originalDimensions": {
+        "width": 2496,
+        "height": 1889
+      },
+      "displayDimensions": {
+        "width": 1100,
+        "height": 832
+      },
+      "bytes": 57102,
+      "sha256": "7a31fbc2fabdc3f530d1478a319f4309547bb7610dfca0ab7b22fb0440cb6abd",
+      "modification": "Resized without crop and converted to WebP."
+    },
+    {
+      "file": "assets/helical-cell-assemblies/63698-fig4.webp",
+      "article": "63698",
+      "figure": "Figure 4",
+      "doi": "10.7554/eLife.63698",
+      "source": "https://elifesciences.org/articles/63698#fig4",
+      "originalImage": "https://iiif.elifesciences.org/lax/63698%2Felife-63698-fig4-v3.tif/full/full/0/default.jpg",
+      "credit": "Helen Schmidt, Andrea Putnam ... Geraldine Seydoux",
+      "year": "2021",
+      "license": "CC-BY-4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+      "originalDimensions": {
+        "width": 2505,
+        "height": 1812
+      },
+      "displayDimensions": {
+        "width": 1100,
+        "height": 796
+      },
+      "bytes": 72236,
+      "sha256": "b8766663e7f7595c0f8b26815ec2d0cf72a6cfad689c5d6ce110c2d6f3a383c7",
+      "modification": "Resized without crop and converted to WebP."
+    },
+    {
+      "file": "assets/helical-cell-assemblies/06807-fig3.webp",
+      "article": "06807",
+      "figure": "Figure 3",
+      "doi": "10.7554/eLife.06807",
+      "source": "https://elifesciences.org/articles/06807#fig3",
+      "originalImage": "https://iiif.elifesciences.org/lax/06807%2Felife-06807-fig3-v1.tif/full/full/0/default.jpg",
+      "credit": "Sonja Kroschwald, Shovamayee Maharana ... Simon Alberti",
+      "year": "2015",
+      "license": "CC-BY-4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+      "originalDimensions": {
+        "width": 3146,
+        "height": 2073
+      },
+      "displayDimensions": {
+        "width": 1100,
+        "height": 725
+      },
+      "bytes": 57938,
+      "sha256": "a8fc3e5e25632b98249910bac9f95a1000c7df72a51c77e37d958c41f33c8bfb",
+      "modification": "Resized without crop and converted to WebP."
+    },
+    {
+      "file": "assets/helical-cell-assemblies/06807-fig8.webp",
+      "article": "06807",
+      "figure": "Figure 8",
+      "doi": "10.7554/eLife.06807",
+      "source": "https://elifesciences.org/articles/06807#fig8",
+      "originalImage": "https://iiif.elifesciences.org/lax/06807%2Felife-06807-fig8-v1.tif/full/full/0/default.jpg",
+      "credit": "Sonja Kroschwald, Shovamayee Maharana ... Simon Alberti",
+      "year": "2015",
+      "license": "CC-BY-4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+      "originalDimensions": {
+        "width": 3138,
+        "height": 1915
+      },
+      "displayDimensions": {
+        "width": 1100,
+        "height": 671
+      },
+      "bytes": 67246,
+      "sha256": "42e1ee153b88f4cb24d7f1c437c9f3254de4f79d23e269c05abff7caba271303",
+      "modification": "Resized without crop and converted to WebP."
+    },
+    {
+      "file": "assets/helical-cell-assemblies/56525-fig1.webp",
+      "article": "56525",
+      "figure": "Figure 1",
+      "doi": "10.7554/eLife.56525",
+      "source": "https://elifesciences.org/articles/56525#fig1",
+      "originalImage": "https://iiif.elifesciences.org/lax/56525%2Felife-56525-fig1-v2.tif/full/full/0/default.jpg",
+      "credit": "Wenmin Xing, Denise Muhlrad ... Michael K Rosen",
+      "year": "2020",
+      "license": "CC-BY-4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+      "originalDimensions": {
+        "width": 1666,
+        "height": 2336
+      },
+      "displayDimensions": {
+        "width": 1100,
+        "height": 1542
+      },
+      "bytes": 66798,
+      "sha256": "9748c64e125285169afe31521bad9ac8cc9a195cf7100cc9078f5c118af0da3d",
+      "modification": "Resized without crop and converted to WebP."
+    },
+    {
+      "file": "assets/helical-cell-assemblies/56525-fig1s1.webp",
+      "article": "56525",
+      "figure": "Figure 1—figure supplement 1",
+      "doi": "10.7554/eLife.56525",
+      "source": "https://elifesciences.org/articles/56525#fig1s1",
+      "originalImage": "https://iiif.elifesciences.org/lax/56525%2Felife-56525-fig1-figsupp1-v2.tif/full/full/0/default.jpg",
+      "credit": "Wenmin Xing, Denise Muhlrad ... Michael K Rosen",
+      "year": "2020",
+      "license": "CC-BY-4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+      "originalDimensions": {
+        "width": 2323,
+        "height": 2721
+      },
+      "displayDimensions": {
+        "width": 1100,
+        "height": 1288
+      },
+      "bytes": 83362,
+      "sha256": "f749fbe737ed24bc85c6c3bb70ada668823f5a5cef38b155c8fd99e2456bb6d2",
+      "modification": "Resized without crop and converted to WebP."
     }
   ]
 }
