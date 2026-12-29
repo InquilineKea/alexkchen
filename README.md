@@ -50,3 +50,5 @@ The How I think tab combines the two editable personal sections above; old `#car
 ### Research Navigator
 
 [Public cross-portfolio search](https://thealexkchen.github.io/research-navigator.html) indexes the project catalog, Fieldbook, public note titles and historical works. The original home command palette now also includes projects, guided experiments and historical work. The static HTML is crawlable, and saved links remain browser-local. `research-catalog.js` supplies the home palette.
+
+[Research Evidence Lab](https://thealexkchen.github.io/research-evidence.html) compares 11 campaigns under an explicitly bounded deterministic contrast; data is in research-evidence.json. No pooling of heterogeneous units or clinical inference.
