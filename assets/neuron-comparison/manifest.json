@@ -1,0 +1,112 @@
+{
+  "description": "Publisher-derived previews; full figure dimensions are IIIF info.json metadata. Licensed article figures, no edits other than scaling and JPEG delivery.",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "plates": [
+    {
+      "path": "assets/neuron-comparison/07871-fig2.jpg",
+      "credit": "Mu et al. (2015), Fig. 2",
+      "description": "Electron microscopy of labeled newborn granule-cell dendrites: shaft contacts, filopodia, thin and mushroom spines. Panel scale bars 1 µm. Dark immunolabel identifies GFP-positive structures; the neighboring axonal terminals contain presynaptic vesicles.",
+      "article": "https://doi.org/10.7554/eLife.07871",
+      "source_url": "https://iiif.elifesciences.org/lax/07871%2Felife-07871-fig2-v1.tif/full/1400,/0/default.jpg",
+      "full_resolution_url": "https://iiif.elifesciences.org/lax/07871%2Felife-07871-fig2-v1.tif/full/full/0/default.jpg",
+      "original_dimensions": [
+        3138,
+        2493
+      ],
+      "preview_width": 1400,
+      "git_blob_sha": "c7c9ba013338b7954835ee32f51abee81edd22a5",
+      "xml_license_evidence": "https://raw.githubusercontent.com/elifesciences/elife-article-xml/master/articles/elife-07871-v1.xml"
+    },
+    {
+      "path": "assets/neuron-comparison/07871-fig3.jpg",
+      "credit": "Mu et al. (2015), Fig. 3",
+      "description": "Bcl2 rescue of NR1-deficient birthdated mouse granule cells separates survival from morphology. Dendritic traces and spine measurements expose a defect that counting survivors alone would hide.",
+      "article": "https://doi.org/10.7554/eLife.07871",
+      "source_url": "https://iiif.elifesciences.org/lax/07871%2Felife-07871-fig3-v1.tif/full/1400,/0/default.jpg",
+      "full_resolution_url": "https://iiif.elifesciences.org/lax/07871%2Felife-07871-fig3-v1.tif/full/full/0/default.jpg",
+      "original_dimensions": [
+        4183,
+        3387
+      ],
+      "preview_width": 1400,
+      "git_blob_sha": "fb7216544dd3308a54c0c85273a34f0a460f9bbf",
+      "xml_license_evidence": "https://raw.githubusercontent.com/elifesciences/elife-article-xml/master/articles/elife-07871-v1.xml"
+    },
+    {
+      "path": "assets/neuron-comparison/62944-fig3.jpg",
+      "credit": "Yap et al. (2020), Fig. 3",
+      "description": "Time-lapse microscopy of mouse organotypic hippocampal slices: gain and loss of synaptopodin (SP) in individual spines accompanies changes in head size. Colors show markers, not synaptic strength.",
+      "article": "https://doi.org/10.7554/eLife.62944",
+      "source_url": "https://iiif.elifesciences.org/lax/62944%2Felife-62944-fig3-v1.tif/full/1400,/0/default.jpg",
+      "full_resolution_url": "https://iiif.elifesciences.org/lax/62944%2Felife-62944-fig3-v1.tif/full/full/0/default.jpg",
+      "original_dimensions": [
+        1884,
+        1361
+      ],
+      "preview_width": 1400,
+      "git_blob_sha": "b5da7f543dc0ce64f746d2877414ddad8c890970",
+      "xml_license_evidence": "https://raw.githubusercontent.com/elifesciences/elife-article-xml/master/articles/elife-62944-v1.xml"
+    },
+    {
+      "path": "assets/neuron-comparison/62944-fig4.jpg",
+      "credit": "Yap et al. (2020), Fig. 4",
+      "description": "The same identified dendritic segment was repeatedly imaged over 14 days in organotypic mouse tissue. SP-positive states can change over time; new or missing structures can be followed at single-spine resolution.",
+      "article": "https://doi.org/10.7554/eLife.62944",
+      "source_url": "https://iiif.elifesciences.org/lax/62944%2Felife-62944-fig4-v1.tif/full/1400,/0/default.jpg",
+      "full_resolution_url": "https://iiif.elifesciences.org/lax/62944%2Felife-62944-fig4-v1.tif/full/full/0/default.jpg",
+      "original_dimensions": [
+        1832,
+        2851
+      ],
+      "preview_width": 1400,
+      "git_blob_sha": "88e2e802e7d3073af6af41f6621b468565a90c89",
+      "xml_license_evidence": "https://raw.githubusercontent.com/elifesciences/elife-article-xml/master/articles/elife-62944-v1.xml"
+    },
+    {
+      "path": "assets/neuron-comparison/62944-fig8.jpg",
+      "credit": "Yap et al. (2020), Fig. 8",
+      "description": "Afferent denervation model using transection of the entorhinal pathway in mouse slice culture. Survival curves quantify individual spine persistence and show why disappearance is a separate endpoint from shrinkage.",
+      "article": "https://doi.org/10.7554/eLife.62944",
+      "source_url": "https://iiif.elifesciences.org/lax/62944%2Felife-62944-fig8-v1.tif/full/1400,/0/default.jpg",
+      "full_resolution_url": "https://iiif.elifesciences.org/lax/62944%2Felife-62944-fig8-v1.tif/full/full/0/default.jpg",
+      "original_dimensions": [
+        1885,
+        2091
+      ],
+      "preview_width": 1400,
+      "git_blob_sha": "df692f3aadbda93385025d137d5a74bdf47c578f",
+      "xml_license_evidence": "https://raw.githubusercontent.com/elifesciences/elife-article-xml/master/articles/elife-62944-v1.xml"
+    },
+    {
+      "path": "assets/neuron-comparison/100390-fig5.jpg",
+      "credit": "Barzó et al. (2025), Fig. 5",
+      "description": "Human layer 2/3 pyramidal-cell 3D reconstructions, obtained from neurosurgical tissue across seven life stages. Whole arbor dimensions and branch counts are separate from submicron spine morphology.",
+      "article": "https://doi.org/10.7554/eLife.100390",
+      "source_url": "https://iiif.elifesciences.org/lax/100390%2Felife-100390-fig5-v1.tif/full/1400,/0/default.jpg",
+      "full_resolution_url": "https://iiif.elifesciences.org/lax/100390%2Felife-100390-fig5-v1.tif/full/full/0/default.jpg",
+      "original_dimensions": [
+        2205,
+        2246
+      ],
+      "preview_width": 1400,
+      "git_blob_sha": "c0b3a44eff0e049243db8c2a50ec1ccceeb37d3e",
+      "xml_license_evidence": "https://raw.githubusercontent.com/elifesciences/elife-article-xml/master/articles/elife-100390-v1.xml"
+    },
+    {
+      "path": "assets/neuron-comparison/100390-fig6.jpg",
+      "credit": "Barzó et al. (2025), Fig. 6",
+      "description": "High-resolution reconstructed human cortical pyramidal-cell spines comparing infant and late-adulthood samples. The sampled cells are not repeat measurements of the same neuron, and the age comparison is very small.",
+      "article": "https://doi.org/10.7554/eLife.100390",
+      "source_url": "https://iiif.elifesciences.org/lax/100390%2Felife-100390-fig6-v1.tif/full/1400,/0/default.jpg",
+      "full_resolution_url": "https://iiif.elifesciences.org/lax/100390%2Felife-100390-fig6-v1.tif/full/full/0/default.jpg",
+      "original_dimensions": [
+        2205,
+        1784
+      ],
+      "preview_width": 1400,
+      "git_blob_sha": "14d5e7b7bb0aea542d3bf0419447e4924f4c3c9f",
+      "xml_license_evidence": "https://raw.githubusercontent.com/elifesciences/elife-article-xml/master/articles/elife-100390-v1.xml"
+    }
+  ]
+}
