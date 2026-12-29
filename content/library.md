@@ -18,6 +18,7 @@
 - [Favorite Questions on Quora — historical archive](https://thealexkchen.github.io/quora-favorite-questions.html)
 
 - [High-Expressiveness People Atlas](https://thealexkchen.github.io/#read/high-expressiveness-people-atlas)
+- [Donald W. Braben — Scientific Freedom: The Elixir of Civilization](https://doi.org/10.1002/9780470245743) · [2008 ChemBioChem book review](https://doi.org/10.1002/cbic.200800670)
 - [My favorite books](https://www.alexkchen.com/Historical-Favorite-Books-Google-Books-3f9633681625814d863fd4645331f223)
 - [Questions to ask ANYONE](https://www.alexkchen.com/24563368162580a688a6f19da09c8aef)
 - [Sparsity](https://www.alexkchen.com/24063368162580aaabb4e7d59ff06a31)
