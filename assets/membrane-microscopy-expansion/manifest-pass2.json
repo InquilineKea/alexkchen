@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "description": "CC BY 4.0 publisher figures rehosted as whole WebP figures, not synthesized. Alpha-LFM CC BY-NC-ND source-only.",
+  "records": [
+    {
+      "key": "morandi-2022-fig4",
+      "imgkey": "fusion",
+      "category": "release",
+      "title": "EV fusion intermediates in cryo-EM and tomography",
+      "sample": "OVCAR-3 cell-derived EVs mixed with model liposomes • cryo-TEM & cryo-ET",
+      "scale": "Apposed membranes <2 nm apart define contact; use printed figure scale bars.",
+      "look": "Panels B–E show contact, hemifusion, initial pore and expanded pore; G reconstructs a lumen connection in 3D. Compare pH 5.0 and 7.4.",
+      "limit": "Model lipid vesicles at chosen pH, not a direct observation of uptake inside intact recipient cells or proof of EV origin. Static states are not individual trajectories.",
+      "credit": "Morandi et al. (2022), Extracellular vesicle fusion visualized by cryo-electron microscopy, PNAS Nexus · CC BY 4.0",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9802263/#fig4",
+      "original": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9802263.1/pgac156fig4.jpg",
+      "size": [
+        740,
+        934
+      ],
+      "source_sha256": "dbbb74d957438b88192d67d2e91e44857bc9ec8d9e90812942b03f84e8029dff",
+      "sha256": "c2f853f03afd3e9c2feb10f275a041ed3bbb3539cdc435c868280fd626a066fd",
+      "gitsha": "1faf5225f48852658a7af667de5c7edf26c74ca4",
+      "bytes": 222156,
+      "path": "assets/membrane-microscopy-expansion/morandi-2022-fig4.webp",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "key": "mathieu-2021-fig2",
+      "imgkey": "cd63fig2",
+      "category": "endosome",
+      "title": "CD63 and CD9 transit in overlapping but distinct compartments",
+      "sample": "HeLa live RUSH fluorescent transport and immunogold TEM",
+      "scale": "5 µm live z-projection; 10 µm fixed confocal; 10 nm and 15 nm immunogold labels; three live experiments and two EM replicates.",
+      "look": "Follow transient shared compartments, then compare membrane labels in EM and Rab7 overlap.",
+      "limit": "Tagged cargo can affect trafficking; transient colocalization and antibody labels cannot prove where every released EV formed.",
+      "credit": "Mathieu et al. (2021), Specificities of exosome versus small ectosome secretion revealed by live intracellular tracking of CD63 and CD9, Nature Communications · CC BY 4.0",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8289845/#Fig2",
+      "original": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8289845.1/41467_2021_24384_Fig2_HTML.jpg",
+      "size": [
+        781,
+        1075
+      ],
+      "source_sha256": "fa9b5b298ab058643d2d467eeba5f216596e5ecde9359e277044116ca0a11e17",
+      "sha256": "171dab68dfe4ac9b515f9f8d2391c6d0b039ca605f4b0e49ec4ce0492f625f75",
+      "gitsha": "b5972052ef01807050b6049f2c44c6db95121cab",
+      "bytes": 102756,
+      "path": "assets/membrane-microscopy-expansion/mathieu-2021-fig2.webp",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "key": "mathieu-2021-fig3",
+      "imgkey": "cd63fig3",
+      "category": "ectosome",
+      "title": "CD63 targeting mutation reroutes the reporter toward CD9",
+      "sample": "HeLa cells with synchronized release of CD63-WT, CD63-YA and CD9 reporters",
+      "scale": "5 µm time-lapse projections, 10 µm fixed images; 51 and 33 cells in two comparisons, 3 and 2 independent experiments.",
+      "look": "Compare the wild-type endosomal bias with the surface-stabilized CD63-YA mutant, then inspect how overlap evolves over time.",
+      "limit": "Perturbed tagged protein route is not particle-by-particle proof of origin; mutation and cell type matter.",
+      "credit": "Mathieu et al. (2021), Specificities of exosome versus small ectosome secretion revealed by live intracellular tracking of CD63 and CD9, Nature Communications · CC BY 4.0",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8289845/#Fig3",
+      "original": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8289845.1/41467_2021_24384_Fig3_HTML.jpg",
+      "size": [
+        799,
+        719
+      ],
+      "source_sha256": "69deaca7755cbf4d4d868ef4d23979b4851cf2fd7bd18291f20b8d72d8a40f6a",
+      "sha256": "6e0b24b9cd2aa5c41a09e8e0be6f69ed34cf70a6b0f523a98862abcde37372b9",
+      "gitsha": "d4b4a9d02e6054fc017ea0433bf101398e262157",
+      "bytes": 64964,
+      "path": "assets/membrane-microscopy-expansion/mathieu-2021-fig3.webp",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ]
+}
