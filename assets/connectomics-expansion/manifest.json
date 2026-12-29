@@ -1,0 +1,293 @@
+{
+  "schema": "cc-by-experimental-plates-v1",
+  "note": "Thirteen full source figures; original labels preserved, converted to resized WebP without cropping. 04889 fig12 is also independently used in cellular-compartment-microscopy.html. Figure 76664 fig3 is longitudinal measurement plot, not microscopy. Original SHA-256 computed from the retrieved JPEG; display SHA-256 from deployed WebP.",
+  "license": "CC BY 4.0",
+  "records": [
+    {
+      "article": "12059",
+      "figure": "fig1",
+      "attribution": "Schneider-Mizell et al.",
+      "year": "2016",
+      "source_article": "https://doi.org/10.7554/eLife.12059",
+      "source_figure": "https://elifesciences.org/articles/12059/figures#fig1",
+      "source_image": "https://iiif.elifesciences.org/lax/12059%2Felife-12059-fig1-v3.tif/full/full/0/default.jpg",
+      "original_size": [
+        1772,
+        924
+      ],
+      "display_size": [
+        1450,
+        756
+      ],
+      "bytes": 123884,
+      "source_sha256": "062d249223c39873693648688b85262fab97e66e20460602469109fd4df385a1",
+      "display_sha256": "fc48be3bac741ff2512c1389f62db89f572f31072739a31d41e729fee35ab529",
+      "git_blob": "a5a485d7d365ac9d3fa3f6131add02ae8f89f760",
+      "path": "assets/connectomics-expansion/12059-fig1.webp"
+    },
+    {
+      "article": "12059",
+      "figure": "fig1s1",
+      "attribution": "Schneider-Mizell et al.",
+      "year": "2016",
+      "source_article": "https://doi.org/10.7554/eLife.12059",
+      "source_figure": "https://elifesciences.org/articles/12059/figures#fig1s1",
+      "source_image": "https://iiif.elifesciences.org/lax/12059%2Felife-12059-fig1-figsupp1-v3.tif/full/full/0/default.jpg",
+      "original_size": [
+        1890,
+        1273
+      ],
+      "display_size": [
+        1180,
+        795
+      ],
+      "bytes": 192420,
+      "source_sha256": "c2b15d39bd35a54d62b0094ec445d64e55c5c85a689209fb4ea6a7f3bc614228",
+      "display_sha256": "120f7fe2a1df734bc4a492c4bbf653a45236bccd8aae74ba243260cd0b50dcfe",
+      "git_blob": "4bfc2afe19bf46b334523947fba003b5cb141cbb",
+      "path": "assets/connectomics-expansion/12059-fig1s1.webp"
+    },
+    {
+      "article": "35524",
+      "figure": "fig5",
+      "attribution": "Tsang et al.",
+      "year": "2018",
+      "source_article": "https://doi.org/10.7554/eLife.35524",
+      "source_figure": "https://elifesciences.org/articles/35524/figures#fig5",
+      "source_image": "https://iiif.elifesciences.org/lax/35524%2Felife-35524-fig5-v3.tif/full/full/0/default.jpg",
+      "original_size": [
+        4524,
+        4636
+      ],
+      "display_size": [
+        1152,
+        1180
+      ],
+      "bytes": 110310,
+      "source_sha256": "874c8e98e773000a698a7954b077b34bf41c0feb8785da67a51520f739a63874",
+      "display_sha256": "68475ab15a9c0bc494464b5cde28f98cb95866dac80508c56aa8a37bc13da466",
+      "git_blob": "fe30080454026ccfa9091bc1421f536595c204dd",
+      "path": "assets/connectomics-expansion/35524-fig5.webp"
+    },
+    {
+      "article": "29089",
+      "figure": "fig5",
+      "attribution": "Gerhard et al.",
+      "year": "2017",
+      "source_article": "https://doi.org/10.7554/eLife.29089",
+      "source_figure": "https://elifesciences.org/articles/29089/figures#fig5",
+      "source_image": "https://iiif.elifesciences.org/lax/29089%2Felife-29089-fig5-v2.tif/full/full/0/default.jpg",
+      "original_size": [
+        1507,
+        1507
+      ],
+      "display_size": [
+        1450,
+        1450
+      ],
+      "bytes": 109438,
+      "source_sha256": "31defc851288ec101cf4e1c99a1f6b743b640d689c41742ecca8cc538595ffe2",
+      "display_sha256": "22aabbef52fd29821d6bc7f49f37d43bfc055c093bc8b528c1785a461c45921f",
+      "git_blob": "c9cefb58f5308a33083f6ad6ae390260b6d40adc",
+      "path": "assets/connectomics-expansion/29089-fig5.webp"
+    },
+    {
+      "article": "04889",
+      "figure": "fig3",
+      "attribution": "Engel et al.",
+      "year": "2015",
+      "source_article": "https://doi.org/10.7554/eLife.04889",
+      "source_figure": "https://elifesciences.org/articles/04889/figures#fig3",
+      "source_image": "https://iiif.elifesciences.org/lax/04889%2Felife-04889-fig3-v2.tif/full/full/0/default.jpg",
+      "original_size": [
+        3156,
+        2577
+      ],
+      "display_size": [
+        1180,
+        964
+      ],
+      "bytes": 268756,
+      "source_sha256": "0ca201bee1b65ab2cb91aa00e54351431c919b69db24244b8f78b826fca67411",
+      "display_sha256": "c9054d3e06209b69af00c6b0fc0d70f9e2cf404f28ae98647588946b5236d767",
+      "git_blob": "58ab913447dcbc2320510d672d8150e64e6e5bfa",
+      "path": "assets/connectomics-expansion/04889-fig3.webp"
+    },
+    {
+      "article": "04889",
+      "figure": "fig12",
+      "attribution": "Engel et al.",
+      "year": "2015",
+      "source_article": "https://doi.org/10.7554/eLife.04889",
+      "source_figure": "https://elifesciences.org/articles/04889/figures#fig12",
+      "source_image": "https://iiif.elifesciences.org/lax/04889%2Felife-04889-fig12-v2.tif/full/full/0/default.jpg",
+      "original_size": [
+        3487,
+        3500
+      ],
+      "display_size": [
+        1176,
+        1180
+      ],
+      "bytes": 125388,
+      "source_sha256": "9e3d49879a18d2ae35d19fcec1e71d97c2d6eacf0ff9616deba1e6a1e60d329d",
+      "display_sha256": "4f813aaae692d7eec58b71bf80fa4cc17cc209edfef023f85eeba9c7d3b2e106",
+      "git_blob": "a9464a95b96d039689c7d39d12779aeb68217046",
+      "path": "assets/connectomics-expansion/04889-fig12.webp"
+    },
+    {
+      "article": "45919",
+      "figure": "fig7",
+      "attribution": "Gorelick et al.",
+      "year": "2019",
+      "source_article": "https://doi.org/10.7554/eLife.45919",
+      "source_figure": "https://elifesciences.org/articles/45919/figures#fig7",
+      "source_image": "https://iiif.elifesciences.org/lax/45919%2Felife-45919-fig7-v2.tif/full/full/0/default.jpg",
+      "original_size": [
+        2425,
+        1711
+      ],
+      "display_size": [
+        1180,
+        833
+      ],
+      "bytes": 101922,
+      "source_sha256": "0bfa5376468f6e6a4dcc3d9f4737b8fe139a25aea442099212143d03561f5b71",
+      "display_sha256": "3fdad53d8bede2735718723844bf561dc52fd4750881d3904a5827b5287e9553",
+      "git_blob": "7c13fa2fcf711ad6d615f51d5cafd1fc809c45ce",
+      "path": "assets/connectomics-expansion/45919-fig7.webp"
+    },
+    {
+      "article": "76120",
+      "figure": "fig1",
+      "attribution": "Dorkenwald, Turner, Macrina et al.",
+      "year": "2022",
+      "source_article": "https://doi.org/10.7554/eLife.76120",
+      "source_figure": "https://elifesciences.org/articles/76120/figures#fig1",
+      "source_image": "https://iiif.elifesciences.org/lax:76120%2Felife-76120-fig1-v2.tif/full/full/0/default.jpg",
+      "original_size": [
+        1861,
+        1936
+      ],
+      "display_size": [
+        1077,
+        1120
+      ],
+      "bytes": 205822,
+      "source_sha256": "c5b04a20bc3be8978c916a76fc3428b2f10371228dbe0af13b64f28dccd360d2",
+      "display_sha256": "b9b8ed2558f068b0abfaf4964f3308b8483b5d0785a9c802cd82aab729f4db9a",
+      "git_blob": "0c9c058decc8eb9f3164e6d28bd0c0badd417707",
+      "path": "assets/connectomics-expansion/76120-fig1.webp"
+    },
+    {
+      "article": "80445",
+      "figure": "fig10",
+      "attribution": "Pribbenow et al.",
+      "year": "2022",
+      "source_article": "https://doi.org/10.7554/eLife.80445",
+      "source_figure": "https://elifesciences.org/articles/80445/figures#fig10",
+      "source_image": "https://iiif.elifesciences.org/lax:80445%2Felife-80445-fig10-v2.tif/full/full/0/default.jpg",
+      "original_size": [
+        2214,
+        3178
+      ],
+      "display_size": [
+        975,
+        1400
+      ],
+      "bytes": 105152,
+      "source_sha256": "8f3c01222a9a779f4c666f964e723de3789ca63359cd63cd261c00aec2b6fb9a",
+      "display_sha256": "f4e64faa91e16cdd42188cf121f5aa0f8ada3d513a1bcc1d66fc35bde988fcfb",
+      "git_blob": "2c96594d0efe01e463d21d116a3401b2d93cf1bd",
+      "path": "assets/connectomics-expansion/80445-fig10.webp"
+    },
+    {
+      "article": "66039",
+      "figure": "fig3",
+      "attribution": "Hulse, Haberkern, Franconville et al.",
+      "year": "2021",
+      "source_article": "https://doi.org/10.7554/eLife.66039",
+      "source_figure": "https://elifesciences.org/articles/66039/figures#fig3",
+      "source_image": "https://iiif.elifesciences.org/lax:66039%2Felife-66039-fig3-v4.tif/full/full/0/default.jpg",
+      "original_size": [
+        2192,
+        2008
+      ],
+      "display_size": [
+        1400,
+        1282
+      ],
+      "bytes": 127560,
+      "source_sha256": "cfc5c03aef820519d5c718ab1e43b4781c104d6638f50eab83af577334910816",
+      "display_sha256": "ad1cb420331e352f2b8b896f719f203d112eca1413e9322fe2e7ea853d3e74a0",
+      "git_blob": "97bc676dc89b3a571f8ee765673d6da31419bbde",
+      "path": "assets/connectomics-expansion/66039-fig3.webp"
+    },
+    {
+      "article": "68946",
+      "figure": "fig3",
+      "attribution": "Lucas et al.",
+      "year": "2021",
+      "source_article": "https://doi.org/10.7554/eLife.68946",
+      "source_figure": "https://elifesciences.org/articles/68946/figures#fig3",
+      "source_image": "https://iiif.elifesciences.org/lax/68946%2Felife-68946-fig3-v2.tif/full/full/0/default.jpg",
+      "original_size": [
+        1745,
+        1876
+      ],
+      "display_size": [
+        1302,
+        1400
+      ],
+      "bytes": 139354,
+      "source_sha256": "8d3c338edb13c7bd6c9a9730b17c2cc71d0ba35ebfa6d33392eff836ab6b6c1d",
+      "display_sha256": "43192b75bf7d86665aeed64f0f1a0fdb253279edb80e3e73e83cd10e9b95c5cb",
+      "git_blob": "21616ac6f3b38a850e95498a45bf286997421592",
+      "path": "assets/connectomics-expansion/68946-fig3.webp"
+    },
+    {
+      "article": "64901",
+      "figure": "fig1",
+      "attribution": "Odermatt et al.",
+      "year": "2021",
+      "source_article": "https://doi.org/10.7554/eLife.64901",
+      "source_figure": "https://elifesciences.org/articles/64901/figures#fig1",
+      "source_image": "https://iiif.elifesciences.org/lax/64901%2Felife-64901-fig1-v2.tif/full/full/0/default.jpg",
+      "original_size": [
+        2598,
+        2128
+      ],
+      "display_size": [
+        1400,
+        1147
+      ],
+      "bytes": 95110,
+      "source_sha256": "5e67157560fc9e64f891f09648b49c0d34b7cb4dd21768961e69d85df57eeb1c",
+      "display_sha256": "55902f921763b92034a2633bf8a68ea062feb9d43bb5d7fa9ec9ccdf214b3f07",
+      "git_blob": "e5beb05faedcc84e784355a751d8459894ba8a02",
+      "path": "assets/connectomics-expansion/64901-fig1.webp"
+    },
+    {
+      "article": "76664",
+      "figure": "fig3",
+      "attribution": "Miettinen et al.",
+      "year": "2022",
+      "source_article": "https://doi.org/10.7554/eLife.76664",
+      "source_figure": "https://elifesciences.org/articles/76664/figures#fig3",
+      "source_image": "https://iiif.elifesciences.org/lax/76664%2Felife-76664-fig3-v1.tif/full/full/0/default.jpg",
+      "original_size": [
+        1755,
+        1438
+      ],
+      "display_size": [
+        1400,
+        1147
+      ],
+      "bytes": 142390,
+      "source_sha256": "4fb5ec124bc25d40d254b2158a53d3a5a221f94e0ebc961a503ab2747e6566c3",
+      "display_sha256": "9aacb503124ba83d3271d7c2d9c244b988dd108443d57ba84f7bab2124c3b7ca",
+      "git_blob": "689d5701b72ef821b05dfdcf82db7087a64619ce",
+      "path": "assets/connectomics-expansion/76664-fig3.webp"
+    }
+  ]
+}
