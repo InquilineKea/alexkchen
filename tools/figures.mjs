@@ -106,3 +106,12 @@ for (const k of ['chemical-bias-atlas', 'dendrite-spine-atlas', 'dopamine-workbe
   s = put(s, 'menu', ['after', '<head>'], '<style>nav a[aria-current=page]{font-weight:700;text-decoration:none;opacity:.75}</style>', f);
   if (s !== was) { fs.writeFileSync(P(f), s); console.log('menu', f); }
 }
+
+// Link cards: a picture for pages that had none. A page with its own og:image is left alone.
+const CARD = f => /^mnp-/.test(f) ? 'img/share/mnp-atlas.jpg' : /^quora-|^ai-epistemics/.test(f) ? 'img/share/quora.jpg' : f === 'research-workflows.html' ? 'img/share/research-workflows.jpg' : f === 'historical-work/tidally-locked-planet-slides.html' ? 'historical-work/img/locked-temperature.webp' : /^historical-work\//.test(f) ? 'preview.png' : null;
+for (const f of [...fs.readdirSync(root), ...fs.readdirSync(P('historical-work')).map(f => 'historical-work/' + f)].filter(f => f.endsWith('.html')).sort()) {
+  const c = CARD(f); if (!c) continue; let s = read(f); const was = s, bare = strip(s, 'card'); if (/og:image/.test(bare)) continue;
+  const t = (s.match(/<title>([\s\S]*?)<\/title>/) || [])[1]?.replace(/"/g, '&quot;'), d = (s.match(/<meta name="?description"? content="([^"]*)"/) || [])[1];
+  s = put(s, 'card', ['after', '</title>'], (/og:title/.test(bare) ? '' : `<meta property="og:title" content="${t}">`) + (d && !/og:description/.test(bare) ? `<meta property="og:description" content="${d}">` : '') + `<meta property="og:image" content="https://thealexkchen.github.io/${c}">` + (/twitter:card/.test(bare) ? '' : '<meta name="twitter:card" content="summary_large_image">'), f);
+  if (s !== was) { fs.writeFileSync(P(f), s); console.log('card', f); }
+}

@@ -45,7 +45,7 @@ The How I think tab combines the two editable personal sections above; old `#car
 
 ### Research Fieldbook
 
-[17 guided public experiments](https://thealexkchen.github.io/guided-experiments.html) share precise entry points, steps, evidence boundaries and related works. Generate the static guide with `node tools/guided-experiments.mjs`. Progress and notes remain browser-local.
+[21 guided public experiments](https://thealexkchen.github.io/guided-experiments.html) share precise entry points, steps, evidence boundaries and related works. Generate the static guide with `node tools/guided-experiments.mjs`. Progress and notes remain browser-local.
 
 ### Research Navigator
 
