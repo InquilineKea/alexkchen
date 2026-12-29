@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Neutron star simulator</title>
+<meta name="description" content="Slice open a pulsar or a magnetar, dive into live molecular dynamics of nuclear pasta, and set off a starquake you can watch, measure and hear.">
+<link rel="canonical" href="https://thealexkchen.github.io/neutron-star/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website"><meta property="og:title" content="Neutron star simulator"><meta property="og:description" content="Slice open a pulsar or a magnetar, dive into live molecular dynamics of nuclear pasta, and set off a starquake you can watch, measure and hear.">
+<meta property="og:url" content="https://thealexkchen.github.io/neutron-star/"><meta property="og:image" content="https://thealexkchen.github.io/neutron-star/preview.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#062a30;--deep:#041d22;--pan:#0b3b42;--line:#1d5a61;--ink:#fbf1d9;--dim:#b4cfc9;--tom:#ff6140;--dur:#f3c766;--tea:#7fd6cc}
+*{box-sizing:border-box;min-width:0}html,body{height:100%}
+body{margin:0;color-scheme:dark;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,"Segoe UI",sans-serif;overflow:hidden}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:600;line-height:1.05;margin:0;text-wrap:balance}
+p{margin:0 0 10px;max-width:66ch}a{color:var(--tea)}
+button{font:600 16px/1.1 Barlow,sans-serif;color:var(--ink);background:var(--line);border:0;border-radius:6px;min-height:44px;padding:8px 14px;cursor:pointer}
+button[aria-pressed=true],button[aria-selected=true]{background:var(--ink);color:#0a2e33}
+:focus-visible{outline:3px solid var(--dur);outline-offset:2px}
+input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--tom);background:none}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+#app{height:100%;display:grid;grid-template:minmax(0,1fr) minmax(0,42%)/minmax(0,1fr)}
+#stage{position:relative;overflow:hidden;background:var(--deep);touch-action:none;user-select:none;-webkit-user-select:none}
+#gl{position:absolute;inset:0;width:100%;height:100%;display:block;cursor:grab}
+#top{position:absolute;left:16px;top:12px;pointer-events:none;right:92px}
+#top h1{font-size:clamp(26px,4.4vw,46px)}#clock,#spinT{margin:3px 0 0;font-size:14px;line-height:1.3;font-weight:500;color:var(--dim)}#spinT{color:var(--ink)}#clock.slow{color:var(--dur)}
+#lens{position:absolute;left:12px;bottom:12px;width:clamp(118px,30%,300px);aspect-ratio:1;background:none;border:2px solid var(--ink);border-radius:0;padding:0;display:flex;align-items:flex-end}
+#lens span{background:var(--ink);color:#0a2e33;font-size:14px;padding:5px 9px;width:100%;text-align:left}
+#rail{position:absolute;right:8px;top:12px;bottom:12px;width:76px;cursor:ns-resize;touch-action:none}
+#rail div{position:absolute;left:0;right:0;font:600 14px/1 "Barlow Condensed",sans-serif;color:#072a30;padding:5px 7px;overflow:hidden}
+#rail i{position:absolute;left:-10px;right:-4px;height:4px;margin-top:-2px;background:#fff;box-shadow:0 0 0 2px #04181c;pointer-events:none}
+#rail i::before{content:"";position:absolute;left:-9px;top:-7px;border:9px solid transparent;border-left-color:#fff;border-right:0}
+#verdict{position:absolute;left:16px;right:96px;top:92px;max-width:430px;font-size:15px;font-weight:500;line-height:1.3;pointer-events:none;transition:opacity .4s;text-shadow:0 0 8px #041d22,0 0 3px #041d22,0 1px 2px #041d22}
+#verdict b{font:700 clamp(28px,4vw,44px)/1 "Barlow Condensed","Arial Narrow",sans-serif;display:block;color:var(--dur)}
+#top{text-shadow:0 0 8px #041d22,0 0 3px #041d22}
+@media(min-width:861px){#app{grid-template:minmax(0,1fr)/392px minmax(0,1fr)}#stage{grid-column:2;grid-row:1}#panel{grid-column:1;grid-row:1}#top{left:24px;top:20px}#lens{left:24px;bottom:24px}#rail{right:20px;top:20px;bottom:20px;width:112px}#rail div{font-size:17px;padding:8px 10px}#verdict{left:24px;top:138px}}
+</style>
+<main id="app">
+<section id="stage" aria-label="3D view">
+<canvas id="gl" tabindex="0" aria-label="Cutaway neutron star. Drag to turn, pinch or scroll to zoom, tap the cut face to move the probe."></canvas>
+<header id="top"><h1>Neutron star</h1><p id="spinT"></p><p id="clock">Warming up</p></header>
+<div id="verdict" role="status" style="opacity:0"></div>
+<button id="lens"><span id="lensT">Dive in</span></button>
+<div id="rail" role="slider" tabindex="0" aria-label="Probe depth" aria-valuemin="0" aria-valuemax="100"></div>
+</section>
+<style>
+#panel{display:flex;flex-direction:column;background:var(--bg);overflow:hidden}
+#act{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 14px;align-items:center;padding:8px 16px;background:var(--pan)}
+#boom{background:var(--tom);color:#210702;font:700 22px/1 "Barlow Condensed",sans-serif;padding:12px 18px;min-height:52px}#boom:disabled{background:#8a4636;color:#ffe3d6;cursor:default}
+#act label{font-size:14px;color:var(--dim);line-height:1.2}#act output{color:var(--ink);font-weight:600}#act input{height:30px}
+#tabs{display:flex;background:var(--pan);padding:0 10px 8px;gap:4px;overflow-x:auto}#tabs button{flex:1 0 auto;background:none;padding:8px 10px;font-size:15px}#tabs button[aria-selected=true]{background:var(--ink)}
+.tab{flex:1;overflow-y:auto;padding:16px 16px 28px}.tab h2{font-size:32px;margin-bottom:8px}.tab h3{font-size:21px;margin:20px 0 6px}
+dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 16px;margin:0 0 14px}dt{font-size:14px;color:var(--dim);line-height:1.2}dd{margin:0;font:600 23px/1.15 "Barlow Condensed",sans-serif}
+.row{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}.f{display:block;font-size:15px;margin-bottom:4px}.f output{float:right;font-weight:600}
+.f input{display:block}canvas.g{width:100%;height:132px;display:block;background:var(--deep)}.cap{font-size:14px;color:var(--dim);margin:6px 0 14px}
+.chk{display:flex;gap:10px;align-items:center;min-height:44px;font-size:16px}.chk input{width:22px;height:22px;accent-color:var(--tom);flex:none}
+ul{margin:0 0 12px;padding-left:20px}li{margin-bottom:7px}
+</style>
+<section id="panel">
+<div id="act"><button id="boom">Starquake</button><label for="wind">Strain stored in the crust <output id="windO"></output><input id="wind" type="range" min="0" max="100" value="82"></label></div>
+<div id="tabs" role="tablist"><button role="tab" data-t="in" aria-selected="true">Inside</button><button role="tab" data-t="st" aria-selected="false">Star</button><button role="tab" data-t="qk" aria-selected="false">Quake</button><button role="tab" data-t="re" aria-selected="false">What’s real</button></div>
+
+<div class="tab" id="t-in"><h2 id="lyr"></h2><dl id="stats"></dl><p id="txt"></p>
+<div class="row"><button id="up">Shallower</button><button id="dn">Deeper</button></div>
+<div id="pc" hidden>
+<div class="row"><button id="shear" aria-pressed="false">Shear it</button><button id="fly" aria-pressed="false">Fly inside</button><button id="nuc" aria-pressed="false">Show nucleons</button><button id="fresh">Fresh plate</button></div>
+<label class="f" for="sq">Squeeze <output id="sqO"></output><input id="sq" type="range" min="0.01" max="0.12" step="0.001" value="0.05"></label>
+<label class="f" for="tp">Heat <output id="tpO"></output><input id="tp" type="range" min="0.4" max="6" step="0.1" value="1"></label>
+<p class="cap" id="mdO"></p></div>
+<div id="hc" hidden><div class="row" id="hyps"></div><p id="hypT"></p></div>
+</div>
+
+<div class="tab" id="t-st" hidden><h2 id="obj"></h2><p id="objT"></p><div class="row" id="pre"></div>
+<label class="f" for="mass">Mass <output id="massO"></output><input id="mass" type="range" min="1" max="2.04" step="0.01" value="1.4"></label>
+<label class="f" for="fld">Magnetic field at the pole <output id="fldO"></output><input id="fld" type="range" min="8" max="15.5" step="0.05" value="15.3"></label>
+<label class="f" for="per">One turn takes <output id="perO"></output><input id="per" type="range" min="-2.8" max="1.1" step="0.01" value="0.878"></label>
+<label class="f" for="sig">Crust snaps at a strain of <output id="sigO"></output><input id="sig" type="range" min="-4.5" max="-0.8" step="0.05" value="-1"></label>
+<h3>What that star looks like</h3><dl id="body"></dl>
+<label class="chk"><input type="checkbox" id="spin" checked>Spin</label><label class="chk"><input type="checkbox" id="cut" checked>Slice it open</label><label class="chk"><input type="checkbox" id="lin" checked>Magnetic field lines</label><label class="chk"><input type="checkbox" id="true">True crust thickness (it gets very thin)</label><label class="chk"><input type="checkbox" id="auto" checked>Let stress build by itself</label></div>
+
+<div class="tab" id="t-qk" hidden><h3 style="margin-top:0">Seismometer</h3><canvas class="g" id="cS"></canvas><p class="cap">0.7 seconds of star time across. Tap the crust to move the instrument.</p>
+<h2 id="qH">No quake yet</h2><p id="qT">Hit Starquake, or wait: stress builds and small patches slip on their own.</p>
+<div class="row"><button id="hear">Hear it, true pitch</button><button id="hear6">6× faster, for phone speakers</button></div>
+<h3>Notes the crust is ringing at</h3><canvas class="g" id="cF"></canvas><p class="cap">Lower ticks: predicted crust modes for this star. Upper ticks: frequencies seen in the December 2004 flare of SGR 1806−20 (18, 26, 30, 92.5 and 150 Hz).</p>
+<div id="lcB"><h3>What an X-ray telescope would see</h3><canvas class="g" id="cL"></canvas><p class="cap">Brightness on a log scale over 400 seconds. The spikes in the tail are the star turning.</p></div>
+<h3>Every quake so far</h3><canvas class="g" id="cC"></canvas><p class="cap" id="catT"></p></div>
+
+<div class="tab" id="t-re" hidden><h2>What’s real here</h2>
+<h3>Computed as you watch</h3><ul>
+<li>The star’s structure. General-relativistic hydrostatic balance with the SLy equation of state. It gives 11.7 km at 1.4 solar masses and tops out at 2.05.</li>
+<li>The pasta. Molecular dynamics of 4,000 nucleons with the force law and constants of the Indiana group’s papers. Nobody draws the shapes. Neutrons and protons stick, protons push each other apart, and the shapes fall out.</li>
+<li>The quake. Each of 10,242 crust patches snaps at its breaking strain and dumps stress on its neighbours. Shear waves then run through the crust at a speed worked out from its stiffness.</li></ul>
+<h3>Bent to fit a screen</h3><ul>
+<li>The live pasta has 40% protons, like the published runs. Real inner crust has a few percent, which narrows the pasta zone, and the SLy model itself predicts almost none. I spread the full menu over the pasta layer.</li>
+<li>The crust is drawn thicker than life unless you tick true thickness. Nuclei in the shallow crust are drawn oversized.</li>
+<li>Flare size is the magnetic stress the crust was holding back, summed over the patches that broke. The light curve’s shape is modelled on 2004. The core pictures are illustrations.</li>
+<li>The slice stays facing you while the star turns through it. Spin runs in real time when an eye can follow it. A pulsar is far too fast, so it’s slowed, and the line under the title says by how much.</li>
+<li>The buried field is set to four times the polar one. Nobody has measured it.</li></ul>
+<h3>Genuinely unknown</h3><ul><li>What the inner core is made of.</li><li>Whether giant flares start in the crust or in the magnetosphere above it.</li><li>Whether ordinary pulsars quake at all. Try the Crab.</li></ul>
+<h3>Read the originals</h3><ul>
+<li><a href="https://astrobites.org/2017/10/05/nuclear-pasta-in-neutron-stars/">Astrobites on nuclear pasta</a>, where this started</li>
+<li><a href="https://arxiv.org/abs/1606.03646">Caplan &amp; Horowitz, Astromaterial science and nuclear pasta</a></li>
+<li><a href="https://arxiv.org/abs/1307.1678">Schneider et al., Nuclear pasta formation</a> (the force law)</li>
+<li><a href="https://arxiv.org/abs/1807.02557">Caplan et al., The elasticity of nuclear pasta</a></li>
+<li><a href="https://arxiv.org/abs/0904.1986">Horowitz &amp; Kadau, Breaking strain of neutron star crust</a></li>
+<li><a href="https://arxiv.org/abs/1412.5852">Lander et al., Magnetically driven crustquakes</a></li>
+<li><a href="https://arxiv.org/abs/astro-ph/0608463">Strohmayer &amp; Watts, The 2004 hyperflare</a></li></ul></div>
+</section></main>
+<script src="phys.js"></script><script src="quake.js"></script><script src="pasta-data.js"></script><script src="scene.js"></script><script src="app.js"></script>
+</body></html>
