@@ -335,7 +335,7 @@
       "effort": {
         "commits": 4,
         "days": 3,
-        "hours": 2.0,
+        "hours": 2,
         "first": "2026-12-12",
         "last": "2026-12-28",
         "placed": 4,
@@ -513,7 +513,7 @@
       "effort": {
         "commits": 51,
         "days": 2,
-        "hours": 11.0,
+        "hours": 11,
         "first": "2026-12-27",
         "last": "2026-12-28"
       },
@@ -567,6 +567,18 @@
         {
           "label": "Marker evidence laboratory",
           "url": "https://inquilinekea.github.io/ev-atlas/?tab=markers"
+        },
+        {
+          "label": "Origin audit",
+          "url": "https://inquilinekea.github.io/ev-atlas/?tab=classification&ev=exo-s&cl-origin=unresolved#origin-audit"
+        },
+        {
+          "label": "EV quality audit",
+          "url": "https://inquilinekea.github.io/ev-atlas/library/quality-audit.html"
+        },
+        {
+          "label": "EV aging evidence",
+          "url": "https://inquilinekea.github.io/ev-atlas/library/aging-ev-evidence.html"
         }
       ],
       "family": "neural",
@@ -620,7 +632,7 @@
       "title": "Swarm Topology Atlas",
       "url": "https://inquilinekea.github.io/swarm-topology-atlas/",
       "code": "https://github.com/InquilineKea/swarm-topology-atlas",
-      "description": "Interactive agent-network topology, OpenAI and Hugging Face delegation models, and the Caltech CoMO learning mechanism. Simulate task graphs, race conditions, queues, lock deadlock and outages; compute Hodge flows, controllability, non-normal response, policy phase diagrams and matched robustness benchmarks. Synthetic coordination experiments, not measured LLM behavior.",
+      "description": "Interactive agent-network topology, OpenAI and Hugging Face delegation models, and the Caltech CoMO learning mechanism. Simulate task graphs, race conditions, queues, lock deadlock and outages; compute Hodge flows, controllability, non-normal response, policy phase diagrams and matched robustness benchmarks. Synthetic coordination experiments, not measured LLM behavior. Includes source-linked research-system case studies and literature-audit architecture.",
       "extraLinks": [
         {
           "label": "Fieldbook experiment",
@@ -633,6 +645,14 @@
         {
           "label": "Swarm control atlas",
           "url": "https://inquilinekea.github.io/swarm-topology-atlas/control.html"
+        },
+        {
+          "label": "Research audit swarms",
+          "url": "https://inquilinekea.github.io/swarm-topology-atlas/science-audit.html"
+        },
+        {
+          "label": "Mathematics & science catalog",
+          "url": "https://inquilinekea.github.io/swarm-topology-atlas/?group=science#systems-catalog"
         }
       ],
       "family": "systems",
@@ -656,7 +676,12 @@
       "url": "https://inquilinekea.github.io/planet-climate-lab/",
       "code": "https://github.com/InquilineKea/planet-climate-lab",
       "description": "A small climate model on a globe. Move the continents, change the star or slow the planet’s spin, and watch the weather settle.",
-      "extraLinks": [],
+      "extraLinks": [
+        {
+          "label": "Interactive simulation",
+          "url": "https://inquilinekea.github.io/planet-climate-lab/web/"
+        }
+      ],
       "family": "systems",
       "kind": "Physical simulation",
       "evidence": "Idealized physics model; not a measured physical specimen or forecast.",
@@ -791,7 +816,7 @@
       "effort": {
         "commits": 2,
         "days": 2,
-        "hours": 1.0,
+        "hours": 1,
         "first": "2026-11-01",
         "last": "2026-12-28"
       }
@@ -856,21 +881,21 @@
     {
       "key": "hyp-pucker-benchmark-continuation",
       "title": "Hydroxyproline force-field benchmark",
-      "url": "https://github.com/InquilineKea/hyp-pucker-benchmark-continuation",
+      "url": "https://inquilinekea.github.io/hyp-pucker-benchmark-continuation/",
       "code": "https://github.com/InquilineKea/hyp-pucker-benchmark-continuation",
       "description": "Completed hydroxyproline force-field benchmark: full 73/73 DFT ledger plus 200 ns explicit-water pucker MD — extends scienceclaw-hackathon-2026 PR #12",
       "extraLinks": [],
       "family": "molecular",
-      "kind": "Research code",
-      "evidence": "Research and computational model; see source methods.",
-      "status": "Repository only",
+      "kind": "Computational benchmark",
+      "evidence": "Computed relative energies and MD trajectories; compare force-field behavior under the stated protocols.",
+      "status": "Page reachable",
       "lastPush": "2026-12-28",
       "showcaseTier": "selected",
-      "summary": "Code and data for the completed benchmark: 73 of 73 quantum calculations and 200 ns in water.",
+      "summary": "Explore the completed benchmark: 73 of 73 quantum calculations and 200 ns in water.",
       "effort": {
         "commits": 2,
         "days": 2,
-        "hours": 1.0,
+        "hours": 1,
         "first": "2026-12-24",
         "last": "2026-12-28"
       }
@@ -971,18 +996,18 @@
     },
     {
       "key": "quinone-atlas",
-      "title": "Quinone atlas — source code",
-      "url": "https://github.com/InquilineKea/quinone-atlas",
+      "title": "Quinone Atlas",
+      "url": "https://inquilinekea.github.io/quinone-atlas/",
       "code": "https://github.com/InquilineKea/quinone-atlas",
       "description": "Standalone quinone explorer with 3D structures, redox reaction maps and source-qualified kinetics.",
       "extraLinks": [],
       "family": "molecular",
-      "kind": "Research code",
-      "evidence": "Repository-only research code; no live demo claimed.",
-      "status": "Repository only",
+      "kind": "Evidence atlas",
+      "evidence": "Source-linked chemistry and computational illustrations; not kinetic validation of all pathways.",
+      "status": "Page reachable",
       "lastPush": "2026-12-28",
       "showcaseTier": "selected",
-      "summary": "Quinones in 3D, with redox reaction maps and sourced kinetics. Code only.",
+      "summary": "Interactive quinones in 3D, with redox reaction maps and source-qualified kinetics.",
       "effort": {
         "commits": 21,
         "days": 1,
@@ -994,17 +1019,17 @@
     {
       "key": "aldh5a1-qm",
       "title": "ALDH5A1 quantum chemistry and MD",
-      "url": "https://github.com/InquilineKea/aldh5a1-qm",
+      "url": "https://inquilinekea.github.io/aldh5a1-qm/",
       "code": "https://github.com/InquilineKea/aldh5a1-qm",
       "description": "QM-cluster and MD study of aldehyde oxidation vs aldehyde-mediated inhibition in human ALDH5A1 (SSADH): inputs, structures, transition states, frequencies, report",
       "extraLinks": [],
       "family": "molecular",
-      "kind": "Research code",
+      "kind": "Computational study",
       "evidence": "Computational investigation, not a validated therapeutic intervention.",
-      "status": "Repository only",
+      "status": "Page reachable",
       "lastPush": "2026-12-28",
       "showcaseTier": "selected",
-      "summary": "How an aldehyde can feed or jam the human enzyme ALDH5A1. Quantum chemistry and dynamics, code only.",
+      "summary": "Evidence map for aldehyde oxidation, inhibition and ALDH5A1 quantum chemistry and dynamics.",
       "effort": {
         "commits": 15,
         "days": 4,
@@ -1049,7 +1074,7 @@
       "effort": {
         "commits": 3,
         "days": 2,
-        "hours": 1.0,
+        "hours": 1,
         "first": "2026-11-20",
         "last": "2026-12-28"
       }
@@ -1375,17 +1400,54 @@
   "antigravityProvenance": "Owner identified all four; original public entry points HTTP checked December 28, 2026. Associated scientific route memberships remain editorial.",
   "atlases": [
     {
-      "id": "chemistry-and-surroundings",
+      "id": "microplastics-evidence",
       "family": "molecular",
-      "title": "Chemistry and our surroundings",
-      "intro": "Strange molecules, narrow libraries and the plastics that end up in us.",
+      "title": "Micro- and nanoplastics evidence",
+      "intro": "Separate actual images, concentration measurements, methods and health endpoints. Each question requires its own evidence.",
       "pages": [
         {
           "key": "mnp-atlas",
           "title": "Micro- & Nanoplastics Atlas",
           "url": "mnp-atlas.html",
-          "summary": "Measured plastics in human tissue, animals and soil, with each study’s method beside the number."
+          "summary": "Measured plastics in human tissue, animals and soil, with each study’s method beside the number.",
+          "kind": "Evidence atlas"
         },
+        {
+          "key": "mnp-microscopy-gallery",
+          "title": "Microplastics Microscopy Gallery",
+          "url": "mnp-microscopy-gallery.html",
+          "summary": "Original SEM/TEM, Raman, SRS and AFM figures, source and license labels, and scale-aware schematic examples.",
+          "kind": "Evidence atlas"
+        },
+        {
+          "key": "mnp-quality",
+          "title": "MNP quality and method audit",
+          "url": "mnp-quality.html",
+          "summary": "Evaluate the evidence, especially chemical identity, blanks, recoveries and matrix interference.",
+          "kind": "Evidence atlas"
+        },
+        {
+          "key": "mnp-physiological-function",
+          "title": "MNP physiological function",
+          "url": "mnp-physiological-function.html",
+          "summary": "Source-linked cellular and physiological readouts, including null results and clinical evidence boundaries.",
+          "kind": "Evidence atlas"
+        },
+        {
+          "key": "mnp-validation-lab",
+          "title": "MNP validation lab",
+          "url": "mnp-validation-lab.html",
+          "summary": "Worked examples of what different methods establish and fail to establish.",
+          "kind": "Evidence atlas"
+        }
+      ]
+    },
+    {
+      "id": "chemistry-and-surroundings",
+      "family": "molecular",
+      "title": "Chemistry and our surroundings",
+      "intro": "Strange molecules, narrow libraries and the plastics that end up in us.",
+      "pages": [
         {
           "key": "chemical-bias-atlas",
           "title": "Chemical Bias Atlas",
@@ -1397,6 +1459,21 @@
           "title": "Extreme Chemistry Atlas",
           "url": "exotic-chemistry.html",
           "summary": "Superionic water, metallic hydrogen, diamond rain and ices between the stars."
+        }
+      ]
+    },
+    {
+      "id": "molecular-architecture",
+      "family": "molecular",
+      "title": "Shape-programmable molecular architecture",
+      "intro": "Constructing molecular shape through stereochemistry and controlled covalent geometry.",
+      "pages": [
+        {
+          "key": "spiroligomers",
+          "title": "Spiroligomer Atlas",
+          "url": "spiroligomers.html",
+          "summary": "Shape-programmable macromolecules: spiro-ladder oligomers, bis-peptides and stereochemistry.",
+          "kind": "Research notebook"
         }
       ]
     },
