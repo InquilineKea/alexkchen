@@ -170,3 +170,7 @@ Copied from Notion. Each one also opens as a page: https://thealexkchen.github.i
 - [Living Mitochondrial Network](https://thealexkchen.github.io/mitochondrial-living-network.html): interactive fission/fusion, component metrics, four original published microscopy movies.
 
 - [MitoCarta molecular navigator](https://thealexkchen.github.io/mitochondrial-molecular-map.html): all 1,136 human inventory genes, source compartments, pathways and 14 mouse tissue detection states.
+
+- [Research workflows](https://thealexkchen.github.io/research-workflows.html): seven navigable routes with 37 stops and explicit evidence distinctions.
+- [Open-endedness and scientific creativity](https://thealexkchen.github.io/open-endedness.html): sourced readings, researcher practice index and matched teaching experiments.
+- [Dendrite and spine remodeling](https://thealexkchen.github.io/dendrite-spine-atlas.html): primary morphology literature and SARM1 evidence, split by biological route.
