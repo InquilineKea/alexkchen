@@ -10,7 +10,7 @@ Who wrote what: in Library, each note says whether it is by hand or part AI. Eve
 
 - [Alex K. Chen's Favorite Questions](https://thealexkchen.github.io/quora-favorite-questions.html): 76 verbatim historical board entries, 77 posts with provenance; [JSON](https://thealexkchen.github.io/quora-favorite-questions.json). Human-written questions.
 
-- [Research Evidence Lab](https://thealexkchen.github.io/research-evidence.html): source-linked comparisons across eleven scientific campaigns, with [14 reasoning bridges](https://thealexkchen.github.io/research-evidence.html#bridges) across five methodological lenses.
+- [Scientific Reasoning Atlas](https://thealexkchen.github.io/scientific-reasoning-atlas.html): source-linked comparisons across eleven scientific campaigns, with [14 reasoning bridges](https://thealexkchen.github.io/scientific-reasoning-atlas.html#bridges) across five methodological lenses.
 - [Research Connections](https://thealexkchen.github.io/research-connections.html#connection-lab): explanatory shortest paths among 24 connected projects; 31 typed bridges and seven curated journeys, supplementing the 49-project map.
 - [Extreme Chemistry Atlas](https://thealexkchen.github.io/exotic-chemistry.html): eleven source-linked astrochemical and high-pressure conditions, a logarithmic pressure-temperature map, pair comparison and dimensional-analysis controls.
 

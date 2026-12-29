@@ -6,7 +6,7 @@ const params=new URLSearchParams(location.search);
 let current=bridges.find(b=>b.id===params.get('bridge'))||bridges[0], lens='all',focus='all';
 const color={paths:'#217c75',context:'#6553a7',interaction:'#a96626',scale:'#b05b83',evidence:'#416f98'};
 const available=()=>bridges.filter(b=>(lens==='all'||b.lens===lens)&&(focus==='all'||b.a===focus||b.b===focus));
-function workbenchURL(id,n){const q=new URLSearchParams({case:id,bridge:current.id});if(n)q.set('endpoint',n);return 'research-evidence.html?'+q+'#workbench'}
+function workbenchURL(id,n){const q=new URLSearchParams({case:id,bridge:current.id});if(n)q.set('endpoint',n);return 'scientific-reasoning-atlas.html?'+q+'#workbench'}
 function updateURL(){const u=new URL(location.href);u.searchParams.set('bridge',current.id);history.replaceState(null,'',u)}
 function selectBridge(id){const b=available().find(x=>x.id===id);if(!b)return;current=b;updateURL();render()}
 function focusCase(id){focus=focus===id?'all':id;if(!available().length)lens='all';current=available().find(b=>b.id===current.id)||available()[0];if(current)updateURL();render()}
