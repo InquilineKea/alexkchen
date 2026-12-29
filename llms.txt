@@ -162,3 +162,5 @@ Copied from Notion. Each one also opens as a page: https://thealexkchen.github.i
 - [GeroLean — Fedichev, Formal Gerophysics and Automated Aging Theory Discovery](https://thealexkchen.github.io/content/notes/gerolean.md): AI-made
 
 - [Mitochondrial Interior — Cristae and Nanotunnel Flight](https://thealexkchen.github.io/mitochondrial-interior.html): interactive geometric model, electron micrographs, topology, diffusion calculator and primary research shelf.
+
+- [Mitochondrial Multiverse](https://thealexkchen.github.io/mitochondrial-multiverse.html): interactive synthetic population dynamics and experimentally grounded measurement lab, with comparative aging, redox, lipid remodeling and NUMT research.
