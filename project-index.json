@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-28T20:49:08.802833+00:00",
-  "projectCount": 49,
+  "projectCount": 47,
   "families": [
     {
       "id": "molecular",
@@ -551,80 +551,6 @@
         "last": "2026-12-28",
         "placed": 5,
         "why": "The public history starts with a finished app, so the count is too low."
-      }
-    },
-    {
-      "key": "ev-atlas",
-      "title": "EV Atlas",
-      "url": "https://inquilinekea.github.io/ev-atlas/",
-      "code": "https://github.com/InquilineKea/ev-atlas",
-      "description": "A cell-biological explorer of extracellular particles: 68 catalog entries, animated endosomal ESCRT and ectosome routes, membrane topology and classification under MISEV2023, measured 2,950-protein fraction proteomics, and independent CD9/CD63 trafficking and marker evidence.",
-      "extraLinks": [
-        {
-          "label": "Fieldbook experiment",
-          "url": "https://thealexkchen.github.io/guided-experiments.html#vesicles"
-        },
-        {
-          "label": "Marker evidence laboratory",
-          "url": "https://inquilinekea.github.io/ev-atlas/?tab=markers"
-        },
-        {
-          "label": "Origin audit",
-          "url": "https://inquilinekea.github.io/ev-atlas/?tab=classification&ev=exo-s&cl-origin=unresolved#origin-audit"
-        },
-        {
-          "label": "EV quality audit",
-          "url": "https://inquilinekea.github.io/ev-atlas/library/quality-audit.html"
-        },
-        {
-          "label": "EV aging evidence",
-          "url": "https://inquilinekea.github.io/ev-atlas/library/aging-ev-evidence.html"
-        }
-      ],
-      "family": "neural",
-      "kind": "Evidence atlas",
-      "evidence": "Curated classification, experimental proteomics and marker evidence; visual models are illustrative.",
-      "status": "Page reachable",
-      "lastPush": "2026-12-28",
-      "showcaseTier": "selected",
-      "summary": "Vesicles and the particles that travel with them: how each is made, marked and sorted, with measured proteomics.",
-      "effort": {
-        "commits": 26,
-        "days": 1,
-        "hours": 8.5,
-        "first": "2026-12-28",
-        "last": "2026-12-28"
-      }
-    },
-    {
-      "key": "genes-encoding-brain-proteins",
-      "title": "Genes Encoding Brain Proteins — Intelligence & Dendritic Complexity",
-      "url": "https://inquilinekea.github.io/genes-encoding-brain-proteins/",
-      "code": "https://github.com/InquilineKea/genes-encoding-brain-proteins",
-      "description": "A public, evidence-linked atlas with 1,048 source gene records, measured-cognition GWAS (including East Asian studies), a clickable cortical neuron and dendritic cable model, developmental BrainSpan RNA, gene and protein architecture, HAR/TF annotations, ortholog conservation and dN/dS, as well as measured neuronal turnover, compartment annotations, SRSF1 perturbation evidence and oxidation-sensitive sequence chemistry. Distinct sources and missingness are labeled; not personal or causal intelligence predictions.",
-      "extraLinks": [
-        {
-          "label": "Fieldbook experiment",
-          "url": "https://thealexkchen.github.io/guided-experiments.html#proteins"
-        },
-        {
-          "label": "Integrated evidence landscape",
-          "url": "https://inquilinekea.github.io/genes-encoding-brain-proteins/comparison.html"
-        }
-      ],
-      "family": "neural",
-      "kind": "Evidence atlas",
-      "evidence": "Source-linked gene associations, cell measurements and annotations; not personal or causal prediction.",
-      "status": "Page reachable",
-      "lastPush": "2026-12-28",
-      "showcaseTier": "selected",
-      "summary": "1,048 gene records linked to cognition studies, brain development and a clickable cortical neuron. Not a personal prediction.",
-      "effort": {
-        "commits": 17,
-        "days": 1,
-        "hours": 3.5,
-        "first": "2026-12-28",
-        "last": "2026-12-28"
       }
     },
     {
@@ -1400,95 +1326,11 @@
   "antigravityProvenance": "Owner identified all four; original public entry points HTTP checked December 28, 2026. Associated scientific route memberships remain editorial.",
   "atlases": [
     {
-      "id": "microplastics-evidence",
-      "family": "molecular",
-      "title": "Micro- and nanoplastics evidence",
-      "intro": "Separate actual images, concentration measurements, methods and health endpoints. Each question requires its own evidence.",
-      "pages": [
-        {
-          "key": "mnp-atlas",
-          "title": "Micro- & Nanoplastics Atlas",
-          "url": "mnp-atlas.html",
-          "summary": "Measured plastics in human tissue, animals and soil, with each study’s method beside the number.",
-          "kind": "Evidence atlas"
-        },
-        {
-          "key": "mnp-microscopy-gallery",
-          "title": "Microplastics Microscopy Gallery",
-          "url": "mnp-microscopy-gallery.html",
-          "summary": "Original SEM/TEM, Raman, SRS and AFM figures, source and license labels, and scale-aware schematic examples.",
-          "kind": "Evidence atlas"
-        },
-        {
-          "key": "mnp-quality",
-          "title": "MNP quality and method audit",
-          "url": "mnp-quality.html",
-          "summary": "Evaluate the evidence, especially chemical identity, blanks, recoveries and matrix interference.",
-          "kind": "Evidence atlas"
-        },
-        {
-          "key": "mnp-physiological-function",
-          "title": "MNP physiological function",
-          "url": "mnp-physiological-function.html",
-          "summary": "Source-linked cellular and physiological readouts, including null results and clinical evidence boundaries.",
-          "kind": "Evidence atlas"
-        },
-        {
-          "key": "mnp-validation-lab",
-          "title": "MNP validation lab",
-          "url": "mnp-validation-lab.html",
-          "summary": "Worked examples of what different methods establish and fail to establish.",
-          "kind": "Evidence atlas"
-        }
-      ]
-    },
-    {
-      "id": "chemistry-and-surroundings",
-      "family": "molecular",
-      "title": "Chemistry and our surroundings",
-      "intro": "Strange molecules, narrow libraries and the plastics that end up in us.",
-      "pages": [
-        {
-          "key": "chemical-bias-atlas",
-          "title": "Chemical Bias Atlas",
-          "url": "chemical-bias-atlas.html",
-          "summary": "Why a trillion molecules can still be a narrow chemical world."
-        },
-        {
-          "key": "exotic-chemistry",
-          "title": "Extreme Chemistry Atlas",
-          "url": "exotic-chemistry.html",
-          "summary": "Superionic water, metallic hydrogen, diamond rain and ices between the stars."
-        }
-      ]
-    },
-    {
-      "id": "molecular-architecture",
-      "family": "molecular",
-      "title": "Shape-programmable molecular architecture",
-      "intro": "Constructing molecular shape through stereochemistry and controlled covalent geometry.",
-      "pages": [
-        {
-          "key": "spiroligomers",
-          "title": "Spiroligomer Atlas",
-          "url": "spiroligomers.html",
-          "summary": "Shape-programmable macromolecules: spiro-ladder oligomers, bis-peptides and stereochemistry.",
-          "kind": "Research notebook"
-        }
-      ]
-    },
-    {
       "id": "inside-mitochondria",
       "family": "molecular",
       "title": "Inside mitochondria",
       "intro": "Six views of one organelle. Start with the atlas, then go in, watch it move or look up a gene.",
       "pages": [
-        {
-          "key": "mitochondrial-atlas",
-          "title": "Mitochondrial Atlas",
-          "url": "mitochondrial-atlas.html",
-          "summary": "How cristae, membranes and ions turn food into usable energy. The place to start."
-        },
         {
           "key": "mitochondrial-interior",
           "title": "Inside the Mitochondrion",
@@ -1500,18 +1342,6 @@
           "title": "Living Mitochondrial Network",
           "url": "mitochondrial-living-network.html",
           "summary": "Mitochondria splitting, joining and moving, with published live-cell movies."
-        },
-        {
-          "key": "mitochondrial-molecular-map",
-          "title": "MitoCarta Navigator",
-          "url": "mitochondrial-molecular-map.html",
-          "summary": "Look up any of 1,136 mitochondrial genes by place, pathway and tissue."
-        },
-        {
-          "key": "mitochondrial-complexity",
-          "title": "Mitochondrial Complexity Explorer",
-          "url": "mitochondrial-complexity.html",
-          "summary": "How shape is measured: cristae, branches and tissue-specific aging."
         },
         {
           "key": "mitochondrial-multiverse",
@@ -1532,12 +1362,6 @@
           "title": "Dopamine, from Spike to Electron",
           "url": "dopamine-workbenches.html",
           "summary": "Six dopamine tools compared, with the question each one answers."
-        },
-        {
-          "key": "dendrite-spine-atlas",
-          "title": "Dendrite & Spine Remodeling Atlas",
-          "url": "dendrite-spine-atlas.html",
-          "summary": "How stress, aging and energy reshape a neuron, with evidence kept apart from the teaching model."
         },
         {
           "key": "motion-notebook",
@@ -1564,18 +1388,6 @@
           "title": "Entropy Atlas",
           "url": "entropy-atlas/",
           "summary": "A concept map of how information, dynamics and diversity fit together."
-        },
-        {
-          "key": "collective-physics",
-          "title": "When Pairwise Physics Produces Collective Rules",
-          "url": "collective-physics.html",
-          "summary": "A notebook on fractons, frustration and time crystals."
-        },
-        {
-          "key": "open-endedness",
-          "title": "Open-endedness & the ecology of discovery",
-          "url": "open-endedness.html",
-          "summary": "How creativity keeps going: novelty search, evolution and mathematical explorers."
         }
       ]
     }

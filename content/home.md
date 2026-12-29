@@ -35,6 +35,18 @@ I historically shined on [Quora](http://quora.com/Alex-K-Chen), where Adam d’A
 
 My core belief is that improving the human brain (by reducing all the “dumb factors that limit it”/reducing the amount of time the brain spends in “down states” + maintaining brain health & energy) is the best route to preventing human disempowerment (either by humans themselves, microplastics/pollution/noise/“group thinking”, the default mode network, or by AI). I also care for enhanced neuromodulation for cognitive control (some of the famous authors in cognitive control include David Badre and Wilma [the Agile Mind]).
 
+## Research reviews and writing
+
+- [Micro- and Nanoplastics Atlas](https://thealexkchen.github.io/mnp-atlas.html)
+- [Extracellular vesicles (EV Atlas & evidence reviews)](https://inquilinekea.github.io/ev-atlas/)
+- [Games, cognitive ability & adaptive competence](https://thealexkchen.github.io/games-cognitive-ability.html)
+- [Dendrite & spine remodeling](https://thealexkchen.github.io/dendrite-spine-atlas.html)
+- [Genes encoding brain proteins](https://inquilinekea.github.io/genes-encoding-brain-proteins/)
+- [Mitochondrial architecture and dynamics](https://thealexkchen.github.io/mitochondrial-atlas.html)
+- [Open-endedness & the ecology of discovery](https://thealexkchen.github.io/open-endedness.html)
+- [Selected forum posts (Rapamycin News, Longevity Base, CR Society)](https://thealexkchen.github.io/forum-posts-index.html)
+- [All research reviews and original writing →](https://thealexkchen.github.io/research-reviews.html)
+
 ## Attention residual
 
 **The attention residual.** What stays valuable after competence and intelligence get too cheap to meter is *interestingness* — high in Varley’s “dark information.” That residual is what this whole page is about.
