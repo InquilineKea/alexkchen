@@ -3,7 +3,7 @@
   --bg:#faf9f6; --ink:#11263a; --soft:#485e6b; --line:#d4dddc;
   --navy:#090f23; --amber:#ffbb84; --link:#12616c;
 }
-.app .top {background:var(--bg);border-bottom-color:var(--line)}
+.app .top {background:var(--bg);border-bottom-color:var(--line);transition:none}
 html[data-wet] .app .top {background:#090f2370;border-color:#f8f8ff26;color:#fbfaf7}
 html[data-wet][data-under] .app .top {background:#0b152af7}
 .top .brand {display:inline-flex;align-items:center;gap:11px;font:500 23px/1 var(--serif);letter-spacing:-.03em}

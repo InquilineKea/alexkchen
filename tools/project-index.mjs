@@ -32,7 +32,7 @@ const opens = p => p.status !== 'Repository only', CARDS = 6
 // "shelf": true in the data keeps a project in its subject's fold, after the others there.
 const subject = f => { const all = tier('selected').filter(p => p.family === f.id).sort((a, b) => !!a.shelf - !!b.shelf), cards = all.filter(p => opens(p) && !p.shelf).slice(0, CARDS); return { cards, rest: all.filter(p => !cards.includes(p)) } }
 const fold = (label, list) => list.length ? `<details class="shelf"><summary>${label}</summary><ul>${list.map(row).join('')}</ul></details>` : ''
-const family = f => { const { cards, rest } = subject(f); return `<section class="group family" id="${f.id}"><h2>${esc(f.name)}</h2><p class="intro">${esc(f.description)}</p><div class="grid">${cards.map(plain).join('')}</div>${fold(`${rest.length} more: smaller studies, notes and source code`, rest)}</section>` }
+const family = f => { const { cards, rest } = subject(f); return `<section class="group family" id="${f.id}"><h2>${esc(f.name)}</h2><p class="intro">${esc(f.description)}</p><div class="grid">${cards.map(plain).join('')}</div>${fold(`Smaller studies, notes and source code`, rest)}</section>` }
 const atlasPage = b => p => `<li class="card row" id="page-${p.key}" data-family="${b.family}" data-status="Page reachable" data-kind="${esc(p.kind || 'Site notebook')}" data-search="${esc([p.title, p.summary,p.kind].join(' '))}"><h4><a href="${esc(p.url)}">${esc(p.title)}</a></h4><p>${esc(p.summary)}</p><span class="page-kind">${esc(p.kind || 'Site notebook')}</span></li>`
 const atlasGroup = b => `<section class="bundle" id="group-${b.id}"><h3>${esc(b.title)}</h3><p>${esc(b.intro)}</p><ul>${b.pages.map(atlasPage(b)).join('')}</ul></section>`
 const atlases = (data.atlases || []), pages = atlases.flatMap(b => b.pages).length, kinds = [...new Set([...P.map(p=>p.kind),...atlases.flatMap(b=>b.pages).map(p=>p.kind||'Site notebook')])].sort()
@@ -40,33 +40,287 @@ const shown = [...tier('flagship'), ...tier('spotlight'), ...data.families.flatM
 if (shown.length !== N || new Set(shown).size !== N) throw new Error(`the page would show ${shown.length} of ${N} projects`)
 const ld = { '@context': 'https://schema.org', '@type': 'CollectionPage', '@id': SITE + 'project-index.html#page', url: SITE + 'project-index.html', name: TITLE, description: DESC, isPartOf: { '@type': 'WebSite', '@id': SITE + '#website', url: SITE, name: 'Alex K. Chen' }, mainEntity: { '@type': 'ItemList', name: 'Public scientific projects and code', numberOfItems: N, itemListElement: shown.map((p, i) => ({ '@type': 'ListItem', position: i + 1, item: { '@type': 'CreativeWork', name: p.title, url: p.url, description: p.description || p.summary } })) }, inLanguage: 'en' }
 
-const css = `:root{color-scheme:light;--ink:#24312d;--muted:#546660;--paper:#f6f4ef;--card:#fffefb;--accent:#245b52;--edge:#d9dcd3;font-family:system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--paper);line-height:1.5}
-*{box-sizing:border-box}body{margin:0}a{color:var(--accent);text-underline-offset:.19em}a:hover{color:#90633d}:focus-visible{outline:3px solid #be8936;outline-offset:2px}[hidden]{display:none!important}
-main{max-width:1160px;margin:auto;padding:clamp(1rem,3vw,2.2rem) clamp(1rem,4vw,2.5rem) 4rem}
-.mast{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:.6rem 2rem;margin-bottom:1.3rem}.mast>div{max-width:60ch}.back{font-size:.88rem}h1{font-size:clamp(2.1rem,5.2vw,3.5rem);letter-spacing:-.05em;line-height:1;margin:.7rem 0 .6rem}.lede{margin:0;color:var(--muted);font-size:1.04rem}
-.filters{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr) minmax(0,1fr) auto;gap:.5rem;margin:0 0 .4rem}label span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}input,select,button{font:inherit;font-size:1rem;width:100%;min-width:0;min-height:44px;border:1px solid #aab6ac;border-radius:8px;background:var(--card);color:var(--ink);padding:.5rem .7rem}button{cursor:pointer;color:var(--accent);font-weight:600}#result{margin:.2rem 0 1rem;font-size:.86rem;color:var(--muted);min-height:1.3em}
-.group{scroll-margin-top:1rem;margin-top:2.8rem}.group:first-of-type{margin-top:0}h2{font-size:clamp(1.45rem,2.6vw,1.95rem);line-height:1.15;letter-spacing:-.035em;margin:0 0 .25rem}.intro{margin:0 0 1rem;color:var(--muted)}
-.flagships,.spotlights,.fours,.grid{display:grid;gap:1rem}.flagships,.fours{grid-template-columns:repeat(2,minmax(0,1fr))}.spotlights{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:1rem}.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}.bundles{columns:2;column-gap:1rem;margin-top:1rem}.bundles:has(>:only-child){columns:1}.bundles .bundle{break-inside:avoid;margin-bottom:1rem}
-.card{min-width:0;scroll-margin-top:1rem}.pic,.plain,.bundle{background:var(--card);border:1px solid var(--edge);border-radius:12px;min-width:0}.pic{overflow:hidden;display:flex;flex-direction:column}.cover{display:block;aspect-ratio:3/2;background:#0f1c24;overflow:hidden}.cover img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .4s}.pic:hover .cover img{transform:scale(1.025)}.body{padding:1rem 1.1rem 1.05rem;display:flex;flex-direction:column;flex:1}
-h3{font-size:1.08rem;line-height:1.28;letter-spacing:-.015em;margin:0;overflow-wrap:anywhere}.flagship h3{font-size:1.5rem;letter-spacing:-.03em}.card h3 a,.card h4 a{text-decoration:none}.card h3 a:hover,.card h4 a:hover{text-decoration:underline}.card p{margin:.35rem 0 .6rem;font-size:.94rem}.flagship p{font-size:1.02rem}.plain{padding:.95rem 1.05rem;display:flex;flex-direction:column}
-.links{margin-top:auto;display:flex;flex-wrap:wrap;gap:.2rem .95rem;font-size:.84rem;align-items:baseline}.links>a,.more summary{padding:.2rem 0}.more summary{cursor:pointer;color:var(--muted)}.more[open]{flex-basis:100%;order:9}.card .more p{font-size:.86rem;color:var(--muted);margin:.2rem 0 0}
-.bundle{padding:1.05rem 1.15rem .4rem}.bundle>p{margin:.25rem 0 .5rem;color:var(--muted);font-size:.94rem}.bundle ul,.shelf ul{list-style:none;margin:0;padding:0}.row{border-top:1px solid var(--edge);padding:.65rem 0}h4{font-size:.98rem;line-height:1.35;margin:0}.row p{margin:.1rem 0 .15rem;font-size:.9rem}
-.built{color:var(--accent);font-size:.86rem!important;margin:0 0 .5rem!important}.shelf{margin-top:.9rem}.shelf>summary{cursor:pointer;font-weight:600;color:var(--muted);padding:.5rem 0}.shelf ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 2rem}
-.card:target{outline:3px solid #be8936;outline-offset:3px;border-radius:12px}.foot{margin-top:2rem;padding-top:1rem;border-top:1px solid var(--edge);font-size:.84rem;color:var(--muted)}.foot p{max-width:75ch;margin:.3rem 0}
-@media(max-width:900px){.spotlights,.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.bundles{columns:1}}
-@media(max-width:640px){.flagships,.fours,.spotlights,.grid,.grid.two,.shelf ul{grid-template-columns:minmax(0,1fr)}.filters{grid-template-columns:repeat(2,minmax(0,1fr))}.filters label:first-child{grid-column:1/-1}.filters button{grid-column:1/-1}.filters.quiet button{display:none}.flagship h3{font-size:1.3rem}.links>a,.more summary{padding:.45rem 0}}
- .section-jumps{display:flex;flex-wrap:wrap;gap:.4rem;margin:.6rem 0 1rem}.section-jumps a{font-size:.85rem;border:1px solid var(--edge);border-radius:9999px;padding:.4rem .7rem;text-decoration:none;background:var(--card)}.section-jumps a:hover{border-color:var(--accent)}.statusline{display:flex;gap:.4rem;flex-wrap:wrap;margin:.25rem 0 .65rem}.statusline span,.page-kind{font-size:.72rem;line-height:1.25;background:#edf2e9;color:#365f51;border:1px solid #d5dfd0;border-radius:4px;padding:.15rem .36rem}.statusline span:last-child{background:#f0eeea;color:#5a625b}.page-kind{display:inline-block;margin-bottom:.35rem}.filters .filter-note{display:none}@media(max-width:800px){.filters{grid-template-columns:repeat(2,minmax(0,1fr))}.filters label:first-child{grid-column:1/-1}.filters button{grid-column:1/-1}}
- .map-cta{display:inline-block;background:#e1ebdf;border:1px solid #c6d8c3;padding:.62rem .85rem;border-radius:9px;font-weight:750;text-decoration:none;color:#245b52;margin:.3rem 0}@media(prefers-reduced-motion:reduce){.cover img{transition:none}}`
+const css = `@font-face{font-family:Newsreader;src:url(fonts/newsreader.woff2) format("woff2");font-weight:200 800;font-display:swap}
+:root{color-scheme:light;--ink:#12263a;--muted:#496071;--paper:#faf9f6;--card:#fff;--accent:#135e68;--edge:#d4ddde;--night:#0a1428;--serif:Newsreader,Georgia,serif;font:16px/1.5 system-ui,sans-serif;color:var(--ink);background:var(--paper);scroll-padding-top:18px}
+*{box-sizing:border-box;min-width:0}
+body,p,h1,h2,h3,h4,ul{margin:0}
+a{color:var(--accent);text-underline-offset:.22em;text-decoration-thickness:1px}
+a:hover{color:#953a0b}
+:focus-visible{outline:3px solid #c15a22;outline-offset:3px}
+[hidden]{display:none!important}
+.frame{width:min(90%,1240px);margin-inline:auto}
+.mast{background:radial-gradient(ellipse at 80% 125%,#11485b,transparent 56%),linear-gradient(110deg,#080e23,#11223f);color:#fffaf1;overflow:hidden}
+.site-nav,.signature,.tools,#layout,#layout button,.links,.statusline{display:flex;align-items:center}
+.site-nav{gap:clamp(20px,2.6vw,44px);height:69px;border-bottom:1px solid #ffffff29;position:relative;z-index:2}
+.site-nav a{color:#edf6fd;font-size:.91rem;text-decoration:none}
+.site-nav a:hover{color:#ffbc86}
+.site-nav .signature{gap:11px;margin-right:auto;font:500 23px/1 var(--serif);letter-spacing:-.03em;color:#fff}
+.intro-area{padding:clamp(38px,4vw,66px) 0 clamp(38px,3.5vw,55px);position:relative;isolation:isolate}
+.intro-area:before,.intro-area:after{content:"";position:absolute;z-index:-1;pointer-events:none}
+.intro-area:before{width:520px;height:180px;right:-90px;top:36px;transform:rotate(-22deg);border:1px solid #ffdbb675;border-radius:50%;box-shadow:0 0 0 14px #143653,0 0 0 15px #97b5c5aa,0 0 0 48px #10334a,0 0 0 49px #b3d7e033,0 0 0 94px #103047,0 0 0 95px #b3d7e02b;mask-image:linear-gradient(85deg,transparent,#000 45%)}
+.intro-area:after{top:32%;right:12%;width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 30% 26%,#ffe8b1,#ff9567 44%,#a54542 65%,#132436 81%);box-shadow:0 0 40px #ffa95b3d,101px 66px 0 -23px #ffda9d,-149px 14px 0 -24px #91dddc,-83px 82px 0 -25px #ffe5bb,73px -45px 0 -25px #fff8e3}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:450;line-height:1.1;letter-spacing:-.035em;overflow-wrap:anywhere}
+h1{font-size:clamp(3.12rem,5.9vw,5.45rem);font-weight:350;letter-spacing:-.046em}
+.lede{color:#d8e8ef;max-width:min(70%,44em);line-height:1.5}
+.filters{display:grid;grid-template-columns:2fr 1.16fr 1fr 1.11fr auto;gap:.65rem;margin-top:1.7rem;align-items:end}
+label span,.section-jumps strong{display:block;font-weight:650;font-size:.72rem;letter-spacing:.085em;text-transform:uppercase;color:var(--muted);margin-bottom:7px}
+input,select,button{font:inherit;font-size:.94rem;min-height:46px;border-radius:9px;border:1px solid #becbce;background:#fff;color:var(--ink);padding:6px 12px}
+select,input{width:100%;text-overflow:ellipsis}
+input::placeholder{color:#53697a}
+.query{position:relative}
+.query svg{position:absolute;width:19px;height:19px;left:14px;bottom:14px;pointer-events:none}
+.query input{padding-left:43px}
+button,select,summary{cursor:pointer}
+button{font-weight:600;color:var(--accent)}
+button:hover:not(:disabled),select:hover{border-color:#226273}
+button:disabled{color:#596b74;background:transparent;cursor:default}
+.tools{justify-content:space-between;border-bottom:1px solid var(--edge);padding:14px 0 17px;margin-bottom:32px;min-height:74px}
+#result{font-size:.9rem;color:var(--muted);font-variant-numeric:tabular-nums}
+#layout{border-radius:40px;background:#e7eeef;padding:3px}
+#layout button{border:0;background:transparent;border-radius:30px;min-height:36px;gap:7px;font-size:.84rem}
+#layout button[aria-pressed=true]{color:#fff;background:#133850}
+#layout svg{width:15px;height:15px}
+#no-results{text-align:center;padding:3rem 0}
+#no-results p{margin:.6rem auto 1.3rem}
+#listing{display:grid;grid-template-columns:208px 1fr;gap:clamp(26px,4vw,65px)}
+aside{position:sticky;top:20px;align-self:start;max-height:calc(100vh - 40px);overflow:auto}
+.section-jumps strong{margin:8px 0 14px}
+.section-jumps a,.trails{display:block;padding:10px 0 10px 13px;text-decoration:none;font-size:.87rem;line-height:1.4;position:relative;color:var(--muted)}
+.section-jumps a{border-left:2px solid var(--edge)}
+.section-jumps a[aria-current]{background:#f8ece0;border-color:#be5721;color:#763111;font-weight:650}
+.section-jumps a:hover,.trails:hover{color:#083e56;text-decoration:underline}
+.section-jumps a:focus-visible,.trails:focus-visible{outline-offset:-3px}
+.trails{margin-top:14px;color:var(--accent);font-weight:600}
+#jump-picker{display:none}
+.group{margin-bottom:clamp(38px,4.8vw,68px)}
+h2{font-size:clamp(2rem,3.15vw,2.9rem)}
+.intro{color:var(--muted);margin:4px 0 20px;text-wrap:pretty}
+.flagships,.spotlights,.fours,.grid,.shelf ul{display:grid;gap:20px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.spotlights,.shelf{margin-top:20px}
+.pic,.plain,.bundle{background:var(--card);border:1px solid var(--edge);border-radius:13px}
+.pic,.plain,.body{display:flex;flex-direction:column}
+.pic{overflow:hidden}
+.cover{display:block;aspect-ratio:1.85;background:#102434;overflow:hidden}
+.cover img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}
+.cover:hover img{transform:scale(1.04)}
+.body{flex:1}
+.body,.plain,.bundle{padding:clamp(18px,1.7vw,25px)}
+h3{font-size:clamp(1.6rem,2vw,1.94rem);letter-spacing:-.03em}
+h4{font-size:1.38rem}
+.card h3 a,.card h4 a{text-decoration:none;color:var(--ink)}
+.card h3 a:hover,.card h4 a:hover{text-decoration:underline;color:var(--accent)}
+.card p,.bundle>p{margin:.55rem 0 .9rem;font-size:.95rem;color:#354e5f;overflow-wrap:anywhere}
+.card .built{font-size:.8rem;color:var(--muted);margin:0 0 1rem}
+.statusline{margin-top:auto;gap:5px 12px;flex-wrap:wrap}
+.statusline span,.page-kind{font-size:.76rem;font-weight:600;color:#385c68}
+.statusline span+span:before{content:"·";margin-right:10px}
+.links{flex-wrap:wrap;gap:3px 14px;border-top:1px solid var(--edge);padding-top:9px;margin-top:11px;align-items:baseline}
+.links a,.more summary{padding:5px 0;font-size:.85rem;font-weight:550}
+.links a{overflow-wrap:anywhere}
+.more summary{color:#6e4128}
+.more[open]{flex-basis:100%;order:9}
+.card .more p{font-size:.88rem;margin:.35rem 0}
+.shelf>summary,.antigravity-fold>summary{font-weight:600;min-height:44px;padding:10px 0;color:var(--accent)}
+.antigravity-fold>summary{font-size:1.25rem}
+.shelf ul,.bundle ul{list-style:none;padding:0}
+.row{border-top:1px solid var(--edge);padding:19px 0}
+.bundle .row:last-child{padding-bottom:0}
+.bundle .row p{margin:.4rem 0}
+.bundles{columns:2;column-gap:20px}
+.bundles .bundle{break-inside:avoid;margin-bottom:20px}
+.bundles:has(.bundle:not([hidden]):only-child){columns:1}
+.card:target,.bundle:target{outline:3px solid #d8814c;outline-offset:3px}
+.compact :is(.flagships,.spotlights,.fours,.grid,.shelf ul){display:block;margin:0}
+.compact .bundles{columns:1}
+.compact .cover{display:none}
+.compact :is(.pic,.plain,.row){border:none;border-top:1px solid var(--edge);border-radius:0;padding:18px 0;display:block;background:none}
+.compact .body{display:block;padding:0}
+.compact .card h3{font-size:1.49rem}
+.compact .card p{margin:.4rem 0}
+.compact .card .built{display:none}
+.compact .statusline{margin-top:9px}
+.compact .links{padding:0;margin:3px 0 0;border:none}
+.compact .more .built{display:block}
+.foot{margin:1.5rem 0 4rem;border-top:1px solid var(--edge);padding-top:1.3rem;color:var(--muted);font-size:.88rem}
+.foot p{max-width:86ch;margin:.4rem 0 1rem;line-height:1.8}
+#to-filters{position:fixed;right:18px;bottom:max(18px,env(safe-area-inset-bottom));z-index:2;padding:10px 17px;border-radius:30px;text-decoration:none;color:white;background:#0b253f;box-shadow:0 3px 15px #071d3b28;font-weight:550;font-size:.86rem}
+@media(max-width:1030px){
+  #listing{grid-template-columns:1fr;gap:24px}
+  aside{position:static;display:flex;align-items:center;gap:20px;flex-wrap:wrap;max-height:none}
+  .ready .section-jumps{display:none}
+  .ready #jump-picker{display:block;width:max-content;max-width:100%}
+  .trails{margin:0;padding:0}
+  .tools{margin-bottom:18px}
+  .intro-area:after{right:9%}
+  .intro-area:before{right:-158px}
+}
+@media(max-width:760px){
+  .signature img{width:28px;height:28px}
+  .site-nav{gap:17px;height:61px}
+  .site-nav a{font-size:.84rem}
+  .site-nav a:nth-child(3){display:none}
+  .site-nav .signature{font-size:20px;gap:7px}
+  .intro-area:after,.intro-area:before{display:none}
+  .intro-area{padding:30px 0}
+  h1{font-size:clamp(2.2rem,9vw,3.6rem);line-height:1.08;text-wrap:balance}
+  .lede{max-width:none;font-size:.94rem;margin-top:9px}
+  .filters{grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}
+  .query{grid-column:1/-1}
+  .filters button{align-self:end}
+  select,input{font-size:1rem}
+  .tools{padding:12px 0;margin-bottom:15px}
+  #layout button{padding:8px 11px;min-height:39px}
+  .tools #result{font-size:.8rem}
+  .bundles{columns:1}
+  .shelf ul{grid-template-columns:1fr}
+  .section-jumps a,.links a,.more summary{padding-block:10px}
+  .trails{font-size:.8rem}
+}
+@media(max-width:620px){
+  .flagships,.spotlights,.grid,.fours{grid-template-columns:1fr}
+  .site-nav a:nth-child(2){display:none}
+  aside{gap:12px}
+  .ready #jump-picker{width:100%}
+  .trails{padding:4px}
+  #listing{gap:26px}
+  .intro{font-size:.92rem;margin-bottom:14px}
+  .foot{padding-bottom:35px}
+}
+@media(max-width:385px){#layout svg{display:none}.site-nav .signature{font-size:18px}.site-nav{gap:8px}.site-nav a{font-size:.76rem}}
+@media(prefers-reduced-motion:reduce){.cover img{transition:none}}
+@media print{.filters,.tools,aside,#to-filters,.site-nav{display:none}#listing{display:block}.mast{background:none}.mast,.lede{color:#111}.card{break-inside:avoid}}
+`
 
-const js = `(()=>{const form=document.querySelector('#filters'),q=document.querySelector('#search'),f=document.querySelector('#family'),a=document.querySelector('#availability'),k=document.querySelector('#kind'),status=document.querySelector('#result'),shelves=[...document.querySelectorAll('.shelf,.antigravity-fold')],cards=[...document.querySelectorAll('.card')],boxes=[...document.querySelectorAll('.bundle,.flagships,.spotlights,.fours,.group')];
-const norm=s=>String(s||'').toLowerCase().normalize('NFKD').replace(/[\\u0300-\\u036f]/g,'').replace(/[^\\p{L}\\p{N}]+/gu,' ').trim();
-const text=new Map(cards.map(c=>[c,norm(c.dataset.search+' '+c.textContent+' '+(c.closest('.bundle')?.querySelector('h3').textContent||''))]));
-function read(){const p=new URLSearchParams(location.search);q.value=p.get('q')||'';for(const [el,key] of [[f,'family'],[a,'availability'],[k,'kind']]){const v=p.get(key)||'';el.value=[...el.options].some(o=>o.value===v)?v:''}}
-function save(){const p=new URLSearchParams();for(const [el,key] of [[q,'q'],[f,'family'],[a,'availability'],[k,'kind']])if(el.value.trim())p.set(key,el.value.trim());try{history.replaceState(null,'',location.pathname+(p.size?'?'+p:'')+location.hash)}catch{}}
-function apply(sync=true){const terms=norm(q.value).split(' ').filter(Boolean),on=!!(terms.length||f.value||a.value||k.value);let n=0;for(const c of cards){const ok=terms.every(t=>text.get(c).includes(t))&&(!f.value||c.dataset.family===f.value)&&(!a.value||c.dataset.status===a.value)&&(!k.value||c.dataset.kind===k.value);c.hidden=!ok;if(ok)n++}for(const b of boxes)b.hidden=!b.querySelector('.card:not([hidden])');for(const d of shelves){const visible=!!d.querySelector('.card:not([hidden])');d.hidden=!visible;if(on&&visible)d.open=true}form.classList.toggle('quiet',!on);status.textContent=n?n+' of '+cards.length+' entries'+(on?' match.':' available to browse.'):'Nothing matches. Try a shorter word or clear a filter.';if(sync)save()}
-function reveal(){let t;try{t=document.getElementById(decodeURIComponent(location.hash.slice(1)))}catch{}if(!t)return;if(t.hidden||t.closest('[hidden]')){form.reset();apply()}const d=t.closest('details');if(d)d.open=true;t.scrollIntoView()}
-form.addEventListener('input',()=>apply());form.addEventListener('submit',e=>{e.preventDefault();apply()});form.addEventListener('reset',()=>setTimeout(()=>apply(),0));addEventListener('hashchange',reveal);addEventListener('popstate',()=>{read();apply(false);reveal()});read();apply(false);reveal()})()`
-
+const js = String.raw`(() => {
+  const $ = s => document.querySelector(s), all = s => [...document.querySelectorAll(s)];
+  const form = $('#filters'), search = $('#search'), family = $('#family'), availability = $('#availability'), kind = $('#kind');
+  const controls = {q:search, family, availability, kind};
+  const cards = all('.card'), boxes = all('.bundle,.flagships,.spotlights,.fours,.grid,.group');
+  const shelves = all('.shelf,.antigravity-fold'), jumps = all('.section-jumps a'), list = $('#listing');
+  const status = $('#result'), views = all('[data-view]'), picker = $('#jump-picker');
+  const norm = s => String(s || '').toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+  const text = new Map(cards.map(c => [c,norm([c.dataset.search, c.dataset.key, c.textContent,
+    c.closest('.bundle')?.querySelector('h3').textContent].join(' '))]));
+  const target = a => document.getElementById(a.hash.slice(1));
+  const options = jumps.map(a => {
+    const o = new Option(a.textContent,a.hash);
+    picker.add(o);
+    return o;
+  });
+  const mode = () => list.classList.contains('compact') ? 'list' : 'gallery';
+  function view(value){
+    list.classList.toggle('compact',value==='list');
+    for(const b of views) b.setAttribute('aria-pressed',String(b.dataset.view===mode()));
+  }
+  function read(){
+    const params = new URLSearchParams(location.search);
+    for(const [key,el] of Object.entries(controls)){
+      const v=params.get(key)||'';
+      el.value=el===search||[...el.options].some(o=>o.value===v)?v:'';
+    }
+    view(params.get('view'));
+  }
+  function save(keepHash){
+    const url = new URL(location.href);
+    for(const [key,el] of Object.entries(controls)){
+      const v=el.value.trim();
+      if(v) url.searchParams.set(key,v); else url.searchParams.delete(key);
+    }
+    if(mode()==='list') url.searchParams.set('view','list'); else url.searchParams.delete('view');
+    if(!keepHash)url.hash='';
+    try{ history.replaceState(history.state,'',url) }catch{}
+  }
+  let previous = null;
+  const beforeFilter = new Map();
+  function apply(sync=true){
+    const terms=norm(search.value).split(' ').filter(Boolean);
+    const on=!!(terms.length||family.value||availability.value||kind.value);
+    let n=0;
+    for(const c of cards){
+      const ok=terms.every(t=>text.get(c).includes(t)) &&
+        (!family.value||c.dataset.family===family.value) &&
+        (!availability.value||c.dataset.status===availability.value) &&
+        (!kind.value||c.dataset.kind===kind.value);
+      c.hidden=!ok;
+      if(ok)n++;
+    }
+    const empty=b=>!b.querySelector('.card:not([hidden])');
+    for(const b of boxes)b.hidden=empty(b);
+    for(const d of shelves){
+      d.hidden=empty(d);
+      if(on && !previous)beforeFilter.set(d,d.open);
+      if(on && !d.hidden)d.open=true;
+      if(!on && previous)d.open=beforeFilter.get(d);
+    }
+    previous=on;
+    jumps.forEach((a,i)=>{
+      const dest=target(a), hidden=!dest||!!dest.closest('[hidden]');
+      a.hidden=hidden;
+      options[i].hidden=options[i].disabled=hidden;
+    });
+    form.classList.toggle('quiet',!on);
+    $('#clear').disabled=!on && !search.value;
+    list.hidden=n===0;
+    $('#no-results').hidden=n>0;
+    $('#layout').hidden=n===0;
+    status.textContent=on?n+' of '+cards.length+' entries match':cards.length+' entries';
+    if(sync)save(false);
+    highlight();
+  }
+  function reveal(){
+    let el;
+    try{ el=document.getElementById(decodeURIComponent(location.hash.slice(1))) }catch{}
+    if(!el)return;
+    if(el.closest('[hidden]') && list.contains(el)){
+      for(const c of Object.values(controls)) c.value='';
+      apply(false);save(true);
+    }
+    const fold=el.closest('details')||el.querySelector(':scope > details.shelf,:scope > details.antigravity-fold');
+    if(fold)fold.open=true;
+    if(el.matches('.card')) {
+      const evidence=el.querySelector('details.more');
+      if(evidence)evidence.open=true;
+    }
+    el.scrollIntoView({block:'start'});
+  }
+  let frame=0;
+  function highlight(){
+    frame=0;
+    $('#to-filters').hidden=form.getBoundingClientRect().bottom>0||list.hidden;
+    let active, top=-Infinity;
+    for(const a of jumps){
+      if(a.hidden)continue;
+      const dest=target(a), box=dest.getBoundingClientRect();
+      if(!active)active=a;
+      if(box.top<Math.min(180,innerHeight*.26) && box.top>top && (!dest.matches('.bundle')||box.bottom>100)){
+        active=a;top=box.top;
+      }
+    }
+    for(const a of jumps){
+      if(a===active)a.setAttribute('aria-current','location'); else a.removeAttribute('aria-current');
+    }
+  }
+  form.addEventListener('input',()=>apply());
+  form.addEventListener('submit',e=>{e.preventDefault();apply()});
+  form.addEventListener('reset',()=>setTimeout(()=>{apply();search.focus()},0));
+  picker.addEventListener('change',()=>{
+    const hash=picker.value;
+    picker.value='';
+    if(hash===location.hash)reveal();else if(hash)location.hash=hash;
+  });
+  views.forEach(b=>b.addEventListener('click',()=>{view(b.dataset.view);save(false);highlight()}));
+  document.addEventListener('keydown',e=>{
+    if(e.key!=='/'||e.metaKey||e.altKey||e.ctrlKey||e.target.closest('input,textarea,select,[contenteditable]'))return;
+    e.preventDefault();search.focus();search.select();
+  });
+  addEventListener('hashchange',reveal);
+  addEventListener('popstate',()=>{read();apply(false);reveal()});
+  addEventListener('scroll',()=>{if(!frame)frame=requestAnimationFrame(highlight)},{passive:true});
+  addEventListener('resize',highlight);
+  read();apply(false);reveal();
+  document.documentElement.classList.add('ready');
+})();
+`
 
 const html = `<!doctype html>
 <!-- Written by tools/project-index.mjs from project-index.json. Change the JSON and run it again; edits made here are lost. -->
@@ -87,21 +341,69 @@ ${css}
 <link rel="canonical" href="${SITE}project-index.html">
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
 </head>
-<body><main>
-<header class="mast"><div><a class="back" href="./#machine">← Alex K. Chen / Machine room</a><h1>Scientific project index</h1><p class="lede">Ponds, cells, molecules and stars you can open, poke and turn over in your browser.</p></div><nav aria-label="Ways to explore"><a class="map-cta" href="guided-experiments.html">Try a guided experiment →</a><br><a href="research-workflows.html">Follow a question from start to finish →</a><br><a href="research-navigator.html">Search everything →</a><br><a href="./#library">Personal Library →</a></nav></header>
-<form class="filters quiet" id="filters" role="search" autocomplete="off"><label><span>Find a project</span><input id="search" type="search" placeholder="Search ${N + pages} projects and pages, e.g. dopamine"></label><label><span>Subject</span><select id="family"><option value="">All subjects</option>${data.families.map(f => `<option value="${f.id}">${esc(f.name)}</option>`).join('')}</select></label><label><span>Where it opens</span><select id="availability"><option value="">Anywhere</option><option value="Page reachable">Opens in the browser</option><option value="Repository only">Code only</option><option value="External / not checked">On another site</option></select></label><label><span>Resource type</span><select id="kind"><option value="">All resource types</option>${kinds.map(k=>`<option value="${esc(k)}">${esc(k)}</option>`).join('')}</select></label><button type="reset">Clear</button></form>
-<p id="result" role="status" aria-live="polite"></p><nav class="section-jumps" aria-label="Browse sections"><a href="#featured">Featured work</a><a href="#group-microplastics-evidence">Microplastics evidence</a><a href="#molecular">Molecules &amp; chemistry</a><a href="#neural">Brain &amp; cells</a><a href="#systems">Mathematics &amp; systems</a><a href="#atlases">Local atlases</a><a href="#antigravity">Antigravity experiments</a><a href="#hackathons">Hackathons</a><a href="#more">Games</a></nav><noscript><p>Search needs JavaScript. Every project is still listed below.</p></noscript>
-<section class="group" id="featured"><h2>Selected flagship projects</h2><p class="intro">Flagships are selected using project history and editorial placement. The labels below describe what each project does and where it opens, not scientific validation.</p><div class="flagships">
+<body>
+<header class="mast">
+  <div class="frame">
+    <nav aria-label="Site" class="site-nav">
+      <a class="signature" href="./"><img src="favicon.svg" alt="" width="34" height="34">Alex K. Chen</a>
+      <a href="./#library">Library</a>
+      <a href="guided-experiments.html">Guided experiments</a>
+      <a href="research-navigator.html">Research navigator ↗</a>
+    </nav>
+    <div class="intro-area">
+      <h1>Scientific project index</h1>
+      <p class="lede">${N} projects and ${pages} illustrated pages, from microscopic life to planetary climates.</p>
+    </div>
+  </div>
+</header>
+<main class="frame">
+<form class="filters quiet" id="filters" role="search" autocomplete="off">
+  <label class="query"><span>Find a project</span><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="search" type="search" placeholder="Search projects and pages"></label>
+  <label><span>Subject</span><select id="family"><option value="">All subjects</option>${data.families.map(f => `<option value="${f.id}">${esc(f.name)}</option>`).join('')}</select></label>
+  <label><span>Where it opens</span><select id="availability"><option value="">Anywhere</option><option value="Page reachable">In the browser</option><option value="Repository only">Code only</option><option value="External / not checked">On another site</option></select></label>
+  <label><span>Resource type</span><select id="kind"><option value="">All types</option>${kinds.map(k=>`<option value="${esc(k)}">${esc(k)}</option>`).join('')}</select></label>
+  <button id="clear" type="reset">Clear</button>
+</form>
+<div class="tools">
+  <span id="result" role="status" aria-live="polite"></span>
+  <div role="group" id="layout" aria-label="Display entries">
+    <button type="button" data-view="gallery" aria-pressed="true" aria-controls="listing"><svg aria-hidden="true" viewBox="0 0 16 16" fill="currentColor"><path d="M1 1h6v6H1zM9 1h6v6H9zM1 9h6v6H1zM9 9h6v6H9z"/></svg>Gallery</button>
+    <button type="button" data-view="list" aria-pressed="false" aria-controls="listing"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 3h14M1 8h14M1 13h14"/></svg>List</button>
+  </div>
+</div>
+<div id="no-results" hidden><h2>No matching entries</h2><p>Try a broader term or remove a filter.</p><button form="filters" type="reset">Show everything</button></div>
+<noscript><p>Search needs JavaScript. Every project is listed below.</p></noscript>
+<div id="listing">
+  <aside>
+    <nav class="section-jumps" aria-label="Browse sections">
+      <strong>In this index</strong>
+      <a href="#featured">Featured projects</a>
+      <a href="#molecular">Molecules &amp; chemistry</a>
+      <a href="#neural">Brain &amp; cells</a>
+      <a href="#systems">Math &amp; systems</a>
+      <a href="#atlases">Atlases &amp; notebooks</a>
+      <a href="#group-microplastics-evidence">Microplastics evidence</a>
+      <a href="#antigravity">Antigravity experiments</a>
+      <a href="#hackathons">Hackathons</a>
+      <a href="#more">Games</a>
+    </nav>
+    <select id="jump-picker" aria-label="Jump to section"><option value="">Jump to section</option></select>
+    <a href="research-workflows.html" class="trails">Follow a research question →</a>
+  </aside>
+  <div class="sections">
+<section class="group" id="featured"><h2>Featured projects</h2><p class="intro">Open a project to try it, or expand Evidence to see what supports it.</p><div class="flagships">
 ${tier('flagship').map((p, i) => picture(p, 'flagship', i < 2)).join('\n')}
 </div><div class="spotlights">
 ${tier('spotlight').map(p => picture(p, 'spotlight')).join('\n')}
 </div></section>
 ${data.families.map(family).join('\n')}
-<section class="group" id="atlases"><h2>Atlases and notebooks on this site</h2><p class="intro">${pages} illustrated pages to read and explore, grouped by what they look at.</p><div class="bundles">${atlases.map(atlasGroup).join('\n')}</div></section>
-<section class="group" id="antigravity"><details class="antigravity-fold"><summary><strong>Antigravity experiments</strong> · four exploratory builds</summary><p class="intro">Aging, rejuvenation, noise and evolving patterns.</p><div class="fours">${tier('antigravity').map(antigravity).join('\n')}</div></details></section>
+<section class="group" id="atlases"><h2>Atlases and notebooks</h2><p class="intro">Browse illustrated pages by topic.</p><div class="bundles">${atlases.map(atlasGroup).join('\n')}</div></section>
+<section class="group" id="antigravity"><details class="antigravity-fold"><summary><strong>Antigravity experiments</strong> · ${tier('antigravity').length} exploratory builds</summary><p class="intro">Aging, rejuvenation, noise and evolving patterns.</p><div class="fours">${tier('antigravity').map(antigravity).join('\n')}</div></details></section>
 <section class="group" id="hackathons"><h2>Hackathon builds</h2><p class="intro">Prototypes made in a weekend, for brains and bodies.</p><div class="grid">${tier('hackathon').map(plain).join('')}</div></section>
-<section class="group" id="more"><h2>Games and flights</h2><p class="intro">Playful experiments, still rough in places.</p>${fold(`Show ${tier('game').length} games`, tier('game'))}</section>
-<footer class="foot"><p>Models are not measurements, and prototypes are not validated interventions. Each project’s Evidence line says what it rests on. No personal genome data appears here.</p><p><a href="guided-experiments.html">Research Fieldbook</a> · <a href="research-connections.html">See how the projects connect</a> · <a href="research-connections.html#research-notebooks">Notebooks</a> · <a href="research-evidence.html">Compare the evidence</a> · <a href="visualizations.html">Visualizations by other people</a> · <a href="project-index.json">This list as data</a> · <a href="./#machine">Machine room</a></p><details><summary>Exploratory AI-generated archive (not vetted)</summary><p><a href="scientific-reasoning-atlas.html">Scientific Reasoning Atlas</a> · entirely AI-generated; not reviewed by Alex K. Chen.</p></details></footer>
+<section class="group" id="more"><h2>Games and flights</h2><p class="intro">Playful experiments, still rough in places.</p>${fold(`Browse games and flights`, tier('game'))}</section>
+</div></div>
+<a id="to-filters" href="#filters" hidden>↑ Filters</a>
+<footer class="foot"><p>Featured projects reflect build history and editorial choices. Inclusion does not establish scientific validity. Check each project’s evidence before interpreting model results. No personal genome data appears here.</p><p><a href="guided-experiments.html">Research Fieldbook</a> · <a href="research-connections.html">See how the projects connect</a> · <a href="research-connections.html#research-notebooks">Notebooks</a> · <a href="research-evidence.html">Compare the evidence</a> · <a href="visualizations.html">Visualizations by other people</a> · <a href="project-index.json">This list as data</a> · <a href="./#machine">Machine room</a></p><details><summary>Exploratory AI-generated archive (not vetted)</summary><p><a href="scientific-reasoning-atlas.html">Scientific Reasoning Atlas</a> · entirely AI-generated; not reviewed by Alex K. Chen.</p></details></footer>
 </main>
 <script>
 ${js}
