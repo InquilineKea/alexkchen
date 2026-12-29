@@ -1,0 +1,35 @@
+{
+  "source": "Potter GM, Chappell FM, Morris Z, Wardlaw JM. Cerebrovasc Dis 2015;39:224–231 (doi:10.1159/000375153).",
+  "license": "CC BY 3.0 (online version)",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/",
+  "modification": "None; original JPEGs from PMC Open Access dataset",
+  "assets": [
+    {
+      "file": "potter2015-fig1.jpg",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4386144.1/ced-0039-0224-g01.jpg",
+      "figure": 1,
+      "width": 778,
+      "height": 464,
+      "sha256": "2d59a2ec4c457bb5ff4749354d6bcab11ae817828be99a2f15708e1bf66bb1c6",
+      "git_blob": "9589d06c55965cc55afa7d87a3510dc3ff1a58c7"
+    },
+    {
+      "file": "potter2015-fig2.jpg",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4386144.1/ced-0039-0224-g02.jpg",
+      "figure": 2,
+      "width": 746,
+      "height": 652,
+      "sha256": "132fdbfe7743021580c5d392c920b2f0503eea7c8a3140018f87ed05e54e6089",
+      "git_blob": "cc227ece9dc20bc409106cd41a82368531912f13"
+    },
+    {
+      "file": "potter2015-fig3.jpg",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4386144.1/ced-0039-0224-g03.jpg",
+      "figure": 3,
+      "width": 746,
+      "height": 469,
+      "sha256": "137d5fb5e5d42605b4bc801b9b36dce62c2f0088f7400e17c39944514da3d96e",
+      "git_blob": "0ca9995fddb03328471377fa10e6e1926ede5469"
+    }
+  ]
+}
