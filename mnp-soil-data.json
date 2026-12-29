@@ -1814,5 +1814,95 @@
     "kind": "experimental",
     "low": 26.9,
     "high": 417
+  },
+  {
+    "year": 2026,
+    "n": "See primary study; no independent N extracted for endpoint",
+    "geography": "Controlled experiment; no geographic prevalence inference",
+    "kind": "experimental",
+    "id": "lb-worm-2w",
+    "category": "Soil",
+    "matrix": "Repacked soil columns, earthworm bioturbation",
+    "species": "Lumbricus terrestris",
+    "study": "The deep-burrowing earthworm Lumbricus terrestris ingests and transports microplastic fibres of a wide length range in soils",
+    "method": "Metal-doped PET fiber tracer + optical microscopy",
+    "measurement": "Fraction of spiked PET mass transported after 2 weeks",
+    "value": 5.7,
+    "unit": "% spiked PET mass transported",
+    "polymers": [
+      "PET"
+    ],
+    "size": "Median spiked fiber length 0.750 mm; up to 4.8 mm in casts in separate experiment",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0016706126000960",
+    "note": "Controlled spiked columns, not sampled field burden. Same study; transport was concentrated early. Size effects were modest. No extrapolation to natural soil concentrations.",
+    "discovery_url": "https://forum.longevitybase.org/t/microplastic-weathering-analytical-chem-thread/439/4"
+  },
+  {
+    "year": 2026,
+    "n": "See primary study; no independent N extracted for endpoint",
+    "geography": "Controlled experiment; no geographic prevalence inference",
+    "kind": "experimental",
+    "id": "lb-worm-4w",
+    "category": "Soil",
+    "matrix": "Repacked soil columns, earthworm bioturbation",
+    "species": "Lumbricus terrestris",
+    "study": "The deep-burrowing earthworm Lumbricus terrestris ingests and transports microplastic fibres of a wide length range in soils",
+    "method": "Metal-doped PET fiber tracer + optical microscopy",
+    "measurement": "Fraction of spiked PET mass transported after 4 weeks",
+    "value": 9,
+    "unit": "% spiked PET mass transported",
+    "polymers": [
+      "PET"
+    ],
+    "size": "Median spiked fiber length 0.750 mm; up to 4.8 mm in casts in separate experiment",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0016706126000960",
+    "note": "Controlled spiked columns, not sampled field burden. Same study; transport was concentrated early. Size effects were modest. No extrapolation to natural soil concentrations.",
+    "discovery_url": "https://forum.longevitybase.org/t/microplastic-weathering-analytical-chem-thread/439/4"
+  },
+  {
+    "year": 2026,
+    "n": "See primary study; no independent N extracted for endpoint",
+    "geography": "Controlled experiment; no geographic prevalence inference",
+    "kind": "experimental",
+    "id": "lb-eco-corona-fomesafen",
+    "category": "Soil",
+    "matrix": "Soil metabolites and PE eco-corona",
+    "species": "Soil microbial communities",
+    "study": "Yao et al. — Eco-corona of microplastics in soil",
+    "method": "Sorption tests and surface characterization",
+    "measurement": "Combined soil metabolites + eco-corona reduced fomesafen adsorption by 61.9%",
+    "value": 61.9,
+    "unit": "% reduction in fomesafen adsorption (experimental contrast)",
+    "polymers": [
+      "PE"
+    ],
+    "size": "Single PE particle-size condition; exact size not extracted here",
+    "url": "https://doi.org/10.1021/acs.est.6c07055",
+    "note": "Not a field contamination concentration. Generalizability to other polymers, sizes, chemicals and soils uncertain.",
+    "discovery_url": "https://forum.longevitybase.org/t/microplastic-weathering-analytical-chem-thread/439/8"
+  },
+  {
+    "year": 2026,
+    "n": "See primary study; no independent N extracted for endpoint",
+    "geography": "Controlled experiment; no geographic prevalence inference",
+    "kind": "experimental",
+    "id": "lb-eco-corona-biofilm",
+    "category": "Soil",
+    "matrix": "PE white film surface; Mollisol and Fluvo-aquic soil",
+    "species": "Soil microbial communities",
+    "study": "Yao et al. — Eco-corona of microplastics in soil",
+    "method": "Flow cytometry, day 7 microbial biofilm volume",
+    "measurement": "Eco-corona-associated cell volume increase 18.5–43.5% in tested soils",
+    "value": null,
+    "low": 18.5,
+    "high": 43.5,
+    "unit": "% increase in cell volume on PE film (experimental contrast)",
+    "polymers": [
+      "PE"
+    ],
+    "size": "Single particle-size condition; exact size not extracted here",
+    "url": "https://doi.org/10.1021/acs.est.6c07055",
+    "note": "Same study as sorption finding. Biological colonization differs from polymer contamination or toxicity.",
+    "discovery_url": "https://forum.longevitybase.org/t/microplastic-weathering-analytical-chem-thread/439/8"
   }
 ]

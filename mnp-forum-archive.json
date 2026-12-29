@@ -1025,5 +1025,106 @@
       "author": "AlexKChen",
       "status": "Forum discovery lead; not evaluated primary evidence"
     }
-  ]
+  ],
+  "longevitybase": {
+    "scope": "Curated public threads and specific source-linked posts; not complete account export; all discussion unvalidated",
+    "threads": [
+      {
+        "title": "How to reduce microplastics",
+        "url": "https://forum.longevitybase.org/t/how-to-reduce-microplastics/126",
+        "date": "2021 onward",
+        "type": "Historical flagship thread",
+        "summary": "Early discussion of food packaging, drinking water, fibers, soil, produce, and analytical detection limits. Medical and dietary suggestions remain unvalidated; do not treat the thread as health advice.",
+        "links": [
+          [
+            "Produce and animal food discussion",
+            "#14",
+            "https://forum.longevitybase.org/t/how-to-reduce-microplastics/126/14"
+          ],
+          [
+            "Paper cups and particle detection",
+            "#17",
+            "https://forum.longevitybase.org/t/how-to-reduce-microplastics/126/17"
+          ]
+        ]
+      },
+      {
+        "title": "Microplastic weathering and analytical chemistry",
+        "url": "https://forum.longevitybase.org/t/microplastic-weathering-analytical-chem-thread/439",
+        "date": "2025–2026",
+        "type": "Research discovery",
+        "summary": "Oxidation and aggregation, soil bioturbation, atmospheric transport, photoaged-particle endothelial signaling, and the eco-corona.",
+        "links": [
+          [
+            "Earthworm fiber transport",
+            "#4",
+            "https://forum.longevitybase.org/t/microplastic-weathering-analytical-chem-thread/439/4"
+          ],
+          [
+            "Photoaged particles",
+            "#6",
+            "https://forum.longevitybase.org/t/microplastic-weathering-analytical-chem-thread/439/6"
+          ],
+          [
+            "Microwave chemistry",
+            "#7",
+            "https://forum.longevitybase.org/t/microplastic-weathering-analytical-chem-thread/439/7"
+          ],
+          [
+            "Soil eco-corona",
+            "#8",
+            "https://forum.longevitybase.org/t/microplastic-weathering-analytical-chem-thread/439/8"
+          ]
+        ]
+      },
+      {
+        "title": "Geography and sourcing of microplastics in food and soil",
+        "url": "https://forum.longevitybase.org/t/geography-and-sourcing-food-soil-of-microplastics/441",
+        "date": "2025–2026",
+        "type": "Geographic hypotheses",
+        "summary": "Comparative agricultural practice, crop-specific mulch, irrigation and soil contamination; regional rankings are hypotheses, not measured food concentrations.",
+        "links": [
+          [
+            "Soil/crop comparison",
+            "#3",
+            "https://forum.longevitybase.org/t/geography-and-sourcing-food-soil-of-microplastics/441/3"
+          ],
+          [
+            "Crop-specific practices",
+            "#6",
+            "https://forum.longevitybase.org/t/geography-and-sourcing-food-soil-of-microplastics/441/6"
+          ],
+          [
+            "Traceable spike reference materials",
+            "#10",
+            "https://forum.longevitybase.org/t/geography-and-sourcing-food-soil-of-microplastics/441/10"
+          ]
+        ]
+      },
+      {
+        "title": "OpenAI deep research reports on microplastics",
+        "url": "https://forum.longevitybase.org/t/openai-deep-research-reports-on-microplastics-but-other-longevity-topics-eventually/361",
+        "date": "2025 onward",
+        "type": "AI-generated synthesis",
+        "summary": "Campus food exposure and packaging hypotheses. Do not promote numerical university rankings, inferred intake, or unverified references to evidence.",
+        "links": []
+      },
+      {
+        "title": "Research leadership and analytical standards",
+        "url": "https://forum.longevitybase.org/t/is-anyone-in-micronanoplastics-research-a-live-player/457",
+        "date": "2026",
+        "type": "Commentary",
+        "summary": "Discussion of how environmental monitoring, biological studies and analytical validation intersect. Personal judgments are not study quality ratings; use the QA/QC assessment instead.",
+        "links": []
+      },
+      {
+        "title": "Guide to living longer",
+        "url": "https://forum.longevitybase.org/t/guide-to-living-longer-alex-k-chen/125",
+        "date": "2021 onward",
+        "type": "Related general discussion",
+        "summary": "Historical context; includes links to the dedicated microplastics thread. General health recommendations are not included as evidence.",
+        "links": []
+      }
+    ]
+  }
 }

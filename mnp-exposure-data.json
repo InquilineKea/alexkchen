@@ -460,5 +460,49 @@
     "kind": "method",
     "low": null,
     "high": null
+  },
+  {
+    "year": 2026,
+    "n": "See primary study; no independent N extracted for endpoint",
+    "geography": "Controlled experiment; no geographic prevalence inference",
+    "kind": "experimental",
+    "id": "park2026-photoaged-piezo1",
+    "category": "Method",
+    "matrix": "Human aortic endothelial cells and zebrafish; experimental exposure",
+    "species": "Homo sapiens cells; Danio rerio",
+    "study": "Park et al. — Photoaged microplastics and endothelial mechanosensing",
+    "method": "Controlled UV photoaging; Ca²⁺ signaling and barrier assays; CRISPR interference",
+    "measurement": "UV-aged aggregates reduced Piezo1-dependent Ca²⁺ signaling and Notch activity; barrier dysfunction in model systems",
+    "value": null,
+    "unit": "mechanistic experimental observation, not concentration",
+    "polymers": [],
+    "size": "Photoaged aggregates >1.2 µm; pristine nanoplastics, as reported",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42146423/",
+    "note": "Primary paper discovered from LongevityBase /439/6. CRISPR recapitulation supports mechanism in the model; UV changes multiple physical and chemical features. No evidence of human clinical injury or ordinary exposure thresholds.",
+    "discovery_url": "https://forum.longevitybase.org/t/microplastic-weathering-analytical-chem-thread/439/6"
+  },
+  {
+    "year": 2026,
+    "n": "See primary study; no independent N extracted for endpoint",
+    "geography": "Controlled experiment; no geographic prevalence inference",
+    "kind": "experimental",
+    "id": "ferreira2026-mw-pp",
+    "category": "Method",
+    "matrix": "Caco-2 intestinal cells; short microwave cycles",
+    "species": "Homo sapiens cell line",
+    "study": "Ferreira et al. — Microwave degradation of PP and intestinal cells",
+    "method": "O-PTIR / surface charge + cell assays",
+    "measurement": "Metabolic activity reduction 10–14% after 48 h in short-cycle treated particle groups",
+    "value": null,
+    "low": 10,
+    "high": 14,
+    "unit": "% decrease in metabolic activity (range across treatments)",
+    "polymers": [
+      "PP"
+    ],
+    "size": "~30 µm mean size used in geometric estimates; irregular fragments",
+    "url": "https://doi.org/10.1016/j.toxrep.2026.102285",
+    "note": "Nominal 50/200/500 µg/mL exposure design; effect varies by microwave treatment, longer continuous heating produced different response. Cell metabolic activity is not direct cell death; experimental dose is not measured dietary or tissue exposure.",
+    "discovery_url": "https://forum.longevitybase.org/t/microplastic-weathering-analytical-chem-thread/439/7"
   }
 ]
