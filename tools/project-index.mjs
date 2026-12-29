@@ -253,6 +253,7 @@ const js = String.raw`(() => {
       if(!on && previous)d.open=beforeFilter.get(d);
     }
     previous=on;
+    list.hidden=n===0;
     jumps.forEach((a,i)=>{
       const dest=target(a), hidden=!dest||!!dest.closest('[hidden]');
       a.hidden=hidden;
@@ -260,7 +261,6 @@ const js = String.raw`(() => {
     });
     form.classList.toggle('quiet',!on);
     $('#clear').disabled=!on && !search.value;
-    list.hidden=n===0;
     $('#no-results').hidden=n>0;
     $('#layout').hidden=n===0;
     status.textContent=on?n+' of '+cards.length+' entries match':cards.length+' entries';
@@ -388,7 +388,7 @@ ${css}
       <a href="#more">Games</a>
     </nav>
     <select id="jump-picker" aria-label="Jump to section"><option value="">Jump to section</option></select>
-    <a href="research-workflows.html" class="trails">Follow a research question →</a>
+    <a href="research-workflows.html" class="trails">Research workflows →</a>
   </aside>
   <div class="sections">
 <section class="group" id="featured"><h2>Featured projects</h2><p class="intro">Open a project to try it, or expand Evidence to see what supports it.</p><div class="flagships">
