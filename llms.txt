@@ -209,3 +209,5 @@ Copied from Notion. Each one also opens as a page: https://thealexkchen.github.i
 - [Microplastics evidence: exposure](https://thealexkchen.github.io/mnp-evidence-exposure.html): source-linked static evidence, original measurements, methods, and caveats.
 - [Microplastics evidence: composite](https://thealexkchen.github.io/mnp-evidence-composite.html): source-linked static evidence, original measurements, methods, and caveats.
 - [Microplastics evidence: index](https://thealexkchen.github.io/mnp-evidence-index.html): source-linked static evidence, original measurements, methods, and caveats.
+
+- [Microplastics and Nanoplastics Physiological Function Atlas](https://thealexkchen.github.io/mnp-physiological-function.html): 38 source-linked studies, direct functional endpoints, human associations, null findings, and six native-unit quantitative comparisons.
