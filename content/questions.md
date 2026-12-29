@@ -6,7 +6,7 @@
 > - To take a question out, delete its line. To add one, add a line
 > - To take the button off the site, delete the `## Questions` line and everything under it
 >
-> The first set comes word for word from the full question archive on Notion.
+> The first set comes word for word from the full question archive on Notion. The historical additions come from [Alex's Favorite Questions board](https://lqvtzlcjxaqacyho.quora.com/); [source-linked archive](https://thealexkchen.github.io/quora-favorite-questions.html).
 >
 > Nothing in this gray note shows on the page.
 
@@ -80,3 +80,79 @@
 - Why can't solomonoff inductors solve the halting problem?
 - What are all the parameters you can specify in an MC escher embedding?
 - Is prompt engineering a form of declarative programming?
+- Are there any organisms that have managed to reduce the length of their junk DNA?
+- Do people with high verbal ability have better memory retrieval than people without such ability?
+- Web Scraping: How do I archive up the list of people who “like” each of my status updates on Facebook?
+- How much of a zero-sum game is tech-company growth?
+- Is fractional factorial design related to multivariate reduced form models?
+- If isomorphisms could exist between certain maps of scientific objects (galactic structures, biological structures, genetic structures) and video game maps, then could we crowdsource mapping them with FPS/RTS games?
+- Is familiarity with paleontology needed in order to produce truly generalizable theories in ecology?
+- What are some pursuits where putting more time in does not improve performance?
+- Is air/water pollution (especially PBDEs) causing an epidemic of ADHD-like symptoms in animals?
+- Are there any chemicals that you can't detect with a mass spectrometer?
+- Can x-ray crystallography possibly damage the molecules being examined?
+- What are some examples of online markets where professors can show research projects that they would welcome undergraduate-level help with?
+- Is OCR a threat to CAPTCHAs?
+- Are there some people who are situational extroverts? Namely, that they're more extroverted than extroverts in some settings, and more introverted than introverts in others?
+- Has banning leaded gasoline also increased the intelligence of crows, squirrels, and other urban wildlife?
+- Do mutation rates for coding regions of the genome differ from mutation rates for non-coding regions?
+- Does the amount of oxygen in the vertebrate body have an upper limit based on how much hemoglobin the body has?
+- Was Aaron Swartz right about Stanford when he said "I didn't find it a very intellectual atmosphere, since most of the other kids seemed profoundly unconcerned with their studies"?
+- Do the brains of dolphins shrink after they're put in aquariums, due to stress and lack of stimulation?
+- If you starve an invertebrate of oxygen for some time, how long would it take for the invertebrate's brain cells to die?
+- Why do neurons die so quickly when deprived of oxygen?
+- Does the ability to compress information always entail that a certain type of informational symmetry exists?
+- Will it be possible to backup all the data stored in libraries and websites in a spaceship?
+- What are some good ways to set up a prediction market for a bunch of friends?
+- Does the production of cosmogenic nuclides change as the Sun ages and becomes both more luminous and slightly redder?
+- When SAT/GRE prep books put science-based critical passages inside them, do they often have more "absurd" MC choices than tests from the real ETS?
+- What is it in glucose's chemical structure that makes it so prone to damaging the walls of blood vessels?
+- If you're in a region of space whose temperature is several thousand degrees, could you go in there and still lose heat (and feel cold)?
+- Attention Deficit Hyperactivity Disorder: How does the Yerkes-Dodson Law differ for those with ADD compared with neurotypicals?
+- Can SSRIs damage episodic memory? How common is episodic memory damage as a result of SSRIs?
+- If a subway is constructed under a building, does that increase the building's risk of collapse?
+- Beyond a certain level, is reading comprehension affected more by psychological intuition than by verbal intelligence?
+- Is it true that most high school students who win Siemens/Intel only win due to connections their parents have?
+- How do you get the most out of playing video games without spending too much time on them?
+- Is the decline of fluid intelligence in early adulthood (age 20 to ~35) more the result of actual age-associated "damage" (like oxidative stress/protein carbonylation), or more the result of continued optimization (e.g. synaptic pruning)?
+- If I'm a stray cat, what should I do to survive?
+- Thought Experiments: Is working memory *especially* important for combinatorial creativity?
+- Do professors often forget the details of the research they did 5-10 years ago?
+- Could games like Skyrim, Fallout or Bioshock be more "time-efficient"?
+- What determines whether or not someone learns how to "think better" by learning things that aren't necessarily directly relevant to real life (or in other words, what determines whether or not what they learn "transfers over")?
+- How do people learn unspoken social rules on new evolving social networks like reddit?
+- How can you produce an environment that reduces the heritability of IQ (by increasing the environmental contribution to IQ)?
+- What are the advantages of having a low GPA?
+- How has the total number of proteins on Earth changed over the last few billion years, and how will it change in the future?
+- How can you identify people who can push you to be the best person that you can be?
+- Is it possible to create a system that rewards both copiers and creators?
+- How many additional dimensions will each question on Quora have with the implementation of question downvoting?
+- Do computer science students hate it when other people ask them for tech support?
+- Is the role of dopamine in motivation separate/independent from the role of dopamine in working memory?
+- Have you ever changed your opinion/perception of an older adult simply by watching videos of them when they were much younger (in their teens/20s)?
+- What is the maximum possible time gap between stimulus and reward that can produce reward-based learning in animals?
+- What video games can you learn the most about someone's personality by watching them play it?
+- Do more creative individuals learn faster through operant conditioning?
+- How can we encourage people in high school to interact with people in other high schools?
+- How common is it for late bloomers to have been intellectually precocious at an earlier stage of life?
+- Which modern scientists have well-documented life histories that can serve as role models for a new generation of scientists?
+- Is there a difference between the duration and capacity of working memory?
+- How crowded are the cytoplasms of bacteria compared to those of eukaryotes?
+- Could there be a Thiel Fellowship program for people who want to purely do scientific research?
+- Are well-established MMORPG players more conservative than new MMORPG players because the more established, or richer ones, have more to lose from change?
+- Does learned helplessness reduce the amount of stress hormones/cortisol released after stressful incidents?
+- What is the future of IQ/intelligence testing? What neuroscience-informed alternatives to IQ/intelligence tests could exist in the future?
+- Can a Bayesian posterior probability distribution collapse in the same way as a quantum wavefunction?
+- How can someone predict if someone's emotional intelligence will improve with age if they had low emotional intelligence in their adolescence?
+- Is cardiac hypertrophy common among those with some autism spectrum disorders, given that ASDs are often associated with increased mTOR signalling/neuronal hypertrophy?
+- How do you figure out which items you post on Facebook are already "old" for your friends, and which items are radically "new/insightful"?
+- Does the spatial intelligence required to understand protein folding/structural biology force people to make hand-waving arguments other biologists?
+- How does cocaine use produce tolerance and sensitization at the same time?
+- What percent of methylphenidate tolerance is due to reduction of postsynaptic dopamine receptors, and what percent is to upregulation of dopamine transporters?
+- Can Vitamin D accelerate aging by increasing IGF1 levels?
+- Is there a relationship between invertibility and diagonalizability of a matrix? (even on a percentage basis, rather than necessary/sufficient one)?
+- How common is it for professors to have surprisingly high gaps in knowledge?
+- Are superforecasters unusually good at the intuitive physics of motion prediction (eg in being able to predict the motion of a car, or basketball)?
+- Are the academic papers that immediately precede the appointment of new assistant professors more worth reading than the average academic paper?
+- Should effective altruists/utilitarians/Thiel take active measures to prevent the bitcoin bubble from "popping" because it would reduce emotional damage and all its other externalities, character-building be damned?
+- Who is the ideal integrator of the entire conscious human experience?

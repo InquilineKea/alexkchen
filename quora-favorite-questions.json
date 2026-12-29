@@ -1,0 +1,476 @@
+{
+  "title": "Alex K. Chen's Favorite Questions",
+  "source": "https://lqvtzlcjxaqacyho.quora.com/",
+  "recovered_date": "2026-12-28",
+  "visible_posts": 77,
+  "unique_entries": 76,
+  "unlisted_post_ids": [
+    76
+  ],
+  "records": [
+    {
+      "post_id": 1,
+      "question": "Are there any organisms that have managed to reduce the length of their junk DNA?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-1",
+      "question_url": null
+    },
+    {
+      "post_id": 2,
+      "question": "Do people with high verbal ability have better memory retrieval than people without such ability?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-2",
+      "question_url": null
+    },
+    {
+      "post_id": 3,
+      "question": "Web Scraping: How do I archive up the list of people who “like” each of my status updates on Facebook?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-3",
+      "question_url": null
+    },
+    {
+      "post_id": 4,
+      "question": "How much of a zero-sum game is tech-company growth?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-4",
+      "question_url": null
+    },
+    {
+      "post_id": 5,
+      "question": "Is fractional factorial design related to multivariate reduced form models?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-5",
+      "question_url": null,
+      "original_post_preface": "(maybe it's wrong but whatever, important to ref)"
+    },
+    {
+      "post_id": 6,
+      "question": "If isomorphisms could exist between certain maps of scientific objects (galactic structures, biological structures, genetic structures) and video game maps, then could we crowdsource mapping them with FPS/RTS games?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-6",
+      "question_url": null
+    },
+    {
+      "post_id": 7,
+      "question": "Is familiarity with paleontology needed in order to produce truly generalizable theories in ecology?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-7",
+      "question_url": null
+    },
+    {
+      "post_id": 8,
+      "question": "What are some pursuits where putting more time in does not improve performance?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-8",
+      "question_url": null
+    },
+    {
+      "post_id": 9,
+      "question": "Is air/water pollution (especially PBDEs) causing an epidemic of ADHD-like symptoms in animals?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-9",
+      "question_url": null
+    },
+    {
+      "post_id": 10,
+      "question": "Are there any chemicals that you can't detect with a mass spectrometer?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-10",
+      "question_url": null
+    },
+    {
+      "post_id": 11,
+      "question": "Can x-ray crystallography possibly damage the molecules being examined?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-11",
+      "question_url": null
+    },
+    {
+      "post_id": 12,
+      "question": "What are some examples of online markets where professors can show research projects that they would welcome undergraduate-level help with?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-12",
+      "question_url": null
+    },
+    {
+      "post_id": 13,
+      "question": "Is OCR a threat to CAPTCHAs?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-13",
+      "question_url": null
+    },
+    {
+      "post_id": 14,
+      "question": "Are there some people who are situational extroverts? Namely, that they're more extroverted than extroverts in some settings, and more introverted than introverts in others?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-14",
+      "question_url": null
+    },
+    {
+      "post_id": 15,
+      "question": "Has banning leaded gasoline also increased the intelligence of crows, squirrels, and other urban wildlife?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-15",
+      "question_url": null
+    },
+    {
+      "post_id": 16,
+      "question": "Do mutation rates for coding regions of the genome differ from mutation rates for non-coding regions?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-16",
+      "question_url": null
+    },
+    {
+      "post_id": 17,
+      "question": "Does the amount of oxygen in the vertebrate body have an upper limit based on how much hemoglobin the body has?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-17",
+      "question_url": null
+    },
+    {
+      "post_id": 18,
+      "question": "Was Aaron Swartz right about Stanford when he said \"I didn't find it a very intellectual atmosphere, since most of the other kids seemed profoundly unconcerned with their studies\"?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-18",
+      "question_url": null
+    },
+    {
+      "post_id": 19,
+      "question": "Do the brains of dolphins shrink after they're put in aquariums, due to stress and lack of stimulation?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-19",
+      "question_url": null
+    },
+    {
+      "post_id": 20,
+      "question": "If you starve an invertebrate of oxygen for some time, how long would it take for the invertebrate's brain cells to die?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-20",
+      "question_url": null
+    },
+    {
+      "post_id": 21,
+      "question": "Why do neurons die so quickly when deprived of oxygen?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-21",
+      "question_url": null
+    },
+    {
+      "post_id": 22,
+      "question": "Does the ability to compress information always entail that a certain type of informational symmetry exists?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-22",
+      "question_url": null
+    },
+    {
+      "post_id": 23,
+      "question": "Will it be possible to backup all the data stored in libraries and websites in a spaceship?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-23",
+      "question_url": null
+    },
+    {
+      "post_id": 24,
+      "question": "What are some good ways to set up a prediction market for a bunch of friends?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-24",
+      "question_url": null
+    },
+    {
+      "post_id": 25,
+      "question": "Does the production of cosmogenic nuclides change as the Sun ages and becomes both more luminous and slightly redder?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-25",
+      "question_url": null
+    },
+    {
+      "post_id": 26,
+      "question": "When SAT/GRE prep books put science-based critical passages inside them, do they often have more \"absurd\" MC choices than tests from the real ETS?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-26",
+      "question_url": null
+    },
+    {
+      "post_id": 27,
+      "question": "What is it in glucose's chemical structure that makes it so prone to damaging the walls of blood vessels?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-27",
+      "question_url": null
+    },
+    {
+      "post_id": 28,
+      "question": "If you're in a region of space whose temperature is several thousand degrees, could you go in there and still lose heat (and feel cold)?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-28",
+      "question_url": null
+    },
+    {
+      "post_id": 29,
+      "question": "Attention Deficit Hyperactivity Disorder: How does the Yerkes-Dodson Law differ for those with ADD compared with neurotypicals?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-29",
+      "question_url": null
+    },
+    {
+      "post_id": 30,
+      "question": "Can SSRIs damage episodic memory? How common is episodic memory damage as a result of SSRIs?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-30",
+      "question_url": null
+    },
+    {
+      "post_id": 31,
+      "question": "If a subway is constructed under a building, does that increase the building's risk of collapse?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-31",
+      "question_url": null
+    },
+    {
+      "post_id": 32,
+      "question": "Beyond a certain level, is reading comprehension affected more by psychological intuition than by verbal intelligence?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-32",
+      "question_url": null
+    },
+    {
+      "post_id": 33,
+      "question": "Is it true that most high school students who win Siemens/Intel only win due to connections their parents have?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-33",
+      "question_url": null
+    },
+    {
+      "post_id": 34,
+      "question": "How do you get the most out of playing video games without spending too much time on them?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-34",
+      "question_url": null
+    },
+    {
+      "post_id": 35,
+      "question": "Is the decline of fluid intelligence in early adulthood (age 20 to ~35) more the result of actual age-associated \"damage\" (like oxidative stress/protein carbonylation), or more the result of continued optimization (e.g. synaptic pruning)?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-35",
+      "question_url": null
+    },
+    {
+      "post_id": 36,
+      "question": "If I'm a stray cat, what should I do to survive?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-36",
+      "question_url": null
+    },
+    {
+      "post_id": 37,
+      "question": "Thought Experiments: Is working memory *especially* important for combinatorial creativity?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-37",
+      "question_url": null
+    },
+    {
+      "post_id": 38,
+      "question": "Do professors often forget the details of the research they did 5-10 years ago?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-38",
+      "question_url": null
+    },
+    {
+      "post_id": 39,
+      "question": "Could games like Skyrim, Fallout or Bioshock be more \"time-efficient\"?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-39",
+      "question_url": null
+    },
+    {
+      "post_id": 40,
+      "question": "What determines whether or not someone learns how to \"think better\" by learning things that aren't necessarily directly relevant to real life (or in other words, what determines whether or not what they learn \"transfers over\")?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-40",
+      "question_url": null
+    },
+    {
+      "post_id": 41,
+      "question": "How do people learn unspoken social rules on new evolving social networks like reddit?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-41",
+      "question_url": null
+    },
+    {
+      "post_id": 42,
+      "question": "How can you produce an environment that reduces the heritability of IQ (by increasing the environmental contribution to IQ)?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-42",
+      "question_url": null
+    },
+    {
+      "post_id": 43,
+      "question": "What are the advantages of having a low GPA?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-43",
+      "question_url": null
+    },
+    {
+      "post_id": 44,
+      "question": "How has the total number of proteins on Earth changed over the last few billion years, and how will it change in the future?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-44",
+      "question_url": null
+    },
+    {
+      "post_id": 45,
+      "question": "How can you identify people who can push you to be the best person that you can be?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-45",
+      "question_url": null
+    },
+    {
+      "post_id": 46,
+      "question": "Is it possible to create a system that rewards both copiers and creators?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-46",
+      "question_url": null
+    },
+    {
+      "post_id": 47,
+      "question": "How many additional dimensions will each question on Quora have with the implementation of question downvoting?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-47",
+      "question_url": null
+    },
+    {
+      "post_id": 48,
+      "question": "Do computer science students hate it when other people ask them for tech support?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-48",
+      "question_url": null
+    },
+    {
+      "post_id": 49,
+      "question": "Is the role of dopamine in motivation separate/independent from the role of dopamine in working memory?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-49",
+      "question_url": null
+    },
+    {
+      "post_id": 50,
+      "question": "Have you ever changed your opinion/perception of an older adult simply by watching videos of them when they were much younger (in their teens/20s)?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-50",
+      "question_url": null
+    },
+    {
+      "post_id": 51,
+      "question": "What is the maximum possible time gap between stimulus and reward that can produce reward-based learning in animals?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-51",
+      "question_url": null
+    },
+    {
+      "post_id": 52,
+      "question": "What video games can you learn the most about someone's personality by watching them play it?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-52",
+      "question_url": null
+    },
+    {
+      "post_id": 53,
+      "question": "Do more creative individuals learn faster through operant conditioning?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-53",
+      "question_url": null
+    },
+    {
+      "post_id": 54,
+      "question": "How can we encourage people in high school to interact with people in other high schools?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-54",
+      "question_url": null
+    },
+    {
+      "post_id": 55,
+      "question": "How common is it for late bloomers to have been intellectually precocious at an earlier stage of life?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-55",
+      "question_url": null
+    },
+    {
+      "post_id": 56,
+      "question": "Which modern scientists have well-documented life histories that can serve as role models for a new generation of scientists?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-56",
+      "question_url": null
+    },
+    {
+      "post_id": 57,
+      "question": "Is there a difference between the duration and capacity of working memory?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-57",
+      "question_url": null
+    },
+    {
+      "post_id": 58,
+      "question": "How crowded are the cytoplasms of bacteria compared to those of eukaryotes?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-58",
+      "question_url": null
+    },
+    {
+      "post_id": 59,
+      "question": "Could there be a Thiel Fellowship program for people who want to purely do scientific research?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-59",
+      "question_url": null
+    },
+    {
+      "post_id": 60,
+      "question": "Are well-established MMORPG players more conservative than new MMORPG players because the more established, or richer ones, have more to lose from change?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-60",
+      "question_url": null
+    },
+    {
+      "post_id": 61,
+      "question": "Does learned helplessness reduce the amount of stress hormones/cortisol released after stressful incidents?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-61",
+      "question_url": null
+    },
+    {
+      "post_id": 62,
+      "question": "What is the future of IQ/intelligence testing? What neuroscience-informed alternatives to IQ/intelligence tests could exist in the future?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-62",
+      "question_url": null
+    },
+    {
+      "post_id": 63,
+      "question": "Can a Bayesian posterior probability distribution collapse in the same way as a quantum wavefunction?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-63",
+      "question_url": null
+    },
+    {
+      "post_id": 64,
+      "question": "How can someone predict if someone's emotional intelligence will improve with age if they had low emotional intelligence in their adolescence?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-64",
+      "question_url": null
+    },
+    {
+      "post_id": 65,
+      "question": "Is cardiac hypertrophy common among those with some autism spectrum disorders, given that ASDs are often associated with increased mTOR signalling/neuronal hypertrophy?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-65",
+      "question_url": null
+    },
+    {
+      "post_id": 66,
+      "question": "How do you figure out which items you post on Facebook are already \"old\" for your friends, and which items are radically \"new/insightful\"?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-66",
+      "question_url": null
+    },
+    {
+      "post_id": 67,
+      "question": "Do professors often forget the details of the research they did 5-10 years ago?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-67",
+      "question_url": null,
+      "duplicate_of": 38
+    },
+    {
+      "post_id": 68,
+      "question": "Does the spatial intelligence required to understand protein folding/structural biology force people to make hand-waving arguments other biologists?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-68",
+      "question_url": "https://www.quora.com/Does-the-spatial-intelligence-required-to-understand-protein-folding-structural-biology-force-people-to-make-hand-waving-arguments-other-biologists"
+    },
+    {
+      "post_id": 69,
+      "question": "How does cocaine use produce tolerance and sensitization at the same time?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-69",
+      "question_url": null
+    },
+    {
+      "post_id": 70,
+      "question": "What percent of methylphenidate tolerance is due to reduction of postsynaptic dopamine receptors, and what percent is to upregulation of dopamine transporters?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-70",
+      "question_url": "https://www.quora.com/What-percent-of-methylphenidate-tolerance-is-due-to-reduction-of-postsynaptic-dopamine-receptors-and-what-percent-is-to-upregulation-of-dopamine-transporters"
+    },
+    {
+      "post_id": 71,
+      "question": "Can Vitamin D accelerate aging by increasing IGF1 levels?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-71",
+      "question_url": null
+    },
+    {
+      "post_id": 72,
+      "question": "Is there a relationship between invertibility and diagonalizability of a matrix? (even on a percentage basis, rather than necessary/sufficient one)?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-72",
+      "question_url": "https://www.quora.com/Is-there-a-relationship-between-invertibility-and-diagonalizability-of-a-matrix-even-on-a-percentage-basis-rather-than-necessary-sufficient-one"
+    },
+    {
+      "post_id": 73,
+      "question": "How common is it for professors to have surprisingly high gaps in knowledge?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-73",
+      "question_url": null
+    },
+    {
+      "post_id": 74,
+      "question": "Are superforecasters unusually good at the intuitive physics of motion prediction (eg in being able to predict the motion of a car, or basketball)?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-74",
+      "question_url": "https://www.quora.com/Are-superforecasters-unusually-good-at-the-intuitive-physics-of-motion-prediction-eg-in-being-able-to-predict-the-motion-of-a-car-or-basketball"
+    },
+    {
+      "post_id": 75,
+      "question": "Are the academic papers that immediately precede the appointment of new assistant professors more worth reading than the average academic paper?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-75",
+      "question_url": "https://www.quora.com/Are-the-academic-papers-that-immediately-precede-the-appointment-of-new-assistant-professors-more-worth-reading-than-the-average-academic-paper"
+    },
+    {
+      "post_id": 77,
+      "question": "Should effective altruists/utilitarians/Thiel take active measures to prevent the bitcoin bubble from \"popping\" because it would reduce emotional damage and all its other externalities, character-building be damned?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-77",
+      "question_url": "https://www.quora.com/unanswered/Should-effective-altruists-utilitarians-Thiel-take-active-measures-to-prevent-the-bitcoin-bubble-from-popping-because-it-would-reduce-emotional-damage-and-all-its-other-externalities-character-building-be-damned"
+    },
+    {
+      "post_id": 78,
+      "question": "Who is the ideal integrator of the entire conscious human experience?",
+      "post_url": "https://lqvtzlcjxaqacyho.quora.com/Post-78",
+      "question_url": null
+    }
+  ]
+}
