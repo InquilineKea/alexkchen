@@ -8,6 +8,7 @@ const num = x => typeof x === 'number' && Number.isFinite(x);
 const load = f => fetch(f).then(r => { if (!r.ok) throw Error(f); return r.json(); });
 const FILES = [['Human tissue', 'human', '#92c5f5'], ['Animals and experiments', 'animal', '#e3b579'], ['Soil and mulch', 'soil', '#a5d097'], ['Methods', 'method', '#c3b3f5'], ['Food and water', 'exposure', '#ff9d7a'], ['Food, sea and place', 'composite', '#66d5ea']];
 const el = (tag, cls, html) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; };
+const short = n => n !== 0 && Math.abs(n) < 1e-3 ? n.toExponential(0) : new Intl.NumberFormat('en', { notation: Math.abs(n) >= 1e4 ? 'compact' : 'standard', maximumSignificantDigits: 3 }).format(n);
 const first = s => String(s).split(/ — | · |: /)[0];
 
 /* ---------- 1. two brain numbers ---------- */
@@ -70,10 +71,10 @@ async function records(root) {
   function draw() {
     const [u, rs] = units[cur], vals = rs.flatMap(r => [r.value, r.low, r.high]).filter(num), pos = vals.filter(v => v > 0), mx = Math.max(...vals), mn = pos.length ? Math.min(...pos) : 1, log = pos.length && mx / mn > 30;
     const lo = log ? Math.floor(Math.log10(mn)) : Math.min(0, ...vals), hi = log ? Math.max(lo + 1, Math.ceil(Math.log10(mx))) : (() => { const p = 10 ** Math.floor(Math.log10(mx || 1)); return Math.ceil(mx / p) * p; })();
-    const X = v => log ? v <= 0 ? 0 : 100 * (Math.log10(v) - lo) / (hi - lo) : 100 * (v - lo) / ((hi - lo) || 1), step = log ? Math.max(1, Math.ceil((hi - lo) / 5)) : 0;
+    const X = v => log ? v <= 0 ? 0 : 100 * (Math.log10(v) - lo) / (hi - lo) : 100 * (v - lo) / ((hi - lo) || 1), step = log ? Math.max(1, Math.ceil((hi - lo) / (box.clientWidth < 600 ? 2.5 : 5))) : 0;
     const ticks = log ? Array.from({ length: Math.floor((hi - lo) / step) + 1 }, (_, i) => 10 ** (lo + i * step)) : [0, .5, 1].map(f => lo + f * (hi - lo));
     const sorted = [...rs].sort((a, b) => (b.value ?? b.high ?? b.low) - (a.value ?? a.high ?? a.low)), LIM = 14, list = open ? sorted : sorted.slice(0, LIM);
-    body.innerHTML = `<div class="mv-axis"><div>${log ? 'Each gridline is ' + (step > 1 ? '10<sup>' + step + '</sup>' : 'ten') + ' times the last' : 'Even scale'}</div><div class="t">${ticks.map(t => `<span style="left:${X(t)}%">${sig(t)}</span>`).join('')}</div><div></div></div><div class="mv-rows">` + list.map(r => {
+    body.innerHTML = `<div class="mv-axis"><div>${log ? 'Each gridline is ' + (step > 1 ? '10<sup>' + step + '</sup>' : 'ten') + ' times the last' : 'Even scale'}</div><div class="t">${ticks.map(t => `<span style="left:${X(t)}%">${short(t)}</span>`).join('')}</div><div></div></div><div class="mv-rows">` + list.map(r => {
       const doubt = /suspect|fluoresc|visual|plastic-like/i.test(r.unit + ' ' + (r.measurement || '')), exp = r.kind === 'experimental', c = doubt ? '#ffd08e' : exp ? '#c3b3f5' : '#8fe6c9';
       const bar = num(r.low) && num(r.high) ? `<i style="left:${X(r.low)}%;width:${Math.max(.6, X(r.high) - X(r.low))}%"></i>` : '';
       return `<a class="mv-row" href="#${encodeURIComponent(r.id)}" title="${esc(r.measurement)}"><span class="l">${esc(r.matrix)}<small class="cut">${esc(first(r.study))}, ${esc(r.year)}${r.measurement ? ' · ' + esc(r.measurement) : ''}</small></span><span class="mv-track" style="--dec:${log ? 100 * step / (hi - lo) : 50}%">${bar}${num(r.value) ? `<b class="${doubt ? 'dash' : exp ? 'hollow' : ''}" style="--c:${c};left:${X(r.value)}%"></b>` : ''}</span><span class="v">${num(r.value) ? sig(r.value, 5) : (num(r.low) ? sig(r.low) : '…') + '–' + (num(r.high) ? sig(r.high) : '…')}</span></a>`; }).join('') + '</div>';
