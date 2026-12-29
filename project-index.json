@@ -50,7 +50,7 @@
       "title": "Adductome Atlas: Molecular Damage Encyclopedia",
       "url": "https://inquilinekea.github.io/bioadductomics-atlas/",
       "code": "https://github.com/InquilineKea/bioadductomics-atlas",
-      "description": "Source-linked molecular damage encyclopedia: 355 protein catalogue records, 137 DNA and 30 RNA records, 490 reference entries and 41 interactive research tools. Chemical identity and evidence categories remain distinct from estimates of biological damage.",
+      "description": "Source-linked molecular damage encyclopedia: 355 core protein records, 137 DNA and 30 RNA records, 490 core references and 41 research tools, plus 29 source-linked extension records spanning eight underrepresented chemistry families. Chemical identity and evidence categories remain distinct from estimates of biological damage.",
       "extraLinks": [
         {
           "label": "Fieldbook experiment",
@@ -63,6 +63,10 @@
         {
           "label": "Compare molecules",
           "url": "https://inquilinekea.github.io/bioadductomics-atlas/#compare-records"
+        },
+        {
+          "label": "Expanded chemistry families",
+          "url": "https://inquilinekea.github.io/bioadductomics-atlas/expanded-chemistry.html"
         }
       ],
       "family": "molecular",
@@ -71,7 +75,7 @@
       "status": "Page reachable",
       "lastPush": "2026-12-28",
       "showcaseTier": "flagship",
-      "summary": "Trace chemical modifications of proteins, DNA and RNA with 355 searchable protein records, a chemistry-by-residue map, side-by-side comparisons and 41 research tools.",
+      "summary": "Explore 355 core protein records, DNA and RNA lesions, 41 research tools, and a 29-record extension for underrepresented adducts and regulated modifications.",
       "cover": "img/apps/bioadductomics-atlas.webp",
       "coverAlt": "3D view of a glucosepane crosslink in the atlas"
     },
