@@ -168,3 +168,5 @@ Copied from Notion. Each one also opens as a page: https://thealexkchen.github.i
 - [Dopamine Research Workbenches](https://thealexkchen.github.io/dopamine-workbenches.html): compare generated circuit demo, reconstructed-neuron research lab, spatial kinetics and electronic-structure archive.
 
 - [Living Mitochondrial Network](https://thealexkchen.github.io/mitochondrial-living-network.html): interactive fission/fusion, component metrics, four original published microscopy movies.
+
+- [MitoCarta molecular navigator](https://thealexkchen.github.io/mitochondrial-molecular-map.html): all 1,136 human inventory genes, source compartments, pathways and 14 mouse tissue detection states.
