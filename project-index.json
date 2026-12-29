@@ -585,7 +585,7 @@
       "status": "Page reachable",
       "lastPush": "2026-12-24",
       "showcaseTier": "selected",
-      "summary": "How oxidative crosslinks stiffen collagen, from single molecules up to tissue."
+      "summary": "Pull on seven collagen networks and watch where each one breaks. The newest version of the Fracture Atlas, with the study behind it."
     },
     {
       "key": "scienceclaw-responsive-atlas-2026",
@@ -600,7 +600,7 @@
       "status": "Page reachable",
       "lastPush": "2026-11-01",
       "showcaseTier": "selected",
-      "summary": "The same study as linked, animated figures."
+      "summary": "An earlier version of the same Fracture Atlas. The one above is newer."
     },
     {
       "key": "collagen-note",
@@ -1105,5 +1105,135 @@
       "route": "geometry"
     }
   ],
-  "antigravityProvenance": "Owner identified all four; original public entry points HTTP checked December 28, 2026. Associated scientific route memberships remain editorial."
+  "antigravityProvenance": "Owner identified all four; original public entry points HTTP checked December 28, 2026. Associated scientific route memberships remain editorial.",
+  "atlases": [
+    {
+      "id": "inside-mitochondria",
+      "family": "molecular",
+      "title": "Inside mitochondria",
+      "intro": "Six views of one organelle. Start with the atlas, then go in, watch it move or look up a gene.",
+      "pages": [
+        {
+          "key": "mitochondrial-atlas",
+          "title": "Mitochondrial Atlas",
+          "url": "mitochondrial-atlas.html",
+          "summary": "How cristae, membranes and ions turn food into usable energy. The place to start."
+        },
+        {
+          "key": "mitochondrial-interior",
+          "title": "Inside the Mitochondrion",
+          "url": "mitochondrial-interior.html",
+          "summary": "Fly through an illustrated interior in 3D, next to real electron micrographs."
+        },
+        {
+          "key": "mitochondrial-living-network",
+          "title": "Living Mitochondrial Network",
+          "url": "mitochondrial-living-network.html",
+          "summary": "Mitochondria splitting, joining and moving, with published live-cell movies."
+        },
+        {
+          "key": "mitochondrial-molecular-map",
+          "title": "MitoCarta Navigator",
+          "url": "mitochondrial-molecular-map.html",
+          "summary": "Look up any of 1,136 mitochondrial genes by place, pathway and tissue."
+        },
+        {
+          "key": "mitochondrial-complexity",
+          "title": "Mitochondrial Complexity Explorer",
+          "url": "mitochondrial-complexity.html",
+          "summary": "How shape is measured: cristae, branches and tissue-specific aging."
+        },
+        {
+          "key": "mitochondrial-multiverse",
+          "title": "Mitochondrial Multiverse",
+          "url": "mitochondrial-multiverse.html",
+          "summary": "A labelled toy model of many different mitochondria sharing one cell."
+        }
+      ]
+    },
+    {
+      "id": "neurons-up-close",
+      "family": "neural",
+      "title": "Neurons up close",
+      "intro": "What changes in a neuron, and which dopamine tool answers which question.",
+      "pages": [
+        {
+          "key": "dopamine-workbenches",
+          "title": "Dopamine, from Spike to Electron",
+          "url": "dopamine-workbenches.html",
+          "summary": "Six dopamine tools compared, with the question each one answers."
+        },
+        {
+          "key": "dendrite-spine-atlas",
+          "title": "Dendrite & Spine Remodeling Atlas",
+          "url": "dendrite-spine-atlas.html",
+          "summary": "How stress, aging and energy reshape a neuron, with evidence kept apart from the teaching model."
+        },
+        {
+          "key": "motion-notebook",
+          "title": "Molecular motion notebook",
+          "url": "motion-notebook.html",
+          "summary": "Watch dopaminequinone close its ring and pass a hydrogen, atom by atom."
+        }
+      ]
+    },
+    {
+      "id": "chemistry-and-surroundings",
+      "family": "molecular",
+      "title": "Chemistry and our surroundings",
+      "intro": "Strange molecules, narrow libraries and the plastics that end up in us.",
+      "pages": [
+        {
+          "key": "mnp-atlas",
+          "title": "Micro- & Nanoplastics Atlas",
+          "url": "mnp-atlas.html",
+          "summary": "Measured plastics in human tissue, animals and soil, with each study’s method beside the number."
+        },
+        {
+          "key": "chemical-bias-atlas",
+          "title": "Chemical Bias Atlas",
+          "url": "chemical-bias-atlas.html",
+          "summary": "Why a trillion molecules can still be a narrow chemical world."
+        },
+        {
+          "key": "exotic-chemistry",
+          "title": "Extreme Chemistry Atlas",
+          "url": "exotic-chemistry.html",
+          "summary": "Superionic water, metallic hydrogen, diamond rain and ices between the stars."
+        }
+      ]
+    },
+    {
+      "id": "physics-and-discovery",
+      "family": "systems",
+      "title": "Physics and discovery",
+      "intro": "Collective behavior, from nuclear matter to how ideas get found.",
+      "pages": [
+        {
+          "key": "neutron-star",
+          "title": "Neutron star",
+          "url": "neutron-star/",
+          "summary": "Slice open a pulsar, dive into nuclear pasta and set off a starquake you can hear."
+        },
+        {
+          "key": "entropy-atlas",
+          "title": "Entropy Atlas",
+          "url": "entropy-atlas/",
+          "summary": "A concept map of how information, dynamics and diversity fit together."
+        },
+        {
+          "key": "collective-physics",
+          "title": "When Pairwise Physics Produces Collective Rules",
+          "url": "collective-physics.html",
+          "summary": "A notebook on fractons, frustration and time crystals."
+        },
+        {
+          "key": "open-endedness",
+          "title": "Open-endedness & the ecology of discovery",
+          "url": "open-endedness.html",
+          "summary": "How creativity keeps going: novelty search, evolution and mathematical explorers."
+        }
+      ]
+    }
+  ]
 }
