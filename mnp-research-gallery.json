@@ -1,0 +1,47 @@
+{
+  "srs": {
+    "headline": "Single-particle chemical maps",
+    "paper": "Qian et al. · PNAS 2024",
+    "url": "https://doi.org/10.1073/pnas.2300582121",
+    "claim": "Chemical imaging of individual particles, including nanoscale material",
+    "strength": "PS standards, spectral matching, linked morphology and chemistry",
+    "limit": "Bottled-water estimate depends on filtration, seven-polymer library and contested blanks",
+    "fig": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10801917/"
+  },
+  "radical": {
+    "headline": "The water interface is chemically active",
+    "paper": "Qian et al. · Nature 2026",
+    "url": "https://doi.org/10.1038/s41586-026-11141-y",
+    "claim": "Stronger radical reporter response at hydrophobic PE and PP interfaces",
+    "strength": "APF mapping, PS ESR and chromatography, perturbation plus simulations",
+    "limit": "Not an absolute hydroxyl radical flux or in-vivo dose; PET is less active, not inert",
+    "fig": "https://www.nature.com/articles/s41586-026-11141-y/figures/2"
+  },
+  "tonsil": {
+    "headline": "Size-resolved tonsil measurements",
+    "paper": "Materić et al. · Communications Medicine 2026",
+    "url": "https://doi.org/10.1038/s43856-026-02109-0",
+    "claim": "Dry-mass concentrations by operational filtration fraction and polymer fingerprint",
+    "strength": "40-ion approach, procedural blanks, replicated aliquots and documented recovery",
+    "limit": "15 clinical donors; 29.7% PS recovery; no count, localization or tissue function",
+    "fig": "https://www.nature.com/articles/s43856-026-02109-0/figures/2"
+  },
+  "lung": {
+    "headline": "How a blank changes a result",
+    "paper": "Jenner et al. · Science of the Total Environment 2022",
+    "url": "https://doi.org/10.1016/j.scitotenv.2022.154907",
+    "claim": "Chemical identification in digested lung specimens at ≥3 µm",
+    "strength": "Shows reported raw and adjusted estimates for the same study",
+    "limit": "Small surgical cohort; misses smaller particles; no direct evidence of clinical effects",
+    "fig": "https://www.sciencedirect.com/science/article/pii/S0048969722020009"
+  },
+  "lipid": {
+    "headline": "Challenge the polymer signal with real lipids",
+    "paper": "Gahn et al. · Analytical Chemistry 2026 (online 2025)",
+    "url": "https://doi.org/10.1021/acs.analchem.5c05604",
+    "claim": "Validated targeted thermal-MS method and lipid-associated correction",
+    "strength": "Calibration, internal standards, matrix controls and targeted transition monitoring",
+    "limit": "Matrix-specific correction; not a validation of every published human brain measurement",
+    "fig": "https://pubmed.ncbi.nlm.nih.gov/41407385/"
+  }
+}

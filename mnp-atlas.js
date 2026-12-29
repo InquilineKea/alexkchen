@@ -12,7 +12,7 @@ function sortOptions(id,items){items.filter(Boolean).sort((a,b)=>a.localeCompare
 function setCategory(c){category=c;document.querySelectorAll('[data-cat]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.cat===c)))}
 const query=()=>({category,search:$('search').value,polymer:$('polymer').value,method:$('method-filter').value,kind:$('kind').value,unit:$('unit').value,organ:$('organ-select').value,numeric:$('numeric-only').checked});
 function resetFilters(){for(const id of ['search','polymer','method-filter','kind','unit','organ-select'])$(id).value='';$('numeric-only').checked=false;setCategory('');page=0}
-function jump(c='',search='',p='',o=''){resetFilters();setCategory(c);$('search').value=search;$('polymer').value=p;$('organ-select').value=o;render();$('evidence').scrollIntoView({behavior:'instant',block:'start'})}
+function jump(c='',search='',p='',o=''){resetFilters();setCategory(c);$('search').value=search;$('polymer').value=p;$('organ-select').value=o;render();$('evidence').querySelector('details[data-atlas-section]')?.setAttribute('open','');$('evidence').scrollIntoView({behavior:'instant',block:'start'})}
 const url=r=>/^https:\/\//.test(r.url||'')?esc(r.url):'#limits';
 function pyroRisk(r){return /py[-– ]?gc|pyrolysis|ted[-– ]?gc/i.test(r.method||'')&&['Human','Animal','Food'].includes(r.category)}
 function lipidBadge(r){return pyroRisk(r)?'<span class="badge lipid-warning" title="Lipid-derived thermal fragments may mimic some polymer markers, particularly polyethylene; requires matrix-matched validation. Not a finding of false positives for every row.">⚠ Lipid interference risk</span>':''}
