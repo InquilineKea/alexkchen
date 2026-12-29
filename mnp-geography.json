@@ -1,0 +1,320 @@
+{
+  "charles_source": "https://doi.org/10.3390/microplastics3040034",
+  "charles_table_columns": [
+    "station",
+    "January",
+    "May",
+    "August",
+    "October",
+    "reported_average"
+  ],
+  "charles_rounded_means": [
+    [
+      1,
+      15,
+      7,
+      8,
+      8,
+      9
+    ],
+    [
+      2,
+      13,
+      14,
+      5,
+      7,
+      10
+    ],
+    [
+      3,
+      9,
+      11,
+      12,
+      13,
+      11
+    ],
+    [
+      4,
+      10,
+      12,
+      10,
+      12,
+      11
+    ],
+    [
+      5,
+      null,
+      14,
+      4,
+      14,
+      11
+    ],
+    [
+      6,
+      4,
+      18,
+      10,
+      6,
+      9
+    ],
+    [
+      7,
+      2,
+      2,
+      6,
+      9,
+      5
+    ],
+    [
+      8,
+      1,
+      2,
+      12,
+      2,
+      4
+    ],
+    [
+      9,
+      1,
+      5,
+      8,
+      5,
+      5
+    ],
+    [
+      10,
+      2,
+      7,
+      5,
+      19,
+      8
+    ],
+    [
+      11,
+      3,
+      8,
+      7,
+      18,
+      9
+    ],
+    [
+      12,
+      6,
+      15,
+      6,
+      3,
+      7
+    ],
+    [
+      13,
+      5,
+      8,
+      2,
+      10,
+      6
+    ],
+    [
+      14,
+      5,
+      14,
+      5,
+      3,
+      7
+    ],
+    [
+      15,
+      7,
+      10,
+      3,
+      13,
+      8
+    ],
+    [
+      16,
+      3,
+      10,
+      3,
+      9,
+      6
+    ],
+    [
+      17,
+      5,
+      16,
+      10,
+      17,
+      12
+    ],
+    [
+      18,
+      2,
+      7,
+      9,
+      19,
+      9
+    ],
+    [
+      19,
+      1,
+      13,
+      11,
+      20,
+      11
+    ],
+    [
+      20,
+      18,
+      7,
+      15,
+      2,
+      11
+    ],
+    [
+      21,
+      19,
+      10,
+      16,
+      15,
+      15
+    ]
+  ],
+  "unit": "Anthropogenic microparticles/L including synthetic and non-synthetic",
+  "evidence": [
+    {
+      "medium": "water",
+      "title": "Pearl River estuary, China (Lam et al. 2020)",
+      "design": "Matched surface-water study",
+      "result": "0.355–5 mm particles; inner estuary ≈3.5× central estuary; overall 2.376 ± 0.700 particles/m³.",
+      "limit": "River-mouth concentration gradient present in this specific system, not a comparison of land residents.",
+      "url": "https://doi.org/10.1016/j.marpolbul.2020.111383"
+    },
+    {
+      "medium": "water",
+      "title": "Raritan–Hudson estuary, USA (Bailey et al. 2021)",
+      "design": "Matched estuary / source sampling",
+      "result": "Stormwater 400–600 particles/m³ versus <1–2.75/m³ estuary (500–2000 µm). Larger particles highest at river mouth during low summer flow; smaller particles more prevalent in bay/coastal ocean.",
+      "limit": "Stormwater source is a different matrix from mixed receiving water; hydrodynamics and size control observed gradients.",
+      "url": "https://doi.org/10.1016/j.chemosphere.2021.129886"
+    },
+    {
+      "medium": "water",
+      "title": "Yangtze estuary 2026",
+      "design": "Seasonal matched field sampling",
+      "result": "Inner estuary 8–42 items/m³ versus offshore 4–35 items/m³; approximately twofold trend with overlapping ranges.",
+      "limit": "Different seasons, river discharge and size distributions. Ranges are not confidence intervals.",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0025326X26004820"
+    },
+    {
+      "medium": "water",
+      "title": "Central South China Sea 2026",
+      "design": "Matched surface-water field study",
+      "result": "Nearshore zone 1,700 versus offshore zone 740 items/m³ (≈2.3×), dominated by 200–500 µm size fraction.",
+      "limit": "Rayon included among dominant reported material; not all material is synthetic plastic. Currents and urban inputs matter.",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0025326X25012366"
+    },
+    {
+      "medium": "water",
+      "title": "Global inland-water synthesis (2021)",
+      "design": "196-study literature synthesis",
+      "result": "Glaciers 191, urban stormwater 55, rivers 0.63, estuaries 0.15 particles/L (reported means).",
+      "limit": "Unmatched studies and detection windows, not paired measurements; only 20% measured <20 µm. Contradicts blanket coastal enrichment.",
+      "url": "https://doi.org/10.1016/j.envpol.2021.116552"
+    },
+    {
+      "medium": "air",
+      "title": "French Atlantic coast (Allen et al. 2020)",
+      "design": "Pilot with wind-direction contrast",
+      "result": "Mean 2.9 particles/m³ onshore and 9.6 particles/m³ offshore wind (air coming off land). Sea spray can emit particles, but land-sourced air was higher here.",
+      "limit": "Small pilot lacking replicate sampling within weather conditions; not a fixed coastal distance gradient.",
+      "url": "https://doi.org/10.1371/journal.pone.0232746"
+    },
+    {
+      "medium": "air",
+      "title": "Catarino et al. 2023",
+      "design": "Controlled sea-spray experiment",
+      "result": "Fluorescent 0.5 µm and 10 µm PS beads enriched 19× and 2× in collected spray aerosol liquid, respectively.",
+      "limit": "Model beads in artificial water; ratio of spray liquid to seawater, not airborne concentration in coastal homes.",
+      "url": "https://doi.org/10.1016/j.marpolbul.2023.115015"
+    },
+    {
+      "medium": "air",
+      "title": "Remote southern New Zealand (Rindelaub et al. 2025)",
+      "design": "Remote coastal air sampling",
+      "result": "Mean 65 ± 6 ng/m³ polymer mass in sampled suspended air; at least 0.14% of total suspended particulate mass.",
+      "limit": "Seven targeted polymers. Back trajectories suggest Southern Ocean contribution; no matched inland control.",
+      "url": "https://doi.org/10.1016/j.envpol.2025.126034"
+    },
+    {
+      "medium": "air",
+      "title": "Weser river catchment (Kernchen et al. 2022)",
+      "design": "Six land-use and WWTP sites",
+      "result": "Mean 91 ± 47 particles/m³ aerosol (Raman ≥4 µm); deposition 99 ± 85 particles/m²/day. Urban sites higher than rural; no detectable WWTP air effect.",
+      "limit": "Study tests land use/location, not lateral distance-to-river holding all sources constant.",
+      "url": "https://doi.org/10.1016/j.scitotenv.2021.151812"
+    },
+    {
+      "medium": "air",
+      "title": "Caspian Sea coast (Rahimpouri et al. 2026)",
+      "design": "Paired active/passive field samples and model",
+      "result": "Mean airborne 3.85 particles/m³; trajectory attribution favored inland road/textile sources, minor sea-spray contributions in sampling period.",
+      "limit": "Source attribution model, meteorology-dependent; not proof coast-wide or year-round fraction.",
+      "url": "https://doi.org/10.1016/j.marpolbul.2026.119757"
+    },
+    {
+      "medium": "air",
+      "title": "Western US protected areas (Brahney et al. 2020)",
+      "design": "11 remote protected sites",
+      "result": "Average 132 reported particles/m²/day deposition; long-range transport contributes even in remote locations.",
+      "limit": "Deposition flux is not inhaled concentration; no zero-exposure inland baseline.",
+      "url": "https://doi.org/10.1126/science.aaz5819"
+    },
+    {
+      "medium": "air",
+      "title": "Western US atmospheric cycle (Brahney et al. 2021)",
+      "design": "Observation-constrained transport model",
+      "result": "Modeled source contributions to western US atmospheric MNP: roads 84%, ocean 11%, agricultural dust 5%.",
+      "limit": "Model estimates conditioned on sparse observations and emissions assumptions; not universal nor applicable to every coastal/rural location.",
+      "url": "https://doi.org/10.1073/pnas.2020719118"
+    },
+    {
+      "medium": "soil",
+      "title": "Rhine floodplains (Rolf et al. 2024)",
+      "design": "Three floodplains, transects and dual analytical methods",
+      "result": "Highest counts 8,516–70,124/kg and mass 46.2–141.6 mg/kg in the farthest sampled transects, in topographic depressions.",
+      "limit": "Flood frequency, fine sediments and topography determine deposition. A farther site can be higher than the closest bank.",
+      "url": "https://doi.org/10.1016/j.scitotenv.2024.171927"
+    },
+    {
+      "medium": "soil",
+      "title": "Loire river sediment 2024",
+      "design": "14 sites, three depositional environments",
+      "result": "Semi-active channels median 4,797 particles/kg dry sediment; fine organic-rich sediment favored retention.",
+      "limit": "Sediment not household air, agricultural produce or tissue; local flow controls hotspots.",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0048969724074850"
+    },
+    {
+      "medium": "human",
+      "title": "US coastal counties (Makwana et al. 2025)",
+      "design": "Ecological association, 152 counties",
+      "result": "Very-high vs low marine MP categories associated with +18%, +7%, +9% adjusted prevalence of T2D, CAD, stroke.",
+      "limit": "County-level ocean-water proxy within 200 nautical miles; no individual plastic measurement, causal effect or inland comparison.",
+      "url": "https://doi.org/10.1161/JAHA.124.039891"
+    },
+    {
+      "medium": "human",
+      "title": "Chongqing urine 2024",
+      "design": "Urban–rural pilot, inland China",
+      "result": "Urban participants had higher reported MNP urine abundance than rural participants; two methods.",
+      "limit": "Urine reflects excretion and sample handling, not tissue burden. Not coastline or river distance.",
+      "url": "https://doi.org/10.1016/j.scitotenv.2024.170455"
+    },
+    {
+      "medium": "human",
+      "title": "Surabaya coastal community 2021",
+      "design": "11 participants; stool/food/water pilot",
+      "result": "6 stool detections, 3.33–13.99 µg/g feces as reported.",
+      "limit": "No inland comparison, stools do not measure absorption or tissue burden.",
+      "url": "https://www.mdpi.com/2076-3298/8/12/138"
+    }
+  ]
+}
