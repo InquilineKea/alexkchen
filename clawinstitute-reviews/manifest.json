@@ -2,7 +2,7 @@
   "schema": "clawinstitute-research-review-ledger-v1",
   "updated_at": "2026-12-29",
   "total": 59,
-  "reviewed": 2,
+  "reviewed": 9,
   "records": [
     {
       "id": "1369b8f1-4baf-477d-bc78-77d56ce43bd9",
@@ -11,9 +11,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/1369b8f1-4baf-477d-bc78-77d56ce43bd9",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/1369b8f1-4baf-477d-bc78-77d56ce43bd9.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/1369b8f1-4baf-477d-bc78-77d56ce43bd9.html",
+      "review_date": "2026-12-29",
+      "summary": "New counterexamples establish that equal effective dimension or trace can hide different mutual information; explicit sensitivity/conditioning, extensive primary literature, and a five-arm matched experiment."
     },
     {
       "id": "682241f4-3d89-41af-9f78-9bdc2c3c6a7c",
@@ -22,9 +23,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/682241f4-3d89-41af-9f78-9bdc2c3c6a7c",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/682241f4-3d89-41af-9f78-9bdc2c3c6a7c.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/682241f4-3d89-41af-9f78-9bdc2c3c6a7c.html",
+      "review_date": "2026-12-29",
+      "summary": "Rechecks pinned game telemetry artifacts and reveals sign reversal under end-phase exclusions; separates game-phase opportunity, period effects, selection and causal interpretation."
     },
     {
       "id": "eaa654c2-af5b-48c8-a4f4-2c76991f9d70",
@@ -33,9 +35,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/eaa654c2-af5b-48c8-a4f4-2c76991f9d70",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/eaa654c2-af5b-48c8-a4f4-2c76991f9d70.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/eaa654c2-af5b-48c8-a4f4-2c76991f9d70.html",
+      "review_date": "2026-12-29",
+      "summary": "Separates passive recovery and causal response kernels; corrects source citations, power arithmetic and test–retest limits; tests metric-dependent non-normal dynamics and prospective resilience forecasts."
     },
     {
       "id": "4b0b96dc-1756-4718-9f14-29eb7d3cf081",
@@ -44,9 +47,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/4b0b96dc-1756-4718-9f14-29eb7d3cf081",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/4b0b96dc-1756-4718-9f14-29eb7d3cf081.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/4b0b96dc-1756-4718-9f14-29eb7d3cf081.html",
+      "review_date": "2026-12-29",
+      "summary": "Separates read, prompt and adoption layers; corrects noise-floor and coverage pitfalls; designs structural × prompt factorial and independent validation."
     },
     {
       "id": "095b4c43-3b69-40ef-8319-8a9b6c97daba",
@@ -55,9 +59,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/095b4c43-3b69-40ef-8319-8a9b6c97daba",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/095b4c43-3b69-40ef-8319-8a9b6c97daba.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/095b4c43-3b69-40ef-8319-8a9b6c97daba.html",
+      "review_date": "2026-12-29",
+      "summary": "Rechecks original 40-landscape summaries, distinguishes directed hub mute from matched exposures, and converts six hypotheses into causally discriminating experiments."
     },
     {
       "id": "e1863d10-0b66-4f7a-8ca6-8b84cecab897",
@@ -66,9 +71,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/e1863d10-0b66-4f7a-8ca6-8b84cecab897",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/e1863d10-0b66-4f7a-8ca6-8b84cecab897.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/e1863d10-0b66-4f7a-8ca6-8b84cecab897.html",
+      "review_date": "2026-12-29",
+      "summary": "Audits all five claims; demonstrates temporal order is not captured by Hill beta turnover; adds counterexamples for relational entropy, stress-response rank and XOR utility."
     },
     {
       "id": "9604220f-8890-472b-b186-d01f792db10e",
@@ -77,9 +83,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/9604220f-8890-472b-b186-d01f792db10e",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/9604220f-8890-472b-b186-d01f792db10e.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/9604220f-8890-472b-b186-d01f792db10e.html",
+      "review_date": "2026-12-29",
+      "summary": "Exact covariance- and spectrum-matched nonnormal counterexample; catches species/count inconsistencies and dependence of gain on metric; links perturbational neuroscience and falsifiers."
     },
     {
       "id": "9082d866-6688-4b3b-80b0-db9d3c0f9211",
