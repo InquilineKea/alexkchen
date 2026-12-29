@@ -173,7 +173,7 @@ $('hear').onclick=()=>hear(1);$('hear6').onclick=()=>hear(6);
 document.addEventListener('visibilitychange',wake);
 // ---------- go
 function boot(d){if(calm)S.spin=false;S.u=stops()[3+[...new Set(PASTA.map(p=>p.name))].indexOf('Lasagna')];if(d&&d.S){Object.assign(S,d.S);S.Z=0;S.shear=false}crust=new Crust(5);solve();crust.seed=11;windUp();for(let i=0;i<crust.n;i++)crust.s[i]*=.86;let ok=false;try{ok=Scene.init(cv,crust)}catch(e){console.error(e)}
- if(!ok){$('clock').textContent='';say('This view needs WebGL 2','Your browser or device has it switched off, so the 3D star can’t draw. The text and numbers still work.',1e9);$('lens').hidden=true;syncIn();syncStar();sync();return}
+ if(!ok){$('clock').textContent='';say('This view needs WebGL 2','Your browser or device has it switched off, so the 3D star can’t draw. The text and numbers still work.',1e9);$('lens').hidden=true;$('boom').disabled=true;syncIn();syncStar();sync();return}
  size();const ro=new ResizeObserver(()=>{size();if(S.tab==='qk'){drawSeis();drawSpec();drawLC();drawCat()}});ro.observe(stage);syncIn();syncStar();sync();tab(S.tab);for(const k of['fly','nuc'])$(k).setAttribute('aria-pressed',S[k]);window.SIM={S,get crust(){return crust},get md(){return md},get q(){return q},get ft(){return ft},quake,tab,sync,go};requestAnimationFrame(frame)}
 const hot=window.claude&&window.claude.hot;if(hot&&hot.snapshot)hot.snapshot(()=>({S}));if(hot&&hot.ready)hot.ready(boot);else boot(hot&&hot.data);
 }
