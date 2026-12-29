@@ -46,3 +46,7 @@ The How I think tab combines the two editable personal sections above; old `#car
 ### Research Fieldbook
 
 [17 guided public experiments](https://thealexkchen.github.io/guided-experiments.html) share precise entry points, steps, evidence boundaries and related works. Generate the static guide with `node tools/guided-experiments.mjs`. Progress and notes remain browser-local.
+
+### Research Navigator
+
+[Public cross-portfolio search](https://thealexkchen.github.io/research-navigator.html) indexes the project catalog, Fieldbook, public note titles and historical works. The original home command palette now also includes projects, guided experiments and historical work. The static HTML is crawlable, and saved links remain browser-local. `research-catalog.js` supplies the home palette.
