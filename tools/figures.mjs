@@ -36,10 +36,21 @@ const FIG = {
   'mnp-incidental-microscopy': [['found', ['after', '</header>'], fig('found', '17 finds, 1972 to now', 'What each one turned out to be', 'Someone saw a shape. The color says what later chemistry, or a control, made of it. Press a row to read the case.')]]
 };
 for (const [k, w] of [['human', 'Human tissue'], ['animal', 'Animal and experimental'], ['soil', 'Soil and mulch'], ['method', 'Method'], ['exposure', 'Food and water'], ['composite', 'Food, sea and place']]) FIG[`mnp-evidence-${k}`] = [['records', ['after', '</header><main>'], recs(k, `${w} records are listed below with their units.`)]];
+const BRAINS = `<section class="mv mv-brains" id="two-brains" data-viz="brains"><p class="mv-eye">Try this first</p><h2>Two labs weighed the plastic in human brains</h2><p>Six published results, all in micrograms of polymer per gram of tissue. Pick two dots, then see how many conditions match before you divide one by the other.</p><div data-slot><p>Nihart and colleagues report a median of 4,917 µg/g in frontal cortex (2024 samples). Xu and colleagues report a mean of 105.7 µg/g in superior temporal gyrus. The region, the tissue treatment, the statistic and the number of polymers all differ.</p></div></section>`;
+// The older link rows leave the atlas header and fold under the question map; no link is dropped.
+function foldGuide(s) {
+  const a = s.indexOf('<div class="mnp-guide-actions">'), end = s.indexOf('</header>'); if (a < 0 || a > end) return s;
+  const b = s.indexOf('<p class="note">Selected, growing literature inventory'); if (b < a || b > end) return s;
+  const guide = s.slice(a, b); s = s.slice(0, a) + s.slice(b);
+  const old = s.match(/<section class="panel" id="guided">[\s\S]*?<\/details><\/section>(?=<section id="food-packaging")/); if (old) s = s.replace(old[0], '');
+  const at = s.indexOf('<section id="food-packaging"'); if (at < 0) return s;
+  return s.slice(0, at) + '<section class="panel" id="guided"><details><summary style="cursor:pointer;color:#a3eadc;font-weight:650">Guided path and the full list of tools</summary>' + guide + '</details></section>' + s.slice(at);
+}
 for (const f of fs.readdirSync(root).filter(f => /^mnp-.*\.html$/.test(f)).sort()) {
   const k = f.replace('.html', ''); let s = read(f); const was = s;
   s = put(s, 'mv-head', ['before', '</head>'], '<link rel="stylesheet" href="mnp-visuals.css"><script defer src="mnp-visuals.js"></script>', f);
   for (const [n, at, html] of FIG[k] || []) s = put(s, n, at, html, f);
+  if (k === 'mnp-atlas') { s = put(s, 'brains', ['before', '<div class="hero-grid">'], BRAINS, f); s = foldGuide(s); s = put(s, 'tight', ['before', '</head>'], '<style>header h1{font-size:clamp(2.1rem,4.6vw,3.6rem);line-height:1.02;margin:6px 0 10px}header{padding-top:16px}.mv{margin:14px 0}</style>', f); }
   if (k === 'mnp-atlas') s = put(s, 'map', ['after', '<main id="main">'], `<section class="mv" id="questions"><p class="mv-eye">Start here</p><h2>Four questions, and the pages that answer them</h2>${map(k, true)}</section>`, f);
   else s = put(s, 'map', ['before', '</main>'], `<section class="mv" id="more-microplastics" style="margin-top:44px"><p class="mv-eye">The rest of the atlas</p><h2>Four questions, and where this page sits</h2>${map(k, false)}</section>`, f);
   if (s !== was) { fs.writeFileSync(P(f), s); console.log('wrote', f); }
