@@ -29,7 +29,8 @@ const row = p => `<li class="card row" ${attrs(p)}><h4>${ext(p.url, esc(p.title)
 const originals = Object.fromEntries((data.antigravityCollection || []).map(a => [a.key, a]))
 const antigravity = p => { const a = originals[p.key] || {}, extra = (p.extraLinks || []).filter(e => e.url !== a.original); return picture({ ...p, url: a.original || p.url, extraLinks: a.reviewedPublicEdition ? [{ label: 'Reviewed edition', url: a.reviewedPublicEdition }, ...extra] : extra }, 'antigravity') }
 const opens = p => p.status !== 'Repository only', CARDS = 6
-const subject = f => { const all = tier('selected').filter(p => p.family === f.id), cards = all.filter(opens).slice(0, CARDS); return { cards, rest: all.filter(p => !cards.includes(p)) } }
+// "shelf": true in the data keeps a project in its subject's fold, after the others there.
+const subject = f => { const all = tier('selected').filter(p => p.family === f.id).sort((a, b) => !!a.shelf - !!b.shelf), cards = all.filter(p => opens(p) && !p.shelf).slice(0, CARDS); return { cards, rest: all.filter(p => !cards.includes(p)) } }
 const fold = (label, list) => list.length ? `<details class="shelf"><summary>${label}</summary><ul>${list.map(row).join('')}</ul></details>` : ''
 const family = f => { const { cards, rest } = subject(f); return `<section class="group family" id="${f.id}"><h2>${esc(f.name)}</h2><p class="intro">${esc(f.description)}</p><div class="grid">${cards.map(plain).join('')}</div>${fold(`${rest.length} more: smaller studies, notes and source code`, rest)}</section>` }
 const atlasPage = b => p => `<li class="card row" id="page-${p.key}" data-family="${b.family}" data-status="Page reachable" data-search="${esc([p.title, p.summary].join(' '))}"><h4><a href="${esc(p.url)}">${esc(p.title)}</a></h4><p>${esc(p.summary)}</p></li>`

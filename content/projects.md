@@ -73,12 +73,12 @@
 - [Resilience Observatory](https://inquilinekea.github.io/biologicalresilienceobservatory/dist/): When does eating less protect a cell, and when does it backfire? A model compared with published mouse and rat kidney studies. Not dietary advice. [Code](https://github.com/InquilineKea/biologicalresilienceobservatory)
 - [Protein Policy Lab](https://inquilinekea.github.io/protein-policy-lab/): Trypsin reinforcement learning and Gβ1 protein stability scans. A computational research workbench. [Code](https://github.com/InquilineKea/protein-policy-lab)
 - [Mathogenesis Picbreeder — Compositional Operator & Neuro-Topological Evolution](https://mathogenesis-picbreeder.cloud.run/): Original Antigravity exploration of open-ended generative mathematics.
-- [Cognitive Phase Space Observatory](https://inquilinekea.github.io/cognitive-phase-space-observatory/): A map of 28 scientific minds across 22 styles of thinking. The scores are subjective, and it is not a ranking. [Code](https://github.com/InquilineKea/cognitive-phase-space-observatory)
 - [Thymus tissue simulator](https://inquilinekea.github.io/thymus-sim/): Zoom from the whole organ into a lobule and watch T cells get trained, tested and mostly discarded. A schematic, not measured tissue. [Code](https://github.com/InquilineKea/thymus-sim)
 - [Freespace Twistronics](https://inquilinekea.github.io/freespace-twistronics/): Optical skyrmions, moiré supertopologies and twisted patterns. [Code](https://github.com/InquilineKea/freespace-twistronics)
 - [ScienceClaw responsive atlas](https://inquilinekea.github.io/scienceclaw-responsive-atlas-2026/): A companion visualization mirror for the collagen network study, with selection-responsive animations and source provenance. [Code](https://github.com/InquilineKea/scienceclaw-responsive-atlas-2026)
 - [Twisted Kagome Moiré Bands](https://claude.ai/artifact/7p7v4DmRRdQBzQqwxQBfxV): Twist two sheets of corner-sharing triangles and see where electrons almost stop moving. Works out the electron energies in your browser. A model, not a measured material.
 - [GeroLean — Fedichev, Formal Gerophysics and Automated Aging Theory Discovery](https://thealexkchen.github.io/#read/gerolean)
+- [Cognitive Phase Space Observatory](https://inquilinekea.github.io/cognitive-phase-space-observatory/): A map of 28 scientific minds across 22 styles of thinking. The scores are subjective, and it is not a ranking. [Code](https://github.com/InquilineKea/cognitive-phase-space-observatory)
 
 ## Aurora demo
 
