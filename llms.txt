@@ -181,3 +181,30 @@ Copied from Notion. Each one also opens as a page: https://thealexkchen.github.i
 - [Mitochondrial Complexity Explorer](https://thealexkchen.github.io/mitochondrial-complexity.html): MCI, shape, crista and graph measurements; Prof. Antentor Hinton Jr. MIT seminar and published studies.
 
 - [Research Papers Atlas](https://thealexkchen.github.io/research-papers.html): searchable bibliography separated by engagement tier and field, with links to related public research projects.
+
+## Microplastics Observatory — static evidence and research guides
+- [Composite Microplastics Explorer](https://thealexkchen.github.io/mnp-composite.html): Food, water, environmental and policy comparisons.
+- [Microplastics geography, crop and mulch](https://thealexkchen.github.io/mnp-geography.html): Regional data, agriculture and exposure hypotheses.
+- [Microplastics evidence quality](https://thealexkchen.github.io/mnp-quality.html): Analytical validity and comparability.
+- [Microplastics exposure laboratory](https://thealexkchen.github.io/mnp-exposure-lab.html): Diet, water, packaging and uncertainty.
+- [Seafood and filter feeders](https://thealexkchen.github.io/mnp-seafood.html): Bioaccumulation, trophic transfer and food chain.
+- [Microplastics research workbench](https://thealexkchen.github.io/mnp-workbench.html): Interactive evidence comparison.
+- [Flagship microplastics research gallery](https://thealexkchen.github.io/mnp-research-gallery.html): Source-led imaging studies.
+- [Nanoscale methods and mechanism](https://thealexkchen.github.io/mnp-nanoscale.html): High-resolution microscopy.
+- [First-principles research questions](https://thealexkchen.github.io/mnp-first-principles.html): Particle mechanisms and uncertainty.
+- [Measurement validation laboratory](https://thealexkchen.github.io/mnp-validation-lab.html): Visual experimental controls.
+- [2026 Lane quality audit](https://thealexkchen.github.io/mnp-lane-audit.html): Human tissue quality scoring and flagship studies.
+- [Brain tissue research dialogue](https://thealexkchen.github.io/mnp-gemini-brain-dialogue.html): Hypotheses and source caveats.
+- [Natural & synthetic particle comparators](https://thealexkchen.github.io/mnp-particle-comparators.html): Cotton, wood, air pollution and plastics.
+- [Air pollution and cognitive effects](https://thealexkchen.github.io/mnp-air-cognition.html): Analogues with evidence boundaries.
+- [Incidental microscopy observations](https://thealexkchen.github.io/mnp-incidental-microscopy.html): Unverified particle-like observations.
+- [Forum research trail](https://thealexkchen.github.io/mnp-forum-archive.html): Research discovery, not primary evidence.
+- [Food, packaging and soil explorer](https://thealexkchen.github.io/mnp-food-packaging.html): Food-specific growing and packaging context.
+- [Weathering, zeta potential and water filtration](https://thealexkchen.github.io/mnp-weathering-charge.html): Surface chemistry, eco-coronas, filter shedding, study audit and Patrick/Greenfield commentary.
+- [Microplastics evidence: human](https://thealexkchen.github.io/mnp-evidence-human.html): source-linked static evidence, original measurements, methods, and caveats.
+- [Microplastics evidence: animal](https://thealexkchen.github.io/mnp-evidence-animal.html): source-linked static evidence, original measurements, methods, and caveats.
+- [Microplastics evidence: soil](https://thealexkchen.github.io/mnp-evidence-soil.html): source-linked static evidence, original measurements, methods, and caveats.
+- [Microplastics evidence: method](https://thealexkchen.github.io/mnp-evidence-method.html): source-linked static evidence, original measurements, methods, and caveats.
+- [Microplastics evidence: exposure](https://thealexkchen.github.io/mnp-evidence-exposure.html): source-linked static evidence, original measurements, methods, and caveats.
+- [Microplastics evidence: composite](https://thealexkchen.github.io/mnp-evidence-composite.html): source-linked static evidence, original measurements, methods, and caveats.
+- [Microplastics evidence: index](https://thealexkchen.github.io/mnp-evidence-index.html): source-linked static evidence, original measurements, methods, and caveats.
