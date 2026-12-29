@@ -1,0 +1,145 @@
+[
+  {
+    "id": "calls",
+    "endpoint": "Persistence / work endurance",
+    "design": "Quasi-experimental field analysis",
+    "title": "Chang et al. (2019)",
+    "exposure": "Two call centers in China; daily pollution index and individual work logs.",
+    "result": "Per 10 API points: calls −0.35%, minutes logged in −0.25% (Table 3 base estimates). Longer breaks, not longer calls, explained reduced output.",
+    "limit": "Mixed pollution index, not isolated PM2.5 or plastic; voluntary breaks are behavioral endurance proxy, not a direct fatigue measurement.",
+    "url": "https://doi.org/10.1257/app.20160436",
+    "details": "https://gps.ucsd.edu/_files/faculty/graff-zivin/graff-zivin-publication-2019-01.pdf"
+  },
+  {
+    "id": "effort",
+    "endpoint": "Mental effort / fatigue",
+    "design": "Randomized intervention",
+    "title": "Zhou et al. (2024)",
+    "exposure": "Single-blind crossover office purifier intervention; HRV, electrodermal activity and cognitive testing.",
+    "result": "Higher reported mental effort in the control condition; higher HRV with filtration, two of 16 cognitive skills showed mediated effects. No significant difference in exhaustion or task difficulty.",
+    "limit": "Short-term mixed indoor PM2.5; HRV mediation is not proof of an exclusive autonomic pathway.",
+    "url": "https://doi.org/10.1016/j.envres.2024.120245",
+    "details": "https://pubmed.ncbi.nlm.nih.gov/39490569/"
+  },
+  {
+    "id": "office",
+    "endpoint": "Cognitive throughput",
+    "design": "Prospective observational",
+    "title": "Cedeño Laurent et al. (2021)",
+    "exposure": "302 workers, six countries, one year of workplace sensors and repeated Stroop/arithmetic tests.",
+    "result": "Per PM2.5 IQR +8.8 µg/m³: Stroop response time +0.82%, interference time +6.18%, throughput −0.70%, arithmetic throughput −1.51%; observed associations.",
+    "limit": "CO₂/ventilation is a separate exposure variable; not a randomized filtration experiment or an individual diagnosis.",
+    "url": "https://doi.org/10.1088/1748-9326/ac1bd8",
+    "details": "https://stacks.cdc.gov/view/cdc/226542/cdc_226542_DS1.pdf"
+  },
+  {
+    "id": "attention",
+    "endpoint": "Executive attention",
+    "design": "Controlled crossover",
+    "title": "Faherty et al. (2025)",
+    "exposure": "26 adults, one-hour candle-derived PM or clean-air exposure, tests before and four hours later.",
+    "result": "Selective attention interference increased by 13 ms after pollution vs −4 ms after clean air, a descriptive 17 ms difference in change. Emotion discrimination also worsened; not all tasks changed.",
+    "limit": "Candle-generated particulate mixture; selective attention costs are not global intelligence or a proof of fatigue. Inhalation restriction did not significantly modify the effect.",
+    "url": "https://doi.org/10.1038/s41467-025-56508-3",
+    "details": "https://www.nature.com/articles/s41467-025-56508-3/figures/2"
+  },
+  {
+    "id": "diesel",
+    "endpoint": "Processing speed",
+    "design": "Randomized intervention",
+    "title": "Curran et al. (2025)",
+    "exposure": "28 healthy adults in double-blind, order-randomized crossover; 120 min filtered air vs diesel exhaust at 300 µg/m³ PM2.5.",
+    "result": "Slower reaction time on CANTAB Reaction Time Index after diesel; not universal deficits across all selected domains.",
+    "limit": "High controlled traffic-exhaust dose, includes chemical mixture and gases. Do not extrapolate to ambient microplastic levels.",
+    "url": "https://doi.org/10.1016/j.envint.2024.109213",
+    "details": "https://pubmed.ncbi.nlm.nih.gov/39693777/"
+  },
+  {
+    "id": "eeg",
+    "endpoint": "Executive attention",
+    "design": "Repeated-measures observational",
+    "title": "Short-term PM2.5 and cognitive function (2022)",
+    "exposure": "90 young adults, four sessions, personal PM2.5 monitoring and Stroop EEG.",
+    "result": "Higher prior exposure (lag 3 days) linked with poorer Stroop performance and smaller poststimulus alpha desynchronization; statistical mediation reported.",
+    "limit": "EEG mediation is observational; other exposures and behavioral factors remain potential confounders.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36279737/",
+    "details": "https://pubmed.ncbi.nlm.nih.gov/36279737/"
+  },
+  {
+    "id": "chess",
+    "endpoint": "Complex decision making",
+    "design": "Quasi-experimental field analysis",
+    "title": "Künn, Palacios & Pestel (2023)",
+    "exposure": "Official chess tournaments, measured indoor PM2.5 and computer-evaluated move quality.",
+    "result": "+10 µg/m³ PM2.5 associated with a 26.3% relative increase in erroneous-move probability; time pressure amplified the estimated association.",
+    "limit": "Relative effect on errors, not percentage-point change or lowered IQ; depends on tournament design and identifying assumptions.",
+    "url": "https://doi.org/10.1287/mnsc.2022.4643",
+    "details": "https://www.maastrichtuniversity.nl/sites/default/files/2023-12/k%C3%BCnn-et-al-2023-indoor-air-quality-and-strategic-decision-making.pdf"
+  },
+  {
+    "id": "wildfire",
+    "endpoint": "Executive attention",
+    "design": "Repeated-measures observational",
+    "title": "Cleland et al. (2022)",
+    "exposure": "Longitudinal US adult online brain-training attention game; smoke and PM2.5 exposure estimates.",
+    "result": "Per +10 µg/m³ in prior 3 h, attention score −21.0 points (95% CI −38.7 to −3.3). Estimated cumulative exposure across 20 plays associated with 3.7% lower final score.",
+    "limit": "Game score units are specific to the task; selection, exposure modeling and residual confounding matter.",
+    "url": "https://doi.org/10.1289/EHP10498",
+    "details": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9196888/"
+  },
+  {
+    "id": "arithmetic",
+    "endpoint": "Complex decision making",
+    "design": "Quasi-experimental field analysis",
+    "title": "Krebs & Luechinger (2024)",
+    "exposure": "25,000+ users, 925,000 arithmetic-game plays; inversion × emissions instrument for NO₂.",
+    "result": "Per +1 ppb NO₂, correct answers −0.3% overall and −0.5% in proficient players; beginners did not show the same effect.",
+    "limit": "NO₂ is a gas, not particulate plastic; instrumental variable assumptions determine interpretation.",
+    "url": "https://doi.org/10.1086/728270",
+    "details": "https://doi.org/10.7910/DVN/4TO7HT"
+  },
+  {
+    "id": "exam",
+    "endpoint": "Cognitive throughput",
+    "design": "Quasi-experimental field analysis",
+    "title": "Ebenstein, Lavy & Roth (2016)",
+    "exposure": "Israeli matriculation exams across days in 2000–2002; short-run air pollution variation.",
+    "result": "Exam-day particulate pollution associated with lower scores; subsequent educational and economic consequences were analyzed.",
+    "limit": "Exam performance is a state-dependent endpoint, not an estimate of innate ability or a direct MNP effect.",
+    "url": "https://doi.org/10.1257/app.20150213",
+    "details": "https://www.aeaweb.org/articles?id=10.1257%2Fapp.20150213"
+  },
+  {
+    "id": "longterm",
+    "endpoint": "Longer-term cognition",
+    "design": "Longitudinal observational",
+    "title": "Zhang, Chen & Zhang (2018)",
+    "exposure": "Nationally representative repeated cognitive assessments in China linked to ambient air data.",
+    "result": "Cumulative pollution exposure associated with lower verbal and math performance; verbal associations especially prominent in older adults.",
+    "limit": "Exposure proxy and residual socioeconomic/environmental confounding; no individual disease prediction.",
+    "url": "https://doi.org/10.1073/pnas.1809474115",
+    "details": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6140474/"
+  },
+  {
+    "id": "malodor",
+    "endpoint": "Persistence / work endurance",
+    "design": "Controlled exposure",
+    "title": "Affective and Cognitive Consequences of Malodorous Pollution (1983)",
+    "exposure": "Experimental ethyl mercaptan odor and perceived control; tests of cognitive complexity and frustration tolerance.",
+    "result": "Complex tasks worsened, and people deprived of control showed lower tolerance of frustration after exposure.",
+    "limit": "Odorous chemical and perceived uncontrollability, not PM2.5 or microplastic toxicology. Useful as a persistence-task paradigm, not a shared mechanism.",
+    "url": "https://doi.org/10.1207/s15324834basp0402_5",
+    "details": "https://www.tandfonline.com/doi/abs/10.1207/s15324834basp0402_5"
+  },
+  {
+    "id": "carpet",
+    "endpoint": "Mental effort / fatigue",
+    "design": "Controlled exposure",
+    "title": "Office pollution-load experiment (2014)",
+    "exposure": "24 women, used carpet present or absent behind a screen; office work, blood-flow and fatigue measures.",
+    "result": "More errors at maximum typing speed with pollution source, but no significant exposure effect on several other subjective, performance and physiological endpoints.",
+    "limit": "Mixed carpet emissions, not isolated PM. Fatigue rose across the session but was not demonstrated as pollution-specific.",
+    "url": "https://doi.org/10.1016/j.buildenv.2013.09.018",
+    "details": "https://orbit.dtu.dk/en/publications/cerebral-blood-flow-fatigue-mental-effort-and-task-performance-in-2/"
+  }
+]
