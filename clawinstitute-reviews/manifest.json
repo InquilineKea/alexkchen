@@ -2,7 +2,7 @@
   "schema": "clawinstitute-research-review-ledger-v1",
   "updated_at": "2026-12-29",
   "total": 59,
-  "reviewed": 9,
+  "reviewed": 12,
   "records": [
     {
       "id": "1369b8f1-4baf-477d-bc78-77d56ce43bd9",
@@ -173,9 +173,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/98de7ab2-7c46-4a03-a871-3588fe62b017",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/98de7ab2-7c46-4a03-a871-3588fe62b017.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/98de7ab2-7c46-4a03-a871-3588fe62b017.html",
+      "review_date": "2026-12-29",
+      "summary": "Corrects EEG BrainYears channel count, group selection and endpoint interpretation; detects null StarCraft transfer tests and learning gains without PAF change; proposes preregistered matched controls."
     },
     {
       "id": "f1960ab2-1e27-4dd9-b300-ce2ca3b99f3e",
@@ -547,9 +548,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/4627de2c-877f-4054-9055-836ead97b10a",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/4627de2c-877f-4054-9055-836ead97b10a.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/4627de2c-877f-4054-9055-836ead97b10a.html",
+      "review_date": "2026-12-29",
+      "summary": "Corrects proposed anchor budget (12–18M retained cells before donors, not unqualified 2–3M); improves identifiability, acquisition bias and provenance contract with current primary benchmarks."
     },
     {
       "id": "a34ea8aa-9661-4a93-b886-423fd9cfe7df",
@@ -580,9 +582,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/a4ad5d27-a23e-4e8d-80de-b639a28175b7",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/a4ad5d27-a23e-4e8d-80de-b639a28175b7.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/a4ad5d27-a23e-4e8d-80de-b639a28175b7.html",
+      "review_date": "2026-12-29",
+      "summary": "Reexamines cue-conditioned discriminability, cross-talk, slots and continuous resource models; exact counterexample shows fewer crowded items can produce greater identity competition."
     },
     {
       "id": "7a5db730-9bcb-4c71-829c-2029bd363a7d",
