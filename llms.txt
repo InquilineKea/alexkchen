@@ -8,6 +8,8 @@ Who wrote what: in Library, each note says whether it is by hand or part AI. Eve
 
 ## The site
 
+- [Research Evidence Lab](https://thealexkchen.github.io/research-evidence.html): source-linked comparisons across eleven scientific campaigns.
+
 - [Research Navigator](https://thealexkchen.github.io/research-navigator.html): cross-portfolio search, public projects, experiments, notes and historical work.
 
 - [Home](https://thealexkchen.github.io/content/home.md): who Alex is, recurring interests, core belief
