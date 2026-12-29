@@ -1,0 +1,12 @@
+import {readFileSync} from 'node:fs';import assert from 'node:assert/strict';
+const read=p=>readFileSync(new URL(p,import.meta.url),'utf8');
+const html=read('chemical-bias-atlas.html'),js=read('chemical-bias-atlas.js');
+const ids=[...html.matchAll(/\sid="([^"]+)"/g)].map(x=>x[1]);assert.equal(ids.length,new Set(ids).size);for(const a of html.matchAll(/href="#([^"]+)"/g))assert.ok(ids.includes(a[1]),a[1]);for(const a of js.matchAll(/\$\("([^"]+)"\)/g))assert.ok(ids.includes(a[1]),a[1]);assert.equal((html.match(/<article class="card"/g)||[]).length,34);
+assert.equal((html.match(/<li id="source-/g)||[]).length,13);
+const core=js.slice(0,js.indexOf('\n(function ui()'));
+assert.ok(core.length>1000);new Function(js);
+const c=Function(core+'return {combinations,library,coverage,observed,protonation,conformer,toyEval}')();
+assert.equal(c.combinations(5,2),10n);assert.equal(c.library(3,2,1,1,true).unique,6n);assert.equal(c.library(3,2,1,8,false).records,72n);assert.equal(c.coverage(4,12,0,10000).effective,4);assert.ok(Math.abs(c.coverage(4,4,0,1).expected-1)<1e-9);assert.ok(c.coverage(3,5,2,100).effective<3);assert.ok(c.observed(.2,.9,.1).rate>.2);assert.equal(c.observed(.5,0,0).rate,null);assert.equal(c.protonation(7,7),.5);assert.equal(c.conformer(0,300),.5);assert.ok(c.conformer(2,300)<c.conformer(2,600));
+const x=c.toyEval(42,.05,'random',.5),y=c.toyEval(42,.05,'scaffold',.5);
+assert.equal(x.test.length,120);assert.equal(y.test.length,120);assert.equal(x.familyOverlap,120);assert.equal(y.familyOverlap,0);assert.equal(y.kept,0);assert.ok(x.kept>100);assert.equal(c.toyEval(42,.05,'random',0).kept,0);
+console.log('Chemical Bias Atlas verified: numerical core, compile, unique IDs, local anchors, controls, 34 mechanisms, 13 primary sources.');
