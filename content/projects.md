@@ -15,7 +15,10 @@
 
 ## Notebooks and prototypes
 
-- [Connected Research Workflows](https://thealexkchen.github.io/research-workflows.html): seven guided routes from biological structure and molecular identity to dynamics and evidence, with a browser-local reading checklist.
+- [Micro- and Nanoplastics Atlas](https://thealexkchen.github.io/mnp-atlas.html): 225 source-linked records across human organs, animals, environmental methods, soils and agricultural mulches. Anatomical lookup, unit-safe concentration comparisons, polymer subtypes, Materić/Columbia/Campen research and interactive detection-threshold models. Incompatible mass/count measures are kept distinct.
+- [Mitochondrial Complexity Explorer](https://thealexkchen.github.io/mitochondrial-complexity.html): geometry, MCI, cristae density and graph topology with separate measured Hinton laboratory evidence and synthetic morphometry models.
+
+- [Connected Research Workflows](https://thealexkchen.github.io/research-workflows.html): eight guided routes from biological structure and molecular identity to dynamics and evidence, with a browser-local reading checklist.
 - [Open-endedness & the Ecology of Discovery](https://thealexkchen.github.io/open-endedness.html): 36 source-linked readings, 77 researchers and interactive matched-budget search, creativity and morphological design experiments. Simplified pedagogical comparisons, not general algorithm benchmarks.
 - [Dendrite and Spine Remodeling Atlas](https://thealexkchen.github.io/dendrite-spine-atlas.html): primary studies, published morphology images, SARM1 axon and dendrite evidence, interactive remodeling model. Distinguishes physiological plasticity from degeneration and inhibitor evidence from therapeutic claims.
 - [MitoCarta Molecular Navigator](https://thealexkchen.github.io/mitochondrial-molecular-map.html): all 1,136 source-derived human mitochondrial genes, pathways, localization evidence and murine tissue detection, linked to real microscopy and mitochondrial simulators.
