@@ -943,6 +943,60 @@
       "bytes": 83362,
       "sha256": "f749fbe737ed24bc85c6c3bb70ada668823f5a5cef38b155c8fd99e2456bb6d2",
       "modification": "Resized without crop and converted to WebP."
+    },
+    {
+      "file": "assets/helical-cell-assemblies/spironolactone-patel2014-fig2.webp",
+      "article": "PMC4261889",
+      "figure": "Figure 2",
+      "title": "Spironolactone bodies in adrenal cortex: histology",
+      "doi": "10.1186/1746-1596-9-147",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4261889/figure/Fig2/",
+      "originalImage": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4261889.1/13000_2014_1051_Fig2_HTML.jpg",
+      "credit": "Kishan A Patel, Edward P Calomeni, Tibor Nadasdy, Debra L Zynger",
+      "year": "2014",
+      "license": "CC-BY-4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+      "originalDimensions": {
+        "width": 600,
+        "height": 908
+      },
+      "displayDimensions": {
+        "width": 600,
+        "height": 908
+      },
+      "originalSha256": "01fb70c9f78b0af12c93712d5b9339e5e6538df7a0892e82c78945ee5a7f4d39",
+      "bytes": 203576,
+      "sha256": "cc2e9833b8ce4aaff4d8796c1790f8cc22ab0a8d159e84bc88a351d01c86aed5",
+      "modification": "Complete publisher image, no crop, converted to WebP preserving source pixels.",
+      "scale": "400× reported acquisition magnification; web size does not supply a calibrated scale.",
+      "sample": "Human adrenal tissue: patients 1, 2 and 4. Compare multiple cytoplasmic inclusions and the solitary laminated patterns (panels G–H)."
+    },
+    {
+      "file": "assets/helical-cell-assemblies/spironolactone-patel2014-fig3.webp",
+      "article": "PMC4261889",
+      "figure": "Figure 3",
+      "title": "Spironolactone bodies: TEM concentric membrane whorls and dense core",
+      "doi": "10.1186/1746-1596-9-147",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4261889/figure/Fig3/",
+      "originalImage": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4261889.1/13000_2014_1051_Fig3_HTML.jpg",
+      "credit": "Kishan A Patel, Edward P Calomeni, Tibor Nadasdy, Debra L Zynger",
+      "year": "2014",
+      "license": "CC-BY-4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+      "originalDimensions": {
+        "width": 600,
+        "height": 903
+      },
+      "displayDimensions": {
+        "width": 600,
+        "height": 903
+      },
+      "originalSha256": "83cca7df6b49581885b9016576b3bbe0dcca41f215fed9dfd2acd30ba5bc8d7a",
+      "bytes": 145804,
+      "sha256": "1c47f39f822df781d6b3d390ffbce3500096f5462119266b1ac87e98945950e7",
+      "modification": "Complete publisher image, no crop, converted to WebP preserving source pixels.",
+      "scale": "2,000×–60,000× reported panel magnifications; do not convert displayed pixels to nanometers.",
+      "sample": "Human adrenal tissue, patients 1 and 2. Compare possible remnant cristae (C; uncertain), coreless scrolls (D/F), and classic core with surrounding membranes (E)."
     }
   ]
 }
