@@ -1,0 +1,272 @@
+[
+  {
+    "id": "fas",
+    "domain": "genetics",
+    "title": "One increasing route through measured FAS splicing",
+    "type": "Experimental reporter · exact enumeration",
+    "units": "orders",
+    "a": "All shortest edit orders",
+    "b": "QC-eligible orders",
+    "aVal": 5040,
+    "bVal": 734,
+    "secondary": [
+      {
+        "a": "QC-eligible orders",
+        "b": "Strictly increasing orders",
+        "aVal": 734,
+        "bVal": 1,
+        "units": "orders",
+        "note": "Exact path counting, not a measured evolutionary frequency. Axis is raw calibrated exon inclusion."
+      }
+    ],
+    "question": "Does a favorable endpoint imply every route to it is favorable?",
+    "interpret": "Only one of 734 complete quality-eligible orders is strictly increasing at zero perturbation allowance. Many orders temporarily reduce inclusion.",
+    "limit": "Endpoint selection is a pedagogical case, not random sampling. Counts depend on quality gates and monotonic definition; raw calibrated PSI is not fitness.",
+    "source": "https://inquilinekea.github.io/molecular-epistasis-lab-public/paths.html",
+    "sourceTitle": "Exact interactive FAS mutant paths",
+    "scale": "count"
+  },
+  {
+    "id": "brain",
+    "domain": "neural",
+    "title": "Dendritic length has a hemisphere-specific association",
+    "type": "Published human morphology",
+    "units": "R²",
+    "a": "Left MTG · 13 subjects",
+    "b": "Right MTG · 9 subjects",
+    "aVal": 0.39,
+    "bVal": 0.09,
+    "secondary": [
+      {
+        "a": "Left · basal branch count",
+        "b": "Right · basal branch count",
+        "aVal": 0.33,
+        "bVal": 0.14,
+        "units": "R²",
+        "note": "Different participant groups; difference in descriptive squared correlation is not a formal interaction test."
+      }
+    ],
+    "question": "Is the observed association general across both hemispheres?",
+    "interpret": "The later cohort reported a stronger left temporal association. The same article includes fully reconstructed examples from subjects with lower and higher verbal scores.",
+    "limit": "Small neurosurgical cohorts, differing n; contrasting two R² values is not an interaction significance test, and no individual intelligence estimate follows.",
+    "source": "https://inquilinekea.github.io/genes-encoding-brain-proteins/human-neurons.html",
+    "sourceTitle": "Original neuron figures and hemisphere data",
+    "scale": "bounded"
+  },
+  {
+    "id": "nqo",
+    "domain": "molecular",
+    "title": "NQO1 suppressor interaction changes sign across seeds",
+    "type": "Archived exploratory molecular dynamics",
+    "units": "Å",
+    "a": "Oxidized seed 1 factorial J",
+    "b": "Oxidized seed 2 factorial J",
+    "aVal": 0.281,
+    "bVal": -0.176,
+    "question": "Does the same suppressor interaction retain its sign?",
+    "interpret": "The two archived CTD displacement factorial residuals have opposite signs. The double suppressor decreases median displacement in both, but the interaction residual itself does not replicate in direction.",
+    "limit": "Short trajectories, provisional parameters; seed contrasts are neither independent clinical evidence nor binding-energy estimates. Reduced double suppressor is missing.",
+    "source": "https://inquilinekea.github.io/nqo1-molecular-rescue-atlas-public/full/contact-intervention.html",
+    "sourceTitle": "Residue-contact factorial atlas and matched core audit",
+    "scale": "signed"
+  },
+  {
+    "id": "ev",
+    "domain": "cellular",
+    "title": "TSPAN6 loss changes conditioned-medium TGF-α",
+    "type": "Published organoid ELISA",
+    "units": "pg/mL",
+    "a": "WT organoid medium",
+    "b": "Tspan6-null organoid medium",
+    "aVal": 23.3,
+    "bVal": 293.1,
+    "errors": [
+      12.7,
+      15.5
+    ],
+    "question": "How much does the ratio depend on the smaller denominator?",
+    "interpret": "The reported mean increases by 269.8 pg/mL, approximately 12.6-fold. This is a conditioned-medium concentration contrast, not a universal EV secretion multiplier.",
+    "limit": "n=2 per comparison per caption, reported SEM. An illustrative perturbation box is not a statistical confidence interval. Cargo delivery, release route and functional rescue are different evidence claims.",
+    "source": "https://inquilinekea.github.io/ev-atlas/?tab=organoids&study=tspan6-intestine",
+    "sourceTitle": "TSPAN6 organoid evidence",
+    "scale": "positive"
+  },
+  {
+    "id": "bio",
+    "domain": "molecular",
+    "title": "A bond-coordinate vibrational frequency shifts on one-electron reduction",
+    "type": "Archived harmonic DFT projection",
+    "units": "cm⁻¹",
+    "a": "p-benzoquinone parent · C3–O4",
+    "b": "gas radical anion · same coordinate",
+    "aVal": 1774.9,
+    "bVal": 1557.1,
+    "secondary": [
+      {
+        "a": "Aminochrome radical anion PCM · C5–C6",
+        "b": "O-protonated neutral radical PCM · C5–C6",
+        "aVal": 1391.1,
+        "bVal": 1577.4,
+        "units": "cm⁻¹",
+        "note": "Another matched coordinate comparison, not the same process as electron transfer."
+      }
+    ],
+    "question": "Does a vibrational change have the same direction for every state transition?",
+    "interpret": "Electron reduction and protonation move the selected bond-coordinate spectral moments in different directions. They are geometric harmonic-mode projection summaries, not measured IR intensities.",
+    "limit": "Archived accepted minima and common-nucleus projection. No reaction barrier, equilibrium population or rate follows.",
+    "source": "https://inquilinekea.github.io/biomolecule-atlas/library/vibrational-response.html",
+    "sourceTitle": "Bond-coordinate vibrational response",
+    "scale": "positive"
+  },
+  {
+    "id": "dopamine",
+    "domain": "molecular",
+    "title": "Trapping and reoxidation move in opposite directions",
+    "type": "Matched fixed-geometry PBE electronic endpoints",
+    "units": "kcal/mol",
+    "a": "NAC C4 trapping",
+    "b": "NACET C4 trapping",
+    "aVal": -8.85,
+    "bVal": -2.36,
+    "secondary": [
+      {
+        "a": "NAC formal adduct reoxidation",
+        "b": "NACET formal adduct reoxidation",
+        "aVal": 3.64,
+        "bVal": -0.71,
+        "units": "kcal/mol",
+        "note": "Distinct reaction endpoint; this is NOT a factorial pair residual with trapping."
+      }
+    ],
+    "question": "Does a chemical change that affects capture necessarily improve adduct fate?",
+    "interpret": "NACET versus NAC shifts C4 trapping by +6.49 and formal reoxidation by −4.35 kcal/mol. The two rows are different reactions.",
+    "limit": "PBE/6-31+G fixed-geometry continuum-water electronic endpoints; no barriers, solution free energy, physiological reaction rates, or therapeutic claim.",
+    "source": "https://inquilinekea.github.io/dopamine-redox-chemistry/",
+    "sourceTitle": "Dopamine redox chemistry evidence",
+    "scale": "signed"
+  },
+  {
+    "id": "rejuv",
+    "domain": "dynamics",
+    "title": "Occupancy is not continuous residence",
+    "type": "Synthetic recovered drift/diffusion model",
+    "units": "%",
+    "a": "No treatment final adaptive occupancy",
+    "b": "Equal-dose early final adaptive occupancy (rounded)",
+    "aVal": 1.69,
+    "bVal": 98.92,
+    "secondary": [
+      {
+        "a": "Early · continuous A residence",
+        "b": "Late · continuous A residence",
+        "aVal": 58.75,
+        "bVal": 60.12,
+        "units": "%",
+        "note": "Conditional on being in A at withdrawal; the denominator is not the whole population. Do not subtract this from occupancy as if they were the same outcome."
+      }
+    ],
+    "question": "Can high endpoint occupancy conceal turnover?",
+    "interpret": "The schedule model shows similar final adaptive occupancy yet markedly smaller continuous-residence fractions. Early/late residence differs modestly in this hypothetical parameterization.",
+    "limit": "Recovered numerical model, dimensionless variables, unmeasured off-decay. Not a clinical timing recommendation or cell-mortality estimate.",
+    "source": "https://inquilinekea.github.io/rejuvenation-landscape-public/schedule.html",
+    "sourceTitle": "Matched schedule and durability workbench",
+    "scale": "bounded"
+  },
+  {
+    "id": "swarm",
+    "domain": "systems",
+    "title": "Executor lifetime policy trades startup cost for idle capacity",
+    "type": "Deterministic synthetic orchestration replay",
+    "units": "ticks",
+    "a": "Ephemeral · completion time",
+    "b": "Warm pool · completion time",
+    "aVal": 45,
+    "bVal": 39,
+    "secondary": [
+      {
+        "a": "Ephemeral · executors spawned",
+        "b": "Pool · executors spawned",
+        "aVal": 44,
+        "bVal": 16,
+        "units": "workers",
+        "note": "Different endpoint, same task workload. Pooled executors also accumulated idle ticks; do not interpret decreased starts as complete cost savings."
+      }
+    ],
+    "question": "Does the faster schedule always waste fewer resources?",
+    "interpret": "Default matched replay completes in fewer ticks and spawns fewer executors with a pool, but warm idle capacity has a cost. No real LLM throughput measured.",
+    "limit": "One default deterministic simulated workload; changing task dependency, verification capacity or startup overhead can reverse the tradeoff.",
+    "source": "https://inquilinekea.github.io/swarm-topology-atlas/harness.html",
+    "sourceTitle": "Visual swarm harness and queue accounting",
+    "scale": "positive"
+  },
+  {
+    "id": "stellar",
+    "domain": "physics",
+    "title": "Viewing angle changes apparent stellar luminosity",
+    "type": "Resolved synthetic Roche surface quadrature",
+    "units": "pole/equator ratio",
+    "a": "Sun preset",
+    "b": "Achernar preset",
+    "aVal": 1.0003,
+    "bVal": 2.013,
+    "secondary": [
+      {
+        "a": "Altair",
+        "b": "Vega",
+        "aVal": 1.714,
+        "bVal": 1.319,
+        "units": "pole/equator ratio",
+        "note": "Different stars under the same gray limb coefficient (0.45). Not a time evolution of a single star."
+      }
+    ],
+    "question": "Is apparent luminosity independent of viewing angle?",
+    "interpret": "In the model, rapidly rotating gravity-darkened Achernar appears roughly twice as luminous pole-on as equator-on. This contrast is a simulated directional ratio.",
+    "limit": "Blackbody/gray limb law and Roche geometry; no atmospheric transfer or real stellar measurements inferred.",
+    "source": "https://inquilinekea.github.io/StellarGCM/web/observatory.html?star=achernar",
+    "sourceTitle": "Synthetic stellar observatory",
+    "scale": "positive"
+  },
+  {
+    "id": "adduct",
+    "domain": "molecular",
+    "title": "Same residue, different chemical fate",
+    "type": "Curated source-linked catalog coverage",
+    "units": "records",
+    "a": "Original protein catalogue",
+    "b": "Distinct linked extension records",
+    "aVal": 355,
+    "bVal": 29,
+    "secondary": [
+      {
+        "a": "Human-blood evidence",
+        "b": "Regulated PTM comparators",
+        "aVal": 16,
+        "bVal": 11,
+        "units": "extension records",
+        "note": "Different evidence classes are counted, not ranked. Two additional records are experimental models."
+      }
+    ],
+    "question": "Do catalog counts mean abundance or damage severity?",
+    "interpret": "The extension adds missing mechanisms while maintaining a distinct evidence vocabulary. Same target does not imply same bond or biological consequence.",
+    "limit": "Catalog record count describes coverage only; some new records expand broader existing classes. No occurrence probability is computed.",
+    "source": "https://inquilinekea.github.io/bioadductomics-atlas/expanded-chemistry.html",
+    "sourceTitle": "Expanded chemistry families",
+    "scale": "count"
+  },
+  {
+    "id": "protist",
+    "domain": "living",
+    "title": "Change the observation before claiming a biological mechanism",
+    "type": "Interactive teaching simulation",
+    "units": "",
+    "a": "Simulated Stentor habituation",
+    "b": "Published single-cell habituation study",
+    "question": "Can the simulator illustrate the phenomenon without measuring real habituation?",
+    "interpret": "Compare repeated stimuli in the simulated microscope with the primary work's observed response transitions. The simulator intentionally uses its own illustrative parameters.",
+    "limit": "No public matched numeric experimental/simulation comparison is available for this guide. No artificial numerical contrast is shown.",
+    "source": "https://inquilinekea.github.io/ProtistAquarium/?tour=stentor",
+    "sourceTitle": "Stentor observation",
+    "secondarySource": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9877177/",
+    "scale": "qualitative"
+  }
+]
