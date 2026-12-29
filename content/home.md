@@ -39,6 +39,7 @@ My core belief is that improving the human brain (by reducing all the “dumb fa
 
 - [Micro- and Nanoplastics Atlas](https://thealexkchen.github.io/mnp-atlas.html)
 - [Extracellular vesicles (EV Atlas & evidence reviews)](https://inquilinekea.github.io/ev-atlas/)
+- [Cognitive decline and brain preservation](https://thealexkchen.github.io/cognitive-decline.html)
 - [Intelligence research bibliography](https://thealexkchen.github.io/intelligence-research.html)
 - [Games, cognitive ability & adaptive competence](https://thealexkchen.github.io/games-cognitive-ability.html)
 - [Dendrite & spine remodeling](https://thealexkchen.github.io/dendrite-spine-atlas.html)
