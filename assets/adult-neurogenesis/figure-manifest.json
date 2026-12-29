@@ -1,0 +1,531 @@
+[
+  {
+    "file": "elife-89507-fig5.webp",
+    "article": "89507",
+    "fig": "Figure 5",
+    "title": "Age-dependent molecular alterations of the hippocampal neural stem cells (NSCs) and neuroblasts (NBs).",
+    "authors": "Junjun Yao, Shaoxing Dai ... Tianqing Li",
+    "doi": "10.7554/eLife.89507",
+    "license": "CC-BY-4.0",
+    "url": "https://iiif.elifesciences.org/lax:89507%2Felife-89507-fig5-v1.tif/full/full/0/default.jpg",
+    "original_size": {
+      "width": 2432,
+      "height": 2868
+    },
+    "size": [
+      1611,
+      1900
+    ],
+    "category": "Human adult and aging niche",
+    "description": "Panel D depicts neural stem-cell-associated HOPX, VIM and Nestin staining at day four and ages 32, 50 and 56 years; scale 60 µm. The plots summarize age-associated molecular annotation. Stem-like marker identity is not neuronal birth.",
+    "sha256": "a6e101cb3d1cce8dd119cd9e2f88e8946ab9dda3be1cbf3b58470770f7d0118e",
+    "bytes": 381458,
+    "source": "https://elifesciences.org/articles/89507/figures"
+  },
+  {
+    "file": "knoth2010-fig3.webp",
+    "article": "knoth2010",
+    "fig": "Figure 3",
+    "title": "DCX mRNA in situ hybridization in infant and 28-year-old hippocampi",
+    "authors": "Knoth et al.",
+    "doi": "10.1371/journal.pone.0008809",
+    "license": "CC BY (article attribution license)",
+    "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0008809.g003",
+    "original_size": [
+      1743,
+      1683
+    ],
+    "size": [
+      1743,
+      1683
+    ],
+    "category": "Human adult and aging niche",
+    "description": "DCX mRNA in situ hybridization in infant and 28-year-old hippocampi; panels C–E show higher magnification and sense-probe negative control (25 µm; A–B 1 mm). RNA localization is not birthdating.",
+    "sha256": "e6c60335d138637f2deab4578c6b01432322d067e3ff85d240fabe9198668b6c",
+    "bytes": 240576,
+    "source": "https://doi.org/10.1371/journal.pone.0008809.g003"
+  },
+  {
+    "file": "knoth2010-fig4.webp",
+    "article": "knoth2010",
+    "fig": "Figure 4",
+    "title": "DAB immunostaining compares DCX-positive cell morphology across human and mouse lifespans. Read the original individual ages and scale bars: species and age groups are not matched by calendar years.",
+    "authors": "Knoth et al.",
+    "doi": "10.1371/journal.pone.0008809",
+    "license": "CC BY (article attribution license)",
+    "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0008809.g004",
+    "original_size": [
+      1162,
+      2824
+    ],
+    "size": [
+      823,
+      2000
+    ],
+    "category": "Human adult and aging niche",
+    "description": "DAB immunostaining compares DCX-positive cell morphology across human and mouse lifespans. Read the original individual ages and scale bars: species and age groups are not matched by calendar years.",
+    "sha256": "69c84e57998432ee7c371eb9bed78c25d9cc22b584b102d19b9e36f26f1b6e43",
+    "bytes": 244806,
+    "source": "https://doi.org/10.1371/journal.pone.0008809.g004"
+  },
+  {
+    "file": "knoth2010-fig7.webp",
+    "article": "knoth2010",
+    "fig": "Figure 7",
+    "title": "Co-immunostaining with proliferation, lineage, neuronal differentiation and maturation markers, including selected older donors. Read ages and scale bars on individual panels",
+    "authors": "Knoth et al.",
+    "doi": "10.1371/journal.pone.0008809",
+    "license": "CC BY (article attribution license)",
+    "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0008809.g007",
+    "original_size": [
+      1103,
+      3085
+    ],
+    "size": [
+      715,
+      2000
+    ],
+    "category": "Human adult and aging niche",
+    "description": "Co-immunostaining with proliferation, lineage, neuronal differentiation and maturation markers, including selected older donors. Read ages and scale bars on individual panels; colocalization infers identity but cannot date neuronal birth.",
+    "sha256": "4644231a50cad2e928fa002e946ddd92f578ef8b4deccad3332d67d0f1ee3880",
+    "bytes": 213646,
+    "source": "https://doi.org/10.1371/journal.pone.0008809.g007"
+  },
+  {
+    "file": "elife-89507-fig4.webp",
+    "article": "89507",
+    "fig": "Figure 4",
+    "title": "The transcriptional dynamics predicated by RNA velocity and pseudotime reconstruction revealed developmental potentials of neural stem cell (NSC) in the neonatal human hippocampus.",
+    "authors": "Junjun Yao, Shaoxing Dai ... Tianqing Li",
+    "doi": "10.7554/eLife.89507",
+    "license": "CC-BY-4.0",
+    "url": "https://iiif.elifesciences.org/lax:89507%2Felife-89507-fig4-v1.tif/full/full/0/default.jpg",
+    "original_size": {
+      "width": 2392,
+      "height": 3236
+    },
+    "size": [
+      1405,
+      1900
+    ],
+    "category": "Human developmental positive control",
+    "description": "Neonatal (postnatal day 4): panel E shows HOPX/Nestin, NES/Ki67 and PSA-NCAM immunostaining. Scales in the original (200, 100, 10 µm for HOPX/NES views). A positive infant reference verifies that an assay can see abundant neurogenic states; it is not adult lineage tracing.",
+    "sha256": "524c1e54d596e8c6ff4f9730304b34becd167ac536fcffd62f860333eb5a067f",
+    "bytes": 402652,
+    "source": "https://elifesciences.org/articles/89507/figures"
+  },
+  {
+    "file": "knoth2010-fig5.webp",
+    "article": "knoth2010",
+    "fig": "Figure 5",
+    "title": "Montage of DCX-positive cells in the dentate gyrus of a five-year-old child, sorted by morphology (10 µm). Not adult longitudinal imaging",
+    "authors": "Knoth et al.",
+    "doi": "10.1371/journal.pone.0008809",
+    "license": "CC BY (article attribution license)",
+    "url": "https://journals.plos.org/plosone/article/figure/image?size=large&id=10.1371/journal.pone.0008809.g005",
+    "original_size": [
+      1162,
+      673
+    ],
+    "size": [
+      1162,
+      673
+    ],
+    "category": "Human developmental positive control",
+    "description": "Montage of DCX-positive cells in the dentate gyrus of a five-year-old child, sorted by morphology (10 µm). Not adult longitudinal imaging; morphology is not time-lapse lineage.",
+    "sha256": "6d7831740997ce4f27482e78f842e24a571e36e0b75e8d06aee056504f064d94",
+    "bytes": 20022,
+    "source": "https://doi.org/10.1371/journal.pone.0008809.g005"
+  },
+  {
+    "file": "elife-89507-fig6.webp",
+    "article": "89507",
+    "fig": "Figure 6",
+    "title": "The transcriptomic signatures of the activated neurogenic lineage in the adult human injured hippocampus induced by stroke.",
+    "authors": "Junjun Yao, Shaoxing Dai ... Tianqing Li",
+    "doi": "10.7554/eLife.89507",
+    "license": "CC-BY-4.0",
+    "url": "https://iiif.elifesciences.org/lax:89507%2Felife-89507-fig6-v1.tif/full/full/0/default.jpg",
+    "original_size": {
+      "width": 2410,
+      "height": 2833
+    },
+    "size": [
+      1616,
+      1900
+    ],
+    "category": "Human injury response",
+    "description": "Panel B shows NES/Ki67, VIM and CHI3L1/NES signals in a 48-year-old stroke-injured hippocampus (100 µm, inset 20 µm). An injury-responsive population may include reactive astrocytes; one injury case is not ordinary adult physiology.",
+    "sha256": "79d171736721b853fe264f6ccdf58ba1856aa1608aa1071391b6d3d4940f0d9e",
+    "bytes": 375802,
+    "source": "https://elifesciences.org/articles/89507/figures"
+  },
+  {
+    "file": "elife-83176-fig1.webp",
+    "article": "83176",
+    "fig": "Figure 1",
+    "title": "Increased microglial motility in the hippocampus of awake mice.",
+    "authors": "Felix Christopher Nebeling, Stefanie Poll ... Martin Fuhrmann",
+    "doi": "10.7554/eLife.83176",
+    "license": "CC-BY-4.0",
+    "url": "https://iiif.elifesciences.org/lax:83176%2Felife-83176-fig1-v2.tif/full/full/0/default.jpg",
+    "original_size": {
+      "width": 2287,
+      "height": 1357
+    },
+    "size": [
+      1800,
+      1068
+    ],
+    "category": "Adult mouse glia & structural plasticity",
+    "description": "Repeated two-photon in vivo views of microglia and neuronal processes in CA1 across awake/anesthetized conditions. Green and magenta labels track different cells; contacts are not neuron birth.",
+    "sha256": "aacf5fcc76d024be08b3d736eb8ac9c9dda3a54ce064dbd9efb75f754173df9f",
+    "bytes": 153766,
+    "source": "https://elifesciences.org/articles/83176/figures"
+  },
+  {
+    "file": "elife-72195-fig1.webp",
+    "article": "72195",
+    "fig": "Figure 1",
+    "title": "<i>Klf9</i> is elevated in nondividing radial-glial neural stem cells (RGLs) and loss of Kruppel-like factor 9 (Klf9) promotes RGL activation.",
+    "authors": "Guo et al.",
+    "doi": "10.7554/eLife.72195",
+    "license": "CC-BY-4.0",
+    "url": "https://iiif.elifesciences.org/lax/72195%2Felife-72195-fig1-v2.tif/full/full/0/default.jpg",
+    "original_size": {
+      "width": 2474,
+      "height": 3240
+    },
+    "size": [
+      1451,
+      1900
+    ],
+    "category": "Adult mouse lineage",
+    "description": "Transgenic and lineage-assay images of adult hippocampal neural stem cells. Inspect the labels and lineage sampling in the original figure; cells from a genetically marked population are not equivalent to all adult NSCs.",
+    "sha256": "9b3792ff615adccf23bcfa1d9dee819359179b0dbbaebccc4a6a9a465a239bb5",
+    "bytes": 238752,
+    "source": "https://elifesciences.org/articles/72195/figures"
+  },
+  {
+    "file": "elife-72195-fig2.webp",
+    "article": "72195",
+    "fig": "Figure 2",
+    "title": "Kruppel-like factor 9 (<i>Klf9</i>) deletion in radial-glial neural stem cells (RGLs) produces supernumerary RGL clones.",
+    "authors": "Guo et al.",
+    "doi": "10.7554/eLife.72195",
+    "license": "CC-BY-4.0",
+    "url": "https://iiif.elifesciences.org/lax/72195%2Felife-72195-fig2-v2.tif/full/full/0/default.jpg",
+    "original_size": {
+      "width": 2362,
+      "height": 3128
+    },
+    "size": [
+      1435,
+      1900
+    ],
+    "category": "Adult mouse lineage",
+    "description": "Experimental stem-cell lineage/expansion analysis. Mouse lineage labeling allows cell fate to be tracked in a way that is not feasible in most human postmortem material.",
+    "sha256": "133ac6586c3c4686d1208e5013586be34981d0b792c418bb33878d7cee246835",
+    "bytes": 271622,
+    "source": "https://elifesciences.org/articles/72195/figures"
+  },
+  {
+    "file": "elife-72195-fig4.webp",
+    "article": "72195",
+    "fig": "Figure 4",
+    "title": "Kruppel-like factor 9 (<i>Klf9</i>) regulates genetic programs underlying radial-glial neural stem cell (RGL) expansion.",
+    "authors": "Guo et al.",
+    "doi": "10.7554/eLife.72195",
+    "license": "CC-BY-4.0",
+    "url": "https://iiif.elifesciences.org/lax/72195%2Felife-72195-fig4-v2.tif/full/full/0/default.jpg",
+    "original_size": {
+      "width": 2040,
+      "height": 2858
+    },
+    "size": [
+      1356,
+      1900
+    ],
+    "category": "Adult mouse lineage",
+    "description": "Microscopy and readouts in the adult hippocampal NSC study; interpretation depends on reporter specificity and experimental perturbation.",
+    "sha256": "b1e5ce30971f2ec650b12d4b4e5612d47b136f53a806f05c6d9591586ae67dc2",
+    "bytes": 175854,
+    "source": "https://elifesciences.org/articles/72195/figures"
+  },
+  {
+    "file": "elife-80250-fig1.webp",
+    "article": "80250",
+    "fig": "Figure 1",
+    "title": "Granule cells (GCs) recordings and analysis of the temporal structure of the responses to the same stimulus.",
+    "authors": "Diego M Arribas, Antonia Marin-Burgin, Luis G Morelli",
+    "doi": "10.7554/eLife.80250",
+    "license": "CC-BY-4.0",
+    "url": "https://iiif.elifesciences.org/lax:80250%2Felife-80250-fig1-v2.tif/full/full/0/default.jpg",
+    "original_size": {
+      "width": 2121,
+      "height": 1594
+    },
+    "size": [
+      1800,
+      1353
+    ],
+    "category": "Adult mouse lineage & physiology",
+    "description": "Study compares lineage-labeled 4-week, 5-week and mature granule cells in mouse hippocampal slices. Experimental timing and firing traces explain the difference between a newly labeled cell and demonstrated physiological competence. This is not a histological image of a human birth event.",
+    "sha256": "a3ca3958e1b7114a4bfde99aa4c60d46b731821ab7a2ee57d4cdfe790a1d94a6",
+    "bytes": 183290,
+    "source": "https://elifesciences.org/articles/80250/figures"
+  },
+  {
+    "file": "elife-30809-fig2.webp",
+    "article": "30809",
+    "fig": "Figure 2",
+    "title": "Adult-born granular cells (abGCs) in microglia-depleted mice have lower spine density, but not spine size, compared to abGCs in WT control mice.",
+    "authors": "Ronen Reshef, Elena Kudryavitskaya ... Raz Yirmiya",
+    "doi": "10.7554/eLife.30809",
+    "license": "CC-BY-4.0",
+    "url": "https://iiif.elifesciences.org/lax/30809%2Felife-30809-fig2-v1.tif/full/full/0/default.jpg",
+    "original_size": {
+      "width": 2126,
+      "height": 2627
+    },
+    "size": [
+      1538,
+      1900
+    ],
+    "category": "Adult mouse olfactory-bulb lineage",
+    "description": "Labeled adult-born granule cells with high-resolution spiny branch projections; microglia-depleted mice had lower spine density compared with controls. This is the olfactory bulb, not a human hippocampus. Birth labeling and spine density are distinct endpoints.",
+    "sha256": "54d4688a57f7157dcdd031d8811c95c97efb318a88db3d9ed6d3e25985926271",
+    "bytes": 150372,
+    "source": "https://elifesciences.org/articles/30809/figures"
+  },
+  {
+    "file": "elife-30809-fig5.webp",
+    "article": "30809",
+    "fig": "Figure 5",
+    "title": "Response magnitude of MCs increases following microglia depletion.",
+    "authors": "Ronen Reshef, Elena Kudryavitskaya ... Raz Yirmiya",
+    "doi": "10.7554/eLife.30809",
+    "license": "CC-BY-4.0",
+    "url": "https://iiif.elifesciences.org/lax/30809%2Felife-30809-fig5-v1.tif/full/full/0/default.jpg",
+    "original_size": {
+      "width": 2244,
+      "height": 3097
+    },
+    "size": [
+      1377,
+      1900
+    ],
+    "category": "Adult mouse olfactory-bulb physiology",
+    "description": "Two-photon calcium imaging of mitral cells responding to odors before and after microglia depletion. Functional response maps are not independent neuronal birthdating.",
+    "sha256": "bebb43a75684fe06d1321b214c85cd493871a7107ebde09013335f9d7e530f03",
+    "bytes": 214382,
+    "source": "https://elifesciences.org/articles/30809/figures"
+  },
+  {
+    "file": "elife-34700-fig1.webp",
+    "article": "34700",
+    "fig": "Figure 1",
+    "title": "2P- STED microscopy of dendritic spines in the hippocampus in vivo.",
+    "authors": "Thomas Pfeiffer, Stefanie Poll ... U Valentin Nägerl",
+    "doi": "10.7554/eLife.34700",
+    "license": "CC-BY-4.0",
+    "url": "https://iiif.elifesciences.org/lax/34700%2Felife-34700-fig1-v1.tif/full/full/0/default.jpg",
+    "original_size": {
+      "width": 1625,
+      "height": 3149
+    },
+    "size": [
+      981,
+      1900
+    ],
+    "category": "Adult mouse structural plasticity",
+    "description": "Microscopy optical setup and adult mouse hippocampal dendritic spine imaging in vivo. Compare optical resolution and specimen depth, not only nominal magnification.",
+    "sha256": "daedd9759d38819f28313e37fc1c07d8b4271ec9e98af5ac3c608c0daff2a68f",
+    "bytes": 175818,
+    "source": "https://elifesciences.org/articles/34700/figures"
+  },
+  {
+    "file": "elife-34700-fig2.webp",
+    "article": "34700",
+    "fig": "Figure 2",
+    "title": "Density of spines on basal dendrites of CA1 pyramidal neurons in vivo.",
+    "authors": "Thomas Pfeiffer, Stefanie Poll ... U Valentin Nägerl",
+    "doi": "10.7554/eLife.34700",
+    "license": "CC-BY-4.0",
+    "url": "https://iiif.elifesciences.org/lax/34700%2Felife-34700-fig2-v1.tif/full/full/0/default.jpg",
+    "original_size": {
+      "width": 1476,
+      "height": 2420
+    },
+    "size": [
+      1159,
+      1900
+    ],
+    "category": "Adult mouse structural plasticity",
+    "description": "Matched two-photon and 2P-STED image fields reveal spines that conventional images fail to resolve. The same dendrite can give different density estimates; an observed increase need not be biological.",
+    "sha256": "04bc6d66ea31a8e3b6c97230ae48adcdbf7cccdc71ecce35b5aedd44804de723",
+    "bytes": 144100,
+    "source": "https://elifesciences.org/articles/34700/figures"
+  },
+  {
+    "file": "elife-34700-fig3.webp",
+    "article": "34700",
+    "fig": "Figure 3",
+    "title": "Turnover of spines on basal dendrites of CA1 pyramidal neurons in vivo.",
+    "authors": "Thomas Pfeiffer, Stefanie Poll ... U Valentin Nägerl",
+    "doi": "10.7554/eLife.34700",
+    "license": "CC-BY-4.0",
+    "url": "https://iiif.elifesciences.org/lax/34700%2Felife-34700-fig3-v1.tif/full/full/0/default.jpg",
+    "original_size": {
+      "width": 2224,
+      "height": 2727
+    },
+    "size": [
+      1550,
+      1900
+    ],
+    "category": "Adult mouse structural plasticity",
+    "description": "Repeat views of existing basal dendrites at distinct timepoints reveal persistent, newly observed and lost spines. This is spine turnover on existing neurons.",
+    "sha256": "b523b5d41851d2b609ea0fc666e39d36e009aa2c1b259ec66e9f1c4d69c98296",
+    "bytes": 248594,
+    "source": "https://elifesciences.org/articles/34700/figures"
+  },
+  {
+    "file": "elife-73603-fig1.webp",
+    "article": "73603",
+    "fig": "Figure 1",
+    "title": "Virtually crosstalk-free two-color in vivo stimulated emission depletion (STED) microscopy.",
+    "authors": "Waja Wegner, Heinz Steffens ... Katrin I Willig",
+    "doi": "10.7554/eLife.73603",
+    "license": "CC-BY-4.0",
+    "url": "https://iiif.elifesciences.org/lax/73603%2Felife-73603-fig1-v2.tif/full/full/0/default.jpg",
+    "original_size": {
+      "width": 2402,
+      "height": 2937
+    },
+    "size": [
+      1554,
+      1900
+    ],
+    "category": "Adult mouse structural plasticity",
+    "description": "Two-color STED imaging of dendritic spines and PSD95 nanostructure in mouse cortex; channels and magnifications correspond to original optical characterization.",
+    "sha256": "6cbe373bd4f6b6fe015d1fe17fd8967c02baa97133c0510f5d3ade3e58828da5",
+    "bytes": 153754,
+    "source": "https://elifesciences.org/articles/73603/figures"
+  },
+  {
+    "file": "elife-73603-fig2.webp",
+    "article": "73603",
+    "fig": "Figure 2",
+    "title": "Size distributions of spine head and PSD95 area are sharper and show larger heads for mice housed in environmentally enriched (EE) than in standard (control [Ctr]) cages.",
+    "authors": "Waja Wegner, Heinz Steffens ... Katrin I Willig",
+    "doi": "10.7554/eLife.73603",
+    "license": "CC-BY-4.0",
+    "url": "https://iiif.elifesciences.org/lax/73603%2Felife-73603-fig2-v2.tif/full/full/0/default.jpg",
+    "original_size": {
+      "width": 4138,
+      "height": 3889
+    },
+    "size": [
+      1800,
+      1692
+    ],
+    "category": "Adult mouse structural plasticity",
+    "description": "Spine head and PSD95 assemblies in enriched versus standard-housed mice. Segmented areas and labeled images are separate measurements; a larger head is not a new neuron.",
+    "sha256": "548cd44a016c561bf2cea3cff3835958a634f13c177f46e7087492d28d89b3e1",
+    "bytes": 161084,
+    "source": "https://elifesciences.org/articles/73603/figures"
+  },
+  {
+    "file": "elife-73603-fig3.webp",
+    "article": "73603",
+    "fig": "Figure 3",
+    "title": "Temporal changes of spine head and PSD95 area are weakly positively correlated with a larger variability for control (Ctr) than environmental enrichment (EE) housed mice.",
+    "authors": "Waja Wegner, Heinz Steffens ... Katrin I Willig",
+    "doi": "10.7554/eLife.73603",
+    "license": "CC-BY-4.0",
+    "url": "https://iiif.elifesciences.org/lax/73603%2Felife-73603-fig3-v2.tif/full/full/0/default.jpg",
+    "original_size": {
+      "width": 3346,
+      "height": 3592
+    },
+    "size": [
+      1770,
+      1900
+    ],
+    "category": "Adult mouse structural plasticity",
+    "description": "STED time series at 0, 30 and 60 minutes shows spine-head and PSD95 remodeling in the two housing conditions. Authors’ smoothing and projection are retained.",
+    "sha256": "285611c4d9a59910082ec10c6c0b2fb82336ed93789bdb762d71116cd5ce2b05",
+    "bytes": 229990,
+    "source": "https://elifesciences.org/articles/73603/figures"
+  },
+  {
+    "file": "elife-83176-fig3.webp",
+    "article": "83176",
+    "fig": "Figure 3",
+    "title": "Increased structural plasticity of dendritic spines in the hippocampus of awake mice.",
+    "authors": "Felix Christopher Nebeling, Stefanie Poll ... Martin Fuhrmann",
+    "doi": "10.7554/eLife.83176",
+    "license": "CC-BY-4.0",
+    "url": "https://iiif.elifesciences.org/lax:83176%2Felife-83176-fig3-v2.tif/full/full/0/default.jpg",
+    "original_size": {
+      "width": 1920,
+      "height": 1860
+    },
+    "size": [
+      1800,
+      1744
+    ],
+    "category": "Adult mouse structural plasticity",
+    "description": "Same-dendrite pictures separated by two days show gained and lost spines. Four mice, paired conditions; original arrow colors explain stable/gained/lost states. Mean spine-density comparison is reported below.",
+    "sha256": "af6d8f758dd1c50e79ac17e83cac598511ab9d0c5cdd578af013b497599f0a2b",
+    "bytes": 90472,
+    "source": "https://elifesciences.org/articles/83176/figures"
+  },
+  {
+    "file": "elife-53777-fig3.webp",
+    "article": "53777",
+    "fig": "Figure 3",
+    "title": "Live IPs divide and migrate through developing DG niches.",
+    "authors": "Branden R Nelson, Rebecca D Hodge ... Robert F Hevner",
+    "doi": "10.7554/eLife.53777",
+    "license": "CC-BY-4.0",
+    "url": "https://iiif.elifesciences.org/lax/53777%2Felife-53777-fig3-v3.tif/full/full/0/default.jpg",
+    "original_size": {
+      "width": 2328,
+      "height": 2808
+    },
+    "size": [
+      1575,
+      1900
+    ],
+    "category": "Mouse developmental migration",
+    "description": "Multiphoton live imaging of Tbr2-positive cells in embryonic day 16.5 mouse brain slice, with division and migration vectors. The time axis supplies a more direct lineage-related observation than a frozen single image; the example is embryonic, not adult.",
+    "sha256": "464d7cbea0b2199e235406ee93c38614af647cf33ee427e3b9553cf95d681941",
+    "bytes": 454160,
+    "source": "https://elifesciences.org/articles/53777/figures"
+  },
+  {
+    "file": "elife-53777-fig2.webp",
+    "article": "53777",
+    "fig": "Figure 2",
+    "title": "Dll1-expressing IPs form a migrating niche for maintaining Notch active NSCs.",
+    "authors": "Branden R Nelson, Rebecca D Hodge ... Robert F Hevner",
+    "doi": "10.7554/eLife.53777",
+    "license": "CC-BY-4.0",
+    "url": "https://iiif.elifesciences.org/lax/53777%2Felife-53777-fig2-v3.tif/full/full/0/default.jpg",
+    "original_size": {
+      "width": 2514,
+      "height": 3242
+    },
+    "size": [
+      1474,
+      1900
+    ],
+    "category": "Mouse developmental niche",
+    "description": "Embryonic mouse DG positive-control images of intermediate progenitors and Notch-active stem cells; developmental staging and panels retained. The spatial organization of developing tissue cannot be assumed in human adulthood.",
+    "sha256": "befdfe5ab22464cab0f834203af053b22286ebb8aa4a3792128cb858be937765",
+    "bytes": 516332,
+    "source": "https://elifesciences.org/articles/53777/figures"
+  }
+]
