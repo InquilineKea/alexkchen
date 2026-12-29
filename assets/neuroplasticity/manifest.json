@@ -1,0 +1,185 @@
+{
+  "type": "experimental figure provenance",
+  "assets": [
+    {
+      "path": "assets/neuroplasticity/psilocin-human-arbor.webp",
+      "author": "Schmidt et al., eLife (2026), Fig. 4",
+      "doi": "10.7554/eLife.104006",
+      "source": "https://cdn.elifesciences.org/articles/104006/elife-104006-fig4-v1.jpg",
+      "license": "CC BY",
+      "resize": "Complete figure proportionally resized and WebP encoded; no cropping or scale-bar alteration",
+      "original_dimensions": [
+        2191,
+        1487
+      ],
+      "web_dimensions": [
+        1550,
+        1052
+      ],
+      "original_sha256": "8ab6efddb5392645c2e51a1e4fc0c9e9b6452f1cce303703cdacd4dcf6cf1089",
+      "web_sha256": "a35281802bc1e310195d970c37f6d1e2e7db0ea6b49c33883d04de34b64b3a03",
+      "git_blob": "f0bc9bee3b62b8e747e7a81d9c4f6b94ffc110e9",
+      "bytes": 63114
+    },
+    {
+      "path": "assets/neuroplasticity/psilocin-human-synapses.webp",
+      "author": "Schmidt et al., eLife (2026), Fig. 5",
+      "doi": "10.7554/eLife.104006",
+      "source": "https://cdn.elifesciences.org/articles/104006/elife-104006-fig5-v1.jpg",
+      "license": "CC BY",
+      "resize": "Complete figure proportionally resized and WebP encoded; no cropping or scale-bar alteration",
+      "original_dimensions": [
+        1849,
+        3131
+      ],
+      "web_dimensions": [
+        915,
+        1550
+      ],
+      "original_sha256": "2d8b9e6adb2843edbf493597bcfe8c182862a920b1ef363f960078b4ddadb0d4",
+      "web_sha256": "4ed89bdc9d518f9a5d9b5aecb9b1aa117b53bf0f6f6ac7f035ec4e1a643502da",
+      "git_blob": "a289ad7d965f2a813ad3c6b498b6d43301db54cc",
+      "bytes": 121162
+    },
+    {
+      "path": "assets/neuroplasticity/ipsc-human-identity.webp",
+      "author": "Schmidt et al., eLife (2026), Fig. 1",
+      "doi": "10.7554/eLife.104006",
+      "source": "https://cdn.elifesciences.org/articles/104006/elife-104006-fig1-v1.jpg",
+      "license": "CC BY",
+      "resize": "Complete figure proportionally resized and WebP encoded; no cropping or scale-bar alteration",
+      "original_dimensions": [
+        2225,
+        867
+      ],
+      "web_dimensions": [
+        1550,
+        604
+      ],
+      "original_sha256": "60c97d798beb2e09c0186bb1fb1e9fb92d87d5f422c48824a049c13354c71e9d",
+      "web_sha256": "1e63578e39374f09236982ddca846a06de6ec457d49f4c655f932f8a292ddaed",
+      "git_blob": "b602fe41d504b8941e35c80e1e09f7483e5b66c8",
+      "bytes": 105586
+    },
+    {
+      "path": "assets/neuroplasticity/sted-spine-turnover.webp",
+      "author": "Pfeiffer et al., eLife (2018), Fig. 3",
+      "doi": "10.7554/eLife.34700",
+      "source": "https://cdn.elifesciences.org/articles/34700/elife-34700-fig3-v1.jpg",
+      "license": "CC BY",
+      "resize": "Complete figure proportionally resized and WebP encoded; no cropping or scale-bar alteration",
+      "original_dimensions": [
+        2224,
+        2727
+      ],
+      "web_dimensions": [
+        1264,
+        1550
+      ],
+      "original_sha256": "99b7ead4a7af7aad156a9c8d372ca571e04b07a36984c88b99fecfd22357265f",
+      "web_sha256": "dd0b3cfc78a1a89e39c3cbd84ad04c9b6c7054398ddbb69f04adeef5431e5f7f",
+      "git_blob": "624594f5f5eb7260738d727c7346a3ed42318f55",
+      "bytes": 178048
+    },
+    {
+      "path": "assets/neuroplasticity/microperiscope-spine-dynamics.webp",
+      "author": "Redman et al., eLife (2022), Fig. 3",
+      "doi": "10.7554/eLife.75391",
+      "source": "https://cdn.elifesciences.org/articles/75391/elife-75391-fig3-v1.jpg",
+      "license": "CC BY",
+      "resize": "Complete figure proportionally resized and WebP encoded; no cropping or scale-bar alteration",
+      "original_dimensions": [
+        2016,
+        2055
+      ],
+      "web_dimensions": [
+        1521,
+        1550
+      ],
+      "original_sha256": "55cbfb8a73dd15f7e59b50ecd418b0da8f8782d68dc6302e73ae538fd3518321",
+      "web_sha256": "da4d538944f12eedb705fc8b2b57323623567fdc181555fcb534618777f9e748",
+      "git_blob": "97e9d4cedc269375aa70ba0f197e9123f04a8149",
+      "bytes": 101660
+    },
+    {
+      "path": "assets/neuroplasticity/human-slice-longitudinal.webp",
+      "author": "Schwarz et al., eLife (2019), Fig. 9",
+      "doi": "10.7554/eLife.48417",
+      "source": "https://cdn.elifesciences.org/articles/48417/elife-48417-fig9-v1.jpg",
+      "license": "CC BY",
+      "resize": "Complete figure proportionally resized and WebP encoded; no cropping or scale-bar alteration",
+      "original_dimensions": [
+        4303,
+        1790
+      ],
+      "web_dimensions": [
+        1550,
+        645
+      ],
+      "original_sha256": "10b058954d5b4afe8748bef15abdeb1eb691c5d6aa8a95fc6047498059a74e90",
+      "web_sha256": "0d718c33e6db304e7a7a53f89c7bca780f02d84b50bffe1eca5dab33c63827e7",
+      "git_blob": "b82acf45e08f5d13da74d819c40df6fc1723c1b7",
+      "bytes": 151814
+    },
+    {
+      "path": "assets/neuroplasticity/ferret-correlative-mitochondria.webp",
+      "author": "Thomas et al., eLife (2023), Fig. 3",
+      "doi": "10.7554/eLife.89682",
+      "source": "https://cdn.elifesciences.org/articles/89682/elife-89682-fig3-v1.jpg",
+      "license": "CC BY",
+      "resize": "Complete figure proportionally resized and WebP encoded; no cropping or scale-bar alteration",
+      "original_dimensions": [
+        1183,
+        906
+      ],
+      "web_dimensions": [
+        1183,
+        906
+      ],
+      "original_sha256": "363f034bd9d1eb0dae2f72e4e0a50d1ad195e1b1609fcdc3826a0ea4f737b525",
+      "web_sha256": "d0e890ec25a5f4a167b209a4f28b16e31205b3858dc58becb75e3570a9f63e05",
+      "git_blob": "ddc00cc374bb5909a7c31d1c5ec9b0f74ebf006f",
+      "bytes": 81342
+    },
+    {
+      "path": "assets/neuroplasticity/ketamine-longitudinal-spines.webp",
+      "author": "Phoumthipphavong et al., eNeuro (2016), Fig. 2",
+      "doi": "10.1523/ENEURO.0133-15.2016",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4819286.1/enu0021620330002.jpg",
+      "license": "CC BY",
+      "resize": "Complete figure proportionally resized and WebP encoded; no cropping or scale-bar alteration",
+      "original_dimensions": [
+        800,
+        896
+      ],
+      "web_dimensions": [
+        800,
+        896
+      ],
+      "original_sha256": "f9cf1121c142c752f48e330089630295d954eae8a2787f7d73ff257f8a95afbe",
+      "web_sha256": "574cf94159268be7175986963cfc07de158eb635578e45d6d50bd4bdf2883661",
+      "git_blob": "f0d501c21cbf26158355620765eda4879a69473a",
+      "bytes": 52754
+    },
+    {
+      "path": "assets/neuroplasticity/ketamine-branch-retraction.webp",
+      "author": "Phoumthipphavong et al., eNeuro (2016), Fig. 5",
+      "doi": "10.1523/ENEURO.0133-15.2016",
+      "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4819286.1/enu0021620330005.jpg",
+      "license": "CC BY",
+      "resize": "Complete figure proportionally resized and WebP encoded; no cropping or scale-bar alteration",
+      "original_dimensions": [
+        688,
+        540
+      ],
+      "web_dimensions": [
+        688,
+        540
+      ],
+      "original_sha256": "8414204b3c77de9e2dc5b7741072bcf3f52b148fc4de2a35b88e864d8bf36305",
+      "web_sha256": "a1fc3d53b399ac578f1a99f73601663f306a2e4f621a5ef60d40c4dc53f9d8cf",
+      "git_blob": "79dfa4c626ad3ec4e7c1a7a1a14c9cd1055c958e",
+      "bytes": 43454
+    }
+  ]
+}
