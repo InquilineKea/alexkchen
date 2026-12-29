@@ -711,6 +711,28 @@
         "title": "Counting catalog entries is not measuring abundance",
         "url": "scientific-reasoning-atlas.html?bridge=coverage#bridges"
       }
+    },
+    {
+      "id": "mathogenesis",
+      "track": "systems",
+      "title": "Separate non-normal amplification from spectrum, and intervention from conditioning",
+      "project": "Mathogenesis Picbreeder",
+      "image": "img/apps/mathogenesis-picbreeder.webp",
+      "url": "https://thealexkchen.github.io/mathogenesis-picbreeder/",
+      "source": "https://github.com/InquilineKea/mathogenesis-picbreeder",
+      "kind": "Interactive operator evolution workbench",
+      "time": "5 min",
+      "steps": [
+        "Select two specimens (including Byssus Multiplex on Card 12) and click Breed Next Generation to recombine their matrix operator trees.",
+        "Open Deep Microscope to compare transient growth ||e^(At)||_2 against the equal-spectrum normal baseline e^(alpha t), then click Pearl do(x_i) vs E[x|x_i].",
+        "Open Search Benchmark & Scope and run a 36-evaluation Equal-Budget Comparison across Random Viable, Greedy Scalar, Novelty k-NN, and Polychromic QD."
+      ],
+      "look": "Non-normal shear produces transient amplification above its eigenvalue envelope, mutilated interventions diverge from observational conditioning under common-cause coupling, and quality-diversity covers more behavioral niches than greedy scalar optimization.",
+      "limit": "Exact finite-dimensional linear algebra on small simplicial graphs (14–16 vertices); spatial canvas waves use hand-made formulas inspired by the named operators and Kosko SR uses an analytic Kramers approximation.",
+      "related": [
+        "swarm",
+        "fedichev"
+      ]
     }
   ]
 }

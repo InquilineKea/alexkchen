@@ -468,23 +468,40 @@
     {
       "key": "mathogenesis-picbreeder",
       "title": "Mathogenesis Picbreeder",
-      "url": "https://mathogenesis-picbreeder.cloud.run/",
-      "code": null,
-      "description": "Breed patterns by picking the ones you like. Children blend their parents, saved patterns are still there when you come back, and a family tree records every step. The pattern operators are named after real mathematics.",
-      "extraLinks": [],
+      "url": "https://thealexkchen.github.io/mathogenesis-picbreeder/",
+      "code": "https://github.com/InquilineKea/mathogenesis-picbreeder",
+      "description": "Evolve coupled operator trees over six simplicial substrates (including Mussel-Byssus multiplex) with exact Hodge-Helmholtz decomposition, Forman-Ricci curvature, Sinkhorn-Knopp OT, SO(2) cellular sheaf Laplacians, Padé matrix exponentials, non-normal pseudospectra vs. equal-spectrum normal controls, exact Gaussian O-information, Pearl do(x_i) vs. E[x|x_i], and a seeded equal-budget QD benchmark. Spatial readout textures use hand-made wave formulas inspired by the named concepts and Kosko SR uses an analytic Kramers approximation.",
+      "extraLinks": [
+        {
+          "label": "Fieldbook experiment",
+          "url": "https://thealexkchen.github.io/guided-experiments.html#mathogenesis"
+        },
+        {
+          "label": "GitHub Pages edition",
+          "url": "https://inquilinekea.github.io/mathogenesis-picbreeder/"
+        },
+        {
+          "label": "Cloud Run live app",
+          "url": "https://mathogenesis-picbreeder.cloud.run/"
+        },
+        {
+          "label": "Mathogenesis note",
+          "url": "https://thealexkchen.github.io/notes/mathogenesis"
+        }
+      ],
       "family": "systems",
       "kind": "Research prototype",
-      "evidence": "The operators are hand-made wave formulas inspired by the mathematics they are named after.",
+      "evidence": "17-test verification suite (exact B1*B2=0, D^2=diag(L0,L1,L2), Ricci/Sinkhorn, Padé semigroup, O-information, Pearl do(x), descriptor SD > 0.03 across 100 bred children) and 8-generation heredity test passing in [0.20, 0.70]. Exact finite-dimensional linear algebra is separated in-app from inspired-by CPPN spatial formulas and the analytic Kosko SR approximation.",
       "status": "Page reachable",
-      "lastPush": null,
+      "lastPush": "2026-12-29",
       "showcaseTier": "antigravity",
-      "summary": "Breed living patterns. Pick the parents you like, cross them, and follow the family tree they grow into.",
-      "buildTool": "Antigravity (owner identified)",
+      "summary": "Evolve exact non-normal matrix operators over simplicial complexes, sheaves, and open Petri nets; compare pseudospectra, O-information, Pearl do(x), and equal-budget QD search.",
+      "buildTool": "Antigravity (owner identified); open-source v2 workbench",
       "cover": "img/apps/mathogenesis-picbreeder.webp",
       "coverAlt": "Two bred patterns, a green spiral and a striped weave, each with a network drawn over it",
       "effort": {
-        "placed": 2,
-        "why": "No public code history to count."
+        "placed": 3,
+        "why": "Expanded v2 workbench with exact non-normal operator algebra, 17-test suite, and heredity benchmark; public history starts at v2."
       }
     },
     {
@@ -1394,6 +1411,7 @@
       "key": "mathogenesis-picbreeder",
       "title": "Mathogenesis Picbreeder",
       "original": "https://mathogenesis-picbreeder.cloud.run/",
+      "reviewedPublicEdition": "https://thealexkchen.github.io/mathogenesis-picbreeder/",
       "route": "geometry"
     }
   ],
