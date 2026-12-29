@@ -8,6 +8,8 @@ Who wrote what: in Library, each note says whether it is by hand or part AI. Eve
 
 ## The site
 
+- [Research Navigator](https://thealexkchen.github.io/research-navigator.html): cross-portfolio search, public projects, experiments, notes and historical work.
+
 - [Home](https://thealexkchen.github.io/content/home.md): who Alex is, recurring interests, core belief
 - [Online](https://thealexkchen.github.io/content/online.md): profiles, email, conferences, communities and groups
 - [Hackathons](https://thealexkchen.github.io/content/hackathons.md): case studies with their limits
