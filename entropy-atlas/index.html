@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Entropy Atlas</title>
+<meta name="theme-color" content="#0a101a">
+<meta name="description" content="Explore how information, dynamics and diversity fit together in an interactive concept map.">
+<link rel="canonical" href="https://thealexkchen.github.io/entropy-atlas/">
+<meta property="og:title" content="Entropy Atlas">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://thealexkchen.github.io/entropy-atlas/">
+<meta property="og:description" content="Follow connections among 134 concepts and test them in eight interactive experiments.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script defer src="data.js"></script><script defer src="art.js"></script><script defer src="labs.js"></script><script defer src="app.js"></script>
+</head><body>
+<noscript><div style="padding:1.5rem">Entropy Atlas connects information theory, learning, dynamics, topology, computation, transport, ecology and memory. Enable JavaScript to explore the map and experiments.</div></noscript>
+<header>
+<button class="brand" data-act="home" aria-label="Entropy Atlas home"><span id="logo"></span>Entropy Atlas</button>
+<nav id="nav"></nav>
+<div class="utilities"><button data-act="find" class="search" aria-label="Search concepts"><i data-i="search"></i><span>Search concepts</span><kbd>/</kbd></button>
+<button class="plain" title="Saved concepts" aria-label="Saved concepts" data-act="saved"><i data-i="bookmark"></i><span id="savedmark"></span></button>
+</div>
+</header>
+<main id="map">
+ <section id="field" aria-label="Concept map">
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <div id="labels"></div>
+  <div id="maphead">
+   <button class="glass" data-act="domains" id="domain" aria-expanded="false"></button>
+   <button class="glass square" data-act="layers" title="Map settings" aria-label="Map settings" aria-expanded="false"><i data-i="settings"></i></button>
+   <div id="popover" hidden></div>
+  </div>
+  <button id="moremap" class="glass" data-act="moremap" hidden></button>
+  <div id="foot">
+   <div class="glass toolbar"><button data-act="out" title="Zoom out" aria-label="Zoom out"><i data-i="minus"></i></button><button id="pct" data-act="reset" title="Reset zoom">100%</button><button data-act="in" title="Zoom in" aria-label="Zoom in"><i data-i="plus"></i></button><b></b><button data-act="reset" title="Fit map" aria-label="Fit map"><i data-i="fit"></i></button></div>
+   <div class="footright"><span id="stats"></span><button class="square glass" data-act="help" aria-label="How to explore" title="How to explore"><i data-i="help"></i></button></div>
+  </div>
+  <div id="hint" hidden></div>
+ </section>
+ <aside id="side" aria-label="Selected concept"></aside>
+</main>
+<main class="page" id="page" hidden></main>
+<dialog id="modal" aria-labelledby="modtitle"><div id="modalbody"></div></dialog>
+<div id="toast" role="status"></div>
+</body></html>
