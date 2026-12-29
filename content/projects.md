@@ -30,9 +30,10 @@
 - [Living Collagen Matter research index](https://humanavianaisymbiosis.wordpress.com/research-index/)
 - [Hydroxyproline force-field benchmark: AMBER vs CHARMM in collagen (AI-run)](https://claude.ai/artifact/FRzZuGKfrxThfTKqkWqgFK)
 
+- [Entropy Atlas (exploratory prototype)](https://thealexkchen.github.io/entropy-atlas/): early interactive conceptual map spanning eight fields and eight illustrative experiments. Still in development; not a flagship research result. [Code](https://github.com/thealexkchen/thealexkchen.github.io/tree/main/entropy-atlas)
+
 ## Visualizations
 
-- [Entropy Atlas](https://thealexkchen.github.io/entropy-atlas/) — Trace connections between 134 concepts across eight fields. Try eight experiments, from predicting a bit to rotating control in a network. [Code](https://github.com/thealexkchen/thealexkchen.github.io/tree/main/entropy-atlas)
 - [ProtistAquarium](https://inquilinekea.github.io/ProtistAquarium/): A living freshwater microcosm. Follow protists, stir the water and watch microscopic life interact. Runs in your browser. [Code](https://github.com/InquilineKea/ProtistAquarium) (top)
 - [Adductome Atlas](https://inquilinekea.github.io/bioadductomics-atlas/): An illustrated reference to protein, DNA and RNA damage, with 3D molecules and more than two dozen research tools. [Code](https://github.com/InquilineKea/bioadductomics-atlas) (top)
 - [NQO1 Molecular Rescue Atlas](https://inquilinekea.github.io/nqo1-molecular-rescue-atlas-public/full/): AI-assisted computational investigation of NQO1 P187S, with atom-level dimer and ligand exploration, 17 molecular-dynamics replicas, 56 mapped static poses, FAD geometry, pocket/degron contacts, and time-resolved cofactor coupling. Includes cross-seed disagreement and validation limitations; computational leads, not proven therapies. [Cofactor coupling observatory](https://inquilinekea.github.io/nqo1-molecular-rescue-atlas-public/full/cofactor-coupling.html) [Code](https://github.com/InquilineKea/nqo1-molecular-rescue-atlas-public) (top)
