@@ -14,6 +14,8 @@
 
 ## Notebooks and prototypes
 
+- [Extreme Chemistry Atlas — Molecules at the Edges of Matter](https://thealexkchen.github.io/exotic-chemistry.html): a source-linked interactive research notebook comparing astrochemistry, cryogenic compression and scorching planetary interiors. A context atlas, not a universal phase diagram. [Guided experiment](https://thealexkchen.github.io/guided-experiments.html#extreme-chemistry).
+
 - [Same Initial Stiffness, Different Collagen-Network Relaxation](https://humanavianaisymbiosis.wordpress.com/2026/10/31/matched-stiffness-collagen-network-relaxation-h100-results/)
 - [Living Collagen Matter research index](https://humanavianaisymbiosis.wordpress.com/research-index/)
 - [Hydroxyproline force-field benchmark: AMBER vs CHARMM in collagen (AI-run)](https://claude.ai/artifact/FRzZuGKfrxThfTKqkWqgFK)

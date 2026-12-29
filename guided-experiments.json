@@ -55,6 +55,11 @@
         "title": "Change the observation before claiming a biological mechanism",
         "question": "Is the model recreating a known biological phenomenon, or simply illustrating it?",
         "url": "research-evidence.html?case=protist#workbench"
+      },
+      "bridge": {
+        "id": "assay-boundary",
+        "title": "Demonstrating an observation is not demonstrating its mechanism",
+        "url": "research-evidence.html?bridge=assay-boundary#bridges"
       }
     },
     {
@@ -83,6 +88,11 @@
         "title": "Same residue, different chemical fate",
         "question": "Compare catalog coverage with molecular evidence; counts do not measure abundance.",
         "url": "research-evidence.html?case=adduct#workbench"
+      },
+      "bridge": {
+        "id": "coverage",
+        "title": "Counting catalog entries is not measuring abundance",
+        "url": "research-evidence.html?bridge=coverage#bridges"
       }
     },
     {
@@ -110,6 +120,11 @@
         "title": "Same residue, different chemical fate",
         "question": "Follow a shared residue into different bond mechanisms and evidence classes.",
         "url": "research-evidence.html?case=adduct#workbench"
+      },
+      "bridge": {
+        "id": "capture-fate",
+        "title": "Capture identity does not establish fate",
+        "url": "research-evidence.html?bridge=capture-fate#bridges"
       }
     },
     {
@@ -139,6 +154,11 @@
         "title": "NQO1 suppressor interaction changes sign across seeds",
         "question": "Check whether the sign of the suppressor interaction survives independent starts.",
         "url": "research-evidence.html?case=nqo#workbench"
+      },
+      "bridge": {
+        "id": "buffering",
+        "title": "Nonadditivity depends on background",
+        "url": "research-evidence.html?bridge=buffering#bridges"
       }
     },
     {
@@ -167,6 +187,11 @@
         "title": "Trapping and reoxidation move in opposite directions",
         "question": "Separate capture chemistry from formal reoxidation; inspect both matched reaction endpoints.",
         "url": "research-evidence.html?case=dopamine#workbench"
+      },
+      "bridge": {
+        "id": "capture-fate",
+        "title": "Capture identity does not establish fate",
+        "url": "research-evidence.html?bridge=capture-fate#bridges"
       }
     },
     {
@@ -194,6 +219,11 @@
         "title": "A bond-coordinate vibrational frequency shifts on one-electron reduction",
         "question": "Compare genuinely matched vibrational coordinates instead of unrelated peak labels.",
         "url": "research-evidence.html?case=bio#workbench"
+      },
+      "bridge": {
+        "id": "state-conditional",
+        "title": "State transitions change local responses",
+        "url": "research-evidence.html?bridge=state-conditional#bridges"
       }
     },
     {
@@ -223,6 +253,11 @@
         "title": "Trapping and reoxidation move in opposite directions",
         "question": "Connect the circuit's synthetic readouts to a separate archived chemical comparison, not a neural efficacy claim.",
         "url": "research-evidence.html?case=dopamine#workbench"
+      },
+      "bridge": {
+        "id": "model-boundary",
+        "title": "Physical calculation ≠ verified biochemical outcome",
+        "url": "research-evidence.html?bridge=model-boundary#bridges"
       }
     },
     {
@@ -251,6 +286,11 @@
         "title": "Dendritic length has a hemisphere-specific association",
         "question": "See actual human dendritic reconstructions and the hemisphere-stratified observations before interpreting a simulation.",
         "url": "research-evidence.html?case=brain#workbench"
+      },
+      "bridge": {
+        "id": "view-context",
+        "title": "What changes when the vantage point changes?",
+        "url": "research-evidence.html?bridge=view-context#bridges"
       }
     },
     {
@@ -280,6 +320,11 @@
         "title": "NQO1 suppressor interaction changes sign across seeds",
         "question": "Follow the modeled pathway to the separate NQO1 structural rescue question; neither is a clinical outcome.",
         "url": "research-evidence.html?case=nqo#workbench"
+      },
+      "bridge": {
+        "id": "model-boundary",
+        "title": "Physical calculation ≠ verified biochemical outcome",
+        "url": "research-evidence.html?bridge=model-boundary#bridges"
       }
     },
     {
@@ -307,6 +352,11 @@
         "title": "TSPAN6 loss changes conditioned-medium TGF-α",
         "question": "Vary the denominator allowance for the published TSPAN6 conditioned-medium contrast.",
         "url": "research-evidence.html?case=ev#workbench"
+      },
+      "bridge": {
+        "id": "denominator",
+        "title": "The denominator changes the question",
+        "url": "research-evidence.html?bridge=denominator#bridges"
       }
     },
     {
@@ -334,6 +384,11 @@
         "title": "Dendritic length has a hemisphere-specific association",
         "question": "Trace curated gene annotations back to actual morphology evidence without equating protein membership with cognitive causation.",
         "url": "research-evidence.html?case=brain#workbench"
+      },
+      "bridge": {
+        "id": "seed-context",
+        "title": "A result in one stratum is not universal",
+        "url": "research-evidence.html?bridge=seed-context#bridges"
       }
     },
     {
@@ -362,6 +417,11 @@
         "title": "One increasing route through measured FAS splicing",
         "question": "Count the exact viable mutation orders and inspect the local background-specific interaction residuals.",
         "url": "research-evidence.html?case=fas#workbench"
+      },
+      "bridge": {
+        "id": "buffering",
+        "title": "Nonadditivity depends on background",
+        "url": "research-evidence.html?bridge=buffering#bridges"
       }
     },
     {
@@ -389,6 +449,11 @@
         "title": "Occupancy is not continuous residence",
         "question": "Separate endpoint occupancy from conditional continuous residence under the matched schedules.",
         "url": "research-evidence.html?case=rejuv#workbench"
+      },
+      "bridge": {
+        "id": "path-fate",
+        "title": "Endpoints hide the itinerary",
+        "url": "research-evidence.html?bridge=path-fate#bridges"
       }
     },
     {
@@ -416,6 +481,11 @@
         "title": "Occupancy is not continuous residence",
         "question": "Compare a distinct illustrative timing model; shared dynamics are not interchangeable parameters.",
         "url": "research-evidence.html?case=rejuv#workbench"
+      },
+      "bridge": {
+        "id": "state-memory",
+        "title": "History versus a snapshot",
+        "url": "research-evidence.html?bridge=state-memory#bridges"
       }
     },
     {
@@ -443,6 +513,11 @@
         "title": "Executor lifetime policy trades startup cost for idle capacity",
         "question": "Compare matched execution policies; inspect speed, startup count and idle capacity.",
         "url": "research-evidence.html?case=swarm#workbench"
+      },
+      "bridge": {
+        "id": "path-policy",
+        "title": "Order matters under the same destination",
+        "url": "research-evidence.html?bridge=path-policy#bridges"
       }
     },
     {
@@ -470,6 +545,11 @@
         "title": "One increasing route through measured FAS splicing",
         "question": "Transfer the four-corner contrast from simulated faults to experimental splice reporters, without comparing their numerical scales.",
         "url": "research-evidence.html?case=fas#workbench"
+      },
+      "bridge": {
+        "id": "buffering",
+        "title": "Nonadditivity depends on background",
+        "url": "research-evidence.html?bridge=buffering#bridges"
       }
     },
     {
@@ -497,6 +577,43 @@
         "title": "Viewing angle changes apparent stellar luminosity",
         "question": "Compare viewing-angle sensitivity across simulated stars using the same observatory model assumptions.",
         "url": "research-evidence.html?case=stellar#workbench"
+      },
+      "bridge": {
+        "id": "observation",
+        "title": "A projection is not the entire physical object",
+        "url": "research-evidence.html?bridge=observation#bridges"
+      }
+    },
+    {
+      "id": "extreme-chemistry",
+      "track": "systems",
+      "title": "When pressure and temperature reorganize chemistry",
+      "project": "Extreme Chemistry Atlas",
+      "url": "https://thealexkchen.github.io/exotic-chemistry.html?case=superionic#map",
+      "source": "https://thealexkchen.github.io/exotic-chemistry.html#notebook",
+      "kind": "Source-linked research notebook + dimensional model",
+      "time": "5 min",
+      "steps": [
+        "Compare the cryogenic ice XIX and superionic-water contexts in the pressure–temperature explorer.",
+        "Switch to dilute space and inspect the evidence for ion-driven chemistry versus laboratory or modeled contexts.",
+        "Change the hypothetical volume in the pressure-energy calculator; compare |PΔV| with kBT and inspect its explicit limits."
+      ],
+      "look": "Temperature, pressure, radiation and density constrain different processes. A chart of reported conditions is not a universal phase diagram.",
+      "limit": "Published context points and illustrative dimensional ratios. Do not infer a thermodynamic phase boundary, reaction rate, or molecular stability from proximity of different materials.",
+      "related": [
+        "modes",
+        "transit"
+      ],
+      "evidenceLab": {
+        "case": "bio",
+        "title": "A bond-coordinate vibrational frequency shifts on one-electron reduction",
+        "question": "Compare how changing a state and changing a physical observable are distinct; the pressure atlas does not reuse the DFT energies.",
+        "url": "research-evidence.html?case=bio#workbench"
+      },
+      "bridge": {
+        "id": "observation",
+        "title": "A projection is not the entire physical object",
+        "url": "research-evidence.html?bridge=observation#bridges"
       }
     }
   ]

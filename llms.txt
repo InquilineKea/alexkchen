@@ -8,7 +8,9 @@ Who wrote what: in Library, each note says whether it is by hand or part AI. Eve
 
 ## The site
 
-- [Research Evidence Lab](https://thealexkchen.github.io/research-evidence.html): source-linked comparisons across eleven scientific campaigns.
+- [Research Evidence Lab](https://thealexkchen.github.io/research-evidence.html): source-linked comparisons across eleven scientific campaigns, with [14 reasoning bridges](https://thealexkchen.github.io/research-evidence.html#bridges) across five methodological lenses.
+- [Research Connections](https://thealexkchen.github.io/research-connections.html#connection-lab): explanatory shortest paths among 24 connected projects; 31 typed bridges and seven curated journeys, supplementing the 49-project map.
+- [Extreme Chemistry Atlas](https://thealexkchen.github.io/exotic-chemistry.html): eleven source-linked astrochemical and high-pressure conditions, a logarithmic pressure-temperature map, pair comparison and dimensional-analysis controls.
 
 - [Research Navigator](https://thealexkchen.github.io/research-navigator.html): cross-portfolio search, public projects, experiments, notes and historical work.
 
