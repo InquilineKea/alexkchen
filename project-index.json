@@ -525,6 +525,10 @@
         {
           "label": "Stellar observatory",
           "url": "https://inquilinekea.github.io/StellarGCM/web/observatory.html"
+        },
+        {
+          "label": "Neutron star simulator",
+          "url": "https://thealexkchen.github.io/neutron-star/"
         }
       ],
       "family": "systems",
