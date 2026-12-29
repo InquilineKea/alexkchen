@@ -23,8 +23,8 @@ assert.equal((html.match(/id="record-/g)||[]).length,evidence.length);
 for(const name of ['research-evidence.js','research-evidence-bridges.js'])new Function(file(name));
 console.log('Validated 14 distinct curated bridges, all 11 evidence cards and five lenses, embedded/exported data equivalence, project keys, endpoints and scripts.');
 
-assert.match(html,/src="research-evidence\.js\?v=2"/);
-assert.match(html,/src="research-evidence-bridges\.js\?v=2"/);
+assert.match(html,/src="research-evidence\.js\?v=3"/);
+assert.match(html,/src="research-evidence-bridges\.js\?v=3"/);
 function mockEntry(query){
  const ids=Object.create(null);
  for(const [,id] of html.matchAll(/id="([a-zA-Z0-9_-]+)"/g)){
@@ -72,3 +72,19 @@ assert.equal(u.searchParams.get('bridge'),'observation');
 assert.equal(mockEntry('?case=ev#workbench').ids['bridge-select'].value,'path-fate');
 assert.equal(mockEntry('#bridges').ids['bridge-select'].value,'path-fate');
 console.log('Deep link regression: read-only initialization; bridge, case, endpoint and unrelated parameters preserved across user actions.');
+
+const factorial=mockEntry('?case=fas&endpoint=2&bridge=buffering#workbench');
+const fp=evidence.find(x=>x.id==='fas').secondary[1];
+assert.equal(fp.corners.length,4);
+const [y00,y10,y01,y11]=fp.corners.map(x=>x.value);
+assert.ok(Math.abs(fp.aVal-(y10+y01-y00))<1e-10);
+assert.ok(Math.abs(fp.bVal-y11)<1e-10);
+assert.ok(Math.abs((fp.bVal-fp.aVal)-(-6.7665065))<1e-10);
+assert.match(factorial.ids.readout.innerHTML,/Conditional J/);
+assert.match(factorial.ids.readout.innerHTML,/-6\.7665/);
+assert.match(factorial.ids.chart.innerHTML,/00011110100/);
+assert.equal(factorial.ids.eps.parentElement.hidden,false);
+factorial.ids.eps.value='100';factorial.ids.eps.oninput();
+assert.match(factorial.ids.readout.innerHTML,/Includes zero/);
+assert.equal(graph.bridges.find(x=>x.id==='buffering').aEndpoint,2);
+console.log('Exact FAS four-corner factorial: values, residual, slider and deep link verified.');

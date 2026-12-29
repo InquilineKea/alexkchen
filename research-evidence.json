@@ -17,6 +17,41 @@
         "bVal": 1,
         "units": "orders",
         "note": "Exact path counting, not a measured evolutionary frequency. Axis is raw calibrated exon inclusion."
+      },
+      {
+        "a": "Additive expectation · T32C and A44G",
+        "b": "Observed joint edit · T32C and A44G",
+        "aVal": 19.2842823,
+        "bVal": 12.5177758,
+        "units": "calibrated PSI points",
+        "scale": "factorial",
+        "corners": [
+          {
+            "state": "00011110100",
+            "label": "Neither reversion",
+            "value": 1.9223829,
+            "sd": 1.001249
+          },
+          {
+            "state": "00010110100",
+            "label": "T32C only",
+            "value": 1.956225,
+            "sd": 1.0435
+          },
+          {
+            "state": "00011110000",
+            "label": "A44G only",
+            "value": 19.2504402,
+            "sd": 5.1594544
+          },
+          {
+            "state": "00010110000",
+            "label": "Both reversions",
+            "value": 12.5177758,
+            "sd": 4.0821521
+          }
+        ],
+        "note": "Four exact measured reporter genotypes from GSE111316. Both edits are reversions relative to the start, not new ALT alleles. J = y11 − y10 − y01 + y00. The allowance is independent per original corner; ±4ε is a deterministic worst-case contrast bound, not an SD or confidence interval. Calibrated reporter response is not fitness."
       }
     ],
     "question": "Does a favorable endpoint imply every route to it is favorable?",

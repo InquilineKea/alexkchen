@@ -96,11 +96,12 @@
       "title": "Nonadditivity depends on background",
       "operator": "Factorial residual",
       "math": "J_AB = y₁₁ − y₁₀ − y₀₁ + y₀₀",
-      "aDetail": "Each adjacent-edit pair in the measured FAS path has an exact conditional four-corner contrast when all four genotypes are present. The narrow example's first square is −6.77 percentage points.",
+      "aDetail": "On the first square of the strictly increasing FAS path, T32C and A44G are two reversions relative to the selected start. The measured four corners are 1.92238, 1.95623, 19.25044, and 12.51778 calibrated PSI points. The additive expectation is 19.28428; J = −6.76651.",
       "bDetail": "The archived oxidized suppression experiment yields J = +0.281 and −0.176 Å for two seeds; the sign is not consistent.",
       "transfer": "Use four matched corners within a fixed background; repeat the factorial square across contexts. Express J in the original response units and never substitute unmatched endpoints.",
       "falsify": "J near zero across controlled contexts supports an additive approximation for that readout; sign replication requires independent contexts.",
-      "boundary": "No shared physical mechanism or transferable magnitude; FAS has reporter measurements, NQO1 short exploratory MD."
+      "boundary": "No shared physical mechanism or transferable magnitude; FAS has reporter measurements, NQO1 short exploratory MD.",
+      "aEndpoint": 2
     },
     {
       "id": "tradeoffs",
