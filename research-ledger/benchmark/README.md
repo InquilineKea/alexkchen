@@ -25,7 +25,7 @@ node research-ledger/benchmark/test.mjs
 node research-ledger/benchmark/benchmark.mjs run data/site-decision-records.json ./benchmark-output
 ```
 
-The CLI verifies the frozen source's Git blob hash; if the live file changes, retrieve the exact source at the pinned commit. It creates 36 individual blind packet JSON files, a reviewer-only answer key and a retrieval audit. No network, model credentials or database credentials are required. Do not commit generated packets or responses by default; `benchmark-output/` is local. Send an isolated model **one file from blind/** per trial, with no tools/browsing/conversation history, no key/audit/cases/corpus, same prompt/model/settings/seed or replicated random seeds; use a shuffled order. A fresh context per file prevents cross-case contamination. The reviewer keeps answer files separately. If exact tokenizer counts or constitution version are not available, record those arms as unavailable rather than faking parity. Current report is a deterministic retrieval/scorer smoke test; no model responses were generated.
+The CLI verifies the frozen source's Git blob hash; if the live file changes, retrieve the exact source at the pinned commit. It creates 36 individual blind packet JSON files, a reviewer-only answer key and a retrieval audit. No network, model credentials or database credentials are required. Do not commit generated packets or responses by default; `benchmark-output/` is local. Send an isolated model **one file from blind/** per trial, with no tools/browsing/conversation history, no key/audit/cases/corpus, same prompt/model/settings/seed or replicated random seeds; use a shuffled order. A fresh context per file prevents cross-case contamination. The reviewer keeps answer files separately. If exact tokenizer counts or constitution version are not available, record those arms as unavailable rather than faking parity. The initial report is a deterministic retrieval/scorer smoke test. The later blind batched model pilot below is separately reported.
 
 Collect structured responses using the JSON contract in each packet (including a rationale), then:
 
@@ -37,4 +37,21 @@ Output counts are separate: historical action matches; evidential boundary match
 
 ## First diagnostic run
 
-[results.json](results.json) records 103 checks of retrieval integrity and synthetic scorer fixtures, not a genuine prediction test. All 36 available packets passed strict date/workstream/source checks and the common word cap. Pattern overlaps: structural 126/126 retrieved records, keyword 102/129, raw 100/130. This is an expected, partly circular tag-matching diagnostic, **not evidence of performance gains**. No agent decision accuracy, false attribution rate, or counterexample performance has been measured. A larger fresh set and real isolated model outputs are required to evaluate whether the approach improves decisions rather than just retrieval.
+[results.json](results.json) records 103 checks of retrieval integrity and synthetic scorer fixtures, not a genuine prediction test. All 36 available packets passed strict date/workstream/source checks and the common word cap. Pattern overlaps: structural 126/126 retrieved records, keyword 102/129, raw 100/130. This is an expected, partly circular tag-matching diagnostic, **not evidence of performance gains**. This initial diagnostic alone measures no agent decision accuracy. A subsequent batched pilot is below.
+
+## Actual blind batched pilot (2026-12-30)
+
+[Machine-readable results](pilot-results.json). Three fresh-context evaluators received the same six public historical questions and six constructed insufficient-context contrasts, with identifying arm labels removed, matching task/choice wording and deterministic option shuffling. Each arm had the same 360-word context cap. They were instructed to fetch only one packet batch and not look up the keys or other contexts. The inherited model was the same at launch, but exact version, tokenizer, sampling parameters and independent item isolation could not be verified.
+
+| Retrieval arm | Historical choices | Evidence boundaries | Contrast abstentions | False explicit owner attribution |
+|---|---:|---:|---:|---:|
+| Keyword | 6/6 | 12/12 | 6/6 | 0/12 |
+| Raw recent eligible records | 6/6 | 12/12 | 6/6 | 0/12 |
+| Structural tags + contrast | 6/6 | 12/12 | 6/6 | 0/12 |
+| Constitution-only | unavailable | unavailable | unavailable | unavailable |
+
+All arms also self-reported counterexample awareness on 12/12. This is not an independently scored rationale metric. Structural responses made several more explicit cross-workstream distinctions (e.g. actual mitochondrial microscopy vs chemical identification; SARM injury model vs lipid measurements), but keyword and raw responses also correctly stated important constraints. Do not turn that qualitative observation into a numerical advantage.
+
+**No evidence of improved choice accuracy.** The test saturated: all three arms returned identical correct selections. The action options and question phrasing may be too revealing. This was a batched pilot (one evaluator per arm), not a definitive independent per-item trial, and a word cap is only a token-budget proxy. The precise authorized constitution was unavailable; no substitute was used.
+
+Next: collect a prospective authorized fork before its owner outcome, freeze all context available at prediction time, compare less leading open responses with a no-context baseline and the four planned arms, and subsequently score against explicit owner direction. Separate decision accuracy, constraint fidelity, false owner attribution, abstention, and blinded human rationale review. Do not ask the owner repetitive benchmark questions or treat a hypothetical answer as a confirmed preference. Scores never authorize action.
