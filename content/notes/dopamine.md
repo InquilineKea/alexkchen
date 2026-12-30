@@ -36,6 +36,13 @@ The [Dopamine Detox project and evidence map](https://inquilinekea.github.io/dop
 
 **Research decision:** distinguish chemical product identity, downstream oxidation/adduct burden, cellular survival and preservation of dopamine signaling. Endpoint DFT electronic energy is not a rate constant, free energy or clinical outcome.
 
+### 4. Related dopamine research workbenches (navigation)
+
+- [Dopamine Rust](https://inquilinekea.github.io/dopamine-lab/): model the intracellular pathways of release, reuptake, sequestration and oxidative fate in spatial compartments. [Trajectory atlas](https://inquilinekea.github.io/dopamine-lab/trajectory-atlas.html) compares saved runs; [evidence audit](https://inquilinekea.github.io/dopamine-lab/evidence-audit.html) distinguishes measurements, assumptions and unresolved parameters; [numerical verification](https://inquilinekea.github.io/dopamine-lab/numerical-validation.html) tests the discretization, not the biology.
+- [Dopamine workbenches by scale](https://thealexkchen.github.io/dopamine-workbenches.html): from generated circuits and measured reference neuron morphology through the cell chemistry to individual molecular reactions. The workbenches do not cross-validate one another. [Fine-grained neuron morphology](https://thealexkchen.github.io/neuron-morphology-explorer.html) shows measured anatomy separately.
+- [Dopamine and agency](https://thealexkchen.github.io/dopamine-agency.html#dopamine) asks different questions about human effort, circuit dynamics and behavioral evidence. These are not predicted by a reaction–diffusion output.
+- [Search across the research-site network](https://thealexkchen.github.io/network-search.html).
+
 ---
 
 ### Original exploratory AI dialogue (retained for provenance)
