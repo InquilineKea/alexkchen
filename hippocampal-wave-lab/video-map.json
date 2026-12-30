@@ -1,0 +1,366 @@
+[
+  {
+    "title": "We Tagged Neurons Before Birth, Then Watched Them Learn",
+    "date": "User supplied title · December 2026",
+    "lab": "birth",
+    "url": "https://www.youtube.com/@ArtemKirsanov",
+    "status": "Video title supplied by user; exact watch URL unverified. Underlying Neuron paper and dataset independently identified."
+  },
+  {
+    "title": "The Hidden Dimensions Behind Every Move You Make",
+    "date": "Aug 31, 2026",
+    "lab": "manifold",
+    "url": "https://www.youtube.com/@ArtemKirsanov/search?query=The%20Hidden%20Dimensions%20Behind%20Every%20Move%20You%20Make",
+    "status": "Related lab · title-index match"
+  },
+  {
+    "title": "The Most Counterintuitive Way to Build a Brain",
+    "date": "May 5, 2026",
+    "lab": "modular",
+    "url": "https://www.youtube.com/@ArtemKirsanov/search?query=The%20Most%20Counterintuitive%20Way%20to%20Build%20a%20Brain",
+    "status": "Related lab · title-index match"
+  },
+  {
+    "title": "Most AI has amnesia. Here's the fix",
+    "date": "Apr 2, 2026",
+    "lab": "attractor",
+    "url": "https://www.youtube.com/@ArtemKirsanov/search?query=Most%20AI%20has%20amnesia.%20Here's%20the%20fix",
+    "status": "Related lab · title-index match"
+  },
+  {
+    "title": "The Modular Architecture of Intelligence",
+    "date": "Feb 19, 2026",
+    "lab": "modular",
+    "url": "https://www.youtube.com/@ArtemKirsanov/search?query=The%20Modular%20Architecture%20of%20Intelligence",
+    "status": "Related lab · title-index match"
+  },
+  {
+    "title": "Your Brain Is 150,000 Mini-Brains",
+    "date": "Jul 10, 2025",
+    "lab": "modular",
+    "url": "https://www.youtube.com/@ArtemKirsanov/search?query=Your%20Brain%20Is%20150%2C000%20Mini-Brains",
+    "status": "Related lab · title-index match"
+  },
+  {
+    "title": "Why Different Neuron Parts Learn Differently?",
+    "date": "Jun 6, 2025",
+    "lab": "plastic",
+    "url": "https://www.youtube.com/@ArtemKirsanov/search?query=Why%20Different%20Neuron%20Parts%20Learn%20Differently%3F",
+    "status": "Related lab · title-index match"
+  },
+  {
+    "title": "The Brain’s Learning Algorithm Isn’t Backpropagation",
+    "date": "May 7, 2025",
+    "lab": "plastic",
+    "url": "https://www.youtube.com/@ArtemKirsanov/search?query=The%20Brain%E2%80%99s%20Learning%20Algorithm%20Isn%E2%80%99t%20Backpropagation",
+    "status": "Related lab · title-index match"
+  },
+  {
+    "title": "What Textbooks Don't Tell You About Curve Fitting",
+    "date": "Mar 31, 2025",
+    "lab": "fit",
+    "url": "https://www.youtube.com/@ArtemKirsanov/search?query=What%20Textbooks%20Don't%20Tell%20You%20About%20Curve%20Fitting",
+    "status": "Related lab · title-index match"
+  },
+  {
+    "title": "How AI Solves the Impossible Search Problem",
+    "date": "Mar 18, 2025",
+    "lab": "searchRL",
+    "url": "https://www.youtube.com/@ArtemKirsanov/search?query=How%20AI%20Solves%20the%20Impossible%20Search%20Problem",
+    "status": "Related lab · title-index match"
+  },
+  {
+    "title": "Brain’s Hidden Learning Limits",
+    "date": "Feb 21, 2025",
+    "lab": "plastic",
+    "url": "https://www.youtube.com/@ArtemKirsanov/search?query=Brain%E2%80%99s%20Hidden%20Learning%20Limits",
+    "status": "Related lab · title-index match"
+  },
+  {
+    "title": "A Surprising Way Your Brain Is Wired",
+    "date": "Feb 12, 2025",
+    "lab": "modular",
+    "url": "https://www.youtube.com/@ArtemKirsanov/search?query=A%20Surprising%20Way%20Your%20Brain%20Is%20Wired",
+    "status": "Related lab · title-index match"
+  },
+  {
+    "title": "A Universal Theory of Brain Function",
+    "date": "Jan 22, 2025",
+    "lab": "searchRL",
+    "url": "https://www.youtube.com/@ArtemKirsanov/search?query=A%20Universal%20Theory%20of%20Brain%20Function",
+    "status": "Related lab · title-index match"
+  },
+  {
+    "title": "How Your Brain Chooses What to Remember",
+    "date": "Jan 4, 2025",
+    "lab": "tagging",
+    "url": "https://www.youtube.com/watch?v=ceFFEmkxTLg",
+    "status": "Verified direct link + related lab"
+  },
+  {
+    "title": "Why Two Identical Neurons Behave Differently",
+    "date": "Dec 8, 2024",
+    "lab": "lif",
+    "url": "https://www.youtube.com/@ArtemKirsanov/search?query=Why%20Two%20Identical%20Neurons%20Behave%20Differently",
+    "status": "Related lab · title-index match"
+  },
+  {
+    "title": "The Core Equation Of Neuroscience",
+    "date": "Nov 2, 2024",
+    "lab": "lif",
+    "url": "https://www.youtube.com/@ArtemKirsanov/search?query=The%20Core%20Equation%20Of%20Neuroscience",
+    "status": "Related lab · title-index match"
+  },
+  {
+    "title": "Differential Equations: The Language of Change",
+    "date": "Oct 8, 2024",
+    "lab": "lif",
+    "url": "https://www.youtube.com/@ArtemKirsanov/search?query=Differential%20Equations%3A%20The%20Language%20of%20Change",
+    "status": "Related lab · title-index match"
+  },
+  {
+    "title": "The Key Equation Behind Probability",
+    "date": "Aug 23, 2024",
+    "lab": "bayes",
+    "url": "https://www.youtube.com/@ArtemKirsanov/search?query=The%20Key%20Equation%20Behind%20Probability",
+    "status": "Related lab · title-index match"
+  },
+  {
+    "title": "Generative Model That Won 2024 Nobel Prize",
+    "date": "Aug 13, 2024",
+    "lab": "diffusion",
+    "url": "https://www.youtube.com/@ArtemKirsanov/search?query=Generative%20Model%20That%20Won%202024%20Nobel%20Prize",
+    "status": "Related lab · title-index match"
+  },
+  {
+    "title": "A Brain-Inspired Algorithm For Memory",
+    "date": "Jul 3, 2024",
+    "lab": "attractor",
+    "url": "https://www.youtube.com/watch?v=1WPJdAW-sFo",
+    "status": "Verified direct link + related lab"
+  },
+  {
+    "title": "The Most Important Algorithm in Machine Learning",
+    "date": "Apr 1, 2024",
+    "lab": "fit",
+    "url": "https://www.youtube.com/@ArtemKirsanov/search?query=The%20Most%20Important%20Algorithm%20in%20Machine%20Learning",
+    "status": "Related lab · title-index match"
+  },
+  {
+    "title": "My Strategy To Consume Information Effectively",
+    "date": "Sep 7, 2023",
+    "lab": null,
+    "url": "https://www.youtube.com/@ArtemKirsanov/search?query=My%20Strategy%20To%20Consume%20Information%20Effectively",
+    "status": "Reading / workflow · no simulation claimed"
+  },
+  {
+    "title": "How I make science animations",
+    "date": "Aug 7, 2023",
+    "lab": null,
+    "url": "https://www.youtube.com/@ArtemKirsanov/search?query=How%20I%20make%20science%20animations",
+    "status": "Reading / workflow · no simulation claimed"
+  },
+  {
+    "title": "Building Blocks of Memory in the Brain",
+    "date": "Jul 6, 2023",
+    "lab": "attractor",
+    "url": "https://www.youtube.com/@ArtemKirsanov/search?query=Building%20Blocks%20of%20Memory%20in%20the%20Brain",
+    "status": "Related lab · title-index match"
+  },
+  {
+    "title": "Can We Build an Artificial Hippocampus?",
+    "date": "Apr 30, 2023",
+    "lab": "recurrent",
+    "url": "https://www.youtube.com/@ArtemKirsanov/search?query=Can%20We%20Build%20an%20Artificial%20Hippocampus%3F",
+    "status": "Related lab · title-index match"
+  },
+  {
+    "title": "How Your Brain Organizes Information",
+    "date": "Mar 31, 2023",
+    "lab": "place",
+    "url": "https://www.youtube.com/@ArtemKirsanov/search?query=How%20Your%20Brain%20Organizes%20Information",
+    "status": "Related lab · title-index match"
+  },
+  {
+    "title": "Brain Criticality - Optimizing Neural Computations",
+    "date": "Mar 5, 2023",
+    "lab": "branching",
+    "url": "https://www.youtube.com/@ArtemKirsanov/search?query=Brain%20Criticality%20-%20Optimizing%20Neural%20Computations",
+    "status": "Related lab · title-index match"
+  },
+  {
+    "title": "Dendrites: Why Biological Neurons Are Deep Neural Networks",
+    "date": "Jan 29, 2023",
+    "lab": "lif",
+    "url": "https://www.youtube.com/@ArtemKirsanov/search?query=Dendrites%3A%20Why%20Biological%20Neurons%20Are%20Deep%20Neural%20Networks",
+    "status": "Related lab · title-index match"
+  },
+  {
+    "title": "A Map of Social Space in Your Brain",
+    "date": "Dec 25, 2022",
+    "lab": "manifold",
+    "url": "https://www.youtube.com/@ArtemKirsanov/search?query=A%20Map%20of%20Social%20Space%20in%20Your%20Brain",
+    "status": "Related lab · title-index match"
+  },
+  {
+    "title": "Theta rhythm: A Memory Clock",
+    "date": "Oct 5, 2022",
+    "lab": "theta",
+    "url": "https://www.youtube.com/watch?v=5CxSoFK5tOQ",
+    "status": "Verified direct link + related lab"
+  },
+  {
+    "title": "Wavelets: a mathematical microscope",
+    "date": "Aug 15, 2022",
+    "lab": "wavelet",
+    "url": "https://www.youtube.com/@ArtemKirsanov/search?query=Wavelets%3A%20a%20mathematical%20microscope",
+    "status": "Related lab · title-index match"
+  },
+  {
+    "title": "Self-study computational neuroscience | Coding, Textbooks, Math",
+    "date": "Jun 6, 2022",
+    "lab": null,
+    "url": "https://www.youtube.com/@ArtemKirsanov/search?query=Self-study%20computational%20neuroscience%20%7C%20Coding%2C%20Textbooks%2C%20Math",
+    "status": "Reading / workflow · no simulation claimed"
+  },
+  {
+    "title": "Logarithmic nature of the brain 💡",
+    "date": "May 16, 2022",
+    "lab": "bayes",
+    "url": "https://www.youtube.com/@ArtemKirsanov/search?query=Logarithmic%20nature%20of%20the%20brain%20%F0%9F%92%A1",
+    "status": "Related lab · title-index match"
+  },
+  {
+    "title": "How to overcome study procrastination | 3 powerful tips",
+    "date": "Apr 19, 2022",
+    "lab": null,
+    "url": "https://www.youtube.com/@ArtemKirsanov/search?query=How%20to%20overcome%20study%20procrastination%20%7C%203%20powerful%20tips",
+    "status": "Reading / workflow · no simulation claimed"
+  },
+  {
+    "title": "Your brain is moving along the surface of the torus 🤯",
+    "date": "Apr 5, 2022",
+    "lab": "grid",
+    "url": "https://www.youtube.com/@ArtemKirsanov/search?query=Your%20brain%20is%20moving%20along%20the%20surface%20of%20the%20torus%20%F0%9F%A4%AF",
+    "status": "Related lab · title-index match"
+  },
+  {
+    "title": "My university note-taking | Zettelkasten & more",
+    "date": "Mar 18, 2022",
+    "lab": null,
+    "url": "https://www.youtube.com/@ArtemKirsanov/search?query=My%20university%20note-taking%20%7C%20Zettelkasten%20%26%20more",
+    "status": "Reading / workflow · no simulation claimed"
+  },
+  {
+    "title": "How to REMEMBER what you read 🧠",
+    "date": "Mar 7, 2022",
+    "lab": "spaced",
+    "url": "https://www.youtube.com/@ArtemKirsanov/search?query=How%20to%20REMEMBER%20what%20you%20read%20%F0%9F%A7%A0",
+    "status": "Related lab · title-index match"
+  },
+  {
+    "title": "Memory Consolidation: Time Machine of the Brain",
+    "date": "Feb 16, 2022",
+    "lab": "replay",
+    "url": "https://www.youtube.com/watch?v=NteHQv0ceN4",
+    "status": "Verified direct link + related lab"
+  },
+  {
+    "title": "Zettelkasten workflow for research papers | Zotero & Obsidian link",
+    "date": "Jan 31, 2022",
+    "lab": null,
+    "url": "https://www.youtube.com/@ArtemKirsanov/search?query=Zettelkasten%20workflow%20for%20research%20papers%20%7C%20Zotero%20%26%20Obsidian%20link",
+    "status": "Reading / workflow · no simulation claimed"
+  },
+  {
+    "title": "How to Effectively Teach Yourself ANYTHING",
+    "date": "Jan 6, 2022",
+    "lab": "spaced",
+    "url": "https://www.youtube.com/@ArtemKirsanov/search?query=How%20to%20Effectively%20Teach%20Yourself%20ANYTHING",
+    "status": "Related lab · title-index match"
+  },
+  {
+    "title": "Place cells: How your brain creates maps of abstract spaces",
+    "date": "Dec 2, 2021",
+    "lab": "place",
+    "url": "https://www.youtube.com/watch?v=iV-EMA5g288",
+    "status": "Verified direct link + related lab"
+  },
+  {
+    "title": "My simple note-taking setup | Zettelkasten in Obsidian | Step-by-step guide",
+    "date": "Nov 3, 2021",
+    "lab": null,
+    "url": "https://www.youtube.com/@ArtemKirsanov/search?query=My%20simple%20note-taking%20setup%20%7C%20Zettelkasten%20in%20Obsidian%20%7C%20Step-by-step%20guide",
+    "status": "Reading / workflow · no simulation claimed"
+  },
+  {
+    "title": "How to read papers effectively | Research reading technique",
+    "date": "Oct 9, 2021",
+    "lab": null,
+    "url": "https://www.youtube.com/@ArtemKirsanov/search?query=How%20to%20read%20papers%20effectively%20%7C%20Research%20reading%20technique",
+    "status": "Reading / workflow · no simulation claimed"
+  },
+  {
+    "title": "Mind mapping tutorial for students | Tips & Software",
+    "date": "Sep 18, 2021",
+    "lab": null,
+    "url": "https://www.youtube.com/@ArtemKirsanov/search?query=Mind%20mapping%20tutorial%20for%20students%20%7C%20Tips%20%26%20Software",
+    "status": "Reading / workflow · no simulation claimed"
+  },
+  {
+    "title": "How to choose a note-taking app | Zettelkasten | Notion vs Roam vs Obsidian",
+    "date": "Sep 10, 2021",
+    "lab": null,
+    "url": "https://www.youtube.com/@ArtemKirsanov/search?query=How%20to%20choose%20a%20note-taking%20app%20%7C%20Zettelkasten%20%7C%20Notion%20vs%20Roam%20vs%20Obsidian",
+    "status": "Reading / workflow · no simulation claimed"
+  },
+  {
+    "title": "Neural manifolds - The Geometry of Behaviour",
+    "date": "Aug 22, 2021",
+    "lab": "manifold",
+    "url": "https://www.youtube.com/@ArtemKirsanov/search?query=Neural%20manifolds%20-%20The%20Geometry%20of%20Behaviour",
+    "status": "Related lab · title-index match"
+  },
+  {
+    "title": "How to focus when studying from home",
+    "date": "Jul 27, 2021",
+    "lab": null,
+    "url": "https://www.youtube.com/@ArtemKirsanov/search?query=How%20to%20focus%20when%20studying%20from%20home",
+    "status": "Reading / workflow · no simulation claimed"
+  },
+  {
+    "title": "Your brain CAN'T Multitask - Here's why",
+    "date": "Jul 16, 2021",
+    "lab": null,
+    "url": "https://www.youtube.com/@ArtemKirsanov/search?query=Your%20brain%20CAN'T%20Multitask%20-%20Here's%20why",
+    "status": "Reading / workflow · no simulation claimed"
+  },
+  {
+    "title": "Interleaving vs Spaced repetition | Study hacks",
+    "date": "Jul 2, 2021",
+    "lab": "spaced",
+    "url": "https://www.youtube.com/@ArtemKirsanov/search?query=Interleaving%20vs%20Spaced%20repetition%20%7C%20Study%20hacks",
+    "status": "Related lab · title-index match"
+  },
+  {
+    "title": "Understanding note-taking | Zettelkasten",
+    "date": "Jun 23, 2021",
+    "lab": null,
+    "url": "https://www.youtube.com/@ArtemKirsanov/search?query=Understanding%20note-taking%20%7C%20Zettelkasten",
+    "status": "Reading / workflow · no simulation claimed"
+  },
+  {
+    "title": "A tool to discover research papers - Research Rabbit",
+    "date": "Jun 12, 2021",
+    "lab": null,
+    "url": "https://www.youtube.com/@ArtemKirsanov/search?query=A%20tool%20to%20discover%20research%20papers%20-%20Research%20Rabbit",
+    "status": "Reading / workflow · no simulation claimed"
+  },
+  {
+    "title": "Biological Clock - Breakthrough junior challenge 2018",
+    "date": "Jul 1, 2018",
+    "lab": "clock",
+    "url": "https://www.youtube.com/@ArtemKirsanov/search?query=Biological%20Clock%20-%20Breakthrough%20junior%20challenge%202018",
+    "status": "Related lab · title-index match"
+  }
+]
