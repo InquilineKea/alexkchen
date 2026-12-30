@@ -1,7 +1,7 @@
 {
   "schema_version": "site-decision-records-v1",
   "generated_date": "2026-12-30",
-  "record_count": 99,
+  "record_count": 100,
   "scope": "Public website and research-visualization decisions reconstructed from documented owner directions, explicit corrections, approved reviewer recommendations, known implementation reports and direct source-file checks. This is a bounded initial public ledger: not every decision or commit, not a reproduction of private conversation, not an exhaustive causal history. Dates refer to documented directions/approval (local calendar date), not necessarily code, deployment or source-publication dates. The current site files are corroborating artifacts, not proof of who conceived an idea. All private details, personal scores, credentials and private archives are excluded. No private prompt is quoted. Agent actions and reviewer interpretations are separately labeled; suggestions are not adopted unless documented.",
   "status_notes": {
     "implemented": "Implementation reported in available records and associated public source present; not a blanket claim of live deployment or verified scientific correctness.",
@@ -14,13 +14,13 @@
     "next_fork": "Only a clearly labeled editorial proposal; never inferred as the owner's historical intent."
   },
   "verification_summary": {
-    "records": 99,
-    "unique_public_source_files": 81,
-    "source_file_presence_checks": 81,
-    "representative_files_content_checked": 34,
+    "records": 100,
+    "unique_public_source_files": 82,
+    "source_file_presence_checks": 82,
+    "representative_files_content_checked": 35,
     "live_deployments_checked_by_this_dataset": 0,
-    "records_mapped_to_checked_source": 99,
-    "additional_followup_live_checks": 4
+    "records_mapped_to_checked_source": 100,
+    "additional_followup_live_checks": 5
   },
   "records": [
     {
@@ -2718,6 +2718,29 @@
         "blob_sha": "fd76e79217f33f6f964071cab6c2f0b6c8f2b14c",
         "checked_date": "2026-12-30",
         "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/operator-diversity-research-map.html"
+      }
+    },
+    {
+      "id": "dopamine-workbench-rigor-pass",
+      "date": "2026-12-30",
+      "area": "Molecular and neuroscience research",
+      "title": "Dopamine workbench comparison and evidence boundaries",
+      "origin": "user-directed",
+      "alternatives": [],
+      "next_fork": null,
+      "user_direction": "User requested continued improvements across existing dopamine pages.",
+      "agent_action": "Added aligned recording comparison and provenance, precise electrophysiology sampling, archived three-factor interaction analysis, independent chemistry evidence tools and a cross-scale matched-capture mechanism demonstration. Connected the different workbenches by question rather than assuming their models share a calibration.",
+      "evidence_url": "https://thealexkchen.github.io/dopamine-workbenches.html#routing-experiment",
+      "evidence_type": "public-repository-source and implementation check",
+      "status": "implemented",
+      "boundary": "Model comparisons are not measurements in living humans. Energy barriers, assay decay, intracellular flux and behavioral evidence are not interchangeable. Existing solver equations preserved.",
+      "verification": "Matched-capture demo checked live; 256 flux cases, 1,440 archived factorial selections, 1,200 paired circuit samples and four chemistry audit interfaces checked. The longer Dopamine Rust numerical suite is separate.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "dopamine-workbenches.html",
+        "blob_sha": "437e07084939d21f4ae6c2183b8e6368421532da",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/dopamine-workbenches.html"
       }
     }
   ]
