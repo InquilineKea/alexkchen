@@ -1377,6 +1377,13 @@
       "intro": "What changes in a neuron, and which dopamine tool answers which question.",
       "pages": [
         {
+          "key": "neural-mechanisms-explorer",
+          "title": "Neural Mechanisms Explorer",
+          "url": "neural-mechanisms-explorer.html",
+          "summary": "Eight interactive experiments spanning single-neuron selectivity, information loss in projection, context gating, attractor dynamics, associative memory, causal perturbation, temporal coding and feature basis ambiguity.",
+          "kind": "Teaching model"
+        },
+        {
           "key": "dopamine-workbenches",
           "title": "Dopamine, from Spike to Electron",
           "url": "dopamine-workbenches.html",
