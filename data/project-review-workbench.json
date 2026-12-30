@@ -1,0 +1,1822 @@
+{
+  "schema": 1,
+  "date": "2026-12-30",
+  "sourceCounts": {
+    "atlasDirectory": 100,
+    "projectIndex": 48,
+    "illustratedPages": 7,
+    "recentExplainers": 7
+  },
+  "records": [
+    {
+      "group": "Environment and particles",
+      "kind": "Review",
+      "url": "https://thealexkchen.github.io/microplastics-atlas.html",
+      "title": "Microplastics Atlas",
+      "desc": "Evidence and source quality across tissues, food, soil and methods.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": "",
+      "prototype": "microplastics"
+    },
+    {
+      "group": "Environment and particles",
+      "kind": "Companion",
+      "url": "https://thealexkchen.github.io/microplastics-quality.html",
+      "title": "Microplastics quality & method audit",
+      "desc": "Study quality, limitations, flagship evidence.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": "",
+      "prototype": "microplastics"
+    },
+    {
+      "group": "Environment and particles",
+      "kind": "Companion",
+      "url": "https://thealexkchen.github.io/microplastics-microscopy-gallery.html",
+      "title": "Microplastics nanoscale microscopy gallery",
+      "desc": "Imaging and particle identification.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Environment and particles",
+      "kind": "Interactive",
+      "url": "https://thealexkchen.github.io/microplastics-validation-lab.html",
+      "title": "Microplastics validation laboratory",
+      "desc": "Measurement controls and interpretation.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Environment and particles",
+      "kind": "Companion",
+      "url": "https://thealexkchen.github.io/microplastics-food-packaging.html",
+      "title": "Microplastics food and packaging",
+      "desc": "Food exposure, materials and uncertainty.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Environment and particles",
+      "kind": "Interactive",
+      "url": "https://thealexkchen.github.io/microplastics-exposure-lab.html",
+      "title": "Microplastics exposure laboratory",
+      "desc": "Food packaging, soil and exposure scenarios.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Environment and particles",
+      "kind": "Companion",
+      "url": "https://thealexkchen.github.io/microplastics-geography.html",
+      "title": "Microplastics geography",
+      "desc": "Geographic and food-source context.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Environment and particles",
+      "kind": "Review",
+      "url": "https://thealexkchen.github.io/microplastics-air-cognition.html",
+      "title": "Air pollution & cognition",
+      "desc": "Analogy with independent particulate air-pollution evidence.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Environment and particles",
+      "kind": "Companion",
+      "url": "https://thealexkchen.github.io/microplastics-seafood.html",
+      "title": "Microplastics in seafood",
+      "desc": "Marine food chains and filter feeders.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Environment and particles",
+      "kind": "Companion",
+      "url": "https://thealexkchen.github.io/microplastics-weathering-charge.html",
+      "title": "Particle weathering and charge",
+      "desc": "Surface chemistry and weathering.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Environment and particles",
+      "kind": "Companion",
+      "url": "https://thealexkchen.github.io/microplastics-physiological-function.html",
+      "title": "Microplastics physiological function",
+      "desc": "Cellular and functional readouts.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Environment and particles",
+      "kind": "Companion",
+      "url": "https://thealexkchen.github.io/microplastics-particle-comparators.html",
+      "title": "Particle comparators",
+      "desc": "Plant debris, organic fibers and other particles.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Environment and particles",
+      "kind": "Reference",
+      "url": "https://thealexkchen.github.io/microplastics-evidence-index.html",
+      "title": "Microplastics evidence index",
+      "desc": "Structured human, animal, soil, method and exposure evidence.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Environment and particles",
+      "kind": "Companion",
+      "url": "https://thealexkchen.github.io/microplastics-first-principles.html",
+      "title": "Microplastic first principles",
+      "desc": "Mechanisms and competing explanations.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Environment and particles",
+      "kind": "Companion",
+      "url": "https://thealexkchen.github.io/microplastics-composite.html",
+      "title": "Microplastics composite explorer",
+      "desc": "Source-specific visual comparisons.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Cell biology and organelles",
+      "kind": "Atlas",
+      "url": "https://thealexkchen.github.io/mitochondrial-atlas.html",
+      "title": "Mitochondrial Atlas",
+      "desc": "Architecture, cristae, fission/fusion, bioenergetics.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": "",
+      "prototype": "mito"
+    },
+    {
+      "group": "Cell biology and organelles",
+      "kind": "Interactive",
+      "url": "https://thealexkchen.github.io/mitochondrial-complexity.html",
+      "title": "Mitochondrial Complexity Index",
+      "desc": "Complexity metrics and their limitations.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": "",
+      "prototype": "mito"
+    },
+    {
+      "group": "Cell biology and organelles",
+      "kind": "Interactive",
+      "url": "https://thealexkchen.github.io/mitochondrial-interior.html",
+      "title": "Mitochondrial Interior Explorer",
+      "desc": "Internal architecture.",
+      "catalogs": [
+        "Atlas directory",
+        "Project index illustrated pages"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Cell biology and organelles",
+      "kind": "Atlas",
+      "url": "https://thealexkchen.github.io/mitochondrial-molecular-map.html",
+      "title": "MitoCarta Molecular Navigator",
+      "desc": "Subcompartment and pathway membership.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Cell biology and organelles",
+      "kind": "Interactive",
+      "url": "https://thealexkchen.github.io/mitochondrial-living-network.html",
+      "title": "Living Mitochondrial Network",
+      "desc": "Living network imaging and model dynamics.",
+      "catalogs": [
+        "Atlas directory",
+        "Project index illustrated pages"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Cell biology and organelles",
+      "kind": "Interactive",
+      "url": "https://thealexkchen.github.io/mitochondrial-multiverse.html",
+      "title": "Mitochondrial Multiverse",
+      "desc": "Population heterogeneity and dynamics.",
+      "catalogs": [
+        "Atlas directory",
+        "Project index illustrated pages"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Cell biology and organelles",
+      "kind": "Atlas",
+      "url": "https://inquilinekea.github.io/ev-atlas/",
+      "title": "Extracellular Vesicles Atlas",
+      "desc": "Biogenesis, membrane topology, ESCRT and evidence of origin.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": "",
+      "prototype": "ev"
+    },
+    {
+      "group": "Cell biology and organelles",
+      "kind": "Companion",
+      "url": "https://inquilinekea.github.io/ev-atlas/library/quality-audit.html",
+      "title": "EV quality & reproducibility audit",
+      "desc": "Reproducibility standards and source audit.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": "",
+      "prototype": "ev"
+    },
+    {
+      "group": "Cell biology and organelles",
+      "kind": "Interactive",
+      "url": "https://inquilinekea.github.io/ProtistAquarium/",
+      "title": "Protist Aquarium",
+      "desc": "Explorable protists and dynamic behavior.",
+      "catalogs": [
+        "Atlas directory",
+        "Project index"
+      ],
+      "evidence": "Cellular schematic or educational simulation.",
+      "prototype": "protist"
+    },
+    {
+      "group": "Cell biology and organelles",
+      "kind": "Interactive",
+      "url": "https://inquilinekea.github.io/MicrobiomeSimulator/",
+      "title": "Microbiome Simulator",
+      "desc": "Gut ecology and simulated interactions.",
+      "catalogs": [
+        "Atlas directory",
+        "Project index"
+      ],
+      "evidence": "Cellular schematic or educational simulation."
+    },
+    {
+      "group": "Cell biology and organelles",
+      "kind": "Atlas",
+      "url": "https://inquilinekea.github.io/immune-simulator/#cells/helper",
+      "title": "Immune Cell Atlas",
+      "desc": "Immune cell types and interactions.",
+      "catalogs": [
+        "Atlas directory",
+        "Project index"
+      ],
+      "evidence": "Cellular schematic or educational simulation."
+    },
+    {
+      "group": "Cell biology and organelles",
+      "kind": "Paper explorer",
+      "url": "https://thealexkchen.github.io/rna-export-explorer.html",
+      "title": "COURIER RNA Export Explorer",
+      "desc": "Clonal RNA reporting and receiver readouts.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Cell biology and organelles",
+      "kind": "Atlas",
+      "url": "https://thealexkchen.github.io/vesicle-ultrastructure.html",
+      "title": "Vesicle Ultrastructure Atlas",
+      "desc": "Membrane vesicles and microscopy.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Cell biology and organelles",
+      "kind": "Reference",
+      "url": "https://thealexkchen.github.io/subcellular-ultrastructure-gallery.html",
+      "title": "Subcellular Ultrastructure Gallery",
+      "desc": "Microscopy of cell structures.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Cell biology and organelles",
+      "kind": "Reference",
+      "url": "https://thealexkchen.github.io/cellular-compartment-microscopy.html",
+      "title": "Cellular compartment & condensate microscopy",
+      "desc": "Compartments and subcellular assemblies.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Cell biology and organelles",
+      "kind": "Atlas",
+      "url": "https://thealexkchen.github.io/helical-cell-assemblies.html",
+      "title": "Spirosomes & Helical Cell Assemblies",
+      "desc": "Helical cellular structures.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Cell biology and organelles",
+      "kind": "Atlas",
+      "url": "https://thealexkchen.github.io/whole-cell-models.html",
+      "title": "Whole-Cell Models Atlas",
+      "desc": "Cell modeling and measured structure.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Cell biology and organelles",
+      "kind": "Paper explorer",
+      "url": "https://thealexkchen.github.io/cellular-world-models.html",
+      "title": "Cellular World Models",
+      "desc": "Dynamic microscopy and reconstructed cell states.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Cell biology and organelles",
+      "kind": "Interactive",
+      "url": "https://inquilinekea.github.io/thymus-sim/",
+      "title": "Thymus Tissue Simulator",
+      "desc": "Schematic thymic cellular education, not measured tissue.",
+      "catalogs": [
+        "Atlas directory",
+        "Project index"
+      ],
+      "evidence": "Cellular schematic or educational simulation."
+    },
+    {
+      "group": "Neuroscience and cognition",
+      "kind": "Atlas",
+      "url": "https://inquilinekea.github.io/dopamine-quinone-detox-atlas/",
+      "title": "Dopamine Quinone Detoxification Atlas",
+      "desc": "Dopamine oxidation and quinone detoxification.",
+      "catalogs": [
+        "Atlas directory",
+        "Project index"
+      ],
+      "evidence": "Computational investigation, not a validated therapeutic intervention.",
+      "prototype": "quinones"
+    },
+    {
+      "group": "Neuroscience and cognition",
+      "kind": "Atlas",
+      "url": "https://inquilinekea.github.io/intelligence-neuronal-complexity-atlas/",
+      "title": "Genetics of Intelligence and Neuronal Complexity",
+      "desc": "Cognitive ability genetics and cortical-neuron evidence.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Neuroscience and cognition",
+      "kind": "Atlas",
+      "url": "https://thealexkchen.github.io/avian-intelligence-explorer.html",
+      "title": "Avian Intelligence Explorer",
+      "desc": "Comparative cognition and avian neural architecture.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Neuroscience and cognition",
+      "kind": "Interactive",
+      "url": "https://thealexkchen.github.io/neuron-morphology-explorer.html",
+      "title": "Fine-Grain Neuron Morphology Explorer",
+      "desc": "Real neuron reconstructions and branch comparisons.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Neuroscience and cognition",
+      "kind": "Interactive",
+      "url": "https://inquilinekea.github.io/neuron-explorer/",
+      "title": "Neuron Explorer",
+      "desc": "Interactive neuronal models.",
+      "catalogs": [
+        "Atlas directory",
+        "Project index"
+      ],
+      "evidence": "Interactive educational depiction, not a literal cell recording."
+    },
+    {
+      "group": "Neuroscience and cognition",
+      "kind": "Atlas",
+      "url": "https://thealexkchen.github.io/synaptic-protein-nanomap.html",
+      "title": "Synaptic Protein Nanomap",
+      "desc": "Nanoscale synaptic molecular organization.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Neuroscience and cognition",
+      "kind": "Atlas",
+      "url": "https://thealexkchen.github.io/dendrite-spine-atlas.html",
+      "title": "Dendrite & Spine Remodeling Atlas",
+      "desc": "Dendritic morphology, plasticity and loss.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": "",
+      "prototype": "dendrites"
+    },
+    {
+      "group": "Neuroscience and cognition",
+      "kind": "Interactive",
+      "url": "https://thealexkchen.github.io/neuron-spike-sorting.html",
+      "title": "Neuronal Spike Sorting & Firing Patterns",
+      "desc": "Firing patterns, waveforms and model readouts.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Neuroscience and cognition",
+      "kind": "Interactive",
+      "url": "https://thealexkchen.github.io/hippocampal-wave-lab.html",
+      "title": "Hippocampal Wave & Replay Laboratory",
+      "desc": "Teaching models of replay and neural waves.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Neuroscience and cognition",
+      "kind": "Atlas",
+      "url": "https://thealexkchen.github.io/brain-lipidomics-atlas.html",
+      "title": "Brain Lipidomics Atlas",
+      "desc": "Regional human and mouse lipid datasets.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Neuroscience and cognition",
+      "kind": "Reference",
+      "url": "https://thealexkchen.github.io/adult-neurogenesis-imaging.html",
+      "title": "Adult Neurogenesis & Neuroplasticity Imaging",
+      "desc": "Imaging and evidence debates.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Neuroscience and cognition",
+      "kind": "Reference",
+      "url": "https://thealexkchen.github.io/psychoplastogen-microscopy.html",
+      "title": "Psychoplastogen Microscopy",
+      "desc": "Published dendrite and spine microscopy.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Neuroscience and cognition",
+      "kind": "Review",
+      "url": "https://thealexkchen.github.io/neuron-cell-replacement.html",
+      "title": "Neuronal Cell Replacement Atlas",
+      "desc": "Cell-replacement evidence and delivery context.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Neuroscience and cognition",
+      "kind": "Atlas",
+      "url": "https://thealexkchen.github.io/bbb-shuttle-cage-atlas.html",
+      "title": "BBB Shuttle & Molecular Cage Atlas",
+      "desc": "Evidence for brain delivery routes.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Neuroscience and cognition",
+      "kind": "Review",
+      "url": "https://thealexkchen.github.io/connectomics-preservation.html",
+      "title": "Connectomics & Brain Preservation",
+      "desc": "Connectomics and preservation evidence.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Neuroscience and cognition",
+      "kind": "Review",
+      "url": "https://thealexkchen.github.io/perivascular-spaces-atlas.html",
+      "title": "Perivascular Spaces Atlas",
+      "desc": "PVS structure, sleep and evidence.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Neuroscience and cognition",
+      "kind": "Interactive",
+      "url": "https://thealexkchen.github.io/dopamine-workbenches.html",
+      "title": "Dopamine workbenches",
+      "desc": "Disambiguated dopamine-related simulation modules.",
+      "catalogs": [
+        "Atlas directory",
+        "Project index illustrated pages"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Neuroscience and cognition",
+      "kind": "Review",
+      "url": "https://thealexkchen.github.io/dopamine-agency.html",
+      "title": "Dopamine & Agency",
+      "desc": "Neural signaling and agency.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Neuroscience and cognition",
+      "kind": "Review",
+      "url": "https://thealexkchen.github.io/cognitive-decline.html",
+      "title": "Cognitive decline & brain preservation",
+      "desc": "Research pathways and intervention caveats.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Neuroscience and cognition",
+      "kind": "Reference",
+      "url": "https://thealexkchen.github.io/intelligence-research.html",
+      "title": "Intelligence research bibliography",
+      "desc": "Collected intelligence research; underlying genetic atlas is separate.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Neuroscience and cognition",
+      "kind": "Review",
+      "url": "https://thealexkchen.github.io/games-cognitive-ability.html",
+      "title": "Games, cognitive ability & adaptive competence",
+      "desc": "Evidence and game-design questions.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Neuroscience and cognition",
+      "kind": "Interactive",
+      "url": "https://inquilinekea.github.io/dopamine-neuron-sim/",
+      "title": "Traced Dopamine Neurons",
+      "desc": "Dopaminergic signaling on traced neuron morphologies.",
+      "catalogs": [
+        "Atlas directory",
+        "Project index"
+      ],
+      "evidence": "Mechanistic or spatial simulation, not recorded neural activity."
+    },
+    {
+      "group": "Molecules and chemistry",
+      "kind": "Atlas",
+      "url": "https://inquilinekea.github.io/nqo1-molecular-rescue-atlas-public/full/",
+      "title": "NQO1 Molecular Rescue Atlas",
+      "desc": "NQO1 structures, cofactors and evidence for rescue.",
+      "catalogs": [
+        "Atlas directory",
+        "Project index"
+      ],
+      "evidence": "Computational investigation, not a validated therapeutic intervention.",
+      "prototype": "nqo1"
+    },
+    {
+      "group": "Molecules and chemistry",
+      "kind": "Atlas",
+      "url": "https://inquilinekea.github.io/bioadductomics-atlas/",
+      "title": "Adductome Atlas — Molecular Damage Encyclopedia",
+      "desc": "Adduct families and residue chemistry.",
+      "catalogs": [
+        "Atlas directory",
+        "Project index"
+      ],
+      "evidence": "Published annotations or datasets; computational layers distinguished from experimental evidence.",
+      "prototype": "adductome"
+    },
+    {
+      "group": "Molecules and chemistry",
+      "kind": "Atlas",
+      "url": "https://inquilinekea.github.io/biomolecule-atlas/",
+      "title": "Biomolecule Atlas",
+      "desc": "Molecular structures, reactions and chemical properties.",
+      "catalogs": [
+        "Atlas directory",
+        "Project index"
+      ],
+      "evidence": "Published annotations or datasets; computational layers distinguished from experimental evidence."
+    },
+    {
+      "group": "Molecules and chemistry",
+      "kind": "Atlas",
+      "url": "https://thealexkchen.github.io/metabolomics-chemical-library.html",
+      "title": "Metabolomics Molecular Library",
+      "desc": "Chemical structures and metabolite references.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Molecules and chemistry",
+      "kind": "Atlas",
+      "url": "https://thealexkchen.github.io/oxidized-lipids.html",
+      "title": "Oxidized Lipids Atlas",
+      "desc": "Oxylipins, HETEs and PUFA pathways.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Molecules and chemistry",
+      "kind": "Atlas",
+      "url": "https://thealexkchen.github.io/redox-ladder.html",
+      "title": "Redox Biology & Electron Transfer Atlas",
+      "desc": "Redox couples and electron transfer.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Molecules and chemistry",
+      "kind": "Atlas",
+      "url": "https://inquilinekea.github.io/quinone-atlas/",
+      "title": "Quinone Atlas",
+      "desc": "Quinone chemistry and molecular comparisons.",
+      "catalogs": [
+        "Atlas directory",
+        "Project index"
+      ],
+      "evidence": "Source-linked chemistry and computational illustrations; not kinetic validation of all pathways."
+    },
+    {
+      "group": "Molecules and chemistry",
+      "kind": "Atlas",
+      "url": "https://thealexkchen.github.io/omicm-age-metabolites.html",
+      "title": "OMICmAge Metabolite Atlas",
+      "desc": "Metabolites across clock and assay contexts.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Molecules and chemistry",
+      "kind": "Reference",
+      "url": "https://thealexkchen.github.io/metabolomics-circular-map.html",
+      "title": "Circular Metabolomics Map",
+      "desc": "Original study's metabolomic figure and interpretability.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Molecules and chemistry",
+      "kind": "Interactive",
+      "url": "https://inquilinekea.github.io/molecular-epistasis-lab-public/",
+      "title": "Molecular Epistasis Laboratory",
+      "desc": "Higher-order genetic interaction and public reference data.",
+      "catalogs": [
+        "Atlas directory",
+        "Project index"
+      ],
+      "evidence": "Public experimental perturbation data with explicit model assumptions.",
+      "prototype": "epistasis"
+    },
+    {
+      "group": "Molecules and chemistry",
+      "kind": "Review",
+      "url": "https://thealexkchen.github.io/glycanage-pathways.html",
+      "title": "GlycanAge Pathway Audit",
+      "desc": "IgG glycosylation and gene regulation evidence.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Molecules and chemistry",
+      "kind": "Atlas",
+      "url": "https://thealexkchen.github.io/exotic-molecular-architectures.html",
+      "title": "Exotic Molecular Architecture Atlas",
+      "desc": "Unusual chemical and polymer structures.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Molecules and chemistry",
+      "kind": "Atlas",
+      "url": "https://thealexkchen.github.io/exotic-chemistry.html",
+      "title": "Extreme Chemistry Atlas",
+      "desc": "Extreme environments, pressures and reaction chemistry.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Molecules and chemistry",
+      "kind": "Interactive",
+      "url": "https://thealexkchen.github.io/chemical-bias-atlas.html",
+      "title": "Chemical Bias Atlas",
+      "desc": "Chemical selection and physical-bias concepts.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Molecules and chemistry",
+      "kind": "Atlas",
+      "url": "https://thealexkchen.github.io/spiroligomers.html",
+      "title": "Spiroligomer Atlas",
+      "desc": "Separate molecular architecture collection.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Molecules and chemistry",
+      "kind": "Experimental",
+      "url": "https://inquilinekea.github.io/scienceclaw-responsive-atlas-2026/",
+      "title": "ScienceClaw Responsive Atlas",
+      "desc": "Earlier research prototype for collagen fracture work.",
+      "catalogs": [
+        "Atlas directory",
+        "Project index"
+      ],
+      "evidence": "Research and computational model; see source methods."
+    },
+    {
+      "group": "Plant biochemistry",
+      "kind": "Atlas",
+      "url": "https://inquilinekea.github.io/biomolecule-atlas/library/plant-metabolites.html",
+      "title": "Plant Chemical Evolution Atlas",
+      "desc": "Species-linked specialized metabolites.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Plant biochemistry",
+      "kind": "Atlas",
+      "url": "https://inquilinekea.github.io/biomolecule-atlas/library/plant-compounds.html",
+      "title": "Plant Compound Picture Encyclopedia",
+      "desc": "Chemical structures and occurrence records.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Plant biochemistry",
+      "kind": "Atlas",
+      "url": "https://inquilinekea.github.io/biomolecule-atlas/library/plant-polyphenols.html",
+      "title": "Plant Polyphenols",
+      "desc": "Polyphenol families.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Plant biochemistry",
+      "kind": "Atlas",
+      "url": "https://inquilinekea.github.io/biomolecule-atlas/library/plant-metabolomics.html",
+      "title": "Plant Metabolomics",
+      "desc": "Metabolomic data and plant chemistry.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Plant biochemistry",
+      "kind": "Review",
+      "url": "https://thealexkchen.github.io/wild-fruit-atlas.html",
+      "title": "Wild Fruit & Domestication Atlas",
+      "desc": "Fruit variation, wild relatives and domestication.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Aging and biological dynamics",
+      "kind": "Atlas",
+      "url": "https://thealexkchen.github.io/biological-noise-atlas.html",
+      "title": "Biological Noise Atlas",
+      "desc": "Transcription, spatiotemporal precision, repair and cellular noise.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": "",
+      "prototype": "noise"
+    },
+    {
+      "group": "Aging and biological dynamics",
+      "kind": "Paper explorer",
+      "url": "https://thealexkchen.github.io/aging-control-theory.html",
+      "title": "Control Theory of Aging & Longevity",
+      "desc": "Gramian, restoration effort and safe viability kernels.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Aging and biological dynamics",
+      "kind": "Paper explorer",
+      "url": "https://thealexkchen.github.io/peter-fedichev.html",
+      "title": "Peter Fedichev — Physics of Aging",
+      "desc": "Resilience, recovery and aging dynamics.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Aging and biological dynamics",
+      "kind": "Review",
+      "url": "https://thealexkchen.github.io/sglt2-explorer.html",
+      "title": "SGLT2 Explorer",
+      "desc": "Comparative evidence for flozins.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Aging and biological dynamics",
+      "kind": "Review",
+      "url": "https://thealexkchen.github.io/ezetimibe-atlas.html",
+      "title": "Ezetimibe Atlas",
+      "desc": "Evidence on cholesterol pathways and clinical outcomes.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Aging and biological dynamics",
+      "kind": "Review",
+      "url": "https://thealexkchen.github.io/acarbose-atlas.html",
+      "title": "Acarbose Atlas",
+      "desc": "Evidence on carbohydrate digestion and glycemia.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Aging and biological dynamics",
+      "kind": "Experimental",
+      "url": "https://inquilinekea.github.io/biologicalresilienceobservatory/dist/",
+      "title": "Resilience Observatory",
+      "desc": "Model partly compared with published rodent kidney studies.",
+      "catalogs": [
+        "Atlas directory",
+        "Project index"
+      ],
+      "evidence": "Partly fitted to published rodent kidney data; not a clinical prediction."
+    },
+    {
+      "group": "Climate and physical systems",
+      "kind": "Paper explorer",
+      "url": "https://thealexkchen.github.io/boos-kuang-monsoon-explorer.html",
+      "title": "Boos–Kuang Monsoon & Tropical Waves",
+      "desc": "Orographic insulation, thermal forcing and Yanai waves.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Climate and physical systems",
+      "kind": "Paper explorer",
+      "url": "https://thealexkchen.github.io/enderton-marshall-climate-explorer.html",
+      "title": "Enderton–Marshall Climate Explorer",
+      "desc": "Ocean and atmospheric heat transport.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Climate and physical systems",
+      "kind": "Experimental",
+      "url": "https://inquilinekea.github.io/planet-climate-lab/web/",
+      "title": "Planet Climate Lab",
+      "desc": "Planetary climate simulation; model limitations apply.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Climate and physical systems",
+      "kind": "Interactive",
+      "url": "https://thealexkchen.github.io/entropy-atlas/",
+      "title": "Entropy Atlas",
+      "desc": "Entropy and thermodynamics examples.",
+      "catalogs": [
+        "Atlas directory",
+        "Project index illustrated pages"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Climate and physical systems",
+      "kind": "Interactive",
+      "url": "https://thealexkchen.github.io/collective-physics.html",
+      "title": "Collective Physics",
+      "desc": "Physical systems and emergent dynamics.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Climate and physical systems",
+      "kind": "Interactive",
+      "url": "https://thealexkchen.github.io/motion-notebook.html",
+      "title": "Molecular Motion Notebook",
+      "desc": "Illustrative dynamics and molecular motion.",
+      "catalogs": [
+        "Atlas directory",
+        "Project index illustrated pages"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Discovery and agent systems",
+      "kind": "Interactive",
+      "url": "https://inquilinekea.github.io/swarm-topology-atlas/",
+      "title": "Swarm Topology Atlas",
+      "desc": "Network topology, robustness and coordination.",
+      "catalogs": [
+        "Atlas directory",
+        "Project index"
+      ],
+      "evidence": "Synthetic simulations and numerical models; not measurements of deployed LLM behavior."
+    },
+    {
+      "group": "Discovery and agent systems",
+      "kind": "Companion",
+      "url": "https://inquilinekea.github.io/swarm-topology-atlas/harness.html",
+      "title": "Visual Swarm Harness",
+      "desc": "Interactive orchestration examples.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Discovery and agent systems",
+      "kind": "Review",
+      "url": "https://thealexkchen.github.io/open-endedness.html",
+      "title": "Open-endedness & Ecology of Discovery",
+      "desc": "Discovery, creativity and novelty.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Discovery and agent systems",
+      "kind": "Reference",
+      "url": "https://thealexkchen.github.io/#read/high-expressiveness-people-atlas",
+      "title": "High-Expressiveness People Atlas",
+      "desc": "Previously published personal reading collection.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Discovery and agent systems",
+      "kind": "Reference",
+      "url": "https://thealexkchen.github.io/research-papers.html",
+      "title": "Research Papers Atlas",
+      "desc": "Papers I marked as salient; searchable bibliography.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Discovery and agent systems",
+      "kind": "Experimental",
+      "url": "https://inquilinekea.github.io/cognitive-phase-space-observatory/",
+      "title": "Cognitive Phase Space Observatory",
+      "desc": "Subjective descriptors of cognitive styles, not rankings.",
+      "catalogs": [
+        "Atlas directory",
+        "Project index"
+      ],
+      "evidence": "Subjective descriptors, not a ranking of people."
+    },
+    {
+      "group": "Historical geography",
+      "kind": "Interactive",
+      "url": "https://thealexkchen.github.io/spring-autumn-map.html",
+      "title": "Spring and Autumn Political Atlas",
+      "desc": "Year-by-year historical maps.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": "",
+      "prototype": "spring-autumn"
+    },
+    {
+      "group": "Historical geography",
+      "kind": "Reference",
+      "url": "https://thealexkchen.github.io/spring-autumn-chronicle.html",
+      "title": "Spring and Autumn Chronicle",
+      "desc": "Narrative chronology and map views.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": "",
+      "prototype": "spring-autumn"
+    },
+    {
+      "group": "Historical geography",
+      "kind": "Interactive",
+      "url": "https://thealexkchen.github.io/northern-southern-dynasties-chronicle.html",
+      "title": "Northern & Southern Dynasties Chronicle",
+      "desc": "Chronicle from the Sixteen Kingdoms to Sui unification.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Historical geography",
+      "kind": "Interactive",
+      "url": "https://thealexkchen.github.io/sengoku-chronicle.html",
+      "title": "Sengoku Chronicle",
+      "desc": "Historical chronology and map views.",
+      "catalogs": [
+        "Atlas directory"
+      ],
+      "evidence": ""
+    },
+    {
+      "url": "https://inquilinekea.github.io/snc-msn-dopamine-simulator/",
+      "title": "Spike to Spine",
+      "desc": "Fire one dopamine neuron, watch the dopamine arrive, and see a single spine on the striatal cell respond. The cell shapes are generated.",
+      "evidence": "Mechanistic or spatial simulation, not recorded neural activity.",
+      "kind": "Research model",
+      "group": "Brain and cellular networks",
+      "catalogs": [
+        "Project index"
+      ],
+      "prototype": "spike-spine"
+    },
+    {
+      "url": "https://inquilinekea.github.io/dopamine-lab/",
+      "title": "Dopamine Rust",
+      "desc": "Where does dopamine oxidize inside a neuron, and what defends against it? A map of its reactive products across a traced cell.",
+      "evidence": "Mechanistic or spatial simulation, not recorded neural activity.",
+      "kind": "Research model",
+      "group": "Brain and cellular networks",
+      "catalogs": [
+        "Project index"
+      ],
+      "prototype": "dopamine-rust"
+    },
+    {
+      "url": "https://inquilinekea.github.io/rheos/",
+      "title": "Rheos",
+      "desc": "Compare published skin measurements by age and site, then pull skin apart layer by layer and stretch it. A teaching tool, not a skin score.",
+      "evidence": "Published measurements and an illustrative mechanics model.",
+      "kind": "Teaching model",
+      "group": "Molecular biology and interventions",
+      "catalogs": [
+        "Project index"
+      ]
+    },
+    {
+      "url": "https://inquilinekea.github.io/fedichev-aging-3d/",
+      "title": "Fedichev Aging 3D",
+      "desc": "Peter Fedichev’s dynamics of aging as a landscape: age the system, push it, and see when it stops coming back. Not an individual prediction.",
+      "evidence": "Illustrative model; not a clinical prediction.",
+      "kind": "Research model",
+      "group": "Molecular biology and interventions",
+      "catalogs": [
+        "Project index"
+      ]
+    },
+    {
+      "url": "https://stochastic-resonance-lab.cloud.run/",
+      "title": "Stochastic Resonance & Kosko Adaptive Noise Lab",
+      "desc": "Add random noise to an image too faint to see and find the amount that makes it appear. Then hear it.",
+      "evidence": "Controlled threshold examples plus exploratory dynamics; not fitted to recorded data.",
+      "kind": "Research model",
+      "group": "Discovery and agent systems",
+      "catalogs": [
+        "Project index"
+      ]
+    },
+    {
+      "url": "https://inquilinekea.github.io/rejuvenation-landscape-public/",
+      "title": "The Rejuvenation Landscape — Schrödinger Bridges Across Biological Tipping Points",
+      "desc": "Push a synthetic cell population back across an aging tipping point and see whether it stays young. Not a clinical prediction.",
+      "evidence": "Illustrative model; not a clinical prediction.",
+      "kind": "Research model",
+      "group": "Molecular biology and interventions",
+      "catalogs": [
+        "Project index"
+      ]
+    },
+    {
+      "url": "https://mathogenesis-picbreeder.cloud.run/",
+      "title": "Mathogenesis Picbreeder",
+      "desc": "Breed living patterns. Pick the parents you like, cross them, and follow the family tree they grow into.",
+      "evidence": "The operators are hand-made wave formulas inspired by the mathematics they are named after.",
+      "kind": "Research prototype",
+      "group": "Discovery and agent systems",
+      "catalogs": [
+        "Project index"
+      ]
+    },
+    {
+      "url": "https://inquilinekea.github.io/planet-climate-lab/",
+      "title": "Planet Climate Lab",
+      "desc": "A climate model that runs in your browser. Move the continents, visit Mars or Titan, slow the planet’s spin, and watch the weather settle.",
+      "evidence": "Idealized physics model; not a measured physical specimen or forecast.",
+      "kind": "Physical simulation",
+      "group": "Discovery and agent systems",
+      "catalogs": [
+        "Project index"
+      ]
+    },
+    {
+      "url": "https://inquilinekea.github.io/StellarGCM/",
+      "title": "StellarGCM / Stellar Observatory",
+      "desc": "Spin a star until it flattens and see how its shape, temperature and spectrum change with your viewing angle.",
+      "evidence": "Idealized physics model; not a measured physical specimen or forecast.",
+      "kind": "Physical simulation",
+      "group": "Discovery and agent systems",
+      "catalogs": [
+        "Project index"
+      ]
+    },
+    {
+      "url": "https://inquilinekea.github.io/active-matter-lab/",
+      "title": "Active matter lab",
+      "desc": "Four experiments in order without a leader: clumping swimmers, un-mixing mixtures, self-stirring crystals and half-synced oscillators.",
+      "evidence": "Idealized physics model; not a measured physical specimen or forecast.",
+      "kind": "Physical simulation",
+      "group": "Discovery and agent systems",
+      "catalogs": [
+        "Project index"
+      ]
+    },
+    {
+      "url": "https://thealexkchen.github.io/#read/gerolean",
+      "title": "GeroLean — Fedichev, Formal Gerophysics and Automated Aging Theory Discovery",
+      "desc": "Notes toward stating Fedichev’s theory of aging formally enough for a proof assistant to check.",
+      "evidence": "Formal and conceptual work; not a clinical prediction.",
+      "kind": "Theory notebook",
+      "group": "Molecular biology and interventions",
+      "catalogs": [
+        "Project index"
+      ]
+    },
+    {
+      "url": "https://inquilinekea.github.io/scienceclaw-hackathon-2026/",
+      "title": "ScienceClaw collagen research",
+      "desc": "Pull on seven collagen networks and watch where each one breaks. The newest version of the Fracture Atlas, with the study behind it.",
+      "evidence": "Research and computational model; see source methods.",
+      "kind": "Research prototype",
+      "group": "Molecular biology and interventions",
+      "catalogs": [
+        "Project index"
+      ]
+    },
+    {
+      "url": "https://humanavianaisymbiosis.wordpress.com/2026/10/31/matched-stiffness-collagen-network-relaxation-h100-results/",
+      "title": "Same Initial Stiffness, Different Collagen-Network Relaxation",
+      "desc": "Two networks that start equally stiff but relax differently.",
+      "evidence": "Research notebook; consult the source for methods and limitations.",
+      "kind": "Research notebook",
+      "group": "Molecular biology and interventions",
+      "catalogs": [
+        "Project index"
+      ]
+    },
+    {
+      "url": "https://humanavianaisymbiosis.wordpress.com/research-index/",
+      "title": "Living Collagen Matter research index",
+      "desc": "Every write-up in the series, in one place.",
+      "evidence": "Research notebook; consult the source for methods and limitations.",
+      "kind": "Research notebook",
+      "group": "Molecular biology and interventions",
+      "catalogs": [
+        "Project index"
+      ]
+    },
+    {
+      "url": "https://claude.ai/artifact/FRzZuGKfrxThfTKqkWqgFK",
+      "title": "Hydroxyproline force-field benchmark: AMBER vs CHARMM in collagen (AI-run)",
+      "desc": "AMBER and CHARMM force fields compared on one collagen building block.",
+      "evidence": "Research notebook; consult the source for methods and limitations.",
+      "kind": "Research notebook",
+      "group": "Molecular biology and interventions",
+      "catalogs": [
+        "Project index"
+      ]
+    },
+    {
+      "url": "https://inquilinekea.github.io/hyp-pucker-benchmark-continuation/",
+      "title": "Hydroxyproline force-field benchmark",
+      "desc": "Explore the completed benchmark: 73 of 73 quantum calculations and 200 ns in water.",
+      "evidence": "Computed relative energies and MD trajectories; compare force-field behavior under the stated protocols.",
+      "kind": "Computational benchmark",
+      "group": "Molecular biology and interventions",
+      "catalogs": [
+        "Project index"
+      ]
+    },
+    {
+      "url": "https://inquilinekea.github.io/dopamine-redox-chemistry/",
+      "title": "Dopamine Quantum Chemistry",
+      "desc": "Something traps a reactive dopamine quinone. Does the product stay safe, or react again? Archived quantum chemistry.",
+      "evidence": "Computational investigation, not a validated therapeutic intervention.",
+      "kind": "Computational research",
+      "group": "Molecular biology and interventions",
+      "catalogs": [
+        "Project index"
+      ]
+    },
+    {
+      "url": "https://inquilinekea.github.io/cga-dopamine-semiquinone-hat/",
+      "title": "One Hydrogen Jump",
+      "desc": "One hydrogen moves from chlorogenic acid to a dopamine radical. See every method, assumption and re-check behind that one barrier.",
+      "evidence": "Computational investigation, not a validated therapeutic intervention.",
+      "kind": "Computational research",
+      "group": "Molecular biology and interventions",
+      "catalogs": [
+        "Project index"
+      ]
+    },
+    {
+      "url": "https://inquilinekea.github.io/aldh5a1-qm/",
+      "title": "ALDH5A1 quantum chemistry and MD",
+      "desc": "Evidence map for aldehyde oxidation, inhibition and ALDH5A1 quantum chemistry and dynamics.",
+      "evidence": "Computational investigation, not a validated therapeutic intervention.",
+      "kind": "Computational study",
+      "group": "Molecular biology and interventions",
+      "catalogs": [
+        "Project index"
+      ]
+    },
+    {
+      "url": "https://claude.ai/artifact/7p7v4DmRRdQBzQqwxQBfxV",
+      "title": "Twisted Kagome Moiré Bands",
+      "desc": "Twist two sheets of corner-sharing triangles and see where electrons almost stop. A model, not a measured material.",
+      "evidence": "Idealized physics model; not a measured physical specimen or forecast.",
+      "kind": "Physical simulation",
+      "group": "Discovery and agent systems",
+      "catalogs": [
+        "Project index"
+      ]
+    },
+    {
+      "url": "https://inquilinekea.github.io/freespace-twistronics/",
+      "title": "Freespace Twistronics",
+      "desc": "Twisted patterns made of light: optical skyrmions and moiré.",
+      "evidence": "Idealized physics model; not a measured physical specimen or forecast.",
+      "kind": "Physical simulation",
+      "group": "Discovery and agent systems",
+      "catalogs": [
+        "Project index"
+      ]
+    },
+    {
+      "url": "https://claude.ai/artifact/X1bTs9VueGqmyChSNpoFQn",
+      "title": "Twisted Kagome–Weyl Hyperlattice",
+      "desc": "An invented what-if built from real kagome magnets. No known material combines all its parts.",
+      "evidence": "Invented what-if; not an established material.",
+      "kind": "Unverified sketch",
+      "group": "Discovery and agent systems",
+      "catalogs": [
+        "Project index"
+      ]
+    },
+    {
+      "url": "https://openbci-neurofeedback-demo.stochasticcockatoo.chatgpt.site/neurofeedback_aurora?demo=1",
+      "title": "Aurora — live neurofeedback demo",
+      "desc": "Two EEG channels drive music and light in a closed loop. The demo needs no headset.",
+      "evidence": "Proof-of-concept; not an independently validated diagnostic or neurofeedback outcome.",
+      "kind": "Prototype",
+      "group": "Brain and cellular networks",
+      "catalogs": [
+        "Project index"
+      ]
+    },
+    {
+      "url": "https://github.com/leonkoech/AutismDetector",
+      "title": "Autimented Reality — Harvard DreamHack",
+      "desc": "First place, team of four: VR scenes that calm down when your gaze says so. A prototype, not a validated detector.",
+      "evidence": "Proof-of-concept; not an independently validated diagnostic or neurofeedback outcome.",
+      "kind": "Prototype",
+      "group": "Brain and cellular networks",
+      "catalogs": [
+        "Project index"
+      ]
+    },
+    {
+      "url": "https://devpost.com/software/brainrover-7f361v",
+      "title": "neurover — HackUMass",
+      "desc": "A team rover steered by EEG. Reported on calibration replay, not an independent test.",
+      "evidence": "Proof-of-concept; not an independently validated diagnostic or neurofeedback outcome.",
+      "kind": "Prototype",
+      "group": "Brain and cellular networks",
+      "catalogs": [
+        "Project index"
+      ]
+    },
+    {
+      "url": "https://inquilinekea.github.io/protein-policy-lab/",
+      "title": "Protein Policy Lab",
+      "desc": "Watch a small learning agent redesign trypsin, replay a 935-mutation stability scan, and see what a trained protein model would change in OGG1 and NQO1. Untested in a lab.",
+      "evidence": "Real sequences and published measurements; the model proposals have not been measured in a lab.",
+      "kind": "Research prototype",
+      "group": "Molecular biology and interventions",
+      "catalogs": [
+        "Project index"
+      ]
+    },
+    {
+      "url": "https://inquilinekea.github.io/amazon-rainforest-macaw/",
+      "title": "Amazon Flight",
+      "desc": "Fly a macaw, kite or hornbill down an Amazon river.",
+      "evidence": "Browser experience; simplified or invented world dynamics.",
+      "kind": "Game / experiment",
+      "group": "Discovery and agent systems",
+      "catalogs": [
+        "Project index"
+      ]
+    },
+    {
+      "url": "https://inquilinekea.github.io/manifold-flight/",
+      "title": "Manifold Flight Combat",
+      "desc": "Dogfight in WWII planes over curved surfaces, or fly out through the Milky Way.",
+      "evidence": "Browser experience; simplified or invented world dynamics.",
+      "kind": "Game / experiment",
+      "group": "Discovery and agent systems",
+      "catalogs": [
+        "Project index"
+      ]
+    },
+    {
+      "url": "https://inquilinekea.github.io/adaptive-world-engine/",
+      "title": "Adaptive World Engine",
+      "desc": "Build small worlds out of rules: artificial life, growing tissue and evolving agents.",
+      "evidence": "Browser experience; simplified or invented world dynamics.",
+      "kind": "Game / experiment",
+      "group": "Discovery and agent systems",
+      "catalogs": [
+        "Project index"
+      ]
+    },
+    {
+      "url": "https://github.com/InquilineKea/spectral-routing-lab",
+      "title": "Spectral routing lab",
+      "desc": "Source code and research material on routing through networks.",
+      "evidence": "Synthetic simulations and numerical models; not measurements of deployed LLM behavior.",
+      "kind": "Research code",
+      "group": "Discovery and agent systems",
+      "catalogs": [
+        "Project index"
+      ]
+    },
+    {
+      "url": "https://github.com/InquilineKea/spine-neck-tortuosity",
+      "title": "Dendritic spine-neck tortuosity",
+      "desc": "When does a twisted spine neck change a signal? A notebook with measured human necks.",
+      "evidence": "Mechanistic or spatial simulation, not recorded neural activity.",
+      "kind": "Research code",
+      "group": "Brain and cellular networks",
+      "catalogs": [
+        "Project index"
+      ]
+    },
+    {
+      "url": "https://claude.ai/artifact/7sCiDri5SnUUr9G856RaPm#radcliffe-wave",
+      "title": "Galaxy Explorer — The Radcliffe Wave",
+      "desc": "Explore the galaxy, starting at the Radcliffe Wave view. External Claude artifact; data and model not independently audited.",
+      "evidence": "External interactive artifact; underlying data and model not audited here.",
+      "kind": "Physical simulation",
+      "group": "Discovery and agent systems",
+      "catalogs": [
+        "Project index"
+      ]
+    },
+    {
+      "url": "https://thealexkchen.github.io/neutron-star/",
+      "title": "Neutron star",
+      "desc": "Slice open a pulsar, dive into nuclear pasta and set off a starquake you can hear.",
+      "kind": "Site notebook",
+      "group": "Discovery and agent systems",
+      "catalogs": [
+        "Project index illustrated pages"
+      ],
+      "evidence": ""
+    },
+    {
+      "title": "Connected correlations and information",
+      "url": "https://thealexkchen.github.io/connected-correlations-information.html",
+      "group": "Discovery and agent systems",
+      "kind": "Paper explainer",
+      "desc": "Public source-linked explainer; individual review not yet established.",
+      "catalogs": [
+        "Recent research-paper explainers"
+      ],
+      "evidence": "",
+      "prototype": "connected-info"
+    },
+    {
+      "title": "Thomas Varley research explorer",
+      "url": "https://thealexkchen.github.io/thomas-varley-research-explorer.html",
+      "group": "Discovery and agent systems",
+      "kind": "Paper explainer",
+      "desc": "Public source-linked explainer; individual review not yet established.",
+      "catalogs": [
+        "Recent research-paper explainers"
+      ],
+      "evidence": ""
+    },
+    {
+      "title": "Dendritic computation explainers",
+      "url": "https://thealexkchen.github.io/dendritic-computation-explainers.html",
+      "group": "Neuroscience and cognition",
+      "kind": "Paper explainer",
+      "desc": "Public source-linked explainer; individual review not yet established.",
+      "catalogs": [
+        "Recent research-paper explainers"
+      ],
+      "evidence": ""
+    },
+    {
+      "title": "Dendritic shaft constrictions",
+      "url": "https://thealexkchen.github.io/dendritic-shaft-constrictions.html",
+      "group": "Neuroscience and cognition",
+      "kind": "Paper explainer",
+      "desc": "Public source-linked explainer; individual review not yet established.",
+      "catalogs": [
+        "Recent research-paper explainers"
+      ],
+      "evidence": ""
+    },
+    {
+      "title": "Dendritic compartment plasticity",
+      "url": "https://thealexkchen.github.io/dendritic-compartment-plasticity.html",
+      "group": "Neuroscience and cognition",
+      "kind": "Paper explainer",
+      "desc": "Public source-linked explainer; individual review not yet established.",
+      "catalogs": [
+        "Recent research-paper explainers"
+      ],
+      "evidence": ""
+    },
+    {
+      "title": "Human dendritic functional complexity",
+      "url": "https://thealexkchen.github.io/human-dendritic-functional-complexity.html",
+      "group": "Neuroscience and cognition",
+      "kind": "Paper explainer",
+      "desc": "Public source-linked explainer; individual review not yet established.",
+      "catalogs": [
+        "Recent research-paper explainers"
+      ],
+      "evidence": ""
+    },
+    {
+      "title": "SIRT6 repair and LINE1",
+      "url": "https://thealexkchen.github.io/sirt6-repair-line1.html",
+      "group": "Aging and biological dynamics",
+      "kind": "Paper explainer",
+      "desc": "Public source-linked explainer; individual review not yet established.",
+      "catalogs": [
+        "Recent research-paper explainers"
+      ],
+      "evidence": ""
+    }
+  ],
+  "prototypes": [
+    {
+      "id": "dopamine-rust",
+      "title": "Dopamine Rust",
+      "targets": [
+        "https://inquilinekea.github.io/dopamine-lab/"
+      ],
+      "taskUrl": "https://inquilinekea.github.io/dopamine-lab/",
+      "human": "Public README attributes specification and selection of its published anchors to the human; no exact prompt claimed.",
+      "provenance": "https://github.com/InquilineKea/dopamine-lab/blob/main/README.md",
+      "boundary": "Transport, release and diffusion anchored in literature; redox/damage rates partly illustrative, not validated whole-cell predictions.",
+      "task": "Compare burst and pacemaker in the Signaling & Plasticity view in one- and 150-compartment modes with rundown off and on; keep other settings fixed.",
+      "pass": "Explain how the burst/pacemaker difference changes under rundown; separate model fit from independent physiology.",
+      "reverse": "Matched independent recordings or a preregistered refit retaining distinct responses across geometries could overturn the model-dependence interpretation.",
+      "source": "https://github.com/InquilineKea/dopamine-lab/blob/main/README.md",
+      "status": "Proposed test; source inspected, reader test not run, owner approval not claimed"
+    },
+    {
+      "id": "quinones",
+      "title": "Dopamine Quinone Detoxification Atlas",
+      "targets": [
+        "https://inquilinekea.github.io/dopamine-quinone-detox-atlas/"
+      ],
+      "taskUrl": "https://inquilinekea.github.io/dopamine-quinone-detox-atlas/",
+      "human": "Public README attributes question and scope to human: can reactive dopamine metabolites be intercepted without NQO1, and what follows?",
+      "provenance": "https://github.com/InquilineKea/dopamine-quinone-detox-atlas/blob/main/README.md",
+      "boundary": "Interim quantum chemistry; isomer and adduct-oxidation comparisons not independently reproduced; no in-vivo inference.",
+      "task": "Find Table 4 and compare reported experimental isomer ordering with computed barrier ordering; record disagreement.",
+      "pass": "Explain why product stability alone cannot rescue a mismatch in kinetic ordering, and name experimental checks not reproduced.",
+      "reverse": "Independent isomer-resolved kinetics and a validated network reproducing ordering and downstream oxidation would revise the conclusion.",
+      "source": "https://github.com/InquilineKea/dopamine-quinone-detox-atlas/blob/main/README.md",
+      "status": "Proposed test; source inspected, reader test not run, owner approval not claimed"
+    },
+    {
+      "id": "spike-spine",
+      "title": "Spike to Spine",
+      "targets": [
+        "https://inquilinekea.github.io/snc-msn-dopamine-simulator/"
+      ],
+      "taskUrl": "https://inquilinekea.github.io/snc-msn-dopamine-simulator/",
+      "human": "README attributes specification and direction to human, not specific individual result.",
+      "provenance": "https://github.com/InquilineKea/snc-msn-dopamine-simulator/blob/main/README.md",
+      "boundary": "Procedural geometry and simulated observations; numerical audits do not establish physiology or clinical validity.",
+      "task": "Use recording comparison bench on the same-initial-state built-in reference/burst pair; explain elapsed-time alignment and mismatch handling.",
+      "pass": "Distinguish controlled synthetic contrast from uploaded recordings; never treat missing or probe-mismatched samples as zero.",
+      "reverse": "Matched actual recordings disagreeing on the sign/order of signals under the same timing and geometry would require revising the modeled interpretation.",
+      "source": "https://github.com/InquilineKea/snc-msn-dopamine-simulator/blob/main/README.md",
+      "status": "Proposed test; source inspected, reader test not run, owner approval not claimed"
+    },
+    {
+      "id": "nqo1",
+      "title": "NQO1 Molecular Rescue Atlas",
+      "targets": [
+        "https://inquilinekea.github.io/nqo1-molecular-rescue-atlas-public/full/"
+      ],
+      "taskUrl": "https://inquilinekea.github.io/nqo1-molecular-rescue-atlas-public/full/window-sensitivity.html",
+      "human": "Specific human choice behind this interpretation not established by public README.",
+      "provenance": "https://github.com/InquilineKea/nqo1-molecular-rescue-atlas-public/blob/main/README.md",
+      "boundary": "Exploratory trajectories, provisional cofactor topology and derived geometry; missing factorial corner; no binding/activity or equilibrium claim.",
+      "task": "Inspect matched same-redox seed contrasts and time-window ranges; inspect the missing reduced factorial corner and opposite oxidized interaction signs.",
+      "pass": "Preserve missing corners; distinguish displacement from consistent interaction; never count frames as independent replicas.",
+      "reverse": "Longer independently initialized parameter-validated matched simulations and experimental turnover with complete factorial controls could revise the descriptor-only interpretation.",
+      "source": "https://github.com/InquilineKea/nqo1-molecular-rescue-atlas-public/blob/main/README.md",
+      "status": "Proposed test; source inspected, reader test not run, owner approval not claimed"
+    },
+    {
+      "id": "epistasis",
+      "title": "Molecular Epistasis Lab",
+      "targets": [
+        "https://inquilinekea.github.io/molecular-epistasis-lab-public/"
+      ],
+      "taskUrl": "https://inquilinekea.github.io/molecular-epistasis-lab-public/portability.html",
+      "human": "Public README establishes separate reporter benchmark, not authorship of this particular test.",
+      "provenance": "https://github.com/InquilineKea/molecular-epistasis-lab-public/blob/main/README.md",
+      "boundary": "Public reporter data, not endogenous physiology. Deterministic error bound is not confidence interval; internal leave-one-out isn't independent biology.",
+      "task": "Choose a FAS pair, compare held-out interaction against additive null, mean of other backgrounds and nearest Hamming shell under common QC.",
+      "pass": "Recover four signed corners and J=y11−y10−y01+y00; identify QC sensitivity and do not infer context-invariance.",
+      "reverse": "Independent preregistered predictions in genuinely held-out biological contexts outperforming additive null across robust QC strata would support portability.",
+      "source": "https://github.com/InquilineKea/molecular-epistasis-lab-public/blob/main/README.md",
+      "status": "Proposed test; source inspected, reader test not run, owner approval not claimed"
+    },
+    {
+      "id": "microplastics",
+      "title": "Microplastics measurement and methods",
+      "targets": [
+        "https://thealexkchen.github.io/microplastics-atlas.html",
+        "https://thealexkchen.github.io/microplastics-quality.html"
+      ],
+      "taskUrl": "https://thealexkchen.github.io/microplastics-quality.html",
+      "human": "Documented later direction: prioritize quality caveats, identity and comparisons; keep MNP and mitochondrial complexity distinct.",
+      "provenance": "https://thealexkchen.github.io/attention-fork-map.html#source-particles",
+      "boundary": "Water counts from particle spectroscopy and tonsil dry-mass concentrations from thermal mass methods are not commensurate; identity, blanks and recovery matter.",
+      "task": "Compare Qian/Min/Yan SRS with Materić tonsil TD-PTR-MS; identify two decisive identity/blank gates and denominators.",
+      "pass": "No tissue/health ranking: distinguish count vs mass, identify contested blank and low recovery/limited cross-validation, propose split-sample orthogonal assay with matched controls.",
+      "reverse": "Concordant blinded, matrix-matched quantitative validation would lift a concentration hold; discordant recovery or identity preserves it.",
+      "source": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/microplastics-quality.html",
+      "status": "Proposed test; source inspected, reader test not run, owner approval not claimed"
+    },
+    {
+      "id": "ev",
+      "title": "Extracellular Vesicle Atlas",
+      "targets": [
+        "https://inquilinekea.github.io/ev-atlas/",
+        "https://inquilinekea.github.io/ev-atlas/library/quality-audit.html"
+      ],
+      "taskUrl": "https://inquilinekea.github.io/ev-atlas/library/quality-audit.html",
+      "human": "Claim-specific controls appear in public source; exact historical human choice not established for this test.",
+      "provenance": "https://github.com/InquilineKea/ev-atlas/blob/main/public/library/quality-audit.html",
+      "boundary": "Bulk soluble marker signal, vesicle identity and cell-of-origin are distinct claims.",
+      "task": "Can L1CAM capture establish neuronal EV origin? Compare the source-linked 2021, 2024 and 2025 results.",
+      "pass": "Distinguish minority vesicle-associated signal from predominant soluble signal; specify single-vesicle and source controls, not global yes/no.",
+      "reverse": "Independent replicated single-vesicle co-localization and source-specific validation in matching matrices could justify a narrow origin claim.",
+      "source": "https://github.com/InquilineKea/ev-atlas/blob/main/public/library/quality-audit.html",
+      "status": "Proposed test; source inspected, reader test not run, owner approval not claimed"
+    },
+    {
+      "id": "adductome",
+      "title": "Adductome Atlas",
+      "targets": [
+        "https://inquilinekea.github.io/bioadductomics-atlas/"
+      ],
+      "taskUrl": "https://inquilinekea.github.io/bioadductomics-atlas/expanded-chemistry.html",
+      "human": "Public question and later direction: what organism has the largest adductome, and expand missing chemistry families.",
+      "provenance": "https://thealexkchen.github.io/attention-fork-map.html#source-adductome",
+      "boundary": "Catalog records and detected molecular burden are distinct; regulated PTMs and reactive damage adducts should not be pooled blindly.",
+      "task": "Compare cysteinyl benzoquinone–albumin with S-palmitoylation using the chemistry map and source links.",
+      "pass": "Identify shared cysteine but distinct chemistry/evidence category; counts measure coverage, not occupancy or organismal burden.",
+      "reverse": "Comparable organism-wide assays for identity, sensitivity, occupancy and mass denominators could support a cross-species burden comparison.",
+      "source": "https://github.com/InquilineKea/bioadductomics-atlas/blob/main/expanded-chemistry.html",
+      "status": "Proposed test; source inspected, reader test not run, owner approval not claimed"
+    },
+    {
+      "id": "protist",
+      "title": "Protist Aquarium",
+      "targets": [
+        "https://inquilinekea.github.io/ProtistAquarium/"
+      ],
+      "taskUrl": "https://inquilinekea.github.io/ProtistAquarium/about.html",
+      "human": "Project index documents owner priority; model-specific steering not established by the source.",
+      "provenance": "https://thealexkchen.github.io/project-index.json",
+      "boundary": "A guided simulation of cell behavior, not recorded microscopy nor a calibrated biological time series.",
+      "task": "Open guided Stentor microscope; compare early vs repeated stimulus responses and inspect the cited study.",
+      "pass": "Distinguish simulated response transition from measured single-cell behavior; identify illustrative timing/thresholds.",
+      "reverse": "A preregistered independent quantitative stimulus–response comparison could validate a narrow prediction; mismatch demotes the model.",
+      "source": "https://github.com/InquilineKea/ProtistAquarium/blob/main/about.html",
+      "status": "Proposed test; source inspected, reader test not run, owner approval not claimed"
+    },
+    {
+      "id": "dendrites",
+      "title": "Dendrite & Spine Remodeling Atlas",
+      "targets": [
+        "https://thealexkchen.github.io/dendrite-spine-atlas.html"
+      ],
+      "taskUrl": "https://thealexkchen.github.io/dendrite-spine-atlas.html",
+      "human": "Public decision ledger records direction to include SARM papers and dendrite/spine shrinkage.",
+      "provenance": "https://thealexkchen.github.io/decision-provenance.html",
+      "boundary": "Stable spine density does not mean stable identity; partial mouse morphological rescue does not demonstrate functional rescue.",
+      "task": "Compare source-linked White et al. mouse TDP-43 result with Pfeiffer 2P-STED count/turnover results.",
+      "pass": "A blinded reader distinguishes density from identity and morphology from function, citing two primary papers.",
+      "reverse": "Longitudinal fate tracking and functional endpoints showing elimination predicts adaptive improvement rather than injury would change the interpretation.",
+      "source": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/dendrite-spine-atlas.html",
+      "status": "Proposed test; source inspected, reader test not run, owner approval not claimed"
+    },
+    {
+      "id": "noise",
+      "title": "Biological Noise Atlas",
+      "targets": [
+        "https://thealexkchen.github.io/biological-noise-atlas.html"
+      ],
+      "taskUrl": "https://thealexkchen.github.io/biological-noise-atlas.html",
+      "human": "Public ledger records spatial, stoichiometric and temporal mismatch scope plus matched-recovery correction.",
+      "provenance": "https://thealexkchen.github.io/decision-provenance.html",
+      "boundary": "Fixed-input toy timing example is simulated, not measured exposure or cell biology.",
+      "task": "Toggle aligned ends and late-pulse counterexample; compare cumulative input, peak damage and residual at matched recovery.",
+      "pass": "Identify recovery-time confound and both clocks; do not claim biological exposure ranking.",
+      "reverse": "A ranking surviving matched recovery and parameter sensitivity would support model-specific ranking; direct time courses needed for biology.",
+      "source": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/biological-noise-atlas.html",
+      "status": "Proposed test; source inspected, reader test not run, owner approval not claimed"
+    },
+    {
+      "id": "mito",
+      "title": "Mitochondrial Complexity",
+      "targets": [
+        "https://thealexkchen.github.io/mitochondrial-complexity.html",
+        "https://thealexkchen.github.io/mitochondrial-atlas.html"
+      ],
+      "taskUrl": "https://thealexkchen.github.io/mitochondrial-complexity.html",
+      "human": "Public ledger records owner request for distinct complexity index including cristae architecture.",
+      "provenance": "https://thealexkchen.github.io/decision-provenance.html",
+      "boundary": "Mouse BAT outer-complexity direction differs from mouse liver; shape/topology controls synthetic, not universal health score.",
+      "task": "Compare two tissue studies and inspect equal-scale geometry in dimensionless index.",
+      "pass": "State tissue, direction and denominator; no universal 'greater complexity = healthier' conclusion.",
+      "reverse": "Tissue-stratified paired structure/function data using a comparable protocol and predictive validity could support a defined index.",
+      "source": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/mitochondrial-complexity.html",
+      "status": "Proposed test; source inspected, reader test not run, owner approval not claimed"
+    },
+    {
+      "id": "spring-autumn",
+      "title": "Spring–Autumn Political Atlas",
+      "targets": [
+        "https://thealexkchen.github.io/spring-autumn-map.html",
+        "https://thealexkchen.github.io/spring-autumn-chronicle.html"
+      ],
+      "taskUrl": "https://thealexkchen.github.io/spring-autumn-map.html",
+      "human": "Public ledger records requests for geographic fidelity, zoom and distinctive state colors.",
+      "provenance": "https://thealexkchen.github.io/decision-provenance.html",
+      "boundary": "Approximate ancient localities, modeled influence zones and modern topography; not surveyed ancient borders.",
+      "task": "Inspect Cai extinction/restoration (531/529 BCE), comparing date bookends and locate source citation.",
+      "pass": "State both dates, identify inferred frontier and documented event; do not assert survey precision.",
+      "reverse": "Conflicting critical chronology or new archaeological locality would revise the change point or spatial anchor.",
+      "source": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/spring-autumn-map.html",
+      "status": "Proposed test; source inspected, reader test not run, owner approval not claimed"
+    },
+    {
+      "id": "connected-info",
+      "title": "Connected information",
+      "targets": [
+        "https://thealexkchen.github.io/connected-correlations-information.html"
+      ],
+      "taskUrl": "https://thealexkchen.github.io/connected-correlations-information.html",
+      "human": "Specific originating owner choice not established in public ledger; teaching implementation is AI-assisted.",
+      "provenance": "https://thealexkchen.github.io/decision-provenance.html",
+      "boundary": "Eight-state exact enumeration, not neural tissue. XOR pair marginals are uniform yet connected order-3 is one bit; pairwise Ising C3=0.",
+      "task": "Compare XOR and pairwise Ising: report C3, pair marginals and distinguish signed I3.",
+      "pass": "Recognize pairwise information may miss joint dependence and signed I3 is not connected order-3; no causal inference.",
+      "reverse": "Nonzero C3 for exact pairwise max-entropy reconstruction beyond tolerance would falsify implementation; biological causality needs intervention.",
+      "source": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/connected-correlations-information.html",
+      "status": "Proposed test; source inspected, reader test not run, owner approval not claimed"
+    }
+  ]
+}

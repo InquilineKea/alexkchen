@@ -20,7 +20,8 @@ const DESC = `Explore ${N} public projects by Alex K. Chen: a living protist aqu
 
 const attrs = p => `id="project-${p.key}" data-key="${p.key}" data-family="${p.family}" data-status="${esc(p.status)}" data-kind="${esc(p.kind)}" data-search="${esc([p.title, p.description, p.kind, p.evidence, p.formerly, ...(p.extraLinks || []).map(e => e.label)].join(' '))}"`
 const links = p => [...(p.extraLinks || []).map(e => ext(e.url, esc(e.label))), p.code && p.code !== p.url ? ext(p.code, 'Code') : ''].filter(Boolean).join('')
-const more = p => `<details class="more"><summary>Evidence</summary><p>${p.description && p.description !== p.summary ? esc(p.description) + ' ' : ''}<b>${esc(p.kind)}.</b> ${esc(p.evidence)}${p.formerly ? ` Formerly ${esc(p.formerly)}.` : ''}${p.lastPush ? ` Code updated ${p.lastPush}.` : ''}</p></details>`
+const reviewLink = p => `<a class="review-short" href="project-review-workbench.html?project=${encodeURIComponent(new URL(byKey[p.key]?.url || p.url, SITE).href)}">Open review prototype</a>`
+const more = p => `<details class="more"><summary>Evidence</summary><p>${p.description && p.description !== p.summary ? esc(p.description) + ' ' : ''}<b>${esc(p.kind)}.</b> ${esc(p.evidence)}${p.formerly ? ` Formerly ${esc(p.formerly)}.` : ''}${p.lastPush ? ` Code updated ${p.lastPush}.` : ''}</p><p>${reviewLink(p)}</p></details>`
 const foot = p => `<div class="statusline"><span>${esc(p.kind)}</span><span>${esc(p.status === 'Page reachable' ? 'Browser' : p.status === 'Repository only' ? 'Code only' : 'External / not checked')}</span></div><div class="links">${links(p)}${more(p)}</div>`
 const picture = (p, size, eager) => `<article class="card pic ${size}" ${attrs(p)}><a class="cover" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="${esc(p.cover)}" alt="${esc(p.coverAlt)}" width="960" height="640" loading="${eager ? 'eager' : 'lazy'}"></a><div class="body"><h3>${ext(p.url, esc(p.title))}</h3><p>${esc(p.summary)}</p>${built(p)}${foot(p)}</div></article>`
 const plain = p => `<article class="card plain" ${attrs(p)}><h3>${ext(p.url, esc(p.title))}</h3><p>${esc(p.summary)}</p>${built(p)}${foot(p)}</article>`
@@ -33,7 +34,7 @@ const opens = p => p.status !== 'Repository only', CARDS = 6
 const subject = f => { const all = tier('selected').filter(p => p.family === f.id).sort((a, b) => !!a.shelf - !!b.shelf), cards = all.filter(p => opens(p) && !p.shelf).slice(0, CARDS); return { cards, rest: all.filter(p => !cards.includes(p)) } }
 const fold = (label, list) => list.length ? `<details class="shelf"><summary>${label}</summary><ul>${list.map(row).join('')}</ul></details>` : ''
 const family = f => { const { cards, rest } = subject(f); return `<section class="group family" id="${f.id}"><h2>${esc(f.name)}</h2><p class="intro">${esc(f.description)}</p><div class="grid">${cards.map(plain).join('')}</div>${fold(`Smaller studies, notes and source code`, rest)}</section>` }
-const atlasPage = b => p => `<li class="card row" id="page-${p.key}" data-family="${b.family}" data-status="Page reachable" data-kind="${esc(p.kind || 'Site notebook')}" data-search="${esc([p.title, p.summary,p.kind].join(' '))}"><h4><a href="${esc(p.url)}">${esc(p.title)}</a></h4><p>${esc(p.summary)}</p><span class="page-kind">${esc(p.kind || 'Site notebook')}</span></li>`
+const atlasPage = b => p => `<li class="card row" id="page-${p.key}" data-family="${b.family}" data-status="Page reachable" data-kind="${esc(p.kind || 'Site notebook')}" data-search="${esc([p.title, p.summary,p.kind].join(' '))}"><h4><a href="${esc(p.url)}">${esc(p.title)}</a></h4><p>${esc(p.summary)}</p><span class="page-kind">${esc(p.kind || 'Site notebook')}</span>${reviewLink(p)}</li>`
 const atlasGroup = b => `<section class="bundle" id="group-${b.id}"><h3>${esc(b.title)}</h3><p>${esc(b.intro)}</p><ul>${b.pages.map(atlasPage(b)).join('')}</ul></section>`
 const atlases = (data.atlases || []), pages = atlases.flatMap(b => b.pages).length, kinds = [...new Set([...P.map(p=>p.kind),...atlases.flatMap(b=>b.pages).map(p=>p.kind||'Site notebook')])].sort()
 const shown = [...tier('flagship'), ...tier('spotlight'), ...data.families.flatMap(f => { const { cards, rest } = subject(f); return [...cards, ...rest] }), ...tier('antigravity'), ...tier('hackathon'), ...tier('game')]
@@ -352,7 +353,7 @@ ${css}
     </nav>
     <div class="intro-area">
       <h1>Scientific project index</h1>
-      <p class="lede">${N} projects and ${pages} illustrated pages, from microscopic life to planetary climates.</p>
+      <p class="lede">${N} projects and ${pages} illustrated pages, from microscopic life to planetary climates.</p><p class="lede"><a href="project-review-workbench.html">Review the collection: evidence, human choices and what would change the answer →</a> <small>(prototype)</small></p>
     </div>
   </div>
 </header>
