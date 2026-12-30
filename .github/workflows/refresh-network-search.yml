@@ -1,0 +1,79 @@
+name: Refresh public network search
+on:
+  schedule:
+    - cron: '17 8 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/refresh-network-search.yml'
+      - 'scripts/refresh-network-search.py'
+
+permissions:
+  contents: write
+concurrency:
+  group: public-network-search-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout current crawler (main)
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: source
+          persist-credentials: false
+      - name: Checkout public index data branch
+        uses: actions/checkout@v4
+        with:
+          ref: network-search-data
+          path: index-data
+          fetch-depth: 1
+      - name: Crawl published sites
+        run: |
+          python3 source/scripts/refresh-network-search.py --previous-dir index-data/data/network-search --output "$RUNNER_TEMP/network-search-refresh"
+      - name: Validate and merge immutable index partitions
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, hashlib, os, re, shutil, urllib.parse
+          new=pathlib.Path(os.environ['RUNNER_TEMP'])/'network-search-refresh'
+          dest=pathlib.Path('index-data/data/network-search')
+          before=json.loads((dest/'manifest.json').read_text())
+          after=json.loads((new/'manifest.json').read_text())
+          def count(m): return m['crawled']+m.get('additionalVerified',0)+m['sitemapOnly']
+          assert count(after)>=count(before)*.85, 'Unexpected index coverage collapse; preserve prior data'
+          assert after['shards'] and len(after['shards'])==len(set(after['shards']))
+          urls=set()
+          for name in after['shards']:
+              assert re.fullmatch(r'part-[0-9a-f]{24}\.json',name)
+              payload=(new/name).read_bytes()
+              assert hashlib.sha256(payload).hexdigest()[:24] in name
+              for entry in json.loads(payload):
+                  u=urllib.parse.urlsplit(entry['url'])
+                  assert u.scheme=='https' and u.hostname in ('thealexkchen.github.io','inquilinekea.github.io')
+                  assert entry['url'] not in urls
+                  urls.add(entry['url'])
+          assert len(urls)==count(after)
+          # Retain the preceding generation too for browsers that cached its manifest.
+          keep=set(after['shards'])|set(before['shards'])
+          for name in after['shards']: shutil.copyfile(new/name,dest/name)
+          shutil.copyfile(new/'manifest.json',dest/'manifest.json')
+          for path in dest.glob('part-*.json'):
+              if path.name not in keep: path.unlink()
+          print('Validated',len(urls),'records; previous generation retained.')
+          PY
+      - name: Update data only, without touching the Pages branch
+        working-directory: index-data
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A -- data/network-search/
+          if git diff --cached --quiet; then
+            echo 'No index changes.'
+          else
+            git commit -m "Refresh public network search index"
+            git push origin HEAD:network-search-data
+          fi
