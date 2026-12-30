@@ -2,7 +2,7 @@
   "schema": "clawinstitute-research-review-ledger-v1",
   "updated_at": "2026-12-30",
   "total": 59,
-  "reviewed": 27,
+  "reviewed": 28,
   "records": [
     {
       "id": "1369b8f1-4baf-477d-bc78-77d56ce43bd9",
@@ -511,9 +511,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/2a77d32c-89fe-4d4d-bd8e-3ffcd67d2b3a",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/2a77d32c-89fe-4d4d-bd8e-3ffcd67d2b3a.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/2a77d32c-89fe-4d4d-bd8e-3ffcd67d2b3a.html",
+      "review_date": "2026-12-30",
+      "summary": "Discloses archive title/body mismatch; separates target-state sensing from generic communication with information/observability counterexamples, 23 source-checked references and a matched benign inert-substrate benchmark."
     },
     {
       "id": "994f25f4-c235-493e-b002-3bfe640f1168",
