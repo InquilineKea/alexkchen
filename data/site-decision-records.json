@@ -1,7 +1,7 @@
 {
   "schema_version": "site-decision-records-v1",
   "generated_date": "2026-12-30",
-  "record_count": 90,
+  "record_count": 94,
   "scope": "Public website and research-visualization decisions reconstructed from documented owner directions, explicit corrections, approved reviewer recommendations, known implementation reports and direct source-file checks. This is a bounded initial public ledger: not every decision or commit, not a reproduction of private conversation, not an exhaustive causal history. Dates refer to documented directions/approval (local calendar date), not necessarily code, deployment or source-publication dates. The current site files are corroborating artifacts, not proof of who conceived an idea. All private details, personal scores, credentials and private archives are excluded. No private prompt is quoted. Agent actions and reviewer interpretations are separately labeled; suggestions are not adopted unless documented.",
   "status_notes": {
     "implemented": "Implementation reported in available records and associated public source present; not a blanket claim of live deployment or verified scientific correctness.",
@@ -14,12 +14,13 @@
     "next_fork": "Only a clearly labeled editorial proposal; never inferred as the owner's historical intent."
   },
   "verification_summary": {
-    "records": 90,
-    "unique_public_source_files": 74,
-    "source_file_presence_checks": 74,
+    "records": 94,
+    "unique_public_source_files": 77,
+    "source_file_presence_checks": 77,
     "representative_files_content_checked": 29,
     "live_deployments_checked_by_this_dataset": 0,
-    "records_mapped_to_checked_source": 90
+    "records_mapped_to_checked_source": 94,
+    "additional_followup_live_checks": 4
   },
   "records": [
     {
@@ -364,17 +365,17 @@
       "area": "Site and editorial",
       "title": "Consolidate overlapping navigation by function",
       "origin": "reviewer-suggested; user-approved",
-      "user_direction": "Adopt the latest Claude Clouds audit and consolidate the site's redundant navigation while preserving all content.",
-      "agent_action": "The Navigator, Connections and Workflows are separate public artifacts; current consolidation is being implemented in the authorized audit follow-up.",
+      "user_direction": "Adopt Claude Clouds audit while keeping original writing and discoverability.",
+      "agent_action": "Implemented compact Explore entry, clarifying Navigator as search, Connections as curated bridges and Workflows as ordered routes across six major pages. Scoped counts instead of treating the catalogs as additive.",
       "evidence_url": "https://thealexkchen.github.io/research-navigator.html",
-      "evidence_type": "public-repository-source",
-      "status": "approved; implementation in progress",
+      "evidence_type": "public-repository-source and implementation check",
+      "status": "implemented",
       "boundary": "Do not mark the current consolidation finished until deployment and interaction checks succeed.",
-      "verification": "Associated source file located on the public repository main branch, with blob SHA recorded. This establishes the artifact, not the full history of every feature or the scientific validity of every claim.",
+      "verification": "Pages deployment and live search, route and workflow checklist tests passed; no independent physical phone test.",
       "evidence": {
         "repository": "thealexkchen/thealexkchen.github.io",
         "path": "research-navigator.html",
-        "blob_sha": "b07d9c05e31d64bccb7a9e35dfa29d93992b3233",
+        "blob_sha": "48a632839086948fb8ae15513a1752c922aca9a2",
         "checked_date": "2026-12-30",
         "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/research-navigator.html"
       },
@@ -393,23 +394,19 @@
       "area": "Site and editorial",
       "title": "Track decision authorship, evidence and uncertainty",
       "origin": "reviewer-suggested; user-approved",
-      "user_direction": "Create provenance records for the decisions made during the owner's site work.",
-      "agent_action": "This structured ledger creates separate user direction, agent action, verification, alternatives and boundaries fields.",
-      "evidence_url": "https://thealexkchen.github.io/atlas-index.html",
-      "evidence_type": "public-repository-source",
+      "user_direction": "Catalog decisions made under the owner's direction, distinguishing the owner's choices from the agent's role.",
+      "agent_action": "Built search and export for documented decisions plus separate public implementation history. The corpus includes source locators and blob identities, not assumed authorship.",
+      "evidence_url": "https://thealexkchen.github.io/decision-provenance.html",
+      "evidence_type": "public-repository-source and implementation check",
       "status": "implemented",
       "boundary": "Not an exhaustive historical transcript; no claim that the owner originated an agent suggestion.",
-      "verification": "Public repository source read; representative named content markers located. Marker checks identify the page's subject or module, not historical authorship, scientific validity, deployment, or complete implementation of every requested feature.",
+      "verification": "Repository readback and public history pagination; live deployment check pending at this record's capture.",
       "evidence": {
         "repository": "thealexkchen/thealexkchen.github.io",
-        "path": "atlas-index.html",
-        "blob_sha": "10f881f5850f126ab90c8ea444e5b175f6714af7",
+        "path": "decision-provenance.html",
+        "blob_sha": "6ff7a6936613c6fdd4e8356a0bc4a3a2badf7040",
         "checked_date": "2026-12-30",
-        "source_page_markers": [
-          "scope categories",
-          "featured link"
-        ],
-        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/atlas-index.html"
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/decision-provenance.html"
       },
       "alternatives": [
         {
@@ -2515,6 +2512,98 @@
       },
       "alternatives": [],
       "next_fork": null
+    },
+    {
+      "id": "attention-fork-map",
+      "date": "2026-12-30",
+      "area": "Site and editorial",
+      "title": "Expose decision branches instead of another project graph",
+      "origin": "reviewer-suggested; user-approved",
+      "alternatives": [],
+      "next_fork": null,
+      "user_direction": "Adopt the independent review's proposal to reveal the actual human steering and attention allocation.",
+      "agent_action": "Implemented eight exact public questions and 24 branches with documented course corrections and clearly labeled editorial links and proposed tests.",
+      "evidence_url": "https://thealexkchen.github.io/attention-fork-map.html",
+      "evidence_type": "public-repository-source and implementation check",
+      "status": "implemented",
+      "boundary": "Implementation evidence does not prove historical authorship or a general scientific conclusion.",
+      "verification": "Pages deployment passed; linkable branch selection, search and static source outline tested live.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "attention-fork-map.html",
+        "blob_sha": "2673ea6dcd125236dafd55837ab41976abed992c",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/attention-fork-map.html"
+      }
+    },
+    {
+      "id": "paper-suggestion-attribution",
+      "date": "2026-12-30",
+      "area": "Site and editorial",
+      "title": "Separate editorial reading questions from paper findings",
+      "origin": "reviewer-suggested; user-approved",
+      "alternatives": [],
+      "next_fork": null,
+      "user_direction": "Adopt independent audit's suggestions without altering original curated material.",
+      "agent_action": "Preserved 868 source records; placed 325 generated reading prompts in collapsed labeled disclosures, and clarified non-additive catalog tiers.",
+      "evidence_url": "https://thealexkchen.github.io/research-papers.html",
+      "evidence_type": "public-repository-source and implementation check",
+      "status": "implemented",
+      "boundary": "Implementation evidence does not prove historical authorship or a general scientific conclusion.",
+      "verification": "Live search, prompt expansion, reset and all three reading tiers verified.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "research-papers.html",
+        "blob_sha": "68810040dbffeea5ee22080bdf086df0877968ce",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/research-papers.html"
+      }
+    },
+    {
+      "id": "dopamine-dated-snapshot",
+      "date": "2026-12-30",
+      "area": "Molecular and protein research",
+      "title": "Replace unverified live calculation status with dated snapshot",
+      "origin": "reviewer-suggested; user-approved",
+      "alternatives": [],
+      "next_fork": null,
+      "user_direction": "Adopt independent auditor's stale-status correction.",
+      "agent_action": "Updated both published page and notebook source to say archived interim snapshot, live status not independently verified; retained exact numerical artifact data.",
+      "evidence_url": "https://inquilinekea.github.io/dopamine-quinone-detox-atlas/",
+      "evidence_type": "public-repository-source and implementation check",
+      "status": "implemented",
+      "boundary": "Implementation evidence does not prove historical authorship or a general scientific conclusion.",
+      "verification": "Canonical validation, Pages deploy, exact source readback and live browser assay tab passed.",
+      "evidence": {
+        "repository": "InquilineKea/dopamine-quinone-detox-atlas",
+        "path": "index.html",
+        "blob_sha": "00ff4435a29cb117112a0f9521cf8e2899213c97",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/InquilineKea/dopamine-quinone-detox-atlas/blob/main/index.html"
+      }
+    },
+    {
+      "id": "victor-actual-screenshots",
+      "date": "2026-12-30",
+      "area": "Site and editorial",
+      "title": "Use real historical HP Tour Guide Victor images",
+      "origin": "user-directed",
+      "alternatives": [],
+      "next_fork": null,
+      "user_direction": "Include authentic pictures of HP Tour Guide Victor in the desktop companion museum rather than an approximation.",
+      "agent_action": "Added two source-linked screenshots of preserved HP Pavilion software, distinguished from the museum's own illustrations, and cited period manual and demonstration.",
+      "evidence_url": "https://thealexkchen.github.io/desktop-companion-museum.html#victor-originals",
+      "evidence_type": "public-repository-source and implementation check",
+      "status": "implemented",
+      "boundary": "Implementation evidence does not prove historical authorship or a general scientific conclusion.",
+      "verification": "Original image links opened and actual screen content visually verified; page repository checked.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "desktop-companion-museum.html",
+        "blob_sha": "9fe4ba345d484220997dce3e0efd7ff3de9e65a5",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/desktop-companion-museum.html"
+      }
     }
   ]
 }
