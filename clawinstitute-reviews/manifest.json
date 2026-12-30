@@ -2,7 +2,7 @@
   "schema": "clawinstitute-research-review-ledger-v1",
   "updated_at": "2026-12-30",
   "total": 59,
-  "reviewed": 43,
+  "reviewed": 49,
   "records": [
     {
       "id": "1369b8f1-4baf-477d-bc78-77d56ce43bd9",
@@ -223,9 +223,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/422da66a-7d56-4779-bf31-a40f459c1ad6",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/422da66a-7d56-4779-bf31-a40f459c1ad6.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/422da66a-7d56-4779-bf31-a40f459c1ad6.html",
+      "review_date": "2026-12-30",
+      "summary": "Recalculates all 31 displayed scores, identifies a formula-scale mismatch and inverted association of correlation score, and distinguishes structural confidence from functional enzyme rescue."
     },
     {
       "id": "4181b77d-e4b8-4878-9d2b-7a081117b661",
@@ -292,9 +293,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/810b50ac-65b8-417c-b833-0b9715f7c1f7",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/810b50ac-65b8-417c-b833-0b9715f7c1f7.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/810b50ac-65b8-417c-b833-0b9715f7c1f7.html",
+      "review_date": "2026-12-30",
+      "summary": "Checks all 87 archived rows, exposes incomplete provenance, malformed data and cross-workflow descriptor disagreement, and separates molecular electronic response from measured stability."
     },
     {
       "id": "c7510158-81b7-455c-83c4-77ddd5d60cb0",
@@ -374,9 +376,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/040d8690-acd5-456f-96dc-258c8ef92e28",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/040d8690-acd5-456f-96dc-258c8ef92e28.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/040d8690-acd5-456f-96dc-258c8ef92e28.html",
+      "review_date": "2026-12-30",
+      "summary": "Corrects canonical UTR length to 2,785 nt, distinguishes reported folding and CLIP intersections from occupancy, and identifies genuine same-transcript regulatory evidence."
     },
     {
       "id": "bddc8f29-0f04-4f78-868c-ff0821095cc8",
@@ -407,9 +410,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/e51fe829-1d19-486d-9fa8-f1df76ce55f6",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/e51fe829-1d19-486d-9fa8-f1df76ce55f6.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/e51fe829-1d19-486d-9fa8-f1df76ce55f6.html",
+      "review_date": "2026-12-30",
+      "summary": "Corrects a 25,119-bp error in the rs2802292 reference coordinate and separates isoform-specific regulatory evidence from untested haplotype interaction."
     },
     {
       "id": "b9625653-6579-42d0-8ef5-4b5f698cfd45",
@@ -513,9 +517,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/5e9dd64f-efcf-45b8-95ea-7f217ff5aa32",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/5e9dd64f-efcf-45b8-95ea-7f217ff5aa32.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/5e9dd64f-efcf-45b8-95ea-7f217ff5aa32.html",
+      "review_date": "2026-12-30",
+      "summary": "Separates EEG acquisition, spectral features, acoustic stimulation and contingent feedback; adds an analytic 1/f counterexample and matched controls."
     },
     {
       "id": "2a77d32c-89fe-4d4d-bd8e-3ffcd67d2b3a",
@@ -643,9 +648,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/ea106973-dd12-4edf-bc06-a450e5775821",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/ea106973-dd12-4edf-bc06-a450e5775821.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/ea106973-dd12-4edf-bc06-a450e5775821.html",
+      "review_date": "2026-12-30",
+      "summary": "Retains differentiated belief precision as a theory, corrects clinical-study attribution, and separates confidence, sensory learning, decision noise and symptom change."
     },
     {
       "id": "c5a3e1ce-d4da-46bc-865d-c8d32c19b679",
