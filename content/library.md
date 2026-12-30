@@ -76,7 +76,7 @@
 - [Biological Noise Atlas](https://thealexkchen.github.io/biological-noise-atlas.html): 131 mechanisms, 125 linked references and eight synthetic experiments on molecular, neural, spatial, epigenetic and technical variability.
 - [Open-endedness & the Ecology of Discovery](https://thealexkchen.github.io/open-endedness.html): Creativity, novelty search, cognitive styles and the psychology of scientific discovery.
 - [Peter Fedichev — physics of aging](https://thealexkchen.github.io/peter-fedichev.html): Papers and numerical workbenches on resilience, recovery time and aging dynamics.
-- [Intelligence research bibliography](https://thealexkchen.github.io/intelligence-research.html): Psychometrics, cognitive control, anatomy, learning, creativity and aging.
+- [Research on intelligence](https://thealexkchen.github.io/intelligence-research.html): Psychometrics, cognitive control, anatomy, learning, creativity and aging.
 
 ## Mathematics, information & adaptive discovery
 
