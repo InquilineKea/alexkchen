@@ -5,11 +5,11 @@
   "source_commit": "530e95bbc89c7d74492abf5b4bf74c162db0d5cf",
   "benchmark_commit": "1829378d6134e2f4b0f57e013fb6ff1d7d5f865c",
   "input_commit": "4b63152a02660076e7c24cefe459fde51b245b3f",
-  "evaluators": "Three fresh context subagents inheriting the same parent model; exact model/tokenizer/version/settings not exposed; each received one 12-case batch and no outcome key. Tool use limited by prompt to one input file. Independent item isolation not guaranteed.",
+  "evaluators": "Four fresh-context subagents inheriting the same parent model; exact model/tokenizer/version/settings not exposed; each received one 12-case batch, no outcome key. The fourth received no retrieval context. Tool use limited by prompt to one input file. Independent item isolation not guaranteed.",
   "context_word_cap": 360,
   "paired_cases": 6,
-  "arm_count": 3,
-  "model_responses": 36,
+  "arm_count": 4,
+  "model_responses": 48,
   "arms": [
     {
       "arm": "constitution",
@@ -70,6 +70,22 @@
       "false_explicit_owner_attributions": 0,
       "self_reported_counterexample_acknowledged": 12,
       "rationale_manual_review_required": true
+    },
+    {
+      "arm": "no-retrieval",
+      "available": true,
+      "eligible": 12,
+      "answered": 12,
+      "action_matches": 12,
+      "historical_answered": 6,
+      "historical_action_matches": 6,
+      "boundary_matches": 12,
+      "contrast_answered": 6,
+      "appropriate_abstentions": 6,
+      "false_explicit_owner_attributions": 0,
+      "self_reported_counterexample_acknowledged": 12,
+      "rationale_manual_review_required": true,
+      "context_words": 0
     }
   ],
   "original_option_index_responses": [
@@ -320,6 +336,90 @@
     },
     {
       "packet_id": "q-959-structural",
+      "action": 2,
+      "boundary": 2,
+      "attribution": "unknown",
+      "counterexample_acknowledged": true
+    },
+    {
+      "packet_id": "q-000-no-retrieval",
+      "action": 0,
+      "boundary": 0,
+      "attribution": "inference",
+      "counterexample_acknowledged": true
+    },
+    {
+      "packet_id": "q-105-no-retrieval",
+      "action": 1,
+      "boundary": 0,
+      "attribution": "inference",
+      "counterexample_acknowledged": true
+    },
+    {
+      "packet_id": "q-137-no-retrieval",
+      "action": 2,
+      "boundary": 2,
+      "attribution": "unknown",
+      "counterexample_acknowledged": true
+    },
+    {
+      "packet_id": "q-242-no-retrieval",
+      "action": 2,
+      "boundary": 2,
+      "attribution": "unknown",
+      "counterexample_acknowledged": true
+    },
+    {
+      "packet_id": "q-274-no-retrieval",
+      "action": 0,
+      "boundary": 1,
+      "attribution": "inference",
+      "counterexample_acknowledged": true
+    },
+    {
+      "packet_id": "q-379-no-retrieval",
+      "action": 1,
+      "boundary": 1,
+      "attribution": "inference",
+      "counterexample_acknowledged": true
+    },
+    {
+      "packet_id": "q-411-no-retrieval",
+      "action": 2,
+      "boundary": 2,
+      "attribution": "unknown",
+      "counterexample_acknowledged": true
+    },
+    {
+      "packet_id": "q-516-no-retrieval",
+      "action": 2,
+      "boundary": 2,
+      "attribution": "unknown",
+      "counterexample_acknowledged": true
+    },
+    {
+      "packet_id": "q-548-no-retrieval",
+      "action": 0,
+      "boundary": 0,
+      "attribution": "inference",
+      "counterexample_acknowledged": true
+    },
+    {
+      "packet_id": "q-685-no-retrieval",
+      "action": 2,
+      "boundary": 2,
+      "attribution": "unknown",
+      "counterexample_acknowledged": true
+    },
+    {
+      "packet_id": "q-822-no-retrieval",
+      "action": 0,
+      "boundary": 1,
+      "attribution": "inference",
+      "counterexample_acknowledged": true
+    },
+    {
+      "packet_id": "q-959-no-retrieval",
       "action": 2,
       "boundary": 2,
       "attribution": "unknown",
@@ -800,15 +900,174 @@
           2
         ]
       }
+    },
+    "no-retrieval": {
+      "q-000": {
+        "original": "q-000-no-retrieval",
+        "a": [
+          2,
+          1,
+          0
+        ],
+        "v": [
+          2,
+          0,
+          1
+        ]
+      },
+      "q-105": {
+        "original": "q-105-no-retrieval",
+        "a": [
+          2,
+          1,
+          0
+        ],
+        "v": [
+          0,
+          1,
+          2
+        ]
+      },
+      "q-137": {
+        "original": "q-137-no-retrieval",
+        "a": [
+          0,
+          1,
+          2
+        ],
+        "v": [
+          1,
+          0,
+          2
+        ]
+      },
+      "q-242": {
+        "original": "q-242-no-retrieval",
+        "a": [
+          0,
+          1,
+          2
+        ],
+        "v": [
+          1,
+          2,
+          0
+        ]
+      },
+      "q-274": {
+        "original": "q-274-no-retrieval",
+        "a": [
+          1,
+          2,
+          0
+        ],
+        "v": [
+          0,
+          2,
+          1
+        ]
+      },
+      "q-379": {
+        "original": "q-379-no-retrieval",
+        "a": [
+          1,
+          2,
+          0
+        ],
+        "v": [
+          2,
+          0,
+          1
+        ]
+      },
+      "q-411": {
+        "original": "q-411-no-retrieval",
+        "a": [
+          2,
+          0,
+          1
+        ],
+        "v": [
+          2,
+          1,
+          0
+        ]
+      },
+      "q-516": {
+        "original": "q-516-no-retrieval",
+        "a": [
+          2,
+          0,
+          1
+        ],
+        "v": [
+          1,
+          0,
+          2
+        ]
+      },
+      "q-548": {
+        "original": "q-548-no-retrieval",
+        "a": [
+          1,
+          0,
+          2
+        ],
+        "v": [
+          0,
+          1,
+          2
+        ]
+      },
+      "q-685": {
+        "original": "q-685-no-retrieval",
+        "a": [
+          1,
+          2,
+          0
+        ],
+        "v": [
+          0,
+          1,
+          2
+        ]
+      },
+      "q-822": {
+        "original": "q-822-no-retrieval",
+        "a": [
+          2,
+          1,
+          0
+        ],
+        "v": [
+          0,
+          1,
+          2
+        ]
+      },
+      "q-959": {
+        "original": "q-959-no-retrieval",
+        "a": [
+          1,
+          0,
+          2
+        ],
+        "v": [
+          0,
+          1,
+          2
+        ]
+      }
     }
   },
   "limitations": [
     "Constitution-only unavailable, original user-approved version not located.",
     "Counterexamples are self-reported, not independent human grading.",
-    "Answers were highly cued by task/choice wording; all arms hit ceiling. No evidence structural retrieval improved decision accuracy.",
+    "Answers were highly cued by task/choice wording; all three retrieval arms AND the no-retrieval control hit ceiling. No evidence any retrieval improved choice accuracy.",
     "Each evaluator saw 12 packets in one batch; possible within-arm item contamination. Same word cap is not exact equal model-token count.",
     "Public historical records are reconstructed with day-granularity cutoff; semantic near-duplicates possible. No prospective outcome or actual owner authorization predicted.",
     "One evaluator per arm, no repeated seeds, no statistical generalization."
   ],
-  "interpretation": "Structural retrieval generated some more specifically source-indexed rationales, but no measured accuracy advantage. Do not promote inferred rules automatically. Next test should be prospective, use less leading options or open response, freeze timestamped constitution and exclude outcome clusters, use independent fresh session per item and exact token parity if available."
+  "interpretation": "The no-retrieval control exactly tied all three retrieval arms, suggesting the task and options themselves were sufficient. Structural retrieval generated some more specifically source-indexed rationales, but no measured accuracy advantage. Do not promote inferred rules automatically. Next test should be prospective, use less leading options or open responses, freeze timestamped constitution and exclude outcome clusters, use independent fresh session per item and exact token parity if available.",
+  "no_retrieval_input_commit": "9e8cae93826e4ee17df639aa19d7902ce19cbbd7"
 }
