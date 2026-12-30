@@ -19,7 +19,7 @@
 - [Microplastics Atlas — environmental and human evidence](https://thealexkchen.github.io/microplastics-atlas.html)
 - [Adductome Atlas — Molecular Damage Encyclopedia](https://inquilinekea.github.io/bioadductomics-atlas/)
 - [Extracellular Vesicles Atlas](https://inquilinekea.github.io/ev-atlas/)
-- [Human Cortical Neurons & Intelligence](https://inquilinekea.github.io/genes-encoding-brain-proteins/)
+- [Genetics of Intelligence and Neuronal Complexity](https://inquilinekea.github.io/intelligence-neuronal-complexity-atlas/)
 - [Mitochondrial Atlas](https://thealexkchen.github.io/mitochondrial-atlas.html)
 
 - [Favorite Questions on Quora — historical archive](https://thealexkchen.github.io/quora-favorite-questions.html)
@@ -78,7 +78,7 @@
 
 ## Cortical function, neurons & brain preservation
 
-- [Human Cortical Neurons & Intelligence](https://inquilinekea.github.io/genes-encoding-brain-proteins/): Structure, physiology, molecular genetics and public human cortical-neuron evidence.
+- [Genetics of Intelligence and Neuronal Complexity](https://inquilinekea.github.io/intelligence-neuronal-complexity-atlas/): Structure, physiology, molecular genetics and public human cortical-neuron evidence.
 - [Fine-Grain Neuron Morphology Explorer](https://thealexkchen.github.io/neuron-morphology-explorer.html): Real 3D dendritic reconstructions of striatal and midbrain neurons, with a separate human bipolar-disorder evidence module.
 - [Neuronal Spike Sorting & Firing Patterns](https://thealexkchen.github.io/neuron-spike-sorting.html): Actual hippocampal spike timing, rotatable reconstructions and labeled synthetic experiments.
 - [Dendrite & Spine Remodeling Atlas](https://thealexkchen.github.io/dendrite-spine-atlas.html): Experimental morphology, spine remodeling and SARM1 evidence.

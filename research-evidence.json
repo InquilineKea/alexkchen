@@ -84,7 +84,7 @@
     "question": "Is the observed association general across both hemispheres?",
     "interpret": "The later cohort reported a stronger left temporal association. The same article includes fully reconstructed examples from subjects with lower and higher verbal scores.",
     "limit": "Small neurosurgical cohorts, differing n; contrasting two R² values is not an interaction significance test, and no individual intelligence estimate follows.",
-    "source": "https://inquilinekea.github.io/genes-encoding-brain-proteins/human-neurons.html",
+    "source": "https://inquilinekea.github.io/intelligence-neuronal-complexity-atlas/human-neurons.html",
     "sourceTitle": "Original neuron figures and hemisphere data",
     "scale": "bounded"
   },

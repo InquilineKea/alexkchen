@@ -363,9 +363,9 @@
       "id": "proteins",
       "track": "neural",
       "title": "Trace a receptor to its physical complex",
-      "project": "Brain Protein Atlas",
-      "url": "https://inquilinekea.github.io/genes-encoding-brain-proteins/network.html?gene=GRIN2B&target=GRIN1",
-      "source": "https://inquilinekea.github.io/genes-encoding-brain-proteins/",
+      "project": "Genetics of Intelligence and Neuronal Complexity",
+      "url": "https://inquilinekea.github.io/intelligence-neuronal-complexity-atlas/network.html?gene=GRIN2B&target=GRIN1",
+      "source": "https://inquilinekea.github.io/intelligence-neuronal-complexity-atlas/",
       "kind": "Curated molecular annotations",
       "time": "5 min",
       "steps": [
