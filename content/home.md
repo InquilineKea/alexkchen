@@ -38,6 +38,7 @@ My core belief is that improving the human brain (by reducing all the “dumb fa
 ## Research reviews and writing
 
 - [Micro- and Nanoplastics Atlas](https://thealexkchen.github.io/microplastics-atlas.html)
+- [Biological Noise Atlas — molecular, neural and epigenetic variability](https://thealexkchen.github.io/biological-noise-atlas.html)
 - [Extracellular vesicles (EV Atlas & evidence reviews)](https://inquilinekea.github.io/ev-atlas/)
 - [Cognitive decline and brain preservation](https://thealexkchen.github.io/cognitive-decline.html)
 - [Intelligence research bibliography](https://thealexkchen.github.io/intelligence-research.html)
