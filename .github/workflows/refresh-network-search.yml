@@ -10,6 +10,7 @@ on:
       - 'scripts/refresh-network-search.py'
       - 'scripts/network-search-exclusions.json'
       - 'scripts/test-network-search.py'
+      - 'data/network-search/manifest.json'
 
 permissions:
   contents: write
