@@ -54,7 +54,7 @@ let seed=280196;
 function rand(s){let x=s>>>0||1;return ()=>{x^=x<<13;x^=x>>>17;x^=x<<5;return (x>>>0)/4294967296}}
 function generate(kind,n,s){const r=rand(s), x=[];for(let i=0;i<n;i++){if(kind===0||i===0||kind===1&&i<3){x.push(r()<.5?1:0)}else if(kind===1){const want=x[i-1]^x[i-2]^x[i-3];x.push(r()<.94?want:1-want)}else{x.push(r()<.98?1-x[i-1]:x[i-1])}}return x}
 function context(x,i,k){let c=0;for(let j=i-k;j<i;j++)c=(c<<1)|x[j];return c}
-function fit(kind,k,train,test,n){const m=1<<k; const counts=Array.from({length:m},(_,c)=>kind===2&&k>0?(c&1?[49,1]:[1,49]):[1,1]);const warm=Math.max(k,3);const curve=[];
+function fit(kind,k,train,test,n){const m=1<<k; const counts=Array.from({length:m},(_,c)=>kind===2&&k>0?(c&1?[49,1]:[1,49]):[1,1]);const warm=6;const curve=[];
 function heldout(){let total=0;for(let i=warm;i<test.length;i++){let v=counts[context(test,i,k)];total-=Math.log2(v[test[i]]/(v[0]+v[1]))}return total/(test.length-warm)}
 let targets=[0];for(let i=8;i<n;i*=2)targets.push(i);if(targets[targets.length-1]!==n)targets.push(n);let used=0;for(const t of targets){while(used<t){const i=used+warm;counts[context(train,i,k)][train[i]]++;used++}curve.push([t,heldout()])}return {curve,first:curve[0][1],final:curve[curve.length-1][1],used}}
 function update(){const k=+$('memory').value,n=2**(+$('observations').value);$('memoryValue').textContent=k;$('obsValue').textContent=n.toLocaleString('en-US');$('contextCount').textContent=(1<<k)+' context'+((1<<k)>1?'s':'');let data=names.map((v,j)=>{let train=generate(j,2054,seed+10007*j),test=generate(j,1030,seed+10007*j+9283);return {...fit(j,k,train,test,n),sequence:train.slice(6,78).join('')}});
