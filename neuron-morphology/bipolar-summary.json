@@ -4,7 +4,7 @@
     "firing": "Stern et al., Molecular Psychiatry 2018 doi:10.1038/mp.2016.260, Fig. 2d/f and Results",
     "spheroid": "Osete et al., Molecular Psychiatry 2023 doi:10.1038/s41380-023-01944-0, Fig. 3d/e caption"
   },
-  "provenance": "Exact reported group summaries from primary publication text; no individual SWC reconstructions or raw waveforms. Some errors are simply reported plus/minus terms, not a confidence interval. Morphology error is expressly SD. All comparisons concern the stated preparations, not personal diagnosis.",
+  "provenance": "Exact reported group summaries from primary publication text; no individual SWC reconstructions or raw waveforms. Some errors are simply reported plus/minus terms, not a confidence interval. Morphology error is expressly SD; Osete electrophysiology methods specify SEM. All comparisons concern the stated preparations, not personal diagnosis.",
   "morph": {
     "length": {
       "name": "Mean basal dendrite length",
@@ -154,7 +154,7 @@
       "name": "Changes in threshold for peak whole-cell current",
       "unit": "mV",
       "precision": 2,
-      "err": "reported ±",
+      "err": "SEM",
       "source": "Osete 2023 Fig. 3e",
       "category": [
         "BD − control",
@@ -182,7 +182,7 @@
       "name": "Change in maximum evoked whole-cell current",
       "unit": "pA",
       "precision": 2,
-      "err": "reported ±",
+      "err": "SEM",
       "source": "Osete 2023 Fig. 3d",
       "category": [
         "BD + Li − BD",
