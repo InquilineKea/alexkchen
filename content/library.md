@@ -13,6 +13,8 @@
 
 ## Front shelf
 
+- [Original Notion notes](https://thealexkchen.github.io/notion-notes.html): The original public notes, including the six previously Notion-only core notes, and the existing note archive.
+
 - [Research Papers Atlas — papers I marked as salient](https://thealexkchen.github.io/research-papers.html): A searchable collection of papers I marked to myself as salient over the years, organized by field. Discussion, shared reading, saved citations and suggested context are kept distinct.
 
 - [Biological Noise Atlas — from molecular events to organized variation](https://thealexkchen.github.io/biological-noise-atlas.html)

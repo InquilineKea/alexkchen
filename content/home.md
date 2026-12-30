@@ -56,10 +56,10 @@ My core belief is that improving the human brain (by reducing all the “dumb fa
 
 ## Books and index links
 
-[📚 My favorite books](https://www.alexkchen.com/Historical-Favorite-Books-Google-Books-3f9633681625814d863fd4645331f223) · [Google Books original](https://books.google.com/books?hl=en&as_coll=0&num=10&uid=109982067040770166048)| [Notes Index — Topics, Questions & Connections](https://www.alexkchen.com/3c263368162581a79b73d51f7bafd478)
+[📚 My favorite books](https://thealexkchen.github.io/notes/historical-favorite-books-google-books) · [Google Books original](https://books.google.com/books?hl=en&as_coll=0&num=10&uid=109982067040770166048)| [Notes Index — Topics, Questions & Connections](https://thealexkchen.github.io/notion-notes/notes-index.html)
 
 [Research Connections](https://thealexkchen.github.io/research-connections.html) · [Research Navigator](https://thealexkchen.github.io/research-navigator.html)
 
 ## From my question archive
 
-[Full question archive](https://www.alexkchen.com/32463368162580a3aaa6e661f99d987e) · [Themes from five years of Quora questions — browsable reader](https://thealexkchen.github.io/ai-epistemics-complexity.html) · [Browse all 1,107 original questions](https://thealexkchen.github.io/quora-question-corpus.html)
+[Full question archive](https://thealexkchen.github.io/notes/full-question-archive) · [Themes from five years of Quora questions — browsable reader](https://thealexkchen.github.io/ai-epistemics-complexity.html) · [Browse all 1,107 original questions](https://thealexkchen.github.io/quora-question-corpus.html)

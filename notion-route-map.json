@@ -1,0 +1,754 @@
+{
+  "version": 1,
+  "records": [
+    {
+      "id": "23e63368162580c8b1c1cbf9ad77275f",
+      "title": "Books",
+      "target": "/notes/books",
+      "source": "https://www.alexkchen.com/23e63368162580c8b1c1cbf9ad77275f",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "23963368162580ec9671daa2bd465b74",
+      "title": "Communities",
+      "target": "/notes/communities",
+      "source": "https://www.alexkchen.com/23963368162580ec9671daa2bd465b74",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "32463368162580a3aaa6e661f99d987e",
+      "title": "Full question archive",
+      "target": "/notes/full-question-archive",
+      "source": "https://www.alexkchen.com/32463368162580a3aaa6e661f99d987e",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "3f9633681625814d863fd4645331f223",
+      "title": "Historical Favorite Books — Google Books",
+      "target": "/notes/historical-favorite-books-google-books",
+      "source": "https://www.alexkchen.com/3f9633681625814d863fd4645331f223",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "239633681625806abf26f10df5e3bce6",
+      "title": "Names I really like",
+      "target": "/notes/names-i-really-like",
+      "source": "https://www.alexkchen.com/239633681625806abf26f10df5e3bce6",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "24563368162580a688a6f19da09c8aef",
+      "title": "Questions to ask ANYONE",
+      "target": "/notes/questions-to-ask-anyone",
+      "source": "https://www.alexkchen.com/24563368162580a688a6f19da09c8aef",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "24063368162580c2a828d82df63c0bfc",
+      "title": "Purity/Noise",
+      "target": "/notes/purity-noise",
+      "source": "https://www.alexkchen.com/24063368162580c2a828d82df63c0bfc",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "299633681625809eb11aeabef0b9b993",
+      "title": "rationalism",
+      "target": "/notes/rationalism",
+      "source": "https://www.alexkchen.com/299633681625809eb11aeabef0b9b993",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "3f863368162581feafa7d06e7d0f96b5",
+      "title": "Selective Resonance: A History of Sparsity, Harmonics, Koopman & Pseudospectra",
+      "target": "/notes/selective-resonance-a-history-of-sparsity",
+      "source": "https://www.alexkchen.com/3f863368162581feafa7d06e7d0f96b5",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "24063368162580aaabb4e7d59ff06a31",
+      "title": "Sparsity",
+      "target": "/notes/sparsity",
+      "source": "https://www.alexkchen.com/24063368162580aaabb4e7d59ff06a31",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "2c763368162580858e04cbccf9683b38",
+      "title": "adductomics",
+      "target": "/notes/adductomics",
+      "source": "https://www.alexkchen.com/2c763368162580858e04cbccf9683b38",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "33063368162580c3a06cf16d14ae45a6",
+      "title": "agent swarms",
+      "target": "/notes/agent-swarms",
+      "source": "https://www.alexkchen.com/33063368162580c3a06cf16d14ae45a6",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "32863368162580d3b134cdf0be4f5111",
+      "title": "AI",
+      "target": "/notes/ai",
+      "source": "https://www.alexkchen.com/32863368162580d3b134cdf0be4f5111",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "33b633681625805d9b28f32999a53e4f",
+      "title": "AI alignment",
+      "target": "/notes/ai-alignment",
+      "source": "https://www.alexkchen.com/33b633681625805d9b28f32999a53e4f",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "32563368162580778b65d93420ee3737",
+      "title": "AI/alignment wargaming sims",
+      "target": "/notes/ai-alignment-wargaming-sims",
+      "source": "https://www.alexkchen.com/32563368162580778b65d93420ee3737",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "327633681625809ba4faca84554ccd8d",
+      "title": "Ai validation",
+      "target": "/notes/ai-validation",
+      "source": "https://www.alexkchen.com/327633681625809ba4faca84554ccd8d",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "3ae63368162581ddb5e6d2564f17090a",
+      "title": "Alex K. Chen — Spectral Resonances, Unexpected Synergies & Champion Profile",
+      "target": "/notes/alex-k-chen-spectral-resonances-unexpected",
+      "source": "https://www.alexkchen.com/3ae63368162581ddb5e6d2564f17090a",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "2a36336816258046a06bdd685ca784be",
+      "title": "algorithmic game theory",
+      "target": "/notes/algorithmic-game-theory",
+      "source": "https://www.alexkchen.com/2a36336816258046a06bdd685ca784be",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "2ce63368162580bc9c17fea7e7c1e651",
+      "title": "awe",
+      "target": "/notes/awe",
+      "source": "https://www.alexkchen.com/2ce63368162580bc9c17fea7e7c1e651",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "2a2633681625806bbfaed3d4514dcacb",
+      "title": "biochemistry notes",
+      "target": "/notes/biochemistry-notes",
+      "source": "https://www.alexkchen.com/2a2633681625806bbfaed3d4514dcacb",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "376633681625808381ead34489e62cbf",
+      "title": "Bursts",
+      "target": "/notes/bursts",
+      "source": "https://www.alexkchen.com/376633681625808381ead34489e62cbf",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "2406336816258034bc81cc4db853af50",
+      "title": "chatgpt logs",
+      "target": "/notes/chatgpt-logs",
+      "source": "https://www.alexkchen.com/2406336816258034bc81cc4db853af50",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "2aa633681625809da502ee3767688968",
+      "title": "complex systems",
+      "target": "/notes/complex-systems",
+      "source": "https://www.alexkchen.com/2aa633681625809da502ee3767688968",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "3fc633681625813790bfc2208e5fea70",
+      "title": "Controlled Access to Possibility — Pseudospectra, Dimensionality, Aging & Intelligence",
+      "target": "/notes/controlled-access-to-possibility-pseudospectra",
+      "source": "https://www.alexkchen.com/3fc633681625813790bfc2208e5fea70",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "2a2633681625806487fafced3d3efabb",
+      "title": "convexity",
+      "target": "/notes/convexity",
+      "source": "https://www.alexkchen.com/2a2633681625806487fafced3d3efabb",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "2a36336816258033b610c912bec045fb",
+      "title": "curvature",
+      "target": "/notes/curvature",
+      "source": "https://www.alexkchen.com/2a36336816258033b610c912bec045fb",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "2ad63368162580cea450d3de2573a616",
+      "title": "dani bassett",
+      "target": "/notes/dani-bassett",
+      "source": "https://www.alexkchen.com/2ad63368162580cea450d3de2573a616",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "2ac6336816258061b9d7fa4c0caa787d",
+      "title": "data movement efficiency",
+      "target": "/notes/data-movement-efficiency",
+      "source": "https://www.alexkchen.com/2ac6336816258061b9d7fa4c0caa787d",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "3146336816258056aeacdbfb4de37c8f",
+      "title": "debt",
+      "target": "/notes/debt",
+      "source": "https://www.alexkchen.com/3146336816258056aeacdbfb4de37c8f",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "2a3633681625803b8fa1e89c50c7f0ad",
+      "title": "decision theory",
+      "target": "/notes/decision-theory",
+      "source": "https://www.alexkchen.com/2a3633681625803b8fa1e89c50c7f0ad",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "2a3633681625803e812ddd9295b9f1a5",
+      "title": "divergence types",
+      "target": "/notes/divergence-types",
+      "source": "https://www.alexkchen.com/2a3633681625803e812ddd9295b9f1a5",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "2b8633681625801fa5fbd1d1e7344443",
+      "title": "divergentthinking",
+      "target": "/notes/divergentthinking",
+      "source": "https://www.alexkchen.com/2b8633681625801fa5fbd1d1e7344443",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "2a363368162580e5a2d7ecd3c085b50c",
+      "title": "diversity",
+      "target": "/notes/diversity",
+      "source": "https://www.alexkchen.com/2a363368162580e5a2d7ecd3c085b50c",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "2ef633681625803391d8f624719213b2",
+      "title": "Dopamine",
+      "target": "/notes/dopamine",
+      "source": "https://www.alexkchen.com/2ef633681625803391d8f624719213b2",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "29a63368162580f594a2eb50474be7b3",
+      "title": "ECM stiffness",
+      "target": "/notes/ecm-stiffness",
+      "source": "https://www.alexkchen.com/29a63368162580f594a2eb50474be7b3",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "314633681625807b9b8dd93e2e8e5706",
+      "title": "edginess",
+      "target": "/notes/edginess",
+      "source": "https://www.alexkchen.com/314633681625807b9b8dd93e2e8e5706",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "2a3633681625800b8c23df8643e6705a",
+      "title": "Entropic Regularization",
+      "target": "/notes/entropic-regularization",
+      "source": "https://www.alexkchen.com/2a3633681625800b8c23df8643e6705a",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "26263368162580dfbdb9f2721d4f6ad4",
+      "title": "evolutionary phylogeny",
+      "target": "/notes/evolutionary-phylogeny",
+      "source": "https://www.alexkchen.com/26263368162580dfbdb9f2721d4f6ad4",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "2a8633681625805b9560f67f2b51250d",
+      "title": "Expressiveness",
+      "target": "/notes/expressiveness",
+      "source": "https://www.alexkchen.com/2a8633681625805b9560f67f2b51250d",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "29a6336816258006926ff7cdba0a9184",
+      "title": "Extracellular Vesicles/exosomes",
+      "target": "/notes/extracellular-vesicles-exosomes",
+      "source": "https://www.alexkchen.com/29a6336816258006926ff7cdba0a9184",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "2c763368162580ff8fb9d346a6e618c5",
+      "title": "flow matching",
+      "target": "/notes/flow-matching",
+      "source": "https://www.alexkchen.com/2c763368162580ff8fb9d346a6e618c5",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "25f63368162580e18113e9a5dfca6bb4",
+      "title": "formal verification",
+      "target": "/notes/formal-verification",
+      "source": "https://www.alexkchen.com/25f63368162580e18113e9a5dfca6bb4",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "2c46336816258031a1acec0d5ecdb100",
+      "title": "Genomics",
+      "target": "/notes/genomics",
+      "source": "https://www.alexkchen.com/2c46336816258031a1acec0d5ecdb100",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "2c063368162580469c42e5decffe7dac",
+      "title": "gracefulness",
+      "target": "/notes/gracefulness",
+      "source": "https://www.alexkchen.com/2c063368162580469c42e5decffe7dac",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "2a26336816258046b85afc8f637bc032",
+      "title": "grok output",
+      "target": "/notes/grok-output",
+      "source": "https://www.alexkchen.com/2a26336816258046b85afc8f637bc032",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "2ae63368162580ae93addd308097d524",
+      "title": "homologies",
+      "target": "/notes/homologies",
+      "source": "https://www.alexkchen.com/2ae63368162580ae93addd308097d524",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "33263368162580bd8a34d103535bfd29",
+      "title": "hyperagents",
+      "target": "/notes/hyperagents",
+      "source": "https://www.alexkchen.com/33263368162580bd8a34d103535bfd29",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "2ce63368162580bf8898db6e9eef8b1d",
+      "title": "IEGs",
+      "target": "/notes/iegs",
+      "source": "https://www.alexkchen.com/2ce63368162580bf8898db6e9eef8b1d",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "2a9633681625807ba44ed3b5fffb1342",
+      "title": "jsuarez",
+      "target": "/notes/jsuarez",
+      "source": "https://www.alexkchen.com/2a9633681625807ba44ed3b5fffb1342",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "27d63368162580d08a90cbdc8d942451",
+      "title": "Lighthaven",
+      "target": "/notes/lighthaven",
+      "source": "https://www.alexkchen.com/27d63368162580d08a90cbdc8d942451",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "330633681625800b9d74e92a8d762604",
+      "title": "Lisan al Gaib",
+      "target": "/notes/lisan-al-gaib",
+      "source": "https://www.alexkchen.com/330633681625800b9d74e92a8d762604",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "32463368162580ae901efe9389144f43",
+      "title": "LLMs",
+      "target": "/notes/llms",
+      "source": "https://www.alexkchen.com/32463368162580ae901efe9389144f43",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "2ce63368162580dba3c7dbb3aa5c22ab",
+      "title": "maximum diffusion RL",
+      "target": "/notes/maximum-diffusion-rl",
+      "source": "https://www.alexkchen.com/2ce63368162580dba3c7dbb3aa5c22ab",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "3fd63368162581f982d9c510c29cafa5",
+      "title": "Mechanics That Computes — Mussel Byssus, Kagome, MXenes, Tungsten & World-Model Breaks",
+      "target": "/notes/mechanics-that-computes-mussel-byssus-kagome",
+      "source": "https://www.alexkchen.com/3fd63368162581f982d9c510c29cafa5",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "3016336816258052b6d2ccb17da71a1c",
+      "title": "meditation",
+      "target": "/notes/meditation",
+      "source": "https://www.alexkchen.com/3016336816258052b6d2ccb17da71a1c",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "2a2633681625803bab74ef388d739fbc",
+      "title": "microbiome dynamics",
+      "target": "/notes/microbiome-dynamics",
+      "source": "https://www.alexkchen.com/2a2633681625803bab74ef388d739fbc",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "43f63368162581b09a10dfc4ab844d3f",
+      "title": "Microplastics Researcher Directory: Analytical Chemistry, Weathering, Databases & Exposomics",
+      "target": "/notes/microplastics-researcher-directory-analytical",
+      "source": "https://www.alexkchen.com/43f63368162581b09a10dfc4ab844d3f",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "2a8633681625800c9291cc56c185f7a8",
+      "title": "Multiscale",
+      "target": "/notes/multiscale",
+      "source": "https://www.alexkchen.com/2a8633681625800c9291cc56c185f7a8",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "2a9633681625804e87b7c1ad04eb203c",
+      "title": "multiscale",
+      "target": "/notes/multiscale-2",
+      "source": "https://www.alexkchen.com/2a9633681625804e87b7c1ad04eb203c",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "3146336816258060b86dfcfeda4c1f61",
+      "title": "MY NEW TWITTER",
+      "target": "/notes/my-new-twitter",
+      "source": "https://www.alexkchen.com/3146336816258060b86dfcfeda4c1f61",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "2f163368162580eb9fbfd66ae297821a",
+      "title": "neural decoding",
+      "target": "/notes/neural-decoding",
+      "source": "https://www.alexkchen.com/2f163368162580eb9fbfd66ae297821a",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "2a963368162580f9a087e6c951d136e4",
+      "title": "neural oscillators",
+      "target": "/notes/neural-oscillators",
+      "source": "https://www.alexkchen.com/2a963368162580f9a087e6c951d136e4",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "2bb63368162580f7a24dc9f0314d90ce",
+      "title": "Neuroplasticity",
+      "target": "/notes/neuroplasticity",
+      "source": "https://www.alexkchen.com/2bb63368162580f7a24dc9f0314d90ce",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "2a163368162580fdba3ae55360053683",
+      "title": "neuroscience",
+      "target": "/notes/neuroscience",
+      "source": "https://www.alexkchen.com/2a163368162580fdba3ae55360053683",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "298633681625800cb6a8fc4f2e729a73",
+      "title": "nutritional biochemistry",
+      "target": "/notes/nutritional-biochemistry",
+      "source": "https://www.alexkchen.com/298633681625800cb6a8fc4f2e729a73",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "2aa63368162580ad8a53e82b4bd5a11e",
+      "title": "optical pooled screening",
+      "target": "/notes/optical-pooled-screening",
+      "source": "https://www.alexkchen.com/2aa63368162580ad8a53e82b4bd5a11e",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "2ae63368162580f190f3ea88728b82e1",
+      "title": "optimal transport",
+      "target": "/notes/optimal-transport",
+      "source": "https://www.alexkchen.com/2ae63368162580f190f3ea88728b82e1",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "32563368162580759b29eefbd0c1e590",
+      "title": "Order vs index statistics",
+      "target": "/notes/order-vs-index-statistics",
+      "source": "https://www.alexkchen.com/32563368162580759b29eefbd0c1e590",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "2ad633681625803ea694e1b0c0bec015",
+      "title": "PGMs",
+      "target": "/notes/pgms",
+      "source": "https://www.alexkchen.com/2ad633681625803ea694e1b0c0bec015",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "30063368162580a8a983f78219af6d16",
+      "title": "PowerfulPaperTitles",
+      "target": "/notes/powerfulpapertitles",
+      "source": "https://www.alexkchen.com/30063368162580a8a983f78219af6d16",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "32563368162580e9a554cbbc7aa75aff",
+      "title": "Precision",
+      "target": "/notes/precision",
+      "source": "https://www.alexkchen.com/32563368162580e9a554cbbc7aa75aff",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "2f163368162580799eb1c05d47194fca",
+      "title": "precision neuroscience",
+      "target": "/notes/precision-neuroscience",
+      "source": "https://www.alexkchen.com/2f163368162580799eb1c05d47194fca",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "29d63368162580e78f49e587a0b9bb50",
+      "title": "random ML exploration",
+      "target": "/notes/random-ml-exploration",
+      "source": "https://www.alexkchen.com/29d63368162580e78f49e587a0b9bb50",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "2a2633681625805a8d8ecb68e96774bd",
+      "title": "random physics notes",
+      "target": "/notes/random-physics-notes",
+      "source": "https://www.alexkchen.com/2a2633681625805a8d8ecb68e96774bd",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "273633681625805ba6f0de34b4f009fa",
+      "title": "RL",
+      "target": "/notes/rl",
+      "source": "https://www.alexkchen.com/273633681625805ba6f0de34b4f009fa",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "2a363368162580f1b7d3df577f9bc1f8",
+      "title": "RL notes",
+      "target": "/notes/rl-notes",
+      "source": "https://www.alexkchen.com/2a363368162580f1b7d3df577f9bc1f8",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "2aa63368162580d29f49e19521134e7d",
+      "title": "Security",
+      "target": "/notes/security",
+      "source": "https://www.alexkchen.com/2aa63368162580d29f49e19521134e7d",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "36d63368162580c5a6f0c1f0360135ac",
+      "title": "shock/surprise",
+      "target": "/notes/shock-surprise",
+      "source": "https://www.alexkchen.com/36d63368162580c5a6f0c1f0360135ac",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "3516336816258076b48ff084a8a77159",
+      "title": "simalucra",
+      "target": "/notes/simalucra",
+      "source": "https://www.alexkchen.com/3516336816258076b48ff084a8a77159",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "2ae63368162580eabd77ec7cab943200",
+      "title": "simplicial complexes",
+      "target": "/notes/simplicial-complexes",
+      "source": "https://www.alexkchen.com/2ae63368162580eabd77ec7cab943200",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "242633681625806a8bb5cc8915164913",
+      "title": "sparsity and serendipity",
+      "target": "/notes/sparsity-and-serendipity",
+      "source": "https://www.alexkchen.com/242633681625806a8bb5cc8915164913",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "325633681625804b8e0ee2900e7881cb",
+      "title": "strange loops",
+      "target": "/notes/strange-loops",
+      "source": "https://www.alexkchen.com/325633681625804b8e0ee2900e7881cb",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "2f7633681625801daf98d38ca47fe9d5",
+      "title": "Straussianism",
+      "target": "/notes/straussianism",
+      "source": "https://www.alexkchen.com/2f7633681625801daf98d38ca47fe9d5",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "2a3633681625807abcb3ede9400fcf66",
+      "title": "super-speculative math",
+      "target": "/notes/super-speculative-math",
+      "source": "https://www.alexkchen.com/2a3633681625807abcb3ede9400fcf66",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "2a263368162580939fbae50f1652b33d",
+      "title": "Surprisal/Fisher Info/Curvature",
+      "target": "/notes/surprisal-fisher-info-curvature",
+      "source": "https://www.alexkchen.com/2a263368162580939fbae50f1652b33d",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "2a263368162580d48e1fd99c61865ebb",
+      "title": "tACS/tRNS",
+      "target": "/notes/tacs-trns",
+      "source": "https://www.alexkchen.com/2a263368162580d48e1fd99c61865ebb",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "2c063368162580dd99faf35cc93ece1c",
+      "title": "Taoism",
+      "target": "/notes/taoism",
+      "source": "https://www.alexkchen.com/2c063368162580dd99faf35cc93ece1c",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "2aa63368162580df96dde22500d3c4db",
+      "title": "Twitter",
+      "target": "/notes/twitter",
+      "source": "https://www.alexkchen.com/2aa63368162580df96dde22500d3c4db",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "2a86336816258092b6bae96c9fda56ef",
+      "title": "Unpredictability",
+      "target": "/notes/unpredictability",
+      "source": "https://www.alexkchen.com/2a86336816258092b6bae96c9fda56ef",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "2a36336816258057b85cd5ac52f065c4",
+      "title": "Wasserstein / optimal transport",
+      "target": "/notes/wasserstein-optimal-transport",
+      "source": "https://www.alexkchen.com/2a36336816258057b85cd5ac52f065c4",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "27163368162580fb98f8e6cba872f4cf",
+      "title": "working memory",
+      "target": "/notes/working-memory",
+      "source": "https://www.alexkchen.com/27163368162580fb98f8e6cba872f4cf",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "440633681625814baed1fdd6f9183f78",
+      "title": "High-Expressiveness People Atlas",
+      "target": "/notes/high-expressiveness-people-atlas",
+      "source": "https://app.notion.com/p/440633681625814baed1fdd6f9183f78",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "3f96336816258125a7c5e31f2bd679fb",
+      "title": "Selective Plasticity Under Multiscale Invariants: TTC, Emergence, Alignment & Material Computation",
+      "target": "/notes/selective-plasticity",
+      "source": "https://app.notion.com/p/3f96336816258125a7c5e31f2bd679fb",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "43463368162581f49542e89da140c9cb",
+      "title": "A Calculus of Morphogenetic Possibility: Koller, Pearl, Petri, Spivak, Edelman & Levin",
+      "target": "/notes/calculus-of-morphogenetic-possibility",
+      "source": "https://app.notion.com/p/43463368162581f49542e89da140c9cb",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "3fb6336816258148a702d0b9cc9f657e",
+      "title": "AI-scientist loops — orchestration questions & QD readiness",
+      "target": "/notes/ai-scientist-loops",
+      "source": "https://app.notion.com/p/3fb6336816258148a702d0b9cc9f657e",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "3fb63368162581e08d1df4acbab93710",
+      "title": "Why decentralization fits — compartmentalized modules and cross-platform computation",
+      "target": "/notes/why-decentralization-fits",
+      "source": "https://app.notion.com/p/3fb63368162581e08d1df4acbab93710",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "3fb6336816258109b572c314a6eb2413",
+      "title": "SAMPLE · Ontology-diversity flows: from blind spot to discriminating test",
+      "target": "/notes/ontology-diversity-flows",
+      "source": "https://app.notion.com/p/3fb6336816258109b572c314a6eb2413",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "429633681625819eb06bd80766f9a5bd",
+      "title": "Mathogenesis | The Grand Mathematical Atlas & Open-Ended Operator Evolution",
+      "target": "/notes/mathogenesis",
+      "source": "https://app.notion.com/p/429633681625819eb06bd80766f9a5bd",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "42b63368162581188953f60026c22f05",
+      "title": "Open-Ended Mathematics: Stanley × Clune × Mandelbrot × Ghrist × Papillon",
+      "target": "/notes/open-ended-mathematics",
+      "source": "https://app.notion.com/p/42b63368162581188953f60026c22f05",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "43563368162581e6ab8ee5f33c72afba",
+      "title": "GeroLean — Fedichev, Formal Gerophysics and Automated Aging Theory Discovery",
+      "target": "/notes/gerolean",
+      "source": "https://app.notion.com/p/43563368162581e6ab8ee5f33c72afba",
+      "kind": "existing public note copy"
+    },
+    {
+      "id": "3c263368162581a79b73d51f7bafd478",
+      "title": "Notes Index — Topics, Questions & Connections",
+      "target": "/notion-notes/notes-index.html",
+      "source": "https://www.alexkchen.com/3c263368162581a79b73d51f7bafd478",
+      "kind": "original public note snapshot"
+    },
+    {
+      "id": "23e63368162580bc850de431b86b4d54",
+      "title": "Interests (including things I am too interested in for my own good)",
+      "target": "/notion-notes/interests.html",
+      "source": "https://www.alexkchen.com/23e63368162580bc850de431b86b4d54",
+      "kind": "original public note snapshot"
+    },
+    {
+      "id": "3ef633681625813f9dece8ba8691ccf6",
+      "title": "ClawInstitute Post Index",
+      "target": "/notion-notes/clawinstitute-post-index.html",
+      "source": "https://www.alexkchen.com/3ef633681625813f9dece8ba8691ccf6",
+      "kind": "original public note snapshot"
+    },
+    {
+      "id": "334633681625802080a6e79019f986b8",
+      "title": "Robust Cyberdefense Requires Modeling Strange Loops",
+      "target": "/notion-notes/robust-cyberdefense-strange-loops.html",
+      "source": "https://www.alexkchen.com/334633681625802080a6e79019f986b8",
+      "kind": "original public note snapshot"
+    },
+    {
+      "id": "3ad633681625813a85def6f96b2b1901",
+      "title": "Start Here — the human-written door",
+      "target": "/notion-notes/start-here.html",
+      "source": "https://www.alexkchen.com/3ad633681625813a85def6f96b2b1901",
+      "kind": "original public note snapshot"
+    },
+    {
+      "id": "3ab63368162581bcac01c2288e0c5394",
+      "title": "Alex’s Constellation — Experimental Home",
+      "target": "/notion-notes/constellation.html",
+      "source": "https://www.alexkchen.com/3ab63368162581bcac01c2288e0c5394",
+      "kind": "original public note snapshot"
+    },
+    {
+      "id": "2396336816258061ae89d2fdff2705cc",
+      "title": "Alex K. Chen (minimal catalytic unit)",
+      "target": "/",
+      "source": "https://www.alexkchen.com/",
+      "kind": "current public homepage (not exact Notion mirror)"
+    }
+  ]
+}
