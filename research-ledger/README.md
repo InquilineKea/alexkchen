@@ -30,7 +30,7 @@ For repeat queries, decompress once (`gzip -dk research-ledger.sqlite.gz`) and u
 
 ## Conditional decision memory
 
-Follow [the agent decision-capture protocol](decision-capture.md) and [portable event schema](decision-event.schema.json) in an authorized private journal. The public ledger never stores private branching records by default. The protocol defines when to capture steering, what distinguishes a case from a rule, and how to retrieve structurally similar cases before action.
+Follow [the agent decision-capture protocol](decision-capture.md) and [portable event schema](decision-event.schema.json) in an authorized private journal. The public ledger never stores private branching records by default. The protocol defines when to capture steering, what distinguishes a case from a rule, and how to retrieve structurally similar cases before action. The [offline decision journal CLI](decision-journal-cli.md) implements validated append, correction history, scoped retrieval, contrasting cases, and a hard context-size bound. It uses local authorized JSONL; it is not a hosted service or automatic sync. The [held-out evaluation harness](benchmark/README.md) is a bounded public-source prototype; it distinguishes retrieval diagnostics from actual model responses.
 
 ## Shared coordination contract
 
