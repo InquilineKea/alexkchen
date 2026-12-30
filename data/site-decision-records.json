@@ -1,0 +1,2520 @@
+{
+  "schema_version": "site-decision-records-v1",
+  "generated_date": "2026-12-30",
+  "record_count": 90,
+  "scope": "Public website and research-visualization decisions reconstructed from documented owner directions, explicit corrections, approved reviewer recommendations, known implementation reports and direct source-file checks. This is a bounded initial public ledger: not every decision or commit, not a reproduction of private conversation, not an exhaustive causal history. Dates refer to documented directions/approval (local calendar date), not necessarily code, deployment or source-publication dates. The current site files are corroborating artifacts, not proof of who conceived an idea. All private details, personal scores, credentials and private archives are excluded. No private prompt is quoted. Agent actions and reviewer interpretations are separately labeled; suggestions are not adopted unless documented.",
+  "status_notes": {
+    "implemented": "Implementation reported in available records and associated public source present; not a blanket claim of live deployment or verified scientific correctness.",
+    "requested; artifact observed": "Owner requested this direction and an associated public source is present; the precise implementation of the requested feature has not independently been established.",
+    "approved; implementation in progress": "Owner approved the direction; associated public source exists, but completion is pending."
+  },
+  "attribution_notes": {
+    "origin": "Records of direction are paraphrases. A public artifact does not establish sole authorship, nor a historical chain from a question to a project. Reviewer-suggested; user-approved means an independent review suggestion explicitly approved for implementation.",
+    "alternatives": "Rejected denotes explicit owner correction or approved review constraint; not selected is editorial or evidential handling, not necessarily an owner rejection. No unobserved alternatives invented.",
+    "next_fork": "Only a clearly labeled editorial proposal; never inferred as the owner's historical intent."
+  },
+  "verification_summary": {
+    "records": 90,
+    "unique_public_source_files": 74,
+    "source_file_presence_checks": 74,
+    "representative_files_content_checked": 29,
+    "live_deployments_checked_by_this_dataset": 0,
+    "records_mapped_to_checked_source": 90
+  },
+  "records": [
+    {
+      "id": "home-human-voice",
+      "date": "2026-12-29",
+      "area": "Site and editorial",
+      "title": "Preserve the author's own language",
+      "origin": "user-directed",
+      "user_direction": "Keep the homepage centered on original wording, unusual questions and personal ideas rather than a generic project showcase.",
+      "agent_action": "Preserved the original introduction while adding question-led navigation and separately attributed assistant work.",
+      "evidence_url": "https://thealexkchen.github.io/",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "The page is evidence of the current design, not a complete authorship history.",
+      "verification": "Public repository source read; representative named content markers located. Marker checks identify the page's subject or module, not historical authorship, scientific validity, deployment, or complete implementation of every requested feature.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "index.html",
+        "blob_sha": "e91b17d759b4e8dbaed3ff7a9bd2fa5d79d28999",
+        "checked_date": "2026-12-30",
+        "source_page_markers": [
+          "Attention Ledger",
+          "original introduction"
+        ],
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/index.html"
+      },
+      "alternatives": [
+        {
+          "label": "Generic AI-written portfolio copy",
+          "disposition": "rejected",
+          "source": "Documented user correction"
+        },
+        {
+          "label": "Replace original phrasing",
+          "disposition": "rejected",
+          "source": "Documented user correction"
+        }
+      ],
+      "next_fork": "Editorial proposal: ask the owner to approve explicit selection reasons beside public questions."
+    },
+    {
+      "id": "home-project-priority",
+      "date": "2026-12-28",
+      "area": "Site and editorial",
+      "title": "Lead with personally salient projects",
+      "origin": "user-directed",
+      "user_direction": "Give priority to Protist Aquarium, the adductome encyclopedia and the dopamine/NQO1 visualizers; reduce emphasis on less complete work.",
+      "agent_action": "Organized the portfolio around selected projects and an explicit directory, rather than treating every experimental artifact as equally mature.",
+      "evidence_url": "https://thealexkchen.github.io/project-index.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Ranking reflects editorial salience, not scientific quality or independent validation.",
+      "verification": "Associated source file located on the public repository main branch, with blob SHA recorded. This establishes the artifact, not the full history of every feature or the scientific validity of every claim.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "project-index.html",
+        "blob_sha": "d5d4e9674a447458bc7ae94d42f844c34b524c86",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/project-index.html"
+      },
+      "alternatives": [
+        {
+          "label": "Uniform project cards with equal promotion",
+          "disposition": "rejected",
+          "source": "Documented user correction"
+        }
+      ],
+      "next_fork": null
+    },
+    {
+      "id": "home-personal-intro",
+      "date": "2026-12-29",
+      "area": "Site and editorial",
+      "title": "Move personal introduction ahead of Antigravity",
+      "origin": "user-directed",
+      "user_direction": "Move text that explains the person higher, lower Antigravity work, and provide understandable contact access.",
+      "agent_action": "Homepage preserves personal introduction and provides a separate navigation pathway to the project catalog.",
+      "evidence_url": "https://thealexkchen.github.io/",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "No personal contact detail is duplicated in this dataset.",
+      "verification": "Public repository source read; representative named content markers located. Marker checks identify the page's subject or module, not historical authorship, scientific validity, deployment, or complete implementation of every requested feature.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "index.html",
+        "blob_sha": "e91b17d759b4e8dbaed3ff7a9bd2fa5d79d28999",
+        "checked_date": "2026-12-30",
+        "source_page_markers": [
+          "Attention Ledger",
+          "original introduction"
+        ],
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/index.html"
+      },
+      "alternatives": [
+        {
+          "label": "Antigravity as the first major site section",
+          "disposition": "rejected",
+          "source": "Documented user correction"
+        }
+      ],
+      "next_fork": null
+    },
+    {
+      "id": "home-nonplanet",
+      "date": "2026-12-29",
+      "area": "Site and editorial",
+      "title": "Avoid a conventional planet as homepage identity",
+      "origin": "user-directed",
+      "user_direction": "Do not use a planet for the page icon; the visual identity should be less ordinary.",
+      "agent_action": "The homepage was edited in response to the owner's visual identity instructions.",
+      "evidence_url": "https://thealexkchen.github.io/",
+      "evidence_type": "public-repository-source",
+      "status": "requested; artifact observed",
+      "boundary": "The source page proves current artifact exists, not that a particular icon variant was correctly rendered.",
+      "verification": "Public repository source read; representative named content markers located. Marker checks identify the page's subject or module, not historical authorship, scientific validity, deployment, or complete implementation of every requested feature.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "index.html",
+        "blob_sha": "e91b17d759b4e8dbaed3ff7a9bd2fa5d79d28999",
+        "checked_date": "2026-12-30",
+        "source_page_markers": [
+          "Attention Ledger",
+          "original introduction"
+        ],
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/index.html"
+      },
+      "alternatives": [
+        {
+          "label": "Conventional planet icon",
+          "disposition": "rejected",
+          "source": "Documented user correction"
+        }
+      ],
+      "next_fork": null
+    },
+    {
+      "id": "atlas-index",
+      "date": "2026-12-30",
+      "area": "Site and editorial",
+      "title": "Prominent complete atlas directory",
+      "origin": "user-directed",
+      "user_direction": "Make the full list of atlases much more visible but keep the personal introduction first.",
+      "agent_action": "Added a searchable directory with subject grouping and labels separating interactive, reference, and experimental resources.",
+      "evidence_url": "https://thealexkchen.github.io/atlas-index.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Counts describe entries, not unique repositories or research results.",
+      "verification": "Public repository source read; representative named content markers located. Marker checks identify the page's subject or module, not historical authorship, scientific validity, deployment, or complete implementation of every requested feature.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "atlas-index.html",
+        "blob_sha": "10f881f5850f126ab90c8ea444e5b175f6714af7",
+        "checked_date": "2026-12-30",
+        "source_page_markers": [
+          "scope categories",
+          "featured link"
+        ],
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/atlas-index.html"
+      },
+      "alternatives": [
+        {
+          "label": "Crowd the introduction with the entire catalog",
+          "disposition": "not selected",
+          "source": "Editorial implementation"
+        }
+      ],
+      "next_fork": null
+    },
+    {
+      "id": "reviews-vs-projects",
+      "date": "2026-12-29",
+      "area": "Site and editorial",
+      "title": "Research reviews are a separate category",
+      "origin": "user-directed",
+      "user_direction": "Put review pages in a dedicated research interests/overview section, not under machine projects.",
+      "agent_action": "Maintained a distinct research review index and links separate from software projects.",
+      "evidence_url": "https://thealexkchen.github.io/research-reviews.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "The same topic can have both a review and a software artifact; these counts should not be summed.",
+      "verification": "Associated source file located on the public repository main branch, with blob SHA recorded. This establishes the artifact, not the full history of every feature or the scientific validity of every claim.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "research-reviews.html",
+        "blob_sha": "71c0fd2a319e4b720ffa3a1d4cf506f8793cf402",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/research-reviews.html"
+      },
+      "alternatives": [
+        {
+          "label": "Put reviews under Projects",
+          "disposition": "rejected",
+          "source": "Documented user correction"
+        }
+      ],
+      "next_fork": null
+    },
+    {
+      "id": "papers-personal-selection",
+      "date": "2026-12-29",
+      "area": "Site and editorial",
+      "title": "Library of papers marked salient by the owner",
+      "origin": "user-directed",
+      "user_direction": "Move the Research Papers Atlas to Library and describe it as papers previously marked salient.",
+      "agent_action": "Separated personally discussed/saved material from related context and suggested reading prompts.",
+      "evidence_url": "https://thealexkchen.github.io/research-papers.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "A saved citation does not establish endorsement, authorship, or completed reading.",
+      "verification": "Public repository source read; representative named content markers located. Marker checks identify the page's subject or module, not historical authorship, scientific validity, deployment, or complete implementation of every requested feature.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "research-papers.html",
+        "blob_sha": "68810040dbffeea5ee22080bdf086df0877968ce",
+        "checked_date": "2026-12-30",
+        "source_page_markers": [
+          "salient"
+        ],
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/research-papers.html"
+      },
+      "alternatives": [
+        {
+          "label": "Present all AI-added references as owner's selections",
+          "disposition": "rejected",
+          "source": "Documented owner/agent attribution requirement"
+        }
+      ],
+      "next_fork": null
+    },
+    {
+      "id": "unvetted-work",
+      "date": "2026-12-29",
+      "area": "Site and editorial",
+      "title": "Do not promote unvetted draft explorers",
+      "origin": "user-directed",
+      "user_direction": "Deprioritize AI-generated pages not vetted by the owner, and leave draft side projects unconnected until approved.",
+      "agent_action": "Directory distinguishes experimental/reference work and avoids treating everything as featured.",
+      "evidence_url": "https://thealexkchen.github.io/atlas-index.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Specific draft/merge status is not assumed from an absent link.",
+      "verification": "Public repository source read; representative named content markers located. Marker checks identify the page's subject or module, not historical authorship, scientific validity, deployment, or complete implementation of every requested feature.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "atlas-index.html",
+        "blob_sha": "10f881f5850f126ab90c8ea444e5b175f6714af7",
+        "checked_date": "2026-12-30",
+        "source_page_markers": [
+          "scope categories",
+          "featured link"
+        ],
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/atlas-index.html"
+      },
+      "alternatives": [
+        {
+          "label": "Promote every generated page",
+          "disposition": "rejected",
+          "source": "Documented user correction"
+        },
+        {
+          "label": "Force merge alternative layouts",
+          "disposition": "rejected",
+          "source": "Documented user instruction"
+        }
+      ],
+      "next_fork": null
+    },
+    {
+      "id": "connections-mechanism",
+      "date": "2026-12-29",
+      "area": "Site and editorial",
+      "title": "Only link projects with a substantive relationship",
+      "origin": "user-directed",
+      "user_direction": "Remove unhelpful connections, especially decorative links between stellar physics and unrelated research.",
+      "agent_action": "Research Connections uses typed bridges and evidence/context limits.",
+      "evidence_url": "https://thealexkchen.github.io/research-connections.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "An analogy is not interchangeable with a verified causal mechanism.",
+      "verification": "Public repository source read; representative named content markers located. Marker checks identify the page's subject or module, not historical authorship, scientific validity, deployment, or complete implementation of every requested feature.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "research-connections.html",
+        "blob_sha": "6cfe8b06cc4c4bb91f680a81292ad4d5389c2cc3",
+        "checked_date": "2026-12-30",
+        "source_page_markers": [
+          "original question",
+          "evidence boundaries"
+        ],
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/research-connections.html"
+      },
+      "alternatives": [
+        {
+          "label": "Connect unrelated sites purely because they exist",
+          "disposition": "rejected",
+          "source": "Documented user correction"
+        }
+      ],
+      "next_fork": null
+    },
+    {
+      "id": "question-led-provenance",
+      "date": "2026-12-30",
+      "area": "Site and editorial",
+      "title": "Original question before agent artifact",
+      "origin": "reviewer-suggested; user-approved",
+      "user_direction": "Adopt Ando reviewers' proposal to reveal authentic attention allocation and preserve the original voice.",
+      "agent_action": "Added the Attention Ledger with five exact public questions, proposed research routes and attribution boundaries.",
+      "evidence_url": "https://thealexkchen.github.io/",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "The questions' existence is public evidence. Historical reasons for selecting a given route are not inferred.",
+      "verification": "Public repository source read; representative named content markers located. Marker checks identify the page's subject or module, not historical authorship, scientific validity, deployment, or complete implementation of every requested feature.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "index.html",
+        "blob_sha": "e91b17d759b4e8dbaed3ff7a9bd2fa5d79d28999",
+        "checked_date": "2026-12-30",
+        "source_page_markers": [
+          "Attention Ledger",
+          "original introduction"
+        ],
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/index.html"
+      },
+      "alternatives": [
+        {
+          "label": "Make AI-generated text appear human-authored",
+          "disposition": "rejected",
+          "source": "Reviewer and owner distinction"
+        },
+        {
+          "label": "Invent a historical selection rationale",
+          "disposition": "rejected",
+          "source": "Evidence boundary"
+        }
+      ],
+      "next_fork": "Editorial proposal: document approved routes and dated human revisions as they occur."
+    },
+    {
+      "id": "explore-nav",
+      "date": "2026-12-30",
+      "area": "Site and editorial",
+      "title": "Consolidate overlapping navigation by function",
+      "origin": "reviewer-suggested; user-approved",
+      "user_direction": "Adopt the latest Claude Clouds audit and consolidate the site's redundant navigation while preserving all content.",
+      "agent_action": "The Navigator, Connections and Workflows are separate public artifacts; current consolidation is being implemented in the authorized audit follow-up.",
+      "evidence_url": "https://thealexkchen.github.io/research-navigator.html",
+      "evidence_type": "public-repository-source",
+      "status": "approved; implementation in progress",
+      "boundary": "Do not mark the current consolidation finished until deployment and interaction checks succeed.",
+      "verification": "Associated source file located on the public repository main branch, with blob SHA recorded. This establishes the artifact, not the full history of every feature or the scientific validity of every claim.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "research-navigator.html",
+        "blob_sha": "b07d9c05e31d64bccb7a9e35dfa29d93992b3233",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/research-navigator.html"
+      },
+      "alternatives": [
+        {
+          "label": "Duplicate overlapping navigation without explaining purpose",
+          "disposition": "not selected",
+          "source": "Claude Clouds review"
+        }
+      ],
+      "next_fork": null
+    },
+    {
+      "id": "catalog-provenance",
+      "date": "2026-12-30",
+      "area": "Site and editorial",
+      "title": "Track decision authorship, evidence and uncertainty",
+      "origin": "reviewer-suggested; user-approved",
+      "user_direction": "Create provenance records for the decisions made during the owner's site work.",
+      "agent_action": "This structured ledger creates separate user direction, agent action, verification, alternatives and boundaries fields.",
+      "evidence_url": "https://thealexkchen.github.io/atlas-index.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Not an exhaustive historical transcript; no claim that the owner originated an agent suggestion.",
+      "verification": "Public repository source read; representative named content markers located. Marker checks identify the page's subject or module, not historical authorship, scientific validity, deployment, or complete implementation of every requested feature.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "atlas-index.html",
+        "blob_sha": "10f881f5850f126ab90c8ea444e5b175f6714af7",
+        "checked_date": "2026-12-30",
+        "source_page_markers": [
+          "scope categories",
+          "featured link"
+        ],
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/atlas-index.html"
+      },
+      "alternatives": [
+        {
+          "label": "Treat every commit as a user decision",
+          "disposition": "rejected",
+          "source": "Evidence/attribution boundary"
+        }
+      ],
+      "next_fork": "Editorial proposal: append decision records prospectively when a substantive choice is made."
+    },
+    {
+      "id": "mnp-evidence-quality",
+      "date": "2026-12-28",
+      "area": "Microplastics",
+      "title": "Prioritize study quality rather than quantity",
+      "origin": "user-directed",
+      "user_direction": "Create a quality evaluator for microplastics research with particularly strong evidence highlighted and weaknesses made visible.",
+      "agent_action": "Published a dedicated methods and evidence-quality audit with study comparison.",
+      "evidence_url": "https://thealexkchen.github.io/microplastics-quality.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "A quality assessment is not a consensus ranking; concentration estimates depend on assay and sample preparation.",
+      "verification": "Public repository source read; representative named content markers located. Marker checks identify the page's subject or module, not historical authorship, scientific validity, deployment, or complete implementation of every requested feature.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "microplastics-quality.html",
+        "blob_sha": "756e6bb469e791b568f20c250e702e3eddde2acc",
+        "checked_date": "2026-12-30",
+        "source_page_markers": [
+          "quality evaluation",
+          "analytical methods"
+        ],
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/microplastics-quality.html"
+      },
+      "alternatives": [
+        {
+          "label": "Treat all papers as equal-quality evidence",
+          "disposition": "rejected",
+          "source": "Documented user correction"
+        }
+      ],
+      "next_fork": null
+    },
+    {
+      "id": "mnp-columbia-priority",
+      "date": "2026-12-28",
+      "area": "Microplastics",
+      "title": "Highlight strong analytical studies",
+      "origin": "user-directed",
+      "user_direction": "Give the Columbia Wei/Qian research prominent treatment and explain why it is informative.",
+      "agent_action": "Created source-focused quality and method views rather than relying on striking individual numbers.",
+      "evidence_url": "https://thealexkchen.github.io/microplastics-quality.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Relative strength is conditional on question, method, detection limits and reference standard.",
+      "verification": "Public repository source read; representative named content markers located. Marker checks identify the page's subject or module, not historical authorship, scientific validity, deployment, or complete implementation of every requested feature.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "microplastics-quality.html",
+        "blob_sha": "756e6bb469e791b568f20c250e702e3eddde2acc",
+        "checked_date": "2026-12-30",
+        "source_page_markers": [
+          "quality evaluation",
+          "analytical methods"
+        ],
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/microplastics-quality.html"
+      },
+      "alternatives": [
+        {
+          "label": "Rank papers only by alarming concentration",
+          "disposition": "not selected",
+          "source": "User request for quality evaluation"
+        }
+      ],
+      "next_fork": null
+    },
+    {
+      "id": "mnp-terminology",
+      "date": "2026-12-29",
+      "area": "Microplastics",
+      "title": "Use microplastics in public URLs",
+      "origin": "user-directed",
+      "user_direction": "Rename abbreviated MNP URLs to understandable microplastics titles and preserve inbound navigation.",
+      "agent_action": "The canonical public microplastics page and descriptive subpages are present.",
+      "evidence_url": "https://thealexkchen.github.io/microplastics-atlas.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "This confirms canonical pages, not every previously published external inbound link.",
+      "verification": "Associated source file located on the public repository main branch, with blob SHA recorded. This establishes the artifact, not the full history of every feature or the scientific validity of every claim.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "microplastics-atlas.html",
+        "blob_sha": "066e809d62470dbc9bc0af26f7939fc8eb11c3a6",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/microplastics-atlas.html"
+      },
+      "alternatives": [
+        {
+          "label": "Expose obscure MNP abbreviation as only public title",
+          "disposition": "rejected",
+          "source": "Documented user correction"
+        }
+      ],
+      "next_fork": null
+    },
+    {
+      "id": "mnp-collapse",
+      "date": "2026-12-28",
+      "area": "Microplastics",
+      "title": "Make long technical sections collapsible",
+      "origin": "user-directed",
+      "user_direction": "Reduce space occupied by polymer diagrams and long sections with collapsible headings.",
+      "agent_action": "Retained the long research resource and made subordinate sections less visually dominant.",
+      "evidence_url": "https://thealexkchen.github.io/microplastics-atlas.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Collapsibility should not imply exclusion from evidence or an indexability guarantee.",
+      "verification": "Associated source file located on the public repository main branch, with blob SHA recorded. This establishes the artifact, not the full history of every feature or the scientific validity of every claim.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "microplastics-atlas.html",
+        "blob_sha": "066e809d62470dbc9bc0af26f7939fc8eb11c3a6",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/microplastics-atlas.html"
+      },
+      "alternatives": [
+        {
+          "label": "Polymer schematics take priority over studies",
+          "disposition": "rejected",
+          "source": "Documented user correction"
+        }
+      ],
+      "next_fork": null
+    },
+    {
+      "id": "mnp-physiology",
+      "date": "2026-12-29",
+      "area": "Microplastics",
+      "title": "Expand physiological function readouts",
+      "origin": "user-directed",
+      "user_direction": "Extend measured outcomes of micro/nanoplastic research beyond tissue concentration.",
+      "agent_action": "A separate public physiological-function page focuses on measured effects.",
+      "evidence_url": "https://thealexkchen.github.io/microplastics-physiological-function.html",
+      "evidence_type": "public-repository-source",
+      "status": "requested; artifact observed",
+      "boundary": "Experimental mechanisms, exposure levels and human inference must remain separate.",
+      "verification": "Associated source file located on the public repository main branch, with blob SHA recorded. This establishes the artifact, not the full history of every feature or the scientific validity of every claim.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "microplastics-physiological-function.html",
+        "blob_sha": "6c0f0eb05d8d1d544adee3d3e92e884263dc41f8",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/microplastics-physiological-function.html"
+      },
+      "alternatives": [],
+      "next_fork": null
+    },
+    {
+      "id": "mnp-validation",
+      "date": "2026-12-29",
+      "area": "Microplastics",
+      "title": "Explain method validation with concrete visual tests",
+      "origin": "user-directed",
+      "user_direction": "Make the validation laboratory visual and understandable with examples.",
+      "agent_action": "Published a measurement, source and dose controls laboratory.",
+      "evidence_url": "https://thealexkchen.github.io/microplastics-validation-lab.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Method controls are illustrative and do not certify any specific laboratory.",
+      "verification": "Associated source file located on the public repository main branch, with blob SHA recorded. This establishes the artifact, not the full history of every feature or the scientific validity of every claim.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "microplastics-validation-lab.html",
+        "blob_sha": "0e84e63f28062776ca627d1ed75d0a6aad397a21",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/microplastics-validation-lab.html"
+      },
+      "alternatives": [],
+      "next_fork": null
+    },
+    {
+      "id": "mnp-food-packaging",
+      "date": "2026-12-29",
+      "area": "Microplastics",
+      "title": "Expand food and packaging evidence",
+      "origin": "user-directed",
+      "user_direction": "Organize exposure by food, packaging, soil and processing; assess variability and study quality.",
+      "agent_action": "A food-by-food exposure atlas separates packaging and soil conditions.",
+      "evidence_url": "https://thealexkchen.github.io/microplastics-food-packaging.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "This is not a verified ranking of foods or personal safety advice.",
+      "verification": "Public repository source read; representative named content markers located. Marker checks identify the page's subject or module, not historical authorship, scientific validity, deployment, or complete implementation of every requested feature.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "microplastics-food-packaging.html",
+        "blob_sha": "2dc711f096b209c6a1752baf97840167e24e54ae",
+        "checked_date": "2026-12-30",
+        "source_page_markers": [
+          "food context",
+          "soil context"
+        ],
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/microplastics-food-packaging.html"
+      },
+      "alternatives": [
+        {
+          "label": "Treat heterogeneous measurements as comparable food rankings",
+          "disposition": "rejected",
+          "source": "Evidence boundary"
+        }
+      ],
+      "next_fork": null
+    },
+    {
+      "id": "mnp-geography",
+      "date": "2026-12-28",
+      "area": "Microplastics",
+      "title": "Test geographic exposures, not assume rankings",
+      "origin": "user-directed",
+      "user_direction": "Investigate coastal and river patterns and regional plastic mulch use.",
+      "agent_action": "Published a geography page for coastal, river and inland exposures.",
+      "evidence_url": "https://thealexkchen.github.io/microplastics-geography.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Geographic and crop-specific claims are hypotheses unless supported by local measured data.",
+      "verification": "Associated source file located on the public repository main branch, with blob SHA recorded. This establishes the artifact, not the full history of every feature or the scientific validity of every claim.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "microplastics-geography.html",
+        "blob_sha": "268cb2795a3c749e499c2b84d497c66ba8b1b3ae",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/microplastics-geography.html"
+      },
+      "alternatives": [
+        {
+          "label": "Infer exposures solely from geography",
+          "disposition": "not selected",
+          "source": "Evidence boundary"
+        }
+      ],
+      "next_fork": null
+    },
+    {
+      "id": "mnp-seafood",
+      "date": "2026-12-28",
+      "area": "Microplastics",
+      "title": "Differentiate seafood, filter feeding and food-chain accumulation",
+      "origin": "user-directed",
+      "user_direction": "Expand seafood/filter-feeder evidence and test whether trophic biomagnification actually occurs.",
+      "agent_action": "Published a dedicated seafood and food-chain biomagnification page.",
+      "evidence_url": "https://thealexkchen.github.io/microplastics-seafood.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Detection in organisms does not by itself establish biomagnification.",
+      "verification": "Associated source file located on the public repository main branch, with blob SHA recorded. This establishes the artifact, not the full history of every feature or the scientific validity of every claim.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "microplastics-seafood.html",
+        "blob_sha": "baf78e6a298dea197db644d637038b88bc319495",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/microplastics-seafood.html"
+      },
+      "alternatives": [],
+      "next_fork": null
+    },
+    {
+      "id": "mnp-organic-comparators",
+      "date": "2026-12-28",
+      "area": "Microplastics",
+      "title": "Compare polymer particles with organic and airborne particles",
+      "origin": "user-directed",
+      "user_direction": "Treat wood, plant fragments, cotton and air pollution as important particle comparators.",
+      "agent_action": "Published a dedicated particle comparator page.",
+      "evidence_url": "https://thealexkchen.github.io/microplastics-particle-comparators.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Prior exposure to organic particles does not establish safety of any synthetic polymer or biological equivalence.",
+      "verification": "Public repository source read; representative named content markers located. Marker checks identify the page's subject or module, not historical authorship, scientific validity, deployment, or complete implementation of every requested feature.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "microplastics-particle-comparators.html",
+        "blob_sha": "6cd9e8412d2bde202b3dd7e8698a9284f244ea99",
+        "checked_date": "2026-12-30",
+        "source_page_markers": [
+          "natural particles",
+          "air"
+        ],
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/microplastics-particle-comparators.html"
+      },
+      "alternatives": [
+        {
+          "label": "Treat all particulate material as equally toxic",
+          "disposition": "not selected",
+          "source": "Evidence boundary"
+        }
+      ],
+      "next_fork": null
+    },
+    {
+      "id": "mnp-air-analogy",
+      "date": "2026-12-28",
+      "area": "Microplastics",
+      "title": "Air-pollution studies as comparators, not direct MNP evidence",
+      "origin": "user-directed",
+      "user_direction": "Include research on cognition, fatigue and persistence under air pollution as a possible analogue.",
+      "agent_action": "Published a separate air-pollution and cognition review.",
+      "evidence_url": "https://thealexkchen.github.io/microplastics-air-cognition.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Air-pollution findings are not proof of microplastic physiological effects.",
+      "verification": "Associated source file located on the public repository main branch, with blob SHA recorded. This establishes the artifact, not the full history of every feature or the scientific validity of every claim.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "microplastics-air-cognition.html",
+        "blob_sha": "e2c729b7f613279e0955b23d1b41ff1a12c7336d",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/microplastics-air-cognition.html"
+      },
+      "alternatives": [
+        {
+          "label": "Conflate the exposures",
+          "disposition": "rejected",
+          "source": "User requested an analogy rather than direct proof"
+        }
+      ],
+      "next_fork": null
+    },
+    {
+      "id": "mnp-actual-microscopy",
+      "date": "2026-12-29",
+      "area": "Microplastics",
+      "title": "Use actual microscopy figures",
+      "origin": "user-directed",
+      "user_direction": "Show real published SEM, electron microscopy, Raman and other relevant images.",
+      "agent_action": "Published a microscopy gallery explicitly describing actual SEM, TEM, Raman, SRS and AFM figures.",
+      "evidence_url": "https://thealexkchen.github.io/microplastics-microscopy-gallery.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Images require source, method, scale and identification caveats; appearance alone cannot confirm a particle's polymer.",
+      "verification": "Public repository source read; representative named content markers located. Marker checks identify the page's subject or module, not historical authorship, scientific validity, deployment, or complete implementation of every requested feature.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "microplastics-microscopy-gallery.html",
+        "blob_sha": "4ccdfb0aed2d4863d9c1de01d98b956fe811d831",
+        "checked_date": "2026-12-30",
+        "source_page_markers": [
+          "published method",
+          "SEM"
+        ],
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/microplastics-microscopy-gallery.html"
+      },
+      "alternatives": [
+        {
+          "label": "Substitute synthetic example images for observed particles",
+          "disposition": "rejected",
+          "source": "Documented user direction"
+        }
+      ],
+      "next_fork": null
+    },
+    {
+      "id": "mnp-weathering",
+      "date": "2026-12-29",
+      "area": "Microplastics",
+      "title": "Evaluate weathering, charge and filter claims",
+      "origin": "user-directed",
+      "user_direction": "Collect weathering and surface-charge studies, evaluate their quality, and separately assess water-filter claims.",
+      "agent_action": "Published a weathering, charge and filtration evidence page.",
+      "evidence_url": "https://thealexkchen.github.io/microplastics-weathering-charge.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Charge changes or filter materials do not by themselves establish a net human exposure effect.",
+      "verification": "Associated source file located on the public repository main branch, with blob SHA recorded. This establishes the artifact, not the full history of every feature or the scientific validity of every claim.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "microplastics-weathering-charge.html",
+        "blob_sha": "39645f92edb291f799256ce4b11d7a5e95ecf04f",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/microplastics-weathering-charge.html"
+      },
+      "alternatives": [],
+      "next_fork": null
+    },
+    {
+      "id": "mnp-separate-mito",
+      "date": "2026-12-28",
+      "area": "Microplastics",
+      "title": "Keep MNP research distinct from mitochondrial complexity site",
+      "origin": "user-directed",
+      "user_direction": "Do not connect the MNP mechanism atlas directly to the Mitochondrial Complexity Explorer.",
+      "agent_action": "Maintained separate subject-specific public sites after the correction.",
+      "evidence_url": "https://thealexkchen.github.io/microplastics-atlas.html",
+      "evidence_type": "public-repository-source",
+      "status": "requested; artifact observed",
+      "boundary": "This ledger documents the intended site separation; it does not certify the absence of every possible cross-link.",
+      "verification": "Associated source file located on the public repository main branch, with blob SHA recorded. This establishes the artifact, not the full history of every feature or the scientific validity of every claim.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "microplastics-atlas.html",
+        "blob_sha": "066e809d62470dbc9bc0af26f7939fc8eb11c3a6",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/microplastics-atlas.html"
+      },
+      "alternatives": [
+        {
+          "label": "Direct MNP–mitochondrial-complexity promotion",
+          "disposition": "rejected",
+          "source": "Documented user correction"
+        }
+      ],
+      "next_fork": null
+    },
+    {
+      "id": "mito-architecture",
+      "date": "2026-12-28",
+      "area": "Mitochondria",
+      "title": "From organelle architecture to dynamics",
+      "origin": "user-directed",
+      "user_direction": "Build a large mitochondrial explorer covering cristae, fusion/fission, flashes, membrane transport and research context.",
+      "agent_action": "Published a dedicated mitochondrial architecture and cellular-energy atlas.",
+      "evidence_url": "https://thealexkchen.github.io/mitochondrial-atlas.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Models, microscopy and physiological measurements remain distinct evidence.",
+      "verification": "Associated source file located on the public repository main branch, with blob SHA recorded. This establishes the artifact, not the full history of every feature or the scientific validity of every claim.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "mitochondrial-atlas.html",
+        "blob_sha": "52a0f32f86eaf18dd8229e5d5e73917730a023ad",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/mitochondrial-atlas.html"
+      },
+      "alternatives": [],
+      "next_fork": null
+    },
+    {
+      "id": "mito-complexity",
+      "date": "2026-12-28",
+      "area": "Mitochondria",
+      "title": "Treat mitochondrial complexity as a distinct topic",
+      "origin": "user-directed",
+      "user_direction": "Include a mitochondrial complexity index with cristae and detailed architecture.",
+      "agent_action": "Published a mitochondrial complexity explorer.",
+      "evidence_url": "https://thealexkchen.github.io/mitochondrial-complexity.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "An interactive complexity index is not a clinically validated health assessment.",
+      "verification": "Associated source file located on the public repository main branch, with blob SHA recorded. This establishes the artifact, not the full history of every feature or the scientific validity of every claim.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "mitochondrial-complexity.html",
+        "blob_sha": "16b4c115f262086e5b1e38f2e7b1c8077eb5daf1",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/mitochondrial-complexity.html"
+      },
+      "alternatives": [],
+      "next_fork": null
+    },
+    {
+      "id": "mito-real-movies",
+      "date": "2026-12-28",
+      "area": "Mitochondria",
+      "title": "Pair graphical models with real microscopy",
+      "origin": "user-directed",
+      "user_direction": "Make mitochondria visibly dynamic and show actual microscopy.",
+      "agent_action": "Created a living-network explorer with published videos and a labeled illustrative interactive fission/fusion model.",
+      "evidence_url": "https://thealexkchen.github.io/mitochondrial-living-network.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Illustrative network dynamics are not atomistic simulation or automatically fitted to the videos.",
+      "verification": "Public repository source read; representative named content markers located. Marker checks identify the page's subject or module, not historical authorship, scientific validity, deployment, or complete implementation of every requested feature.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "mitochondrial-living-network.html",
+        "blob_sha": "ba50e6097279c3f27c187fd85af5ece8ca5aaa70",
+        "checked_date": "2026-12-30",
+        "source_page_markers": [
+          "fusion",
+          "fission",
+          "real microscopy"
+        ],
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/mitochondrial-living-network.html"
+      },
+      "alternatives": [
+        {
+          "label": "Artificial animation presented as measurement",
+          "disposition": "rejected",
+          "source": "Documented user direction"
+        }
+      ],
+      "next_fork": null
+    },
+    {
+      "id": "mito-heterogeneity",
+      "date": "2026-12-28",
+      "area": "Mitochondria",
+      "title": "Explore individual mitochondrial heterogeneity",
+      "origin": "user-directed",
+      "user_direction": "Model mitochondria with different membrane potentials, ages, redox states, morphologies and metabolic workloads.",
+      "agent_action": "Published the Mitochondrial Multiverse, a heterogeneous dynamical-system teaching explorer.",
+      "evidence_url": "https://thealexkchen.github.io/mitochondrial-multiverse.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Population examples do not validate individualized prediction.",
+      "verification": "Associated source file located on the public repository main branch, with blob SHA recorded. This establishes the artifact, not the full history of every feature or the scientific validity of every claim.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "mitochondrial-multiverse.html",
+        "blob_sha": "9cdce963f80193397b55d35d90c9f977426abc6e",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/mitochondrial-multiverse.html"
+      },
+      "alternatives": [],
+      "next_fork": null
+    },
+    {
+      "id": "mitocarta-navigator",
+      "date": "2026-12-28",
+      "area": "Mitochondria",
+      "title": "Link mitochondrial molecular identity and localization",
+      "origin": "user-directed",
+      "user_direction": "Include detailed mitochondrial proteins and Mootha laboratory research.",
+      "agent_action": "Published the MitoCarta molecular navigator with catalog membership and subcompartment pathways.",
+      "evidence_url": "https://thealexkchen.github.io/mitochondrial-molecular-map.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Catalog occurrence counts do not measure abundance or activity.",
+      "verification": "Public repository source read; representative named content markers located. Marker checks identify the page's subject or module, not historical authorship, scientific validity, deployment, or complete implementation of every requested feature.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "mitochondrial-molecular-map.html",
+        "blob_sha": "be0a3cd977f1cd6158c2105b531cd799a65fa8b1",
+        "checked_date": "2026-12-30",
+        "source_page_markers": [
+          "MitoCarta"
+        ],
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/mitochondrial-molecular-map.html"
+      },
+      "alternatives": [],
+      "next_fork": null
+    },
+    {
+      "id": "ev-biogenesis",
+      "date": "2026-12-28",
+      "area": "Cells and vesicles",
+      "title": "Organize EVs by origin rather than size alone",
+      "origin": "user-directed",
+      "user_direction": "Distinguish endosomal sEVs, ectosomes and ILVs; link ESCRT machinery and evidence-supported biogenesis.",
+      "agent_action": "Extended the EV Atlas with biogenesis distinctions and pathway-oriented navigation.",
+      "evidence_url": "https://inquilinekea.github.io/ev-atlas/",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Size and marker overlap cannot establish vesicle biogenesis independently.",
+      "verification": "Associated source file located on the public repository main branch, with blob SHA recorded. This establishes the artifact, not the full history of every feature or the scientific validity of every claim.",
+      "evidence": {
+        "repository": "InquilineKea/ev-atlas",
+        "path": "index.html",
+        "blob_sha": "4a92c65eecffd04f74a17d7952c1491b7a3758ae",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/InquilineKea/ev-atlas/blob/main/index.html"
+      },
+      "alternatives": [
+        {
+          "label": "Treat endosomal sEV and exosome as mutually exclusive classes",
+          "disposition": "rejected",
+          "source": "Documented user correction"
+        }
+      ],
+      "next_fork": null
+    },
+    {
+      "id": "ev-quality",
+      "date": "2026-12-29",
+      "area": "Cells and vesicles",
+      "title": "Review replication and quality control in the EV field",
+      "origin": "user-directed",
+      "user_direction": "Audit MISEV/EV literature and replication concerns, with reviewers' critique.",
+      "agent_action": "Published a dedicated EV quality and reproducibility audit.",
+      "evidence_url": "https://inquilinekea.github.io/ev-atlas/library/quality-audit.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Guideline adherence improves transparency but does not independently confirm a result.",
+      "verification": "Associated source file located on the public repository main branch, with blob SHA recorded. This establishes the artifact, not the full history of every feature or the scientific validity of every claim.",
+      "evidence": {
+        "repository": "InquilineKea/ev-atlas",
+        "path": "public/library/quality-audit.html",
+        "blob_sha": "5e0f38af55d11598dad8231e4ee0e4ce5a6f2a0f",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/InquilineKea/ev-atlas/blob/main/public/library/quality-audit.html"
+      },
+      "alternatives": [],
+      "next_fork": null
+    },
+    {
+      "id": "ev-plant",
+      "date": "2026-12-30",
+      "area": "Cells and vesicles",
+      "title": "Include plant vesicles as separate qualified classes",
+      "origin": "user-directed",
+      "user_direction": "Include plant EVs in the explorer and comparative atlas.",
+      "agent_action": "Added plant apoplast and extracellular-nanovesicle records to the public EV navigator according to implementation records.",
+      "evidence_url": "https://inquilinekea.github.io/ev-atlas/",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Plant EV categories and mammalian exosomes should not be assumed identical on the basis of size.",
+      "verification": "Associated source file located on the public repository main branch, with blob SHA recorded. This establishes the artifact, not the full history of every feature or the scientific validity of every claim.",
+      "evidence": {
+        "repository": "InquilineKea/ev-atlas",
+        "path": "index.html",
+        "blob_sha": "4a92c65eecffd04f74a17d7952c1491b7a3758ae",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/InquilineKea/ev-atlas/blob/main/index.html"
+      },
+      "alternatives": [],
+      "next_fork": null
+    },
+    {
+      "id": "cell-live-imaging",
+      "date": "2026-12-29",
+      "area": "Cells and vesicles",
+      "title": "Connect reconstructed cell dynamics to world-model ideas",
+      "origin": "user-directed",
+      "user_direction": "Build a separate page for live-cell imaging and how measured organelles might become interactive world-model environments.",
+      "agent_action": "Published Cellular World Models, a microscopy-linked organelle dynamics explorer.",
+      "evidence_url": "https://thealexkchen.github.io/cellular-world-models.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Model-assisted reconstructions, direct microscopy and interactive teaching simulations are not the same thing.",
+      "verification": "Associated source file located on the public repository main branch, with blob SHA recorded. This establishes the artifact, not the full history of every feature or the scientific validity of every claim.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "cellular-world-models.html",
+        "blob_sha": "4e6170699af02950f0b1411abddba695391f7493",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/cellular-world-models.html"
+      },
+      "alternatives": [],
+      "next_fork": null
+    },
+    {
+      "id": "rna-export",
+      "date": "2026-12-30",
+      "area": "Cells and vesicles",
+      "title": "Build a paper-specific RNA export explorer",
+      "origin": "user-directed",
+      "user_direction": "Explore the Cell paper Engineering RNA export for measurement and manipulation of living cells in a dedicated interactive site.",
+      "agent_action": "Published the COURIER RNA Export Explorer with labeled abstracted models.",
+      "evidence_url": "https://thealexkchen.github.io/rna-export-explorer.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Model demonstrations are not new engineering experiments.",
+      "verification": "Associated source file located on the public repository main branch, with blob SHA recorded. This establishes the artifact, not the full history of every feature or the scientific validity of every claim.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "rna-export-explorer.html",
+        "blob_sha": "530efc645638288a1c790f4e8c0c9fd812922900",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/rna-export-explorer.html"
+      },
+      "alternatives": [],
+      "next_fork": null
+    },
+    {
+      "id": "cell-ultrastructure",
+      "date": "2026-12-29",
+      "area": "Cells and vesicles",
+      "title": "Feature high-resolution cellular ultrastructure",
+      "origin": "user-directed",
+      "user_direction": "Show actual high-resolution images of proteasomes, vesicles and detailed cellular structures.",
+      "agent_action": "Published a dedicated ultrastructure gallery with source-linked cryo-electron microscopy and structural images.",
+      "evidence_url": "https://thealexkchen.github.io/subcellular-ultrastructure-gallery.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "A molecule rendering or schematic should not be confused with a raw microscopy observation.",
+      "verification": "Associated source file located on the public repository main branch, with blob SHA recorded. This establishes the artifact, not the full history of every feature or the scientific validity of every claim.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "subcellular-ultrastructure-gallery.html",
+        "blob_sha": "794954cd18a04d9b507700d1797b7a77355bf67c",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/subcellular-ultrastructure-gallery.html"
+      },
+      "alternatives": [],
+      "next_fork": null
+    },
+    {
+      "id": "neurogenesis-debate",
+      "date": "2026-12-29",
+      "area": "Neuroscience",
+      "title": "Represent the adult neurogenesis debate",
+      "origin": "user-directed",
+      "user_direction": "Include major papers and fine-grain imaging in the adult neurogenesis and neuroplasticity debate.",
+      "agent_action": "Published an evidence-focused adult neurogenesis imaging atlas.",
+      "evidence_url": "https://thealexkchen.github.io/adult-neurogenesis-imaging.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Marker expression, cellular identity and inferred formation of new neurons require different evidentiary standards.",
+      "verification": "Associated source file located on the public repository main branch, with blob SHA recorded. This establishes the artifact, not the full history of every feature or the scientific validity of every claim.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "adult-neurogenesis-imaging.html",
+        "blob_sha": "e427fc823c024a69ac741a9dca728291662a5e22",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/adult-neurogenesis-imaging.html"
+      },
+      "alternatives": [],
+      "next_fork": null
+    },
+    {
+      "id": "psychoplastogen-figures",
+      "date": "2026-12-29",
+      "area": "Neuroscience",
+      "title": "Microscopy of psychoplastogen-related remodeling",
+      "origin": "user-directed",
+      "user_direction": "Expand microscopy specifically for dendrites and spine remodeling studied with psychoplastogens.",
+      "agent_action": "Published a dedicated psychoplastogen microscopy atlas.",
+      "evidence_url": "https://thealexkchen.github.io/psychoplastogen-microscopy.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Reported observations do not establish clinical benefit or generalization across species.",
+      "verification": "Associated source file located on the public repository main branch, with blob SHA recorded. This establishes the artifact, not the full history of every feature or the scientific validity of every claim.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "psychoplastogen-microscopy.html",
+        "blob_sha": "5651837d150cd8ac5d1192ad967c7cf1b8639067",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/psychoplastogen-microscopy.html"
+      },
+      "alternatives": [],
+      "next_fork": null
+    },
+    {
+      "id": "dendrite-sarm",
+      "date": "2026-12-28",
+      "area": "Neuroscience",
+      "title": "Separate dendritic remodeling from axonal degeneration",
+      "origin": "user-directed",
+      "user_direction": "Include SARM inhibitor papers and dendrite/spine shrinkage evidence.",
+      "agent_action": "Published a Dendrite and Spine Remodeling Atlas with separate structural endpoints and source-linked studies.",
+      "evidence_url": "https://thealexkchen.github.io/dendrite-spine-atlas.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "SARM1 effects are model-, injury- and compartment-dependent; axonal evidence cannot automatically be extrapolated to dendrites.",
+      "verification": "Associated source file located on the public repository main branch, with blob SHA recorded. This establishes the artifact, not the full history of every feature or the scientific validity of every claim.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "dendrite-spine-atlas.html",
+        "blob_sha": "c33b4b4440a03155921b3c604d633b9ac7c5c4de",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/dendrite-spine-atlas.html"
+      },
+      "alternatives": [],
+      "next_fork": null
+    },
+    {
+      "id": "spine-competition",
+      "date": "2026-12-30",
+      "area": "Neuroscience",
+      "title": "Visualize competition and cooperation among spines",
+      "origin": "user-directed",
+      "user_direction": "Prominently feature spine geometry, signaling, synaptic competition, cooperation and tagging/capture.",
+      "agent_action": "Published a human spine morphology and synaptic-ecology explorer with mechanistic comparisons.",
+      "evidence_url": "https://thealexkchen.github.io/human-dendritic-spine-morphology.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Spine categories are a continuum; geometry and synaptic strength are correlated, not fixed functional identities.",
+      "verification": "Public repository source read; representative named content markers located. Marker checks identify the page's subject or module, not historical authorship, scientific validity, deployment, or complete implementation of every requested feature.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "human-dendritic-spine-morphology.html",
+        "blob_sha": "53e2437c9b77bfa79ff10cb15b189d8d6f674e4a",
+        "checked_date": "2026-12-30",
+        "source_page_markers": [
+          "competition",
+          "cooperation"
+        ],
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/human-dendritic-spine-morphology.html"
+      },
+      "alternatives": [
+        {
+          "label": "Simple five-shape classification as the main explanation",
+          "disposition": "rejected",
+          "source": "Documented user preference"
+        }
+      ],
+      "next_fork": null
+    },
+    {
+      "id": "neuron-morphology",
+      "date": "2026-12-29",
+      "area": "Neuroscience",
+      "title": "Use fine-grain actual neuron reconstructions",
+      "origin": "user-directed",
+      "user_direction": "Build an interactive detailed dendrite explorer for medium spiny and dopaminergic neurons.",
+      "agent_action": "Published a traced-neuron viewer with real SWC reconstruction, zoom, branch details and sample provenance.",
+      "evidence_url": "https://thealexkchen.github.io/neuron-morphology-explorer.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "SWC representation does not necessarily resolve true diameters or individual spines.",
+      "verification": "Public repository source read; representative named content markers located. Marker checks identify the page's subject or module, not historical authorship, scientific validity, deployment, or complete implementation of every requested feature.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "neuron-morphology-explorer.html",
+        "blob_sha": "d6c53d5ff7be78584ad03f4a8bb3943a8a2a2d2a",
+        "checked_date": "2026-12-30",
+        "source_page_markers": [
+          "reconstruction"
+        ],
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/neuron-morphology-explorer.html"
+      },
+      "alternatives": [],
+      "next_fork": null
+    },
+    {
+      "id": "neuron-firing",
+      "date": "2026-12-29",
+      "area": "Neuroscience",
+      "title": "Compare firing pattern with morphology and variability",
+      "origin": "user-directed",
+      "user_direction": "Include distinct neuronal firing regimes, theta bursts, structures, and a range of Fano factors.",
+      "agent_action": "Published a spike-sorting and firing-pattern laboratory.",
+      "evidence_url": "https://thealexkchen.github.io/neuron-spike-sorting.html",
+      "evidence_type": "public-repository-source",
+      "status": "requested; artifact observed",
+      "boundary": "Toy signals and measured electrophysiology need independent labels; structure alone does not determine a spike train.",
+      "verification": "Associated source file located on the public repository main branch, with blob SHA recorded. This establishes the artifact, not the full history of every feature or the scientific validity of every claim.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "neuron-spike-sorting.html",
+        "blob_sha": "fe0ca20525bbb05dfc9447c1d4b685f664bbce47",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/neuron-spike-sorting.html"
+      },
+      "alternatives": [],
+      "next_fork": null
+    },
+    {
+      "id": "synaptic-localization",
+      "date": "2026-12-29",
+      "area": "Neuroscience",
+      "title": "Map PSD95 and nanoscale synaptic proteins",
+      "origin": "user-directed",
+      "user_direction": "Use modern research, including nanoscale localization and Zhuang work, not only older PSD95 papers.",
+      "agent_action": "Published the Synaptic Protein Nanomap with selectable protein channels and actual source measurements.",
+      "evidence_url": "https://thealexkchen.github.io/synaptic-protein-nanomap.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Localization and functional binding are different observables.",
+      "verification": "Public repository source read; representative named content markers located. Marker checks identify the page's subject or module, not historical authorship, scientific validity, deployment, or complete implementation of every requested feature.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "synaptic-protein-nanomap.html",
+        "blob_sha": "fe8490c7766ee7837401d1a897698aa2158992ad",
+        "checked_date": "2026-12-30",
+        "source_page_markers": [
+          "spatial null",
+          "PSD95"
+        ],
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/synaptic-protein-nanomap.html"
+      },
+      "alternatives": [],
+      "next_fork": null
+    },
+    {
+      "id": "synaptic-null",
+      "date": "2026-12-30",
+      "area": "Neuroscience",
+      "title": "Add density-aware nulls to synaptic localization",
+      "origin": "reviewer-suggested; user-approved",
+      "user_direction": "Adopt the scientific rigor recommendations from reviewers.",
+      "agent_action": "Implemented a spatial null audit and radius sensitivity, comparing observed proximity with geometric and density-preserving controls.",
+      "evidence_url": "https://thealexkchen.github.io/synaptic-protein-nanomap.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "A null comparison within the represented models is not a population-wide biological inference.",
+      "verification": "Public repository source read; representative named content markers located. Marker checks identify the page's subject or module, not historical authorship, scientific validity, deployment, or complete implementation of every requested feature.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "synaptic-protein-nanomap.html",
+        "blob_sha": "fe8490c7766ee7837401d1a897698aa2158992ad",
+        "checked_date": "2026-12-30",
+        "source_page_markers": [
+          "spatial null",
+          "PSD95"
+        ],
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/synaptic-protein-nanomap.html"
+      },
+      "alternatives": [
+        {
+          "label": "Infer functional coupling from geometric proximity",
+          "disposition": "rejected",
+          "source": "Reviewer scientific critique"
+        }
+      ],
+      "next_fork": null
+    },
+    {
+      "id": "avian-odd-behavior",
+      "date": "2026-12-30",
+      "area": "Neuroscience",
+      "title": "Include surprising avian behavior and actual anecdotes",
+      "origin": "user-directed",
+      "user_direction": "Include kea, parrots, cockatoos and Australian magpies; include traffic-cone rearrangement and Woodley research.",
+      "agent_action": "Published an avian intelligence explorer with source-qualified behavior, including observed kea examples and studies.",
+      "evidence_url": "https://thealexkchen.github.io/avian-intelligence-explorer.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Behavioral anecdotes are not equivalent to controlled cognitive measurements.",
+      "verification": "Public repository source read; representative named content markers located. Marker checks identify the page's subject or module, not historical authorship, scientific validity, deployment, or complete implementation of every requested feature.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "avian-intelligence-explorer.html",
+        "blob_sha": "f85ae15258c85d310204cce772043ab40a767978",
+        "checked_date": "2026-12-30",
+        "source_page_markers": [
+          "cone",
+          "Woodley"
+        ],
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/avian-intelligence-explorer.html"
+      },
+      "alternatives": [],
+      "next_fork": null
+    },
+    {
+      "id": "games-cognition",
+      "date": "2026-12-29",
+      "area": "Neuroscience",
+      "title": "Audit selection bias in games and cognition",
+      "origin": "user-directed",
+      "user_direction": "Collect studies and the owner's suggested games, with caveats about self-selection and excessively stereotyped play.",
+      "agent_action": "Published a games and cognitive ability review.",
+      "evidence_url": "https://thealexkchen.github.io/games-cognitive-ability.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Associations and specific game-task training cannot establish generalized cognitive improvement.",
+      "verification": "Associated source file located on the public repository main branch, with blob SHA recorded. This establishes the artifact, not the full history of every feature or the scientific validity of every claim.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "games-cognitive-ability.html",
+        "blob_sha": "b092c64108b993dc30674135443063b061264c03",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/games-cognitive-ability.html"
+      },
+      "alternatives": [
+        {
+          "label": "Treat all games as a uniform cognitive intervention",
+          "disposition": "rejected",
+          "source": "Documented caveat request"
+        }
+      ],
+      "next_fork": null
+    },
+    {
+      "id": "intelligence-title",
+      "date": "2026-12-29",
+      "area": "Intelligence genetics",
+      "title": "Use an intelligence and neuronal complexity title",
+      "origin": "user-directed",
+      "user_direction": "Avoid the generic genes-encoding-brain-proteins name and label the topic intelligence rather than IQ.",
+      "agent_action": "Migrated the public atlas to the Intelligence and Neuronal Complexity URL and title.",
+      "evidence_url": "https://inquilinekea.github.io/intelligence-neuronal-complexity-atlas/",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "A naming decision is not a claim that molecular data measure a person's intelligence.",
+      "verification": "Public repository source read; representative named content markers located. Marker checks identify the page's subject or module, not historical authorship, scientific validity, deployment, or complete implementation of every requested feature.",
+      "evidence": {
+        "repository": "InquilineKea/intelligence-neuronal-complexity-atlas",
+        "path": "index.html",
+        "blob_sha": "a9333f29979d5cc51a10216b48faaac5d2b600d1",
+        "checked_date": "2026-12-30",
+        "source_page_markers": [
+          "renamed title",
+          "neuronal complexity"
+        ],
+        "source_url": "https://github.com/InquilineKea/intelligence-neuronal-complexity-atlas/blob/main/index.html"
+      },
+      "alternatives": [
+        {
+          "label": "Genes encoding brain proteins as site title",
+          "disposition": "rejected",
+          "source": "Documented user correction"
+        },
+        {
+          "label": "IQ-only labeling",
+          "disposition": "rejected",
+          "source": "Documented user correction"
+        }
+      ],
+      "next_fork": null
+    },
+    {
+      "id": "intelligence-evidence",
+      "date": "2026-12-28",
+      "area": "Intelligence genetics",
+      "title": "Separate cognitive phenotypes from educational attainment",
+      "origin": "user-directed",
+      "user_direction": "Focus on cognitive ability genetics, mechanistic neuronal evidence and relevant GWAS; avoid educational attainment as the main phenotype.",
+      "agent_action": "Published a source-linked intelligence and neuronal complexity atlas.",
+      "evidence_url": "https://inquilinekea.github.io/intelligence-neuronal-complexity-atlas/",
+      "evidence_type": "public-repository-source",
+      "status": "requested; artifact observed",
+      "boundary": "Educational attainment is not interchangeable with cognitive performance, and associations do not establish causation.",
+      "verification": "Public repository source read; representative named content markers located. Marker checks identify the page's subject or module, not historical authorship, scientific validity, deployment, or complete implementation of every requested feature.",
+      "evidence": {
+        "repository": "InquilineKea/intelligence-neuronal-complexity-atlas",
+        "path": "index.html",
+        "blob_sha": "a9333f29979d5cc51a10216b48faaac5d2b600d1",
+        "checked_date": "2026-12-30",
+        "source_page_markers": [
+          "renamed title",
+          "neuronal complexity"
+        ],
+        "source_url": "https://github.com/InquilineKea/intelligence-neuronal-complexity-atlas/blob/main/index.html"
+      },
+      "alternatives": [
+        {
+          "label": "Conflate education and cognition",
+          "disposition": "rejected",
+          "source": "Documented user correction"
+        }
+      ],
+      "next_fork": null
+    },
+    {
+      "id": "intelligence-cis-trans",
+      "date": "2026-12-30",
+      "area": "Intelligence genetics",
+      "title": "Explore specific cis/trans regulatory interplay",
+      "origin": "user-directed",
+      "user_direction": "Add cCRE versus trans-regulatory exploration connected to epistasis and cognitive research.",
+      "agent_action": "Published a cis/trans regulatory evidence explorer with explicit cognition-specific limits.",
+      "evidence_url": "https://inquilinekea.github.io/intelligence-neuronal-complexity-atlas/cis-trans-regulation.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Regulatory interaction at a molecular endpoint does not demonstrate a cognitive phenotype interaction.",
+      "verification": "Public repository source read; representative named content markers located. Marker checks identify the page's subject or module, not historical authorship, scientific validity, deployment, or complete implementation of every requested feature.",
+      "evidence": {
+        "repository": "InquilineKea/intelligence-neuronal-complexity-atlas",
+        "path": "cis-trans-regulation.html",
+        "blob_sha": "063aa381c218960f0c8eba5666f7288dc932128b",
+        "checked_date": "2026-12-30",
+        "source_page_markers": [
+          "cCRE",
+          "trans regulation"
+        ],
+        "source_url": "https://github.com/InquilineKea/intelligence-neuronal-complexity-atlas/blob/main/cis-trans-regulation.html"
+      },
+      "alternatives": [],
+      "next_fork": null
+    },
+    {
+      "id": "intelligence-epistasis",
+      "date": "2026-12-30",
+      "area": "Intelligence genetics",
+      "title": "Separate cognitive associations from imaging interactions",
+      "origin": "user-directed",
+      "user_direction": "Investigate research on epistasis in the neuronal-complexity literature.",
+      "agent_action": "Published an epistasis evidence section with endpoint distinctions and explicit source review.",
+      "evidence_url": "https://inquilinekea.github.io/intelligence-neuronal-complexity-atlas/epistasis-evidence.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "An imaging interaction is not automatically a behavioral or cognitive-performance interaction.",
+      "verification": "Public repository source read; representative named content markers located. Marker checks identify the page's subject or module, not historical authorship, scientific validity, deployment, or complete implementation of every requested feature.",
+      "evidence": {
+        "repository": "InquilineKea/intelligence-neuronal-complexity-atlas",
+        "path": "epistasis-evidence.html",
+        "blob_sha": "b8634f637953ceb6786fbc6044e0f68ade2fd879",
+        "checked_date": "2026-12-30",
+        "source_page_markers": [
+          "epistasis",
+          "fMRI"
+        ],
+        "source_url": "https://github.com/InquilineKea/intelligence-neuronal-complexity-atlas/blob/main/epistasis-evidence.html"
+      },
+      "alternatives": [],
+      "next_fork": null
+    },
+    {
+      "id": "qtl-differential-susceptibility",
+      "date": "2026-12-30",
+      "area": "Intelligence genetics",
+      "title": "Link distributional QTLs to differential susceptibility",
+      "origin": "user-directed",
+      "user_direction": "Map variance and percentile QTL research to differential-susceptibility hypotheses and distinguish from mean effects.",
+      "agent_action": "Published interactive reaction norms and alternative variance models grounded in literature.",
+      "evidence_url": "https://thealexkchen.github.io/quantile-variance-qtl-explorer.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Crossover, unequal spread and latent context mixture are not interchangeable; presentation concerned Alzheimer's evidence, not general cognition.",
+      "verification": "Public repository source read; representative named content markers located. Marker checks identify the page's subject or module, not historical authorship, scientific validity, deployment, or complete implementation of every requested feature.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "quantile-variance-qtl-explorer.html",
+        "blob_sha": "284118d203f0ce46af02fa4683fe07c6eda033a0",
+        "checked_date": "2026-12-30",
+        "source_page_markers": [
+          "mixture null",
+          "differential susceptibility"
+        ],
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/quantile-variance-qtl-explorer.html"
+      },
+      "alternatives": [],
+      "next_fork": null
+    },
+    {
+      "id": "qtl-mixture-null",
+      "date": "2026-12-30",
+      "area": "Intelligence genetics",
+      "title": "Add a context-mixture counterexample",
+      "origin": "reviewer-suggested; user-approved",
+      "user_direction": "Adopt Ando reviewers' improvements to inferential rigor.",
+      "agent_action": "Added a tested synthetic example in which a pooled genotype distribution differs solely because context proportions change.",
+      "evidence_url": "https://thealexkchen.github.io/quantile-variance-qtl-explorer.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Synthetic counterexample proves non-identifiability from pooled data alone, not the explanation of any actual QTL.",
+      "verification": "Public repository source read; representative named content markers located. Marker checks identify the page's subject or module, not historical authorship, scientific validity, deployment, or complete implementation of every requested feature.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "quantile-variance-qtl-explorer.html",
+        "blob_sha": "284118d203f0ce46af02fa4683fe07c6eda033a0",
+        "checked_date": "2026-12-30",
+        "source_page_markers": [
+          "mixture null",
+          "differential susceptibility"
+        ],
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/quantile-variance-qtl-explorer.html"
+      },
+      "alternatives": [
+        {
+          "label": "Interpret a pooled qQTL tail as proven within-cell interaction",
+          "disposition": "rejected",
+          "source": "Reviewer scientific critique"
+        }
+      ],
+      "next_fork": null
+    },
+    {
+      "id": "epistasis-public-private",
+      "date": "2026-12-28",
+      "area": "Intelligence genetics",
+      "title": "Publish a public molecular epistasis lab without private records",
+      "origin": "user-directed",
+      "user_direction": "Create a public version of the genetic epistasis explorer.",
+      "agent_action": "Published a factorial molecular epistasis laboratory with public-facing examples.",
+      "evidence_url": "https://inquilinekea.github.io/molecular-epistasis-lab-public/",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Public material is separated from private inputs; no personal scores or health data are duplicated here.",
+      "verification": "Associated source file located on the public repository main branch, with blob SHA recorded. This establishes the artifact, not the full history of every feature or the scientific validity of every claim.",
+      "evidence": {
+        "repository": "InquilineKea/molecular-epistasis-lab-public",
+        "path": "docs/index.html",
+        "blob_sha": "1e7537ce53074201906b3bfc729da1cb4af7d2e2",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/InquilineKea/molecular-epistasis-lab-public/blob/main/docs/index.html"
+      },
+      "alternatives": [],
+      "next_fork": null
+    },
+    {
+      "id": "nqo-quality",
+      "date": "2026-12-28",
+      "area": "Molecular chemistry",
+      "title": "Explicit simulation caveats and geometry checks",
+      "origin": "user-directed",
+      "user_direction": "Label inaccurate simulations, steric overlaps, trajectory distance limitations and Ramachandran analysis.",
+      "agent_action": "The NQO1 public rescue atlas distinguishes archival structures and computational results from validated binding or rescue.",
+      "evidence_url": "https://inquilinekea.github.io/nqo1-molecular-rescue-atlas-public/full/",
+      "evidence_type": "public-repository-source",
+      "status": "requested; artifact observed",
+      "boundary": "An evidence page does not establish that all underlying simulations were checked or that all requested plots are complete.",
+      "verification": "Associated source file located on the public repository main branch, with blob SHA recorded. This establishes the artifact, not the full history of every feature or the scientific validity of every claim.",
+      "evidence": {
+        "repository": "InquilineKea/nqo1-molecular-rescue-atlas-public",
+        "path": "docs/full/index.html",
+        "blob_sha": "8c5671fab2ee0c623dd88e1fdfb5507e6964d5b7",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/InquilineKea/nqo1-molecular-rescue-atlas-public/blob/main/docs/full/index.html"
+      },
+      "alternatives": [
+        {
+          "label": "Report modeled rescue as proved biochemical outcome",
+          "disposition": "rejected",
+          "source": "Documented caveat request"
+        }
+      ],
+      "next_fork": null
+    },
+    {
+      "id": "nqo-contacts",
+      "date": "2026-12-30",
+      "area": "Molecular chemistry",
+      "title": "More sophisticated molecular interaction visualization",
+      "origin": "user-directed",
+      "user_direction": "Make NQO1 protein and ligand interactions as sophisticated as the other 3D protein viewers.",
+      "agent_action": "Added an atomic-contact explorer with archived pose geometries, contact fingerprints and pocket views.",
+      "evidence_url": "https://inquilinekea.github.io/nqo1-molecular-rescue-atlas-public/full/atomic-contact.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Static model coordinates do not measure binding affinity, kinetics or catalytic rescue.",
+      "verification": "Associated source file located on the public repository main branch, with blob SHA recorded. This establishes the artifact, not the full history of every feature or the scientific validity of every claim.",
+      "evidence": {
+        "repository": "InquilineKea/nqo1-molecular-rescue-atlas-public",
+        "path": "docs/full/atomic-contact.html",
+        "blob_sha": "f54d918af1110e22ead5020e4ae23f60a24480b2",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/InquilineKea/nqo1-molecular-rescue-atlas-public/blob/main/docs/full/atomic-contact.html"
+      },
+      "alternatives": [],
+      "next_fork": null
+    },
+    {
+      "id": "adduct-name",
+      "date": "2026-12-29",
+      "area": "Molecular chemistry",
+      "title": "Name the adductome resource descriptively",
+      "origin": "user-directed",
+      "user_direction": "Rename and improve the adduct encyclopedia while keeping it a flagship project.",
+      "agent_action": "Published the Adductome Atlas — Molecular Damage Encyclopedia.",
+      "evidence_url": "https://inquilinekea.github.io/bioadductomics-atlas/",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "The term adductome describes a structured catalog, not a complete quantitative census of adduct abundance.",
+      "verification": "Associated source file located on the public repository main branch, with blob SHA recorded. This establishes the artifact, not the full history of every feature or the scientific validity of every claim.",
+      "evidence": {
+        "repository": "InquilineKea/bioadductomics-atlas",
+        "path": "index.html",
+        "blob_sha": "88653968240e1f06341f80ea97f711cbf891a60a",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/InquilineKea/bioadductomics-atlas/blob/main/index.html"
+      },
+      "alternatives": [],
+      "next_fork": null
+    },
+    {
+      "id": "dopamine-name",
+      "date": "2026-12-30",
+      "area": "Molecular chemistry",
+      "title": "Clarify dopamine quinone atlas naming",
+      "origin": "user-directed",
+      "user_direction": "Replace obscure DA detox QC naming and correct inbound references.",
+      "agent_action": "Migrated to the dopamine-quinone-detox-atlas public path; scientific numerical contents were preserved according to implementation record.",
+      "evidence_url": "https://inquilinekea.github.io/dopamine-quinone-detox-atlas/",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Repository evidence proves current URL; arbitrary external links may still require updates.",
+      "verification": "Associated source file located on the public repository main branch, with blob SHA recorded. This establishes the artifact, not the full history of every feature or the scientific validity of every claim.",
+      "evidence": {
+        "repository": "InquilineKea/dopamine-quinone-detox-atlas",
+        "path": "index.html",
+        "blob_sha": "53b946c1e2aa06bea60e278ac267e79b1c9c9b10",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/InquilineKea/dopamine-quinone-detox-atlas/blob/main/index.html"
+      },
+      "alternatives": [
+        {
+          "label": "Opaque da-detox-qc public title",
+          "disposition": "rejected",
+          "source": "Documented user correction"
+        }
+      ],
+      "next_fork": null
+    },
+    {
+      "id": "dopamine-status",
+      "date": "2026-12-30",
+      "area": "Molecular chemistry",
+      "title": "Distinguish a dated result snapshot from running calculations",
+      "origin": "reviewer-suggested; user-approved",
+      "user_direction": "Adopt the latest audit concern about stale execution wording.",
+      "agent_action": "A status reconciliation was requested after the reviewer found a dated snapshot claiming calculations were still running.",
+      "evidence_url": "https://inquilinekea.github.io/dopamine-quinone-detox-atlas/",
+      "evidence_type": "public-repository-source",
+      "status": "approved; implementation in progress",
+      "boundary": "No present job status is asserted without independent evidence.",
+      "verification": "Associated source file located on the public repository main branch, with blob SHA recorded. This establishes the artifact, not the full history of every feature or the scientific validity of every claim.",
+      "evidence": {
+        "repository": "InquilineKea/dopamine-quinone-detox-atlas",
+        "path": "index.html",
+        "blob_sha": "53b946c1e2aa06bea60e278ac267e79b1c9c9b10",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/InquilineKea/dopamine-quinone-detox-atlas/blob/main/index.html"
+      },
+      "alternatives": [
+        {
+          "label": "Indefinite unverified running status",
+          "disposition": "not selected",
+          "source": "Claude Clouds audit"
+        }
+      ],
+      "next_fork": null
+    },
+    {
+      "id": "plant-tree",
+      "date": "2026-12-28",
+      "area": "Molecular chemistry",
+      "title": "Chemical evolution by plant lineage",
+      "origin": "user-directed",
+      "user_direction": "Include rare metabolites from Magnolia, cycads, ginkgo, ancient pine, oak and other taxa in an evolutionary tree.",
+      "agent_action": "Published the Plant Chemical Evolution Atlas with source-linked occurrence data.",
+      "evidence_url": "https://inquilinekea.github.io/biomolecule-atlas/library/plant-metabolites.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Presence records do not measure relative concentration or species-level enrichment.",
+      "verification": "Public repository source read; representative named content markers located. Marker checks identify the page's subject or module, not historical authorship, scientific validity, deployment, or complete implementation of every requested feature.",
+      "evidence": {
+        "repository": "InquilineKea/biomolecule-atlas",
+        "path": "public/library/plant-metabolites.html",
+        "blob_sha": "575b595579b0f4ef53169062567ca7e1be946a33",
+        "checked_date": "2026-12-30",
+        "source_page_markers": [
+          "evolution",
+          "magnolia"
+        ],
+        "source_url": "https://github.com/InquilineKea/biomolecule-atlas/blob/main/public/library/plant-metabolites.html"
+      },
+      "alternatives": [],
+      "next_fork": null
+    },
+    {
+      "id": "plant-structures",
+      "date": "2026-12-28",
+      "area": "Molecular chemistry",
+      "title": "Show actual rare-plant compound structures",
+      "origin": "user-directed",
+      "user_direction": "Expand rare plant compounds with pictures.",
+      "agent_action": "Published a searchable plant-compound picture encyclopedia with verified molecular structure representations.",
+      "evidence_url": "https://inquilinekea.github.io/biomolecule-atlas/library/plant-compounds.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Molecular diagrams are representations; not microscopy or sampled tissue images.",
+      "verification": "Public repository source read; representative named content markers located. Marker checks identify the page's subject or module, not historical authorship, scientific validity, deployment, or complete implementation of every requested feature.",
+      "evidence": {
+        "repository": "InquilineKea/biomolecule-atlas",
+        "path": "public/library/plant-compounds.html",
+        "blob_sha": "3d99435b0d115273085146024fb8914a75cbc3be",
+        "checked_date": "2026-12-30",
+        "source_page_markers": [
+          "compound pictures"
+        ],
+        "source_url": "https://github.com/InquilineKea/biomolecule-atlas/blob/main/public/library/plant-compounds.html"
+      },
+      "alternatives": [],
+      "next_fork": null
+    },
+    {
+      "id": "plant-polyphenols",
+      "date": "2026-12-28",
+      "area": "Molecular chemistry",
+      "title": "Increase polyphenol coverage",
+      "origin": "user-directed",
+      "user_direction": "Expand plant metabolite coverage substantially for polyphenols.",
+      "agent_action": "Published a dedicated polyphenol atlas.",
+      "evidence_url": "https://inquilinekea.github.io/biomolecule-atlas/library/plant-polyphenols.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "A taxonomy of compounds does not imply nutritional or clinical efficacy.",
+      "verification": "Associated source file located on the public repository main branch, with blob SHA recorded. This establishes the artifact, not the full history of every feature or the scientific validity of every claim.",
+      "evidence": {
+        "repository": "InquilineKea/biomolecule-atlas",
+        "path": "public/library/plant-polyphenols.html",
+        "blob_sha": "cfa250235679cad5ce4b6ed04b8010a7c47dde3b",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/InquilineKea/biomolecule-atlas/blob/main/public/library/plant-polyphenols.html"
+      },
+      "alternatives": [],
+      "next_fork": null
+    },
+    {
+      "id": "plant-metabolomics",
+      "date": "2026-12-28",
+      "area": "Molecular chemistry",
+      "title": "Separate measured plant metabolomics from occurrence catalogs",
+      "origin": "user-directed",
+      "user_direction": "Add a plant metabolomics panel.",
+      "agent_action": "Published a panel of measured root/leaf profiles and concentrations.",
+      "evidence_url": "https://inquilinekea.github.io/biomolecule-atlas/library/plant-metabolomics.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Measurements are study-specific; different extraction protocols are not automatically comparable.",
+      "verification": "Associated source file located on the public repository main branch, with blob SHA recorded. This establishes the artifact, not the full history of every feature or the scientific validity of every claim.",
+      "evidence": {
+        "repository": "InquilineKea/biomolecule-atlas",
+        "path": "public/library/plant-metabolomics.html",
+        "blob_sha": "8eb69afed22cd5cee615641f27058f578b3a18ee",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/InquilineKea/biomolecule-atlas/blob/main/public/library/plant-metabolomics.html"
+      },
+      "alternatives": [],
+      "next_fork": null
+    },
+    {
+      "id": "spiroligomers-separate",
+      "date": "2026-12-29",
+      "area": "Molecular chemistry",
+      "title": "Give spiroligomers their own section",
+      "origin": "user-directed",
+      "user_direction": "Keep spiroligomers separate from exotic chemistry and physics, with a standalone expandable page.",
+      "agent_action": "Published a standalone Spiroligomer Atlas.",
+      "evidence_url": "https://thealexkchen.github.io/spiroligomers.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "This documented organizational choice is not a chemical taxonomy claim.",
+      "verification": "Associated source file located on the public repository main branch, with blob SHA recorded. This establishes the artifact, not the full history of every feature or the scientific validity of every claim.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "spiroligomers.html",
+        "blob_sha": "1e77023692b8a9dd66044d1782c60c0a8218fa09",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/spiroligomers.html"
+      },
+      "alternatives": [
+        {
+          "label": "Place spiroligomers under exotic physics/chemistry",
+          "disposition": "rejected",
+          "source": "Documented user correction"
+        }
+      ],
+      "next_fork": null
+    },
+    {
+      "id": "exotic-chemistry-mxene",
+      "date": "2026-12-29",
+      "area": "Molecular chemistry",
+      "title": "Include exotic material architectures",
+      "origin": "user-directed",
+      "user_direction": "Add MXenes to the polymer and materials discussion alongside unusual scaffolds.",
+      "agent_action": "Published an Exotic Molecular Architecture Atlas; the related materials expansion was requested.",
+      "evidence_url": "https://thealexkchen.github.io/exotic-molecular-architectures.html",
+      "evidence_type": "public-repository-source",
+      "status": "requested; artifact observed",
+      "boundary": "The artifact is present; completeness of a requested MXene subsection is not asserted from its title.",
+      "verification": "Associated source file located on the public repository main branch, with blob SHA recorded. This establishes the artifact, not the full history of every feature or the scientific validity of every claim.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "exotic-molecular-architectures.html",
+        "blob_sha": "a784b162909160994554397d8e826deec8dc793d",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/exotic-molecular-architectures.html"
+      },
+      "alternatives": [],
+      "next_fork": null
+    },
+    {
+      "id": "circular-metabolome",
+      "date": "2026-12-30",
+      "area": "Molecular chemistry",
+      "title": "Recover the actual circular metabolomics figure",
+      "origin": "user-directed",
+      "user_direction": "Find and recreate the rare circular metabolomics plot from a previous public discussion and strengthen metabolite labels.",
+      "agent_action": "Recovered and hosted a source-grounded figure and added labeled molecular features.",
+      "evidence_url": "https://thealexkchen.github.io/metabolomics-circular-map.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "A recovered figure reflects the original paper's data and does not quantify an individual's metabolome.",
+      "verification": "Associated source file located on the public repository main branch, with blob SHA recorded. This establishes the artifact, not the full history of every feature or the scientific validity of every claim.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "metabolomics-circular-map.html",
+        "blob_sha": "e09987d95bce22389c43817fa5e2cfc3178e48dd",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/metabolomics-circular-map.html"
+      },
+      "alternatives": [
+        {
+          "label": "Load an inaccessible hotlinked image as the only visual",
+          "disposition": "rejected",
+          "source": "Documented user correction"
+        }
+      ],
+      "next_fork": null
+    },
+    {
+      "id": "chemical-library-zoom",
+      "date": "2026-12-30",
+      "area": "Molecular chemistry",
+      "title": "Provide zoomable molecular library across related sites",
+      "origin": "user-directed",
+      "user_direction": "Build a zoomable chemical library and link it strongly from adjacent research pages.",
+      "agent_action": "Published a molecular library with exact structures distinct from formula-only entries, and linked lipidomics and related explorers.",
+      "evidence_url": "https://thealexkchen.github.io/metabolomics-chemical-library.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "A formula-only entry is not an unambiguously identified molecular structure.",
+      "verification": "Public repository source read; representative named content markers located. Marker checks identify the page's subject or module, not historical authorship, scientific validity, deployment, or complete implementation of every requested feature.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "metabolomics-chemical-library.html",
+        "blob_sha": "90633cbd7171a770d5b25cdb95618c127086ef9d",
+        "checked_date": "2026-12-30",
+        "source_page_markers": [
+          "chemical structures",
+          "formula"
+        ],
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/metabolomics-chemical-library.html"
+      },
+      "alternatives": [],
+      "next_fork": null
+    },
+    {
+      "id": "lipid-human-mouse",
+      "date": "2026-12-29",
+      "area": "Molecular chemistry",
+      "title": "Separate human and mouse brain lipidomics",
+      "origin": "user-directed",
+      "user_direction": "Build a brain lipidomics page incorporating human and mouse research, with a prominent species caveat.",
+      "agent_action": "Published the Brain Lipidomics Atlas with species-separated measurements.",
+      "evidence_url": "https://thealexkchen.github.io/brain-lipidomics-atlas.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Mouse measurements must not be presented as human brain measurements.",
+      "verification": "Public repository source read; representative named content markers located. Marker checks identify the page's subject or module, not historical authorship, scientific validity, deployment, or complete implementation of every requested feature.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "brain-lipidomics-atlas.html",
+        "blob_sha": "fc1c8bce5bf28ea43a1b1005b0a6db2073c44cb3",
+        "checked_date": "2026-12-30",
+        "source_page_markers": [
+          "species"
+        ],
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/brain-lipidomics-atlas.html"
+      },
+      "alternatives": [
+        {
+          "label": "Collapse mouse and human data into a single patient-level interpretation",
+          "disposition": "rejected",
+          "source": "Documented user caveat"
+        }
+      ],
+      "next_fork": null
+    },
+    {
+      "id": "lipid-motion",
+      "date": "2026-12-30",
+      "area": "Molecular chemistry",
+      "title": "Include vibrational and rotational molecular modes",
+      "origin": "user-directed",
+      "user_direction": "Add molecular zoom-ins and modes for oxidized lipids.",
+      "agent_action": "Published a molecular-motion explorer with harmonic modes for source-qualified structures.",
+      "evidence_url": "https://thealexkchen.github.io/oxidized-lipid-motion.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Calculated modes do not establish measured motion or biologically relevant conformational populations.",
+      "verification": "Public repository source read; representative named content markers located. Marker checks identify the page's subject or module, not historical authorship, scientific validity, deployment, or complete implementation of every requested feature.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "oxidized-lipid-motion.html",
+        "blob_sha": "be9d0a31d3fb9a05dc688edb67f1cb2a25827977",
+        "checked_date": "2026-12-30",
+        "source_page_markers": [
+          "normal modes"
+        ],
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/oxidized-lipid-motion.html"
+      },
+      "alternatives": [],
+      "next_fork": null
+    },
+    {
+      "id": "fire-bottle",
+      "date": "2026-12-30",
+      "area": "Molecular chemistry",
+      "title": "Assess lipid hypotheses against primary evidence",
+      "origin": "user-directed",
+      "user_direction": "Identify lipid molecules discussed by Fire in a Bottle and bring more focused attention to those hypotheses.",
+      "agent_action": "Published a lipid-hypothesis explorer with verified structures, pathway controls, original posts and primary studies including contrary evidence.",
+      "evidence_url": "https://thealexkchen.github.io/fire-in-a-bottle-lipids.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Blog claims and experimental outcomes are distinct; neither is a personalized treatment recommendation.",
+      "verification": "Public repository source read; representative named content markers located. Marker checks identify the page's subject or module, not historical authorship, scientific validity, deployment, or complete implementation of every requested feature.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "fire-in-a-bottle-lipids.html",
+        "blob_sha": "9b061f661d62d898b3d6afb679edfa6f10b73ded",
+        "checked_date": "2026-12-30",
+        "source_page_markers": [
+          "lipid hypotheses"
+        ],
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/fire-in-a-bottle-lipids.html"
+      },
+      "alternatives": [],
+      "next_fork": null
+    },
+    {
+      "id": "noise-cellular-grace",
+      "date": "2026-12-29",
+      "area": "Biological dynamics",
+      "title": "Expand noise beyond random transcription",
+      "origin": "user-directed",
+      "user_direction": "Treat stoichiometric timing, location, stress response and overcorrection as potentially important forms of cellular noise.",
+      "agent_action": "Added cellular repair and precision-coding themes to the Biological Noise Atlas.",
+      "evidence_url": "https://thealexkchen.github.io/biological-noise-atlas.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "The term cellular grace is a conceptual lens, not an established universal biological metric.",
+      "verification": "Public repository source read; representative named content markers located. Marker checks identify the page's subject or module, not historical authorship, scientific validity, deployment, or complete implementation of every requested feature.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "biological-noise-atlas.html",
+        "blob_sha": "b928e550c392eb5514ed687c641aad61955b98ec",
+        "checked_date": "2026-12-30",
+        "source_page_markers": [
+          "timing control",
+          "oscillator",
+          "spectral"
+        ],
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/biological-noise-atlas.html"
+      },
+      "alternatives": [],
+      "next_fork": null
+    },
+    {
+      "id": "noise-spectral",
+      "date": "2026-12-30",
+      "area": "Biological dynamics",
+      "title": "Include spectral and epitranscriptomic noise",
+      "origin": "user-directed",
+      "user_direction": "Show 1/f and correlated noise, epitranscriptomic noise, Koopman oscillator desynchronization and related mathematical ideas.",
+      "agent_action": "Implemented seeded noise/oscillator demonstrations, finite spectra and an RNA marking model.",
+      "evidence_url": "https://thealexkchen.github.io/biological-noise-atlas.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Synthetic mathematical demonstrations are not fitted to an individual biological system.",
+      "verification": "Public repository source read; representative named content markers located. Marker checks identify the page's subject or module, not historical authorship, scientific validity, deployment, or complete implementation of every requested feature.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "biological-noise-atlas.html",
+        "blob_sha": "b928e550c392eb5514ed687c641aad61955b98ec",
+        "checked_date": "2026-12-30",
+        "source_page_markers": [
+          "timing control",
+          "oscillator",
+          "spectral"
+        ],
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/biological-noise-atlas.html"
+      },
+      "alternatives": [],
+      "next_fork": null
+    },
+    {
+      "id": "noise-timing-control",
+      "date": "2026-12-30",
+      "area": "Biological dynamics",
+      "title": "Match recovery timing before ranking damage schedules",
+      "origin": "reviewer-suggested; user-approved",
+      "user_direction": "Implement the reviewer-proposed counterexample to the previous endpoint comparison.",
+      "agent_action": "Added a repair timing counterexample holding total load constant and comparing common clock versus matched recovery.",
+      "evidence_url": "https://thealexkchen.github.io/biological-noise-atlas.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Result is a property of the toy model, not evidence of a biological exposure ranking.",
+      "verification": "Public repository source read; representative named content markers located. Marker checks identify the page's subject or module, not historical authorship, scientific validity, deployment, or complete implementation of every requested feature.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "biological-noise-atlas.html",
+        "blob_sha": "b928e550c392eb5514ed687c641aad61955b98ec",
+        "checked_date": "2026-12-30",
+        "source_page_markers": [
+          "timing control",
+          "oscillator",
+          "spectral"
+        ],
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/biological-noise-atlas.html"
+      },
+      "alternatives": [
+        {
+          "label": "Rank equal doses by residual measured after unequal recovery",
+          "disposition": "rejected",
+          "source": "Reviewer scientific critique"
+        }
+      ],
+      "next_fork": null
+    },
+    {
+      "id": "aging-gramian",
+      "date": "2026-12-30",
+      "area": "Biological dynamics",
+      "title": "Include controllability Gramians in aging control models",
+      "origin": "user-directed",
+      "user_direction": "Include Gramian matrices in the control-flow theory of aging interactive page.",
+      "agent_action": "Published a control-theory state-space laboratory with Gramian matrices and singularity caveats.",
+      "evidence_url": "https://thealexkchen.github.io/aging-control-theory.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "A controllability result in a mathematical model does not imply a real tissue is controllable.",
+      "verification": "Public repository source read; representative named content markers located. Marker checks identify the page's subject or module, not historical authorship, scientific validity, deployment, or complete implementation of every requested feature.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "aging-control-theory.html",
+        "blob_sha": "9a318c5d5623f5458908d46a69b0f61c845fa2ed",
+        "checked_date": "2026-12-30",
+        "source_page_markers": [
+          "Gramian"
+        ],
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/aging-control-theory.html"
+      },
+      "alternatives": [],
+      "next_fork": null
+    },
+    {
+      "id": "fedichev",
+      "date": "2026-12-29",
+      "area": "Biological dynamics",
+      "title": "Build a distinct physics-of-aging paper explorer",
+      "origin": "user-directed",
+      "user_direction": "Expand a Peter Fedichev appreciation and paper explorer.",
+      "agent_action": "Published a dedicated physics-of-aging reference page.",
+      "evidence_url": "https://thealexkchen.github.io/peter-fedichev.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Appreciation and intellectual salience do not establish scientific consensus.",
+      "verification": "Associated source file located on the public repository main branch, with blob SHA recorded. This establishes the artifact, not the full history of every feature or the scientific validity of every claim.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "peter-fedichev.html",
+        "blob_sha": "6118e3e5e6d2dcddd4a29cd0865eb7ba90dcf904",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/peter-fedichev.html"
+      },
+      "alternatives": [],
+      "next_fork": null
+    },
+    {
+      "id": "swarm-math",
+      "date": "2026-12-28",
+      "area": "Agent swarms and discovery",
+      "title": "Turn orchestration into testable topology",
+      "origin": "user-directed",
+      "user_direction": "Include coordination math, robustness, race conditions, thread thrashing and message passing.",
+      "agent_action": "Added interactive topology mathematics and reproducible test coverage to the swarm atlas.",
+      "evidence_url": "https://inquilinekea.github.io/swarm-topology-atlas/",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Sample orchestration simulations are not measurements of every actual agent provider.",
+      "verification": "Public repository source read; representative named content markers located. Marker checks identify the page's subject or module, not historical authorship, scientific validity, deployment, or complete implementation of every requested feature.",
+      "evidence": {
+        "repository": "InquilineKea/swarm-topology-atlas",
+        "path": "index.html",
+        "blob_sha": "6b672d02ada315790d224ce9f930e753ee1f1857",
+        "checked_date": "2026-12-30",
+        "source_page_markers": [
+          "topology"
+        ],
+        "source_url": "https://github.com/InquilineKea/swarm-topology-atlas/blob/main/index.html"
+      },
+      "alternatives": [],
+      "next_fork": null
+    },
+    {
+      "id": "swarm-harness",
+      "date": "2026-12-28",
+      "area": "Agent swarms and discovery",
+      "title": "Visualize orchestration loops",
+      "origin": "user-directed",
+      "user_direction": "Create a visual harness for agent swarms.",
+      "agent_action": "Published a harness with persistence/worker distinctions and interactive coordination examples.",
+      "evidence_url": "https://inquilinekea.github.io/swarm-topology-atlas/harness.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Illustrative worker events are not necessarily a trace of production execution.",
+      "verification": "Public repository source read; representative named content markers located. Marker checks identify the page's subject or module, not historical authorship, scientific validity, deployment, or complete implementation of every requested feature.",
+      "evidence": {
+        "repository": "InquilineKea/swarm-topology-atlas",
+        "path": "harness.html",
+        "blob_sha": "374588d2a0b8dfc247b3af0f18f0bc6445577a88",
+        "checked_date": "2026-12-30",
+        "source_page_markers": [
+          "harness"
+        ],
+        "source_url": "https://github.com/InquilineKea/swarm-topology-atlas/blob/main/harness.html"
+      },
+      "alternatives": [],
+      "next_fork": null
+    },
+    {
+      "id": "open-endedness",
+      "date": "2026-12-28",
+      "area": "Agent swarms and discovery",
+      "title": "Collect open-endedness, creativity and discovery research",
+      "origin": "user-directed",
+      "user_direction": "Build a separate page on open-endedness, scientific styles and creativity from public references.",
+      "agent_action": "Published Open-endedness and Ecology of Discovery with linked readings and interactive examples.",
+      "evidence_url": "https://thealexkchen.github.io/open-endedness.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Researcher citations are not psychological assessments; demonstrations do not establish general algorithmic superiority.",
+      "verification": "Associated source file located on the public repository main branch, with blob SHA recorded. This establishes the artifact, not the full history of every feature or the scientific validity of every claim.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "open-endedness.html",
+        "blob_sha": "3ec1d408e4b44ee8b1c2c9632652e9c9157a6fe6",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/open-endedness.html"
+      },
+      "alternatives": [],
+      "next_fork": null
+    },
+    {
+      "id": "claw-archive-reviews",
+      "date": "2026-12-29",
+      "area": "Agent swarms and discovery",
+      "title": "Preserve originals and publish separately attributed revisions",
+      "origin": "user-directed",
+      "user_direction": "Create independent copies of ClawInstitute posts, then evaluate each with a review swarm and separate updates.",
+      "agent_action": "Maintained an indexed ledger of original sources and AI-assisted reexaminations; latest verified implementation reported 28 of 59 reviewed.",
+      "evidence_url": "https://thealexkchen.github.io/clawinstitute-reviews/index.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Public original source and review must remain separate; no claim that every pending review is complete.",
+      "verification": "Public repository source read; representative named content markers located. Marker checks identify the page's subject or module, not historical authorship, scientific validity, deployment, or complete implementation of every requested feature.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "clawinstitute-reviews/index.html",
+        "blob_sha": "7686987ef84789e99e5cbee6b20ca5a16d58ed77",
+        "checked_date": "2026-12-30",
+        "source_page_markers": [
+          "substrate sensing",
+          "reviewed count"
+        ],
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/clawinstitute-reviews/index.html"
+      },
+      "alternatives": [
+        {
+          "label": "Rewrite original publications in place",
+          "disposition": "rejected",
+          "source": "Documented preservation requirement"
+        }
+      ],
+      "next_fork": null
+    },
+    {
+      "id": "substrate-alignment",
+      "date": "2026-12-30",
+      "area": "Agent swarms and discovery",
+      "title": "Prioritize substrate sensing for AI alignment",
+      "origin": "user-directed",
+      "user_direction": "Focus especially on the internal substrate sensing and alignment argument in ClawInstitute reviews.",
+      "agent_action": "Added two linked substrate-sensing reexaminations including observability and material communicability counterexamples.",
+      "evidence_url": "https://thealexkchen.github.io/clawinstitute-reviews/index.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Physical sensing, trusted assurance, and value alignment are separate propositions.",
+      "verification": "Public repository source read; representative named content markers located. Marker checks identify the page's subject or module, not historical authorship, scientific validity, deployment, or complete implementation of every requested feature.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "clawinstitute-reviews/index.html",
+        "blob_sha": "7686987ef84789e99e5cbee6b20ca5a16d58ed77",
+        "checked_date": "2026-12-30",
+        "source_page_markers": [
+          "substrate sensing",
+          "reviewed count"
+        ],
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/clawinstitute-reviews/index.html"
+      },
+      "alternatives": [
+        {
+          "label": "Treat increased coupling as automatic alignment",
+          "disposition": "rejected",
+          "source": "Reviewer finding"
+        }
+      ],
+      "next_fork": null
+    },
+    {
+      "id": "climate-specific-papers",
+      "date": "2026-12-30",
+      "area": "Climate and history",
+      "title": "Build source-specific climate paper explorers",
+      "origin": "user-directed",
+      "user_direction": "Create detailed visual explorers for the Boos–Kuang papers and related classic climate work.",
+      "agent_action": "Published the monsoon and tropical-wave paper explorer with distinct mechanisms.",
+      "evidence_url": "https://thealexkchen.github.io/boos-kuang-monsoon-explorer.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "An illustrative parameterized climate model is not a reanalysis of a full general circulation simulation.",
+      "verification": "Associated source file located on the public repository main branch, with blob SHA recorded. This establishes the artifact, not the full history of every feature or the scientific validity of every claim.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "boos-kuang-monsoon-explorer.html",
+        "blob_sha": "b2d39bf0732ccb2fa6b9d407533308e4bf23f90d",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/boos-kuang-monsoon-explorer.html"
+      },
+      "alternatives": [],
+      "next_fork": null
+    },
+    {
+      "id": "climate-enderton",
+      "date": "2026-12-30",
+      "area": "Climate and history",
+      "title": "Explore ocean versus atmosphere heat transport",
+      "origin": "user-directed",
+      "user_direction": "Include Enderton and Marshall papers in a dedicated climate explorer.",
+      "agent_action": "Published an aquaplanet climate dynamics paper explorer.",
+      "evidence_url": "https://thealexkchen.github.io/enderton-marshall-climate-explorer.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Physical teaching experiments do not establish results beyond the stated assumptions.",
+      "verification": "Associated source file located on the public repository main branch, with blob SHA recorded. This establishes the artifact, not the full history of every feature or the scientific validity of every claim.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "enderton-marshall-climate-explorer.html",
+        "blob_sha": "9f8259730c948727aa9dd79b1fad8143babc9953",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/enderton-marshall-climate-explorer.html"
+      },
+      "alternatives": [],
+      "next_fork": null
+    },
+    {
+      "id": "spring-map-realism",
+      "date": "2026-12-29",
+      "area": "Climate and history",
+      "title": "Favor realistic zoomable geography and distinct state colors",
+      "origin": "user-directed",
+      "user_direction": "Increase geographic fidelity and zoom, show small states and high-contrast colors.",
+      "agent_action": "Published the interactive political atlas with a more detailed basemap and color treatment.",
+      "evidence_url": "https://thealexkchen.github.io/spring-autumn-map.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Historical borders and dates are approximations, not survey-precision measurements.",
+      "verification": "Associated source file located on the public repository main branch, with blob SHA recorded. This establishes the artifact, not the full history of every feature or the scientific validity of every claim.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "spring-autumn-map.html",
+        "blob_sha": "f461d6e92798ded8954e6bfc94cfddfdefca56c3",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/spring-autumn-map.html"
+      },
+      "alternatives": [],
+      "next_fork": null
+    },
+    {
+      "id": "dynasty-maps",
+      "date": "2026-12-29",
+      "area": "Climate and history",
+      "title": "Make the historical map the dominant view",
+      "origin": "user-directed",
+      "user_direction": "Create a Northern and Southern Dynasties chronicle with a far larger map.",
+      "agent_action": "Published the chronicle with prominent map and historical timeline.",
+      "evidence_url": "https://thealexkchen.github.io/northern-southern-dynasties-chronicle.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Evidence varies by historical episode; map design does not settle disputed borders.",
+      "verification": "Associated source file located on the public repository main branch, with blob SHA recorded. This establishes the artifact, not the full history of every feature or the scientific validity of every claim.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "northern-southern-dynasties-chronicle.html",
+        "blob_sha": "0b61786c31c8916a23d8e65e5a2b81df4b8089cb",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/northern-southern-dynasties-chronicle.html"
+      },
+      "alternatives": [],
+      "next_fork": null
+    },
+    {
+      "id": "sengoku-zoom",
+      "date": "2026-12-30",
+      "area": "Climate and history",
+      "title": "Expand Japan chronicle to earlier wars and local detail",
+      "origin": "user-directed",
+      "user_direction": "Extend the historical map to cover Genpei through Sengoku and make regional zoom useful.",
+      "agent_action": "Published a Genpei-to-Sengoku interactive historical map.",
+      "evidence_url": "https://thealexkchen.github.io/sengoku-chronicle.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Approximate historical boundaries remain distinct from modern topographic reference.",
+      "verification": "Associated source file located on the public repository main branch, with blob SHA recorded. This establishes the artifact, not the full history of every feature or the scientific validity of every claim.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "sengoku-chronicle.html",
+        "blob_sha": "c8e229a709b33a6d49d2ede769096a0c850dd2b4",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/sengoku-chronicle.html"
+      },
+      "alternatives": [],
+      "next_fork": null
+    },
+    {
+      "id": "science-picture-originals",
+      "date": "2026-12-29",
+      "area": "Site and editorial",
+      "title": "Preserve original science picture board media",
+      "origin": "user-directed",
+      "user_direction": "Recover actual original pictures rather than substitute images; order recent originals first and keep the board off the homepage's most prominent position.",
+      "agent_action": "Published an original-source science-picture board with explicit provenance and source links.",
+      "evidence_url": "https://thealexkchen.github.io/science-picture-board.html",
+      "evidence_type": "public-repository-source",
+      "status": "requested; artifact observed",
+      "boundary": "Missing or unavailable media cannot be claimed as recovered; visual resemblance is not provenance.",
+      "verification": "Associated source file located on the public repository main branch, with blob SHA recorded. This establishes the artifact, not the full history of every feature or the scientific validity of every claim.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "science-picture-board.html",
+        "blob_sha": "5c795c830b64b6ce9c8749746192d087fd91a344",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/science-picture-board.html"
+      },
+      "alternatives": [
+        {
+          "label": "Replace original pictures with synthetic illustrations",
+          "disposition": "rejected",
+          "source": "Documented user correction"
+        }
+      ],
+      "next_fork": null
+    },
+    {
+      "id": "glycan-public-general",
+      "date": "2026-12-29",
+      "area": "Biological dynamics",
+      "title": "Public glycan pathway map without personal scores",
+      "origin": "user-directed",
+      "user_direction": "Build an IgG glycobiology and pathway audit including estrogen while excluding personal results.",
+      "agent_action": "Published a general glycobiology pathway audit.",
+      "evidence_url": "https://thealexkchen.github.io/glycanage-pathways.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "This is a public mechanistic evidence map, not individual risk or treatment guidance.",
+      "verification": "Associated source file located on the public repository main branch, with blob SHA recorded. This establishes the artifact, not the full history of every feature or the scientific validity of every claim.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "glycanage-pathways.html",
+        "blob_sha": "b8da85ddc876eedb91df30a499178b925fc63e3a",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/glycanage-pathways.html"
+      },
+      "alternatives": [
+        {
+          "label": "Publish personal scores",
+          "disposition": "rejected",
+          "source": "Documented user constraint"
+        }
+      ],
+      "next_fork": null
+    },
+    {
+      "id": "sglt-comparative",
+      "date": "2026-12-29",
+      "area": "Biological dynamics",
+      "title": "Compare evidence for different SGLT2 inhibitors",
+      "origin": "user-directed",
+      "user_direction": "Compare medications and clinical outcome evidence across the drug class, including combination evidence.",
+      "agent_action": "Published a source-linked SGLT2 comparative evidence explorer.",
+      "evidence_url": "https://thealexkchen.github.io/sglt2-explorer.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Cross-study observations are not proof of drug superiority or personal treatment advice.",
+      "verification": "Associated source file located on the public repository main branch, with blob SHA recorded. This establishes the artifact, not the full history of every feature or the scientific validity of every claim.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "sglt2-explorer.html",
+        "blob_sha": "23d0254c010a05fad3cbe05d195aaf1adb582c0a",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/sglt2-explorer.html"
+      },
+      "alternatives": [],
+      "next_fork": null
+    },
+    {
+      "id": "acarbose-fruit",
+      "date": "2026-12-29",
+      "area": "Biological dynamics",
+      "title": "Explore acarbose evidence alongside fruit sugar composition",
+      "origin": "user-directed",
+      "user_direction": "Include sucrose-rich fruit and glycemic evidence in the acarbose atlas.",
+      "agent_action": "Published an atlas of fruit sugars, glucose excursions and evidence.",
+      "evidence_url": "https://thealexkchen.github.io/acarbose-atlas.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Carbohydrate composition does not uniquely determine individual glycemic response.",
+      "verification": "Associated source file located on the public repository main branch, with blob SHA recorded. This establishes the artifact, not the full history of every feature or the scientific validity of every claim.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "acarbose-atlas.html",
+        "blob_sha": "9bd82eebce2d451d631d0ffa4474a3ef2630ddc9",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/acarbose-atlas.html"
+      },
+      "alternatives": [],
+      "next_fork": null
+    },
+    {
+      "id": "wild-fruit",
+      "date": "2026-12-29",
+      "area": "Molecular chemistry",
+      "title": "Compare wild and domesticated fruit",
+      "origin": "user-directed",
+      "user_direction": "Create a fruit atlas contrasting wild species with cultivated varieties.",
+      "agent_action": "Published a Wild Fruit and Domestication Atlas.",
+      "evidence_url": "https://thealexkchen.github.io/wild-fruit-atlas.html",
+      "evidence_type": "public-repository-source",
+      "status": "implemented",
+      "boundary": "Species, varieties and growth conditions differ; wild origin does not imply a universal nutrient profile.",
+      "verification": "Associated source file located on the public repository main branch, with blob SHA recorded. This establishes the artifact, not the full history of every feature or the scientific validity of every claim.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "wild-fruit-atlas.html",
+        "blob_sha": "f125a53b7211dfc317c42898e41bafde653ea864",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/wild-fruit-atlas.html"
+      },
+      "alternatives": [],
+      "next_fork": null
+    }
+  ]
+}
