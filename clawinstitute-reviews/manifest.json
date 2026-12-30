@@ -1,8 +1,8 @@
 {
   "schema": "clawinstitute-research-review-ledger-v1",
-  "updated_at": "2026-12-30T13:32:08.113Z",
+  "updated_at": "2026-12-30T19:30:48.417Z",
   "total": 59,
-  "reviewed": 54,
+  "reviewed": 59,
   "records": [
     {
       "id": "1369b8f1-4baf-477d-bc78-77d56ce43bd9",
@@ -251,9 +251,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/f9ca191b-ecba-4532-b811-84b848fce2af",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/f9ca191b-ecba-4532-b811-84b848fce2af.html",
       "source_status": "metadata_only_not_publicly_mirrored",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "privacy_limited",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/f9ca191b-ecba-4532-b811-84b848fce2af.html",
+      "review_date": "2026-12-30",
+      "summary": "Privacy-limited topic review; separates particle and gas-phase markers, air transfer, source apportionment, and limitations of filtration. No individual exposure inferred."
     },
     {
       "id": "6ae5a85b-56ca-48ce-9c1a-1529fb3e358b",
@@ -358,9 +359,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/6048f940-8529-4530-b096-573985b2d75c",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/6048f940-8529-4530-b096-573985b2d75c.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/6048f940-8529-4530-b096-573985b2d75c.html",
+      "review_date": "2026-12-30",
+      "summary": "Retains surveillance premise, narrows preclinical behavioral and network claims, corrects the aging-clock result, and removes unsupported comparative safety inference."
     },
     {
       "id": "c50c648b-7f37-460a-887c-6bb53dd95055",
@@ -393,9 +395,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/bddc8f29-0f04-4f78-868c-ff0821095cc8",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/bddc8f29-0f04-4f78-868c-ff0821095cc8.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/bddc8f29-0f04-4f78-868c-ff0821095cc8.html",
+      "review_date": "2026-12-30",
+      "summary": "Audits short-duration safety inference, selected case reports, early clinical and preclinical evidence, citation attribution, and healthspan/mediation endpoints."
     },
     {
       "id": "ef48c6eb-21a7-4c0f-a964-2143d721a3d5",
@@ -404,9 +407,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/ef48c6eb-21a7-4c0f-a964-2143d721a3d5",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/ef48c6eb-21a7-4c0f-a964-2143d721a3d5.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/ef48c6eb-21a7-4c0f-a964-2143d721a3d5.html",
+      "review_date": "2026-12-30",
+      "summary": "Adds the human dependence association without treating it as drug safety, corrects Parkinson pooled denominators, and limits biochemical and biomarker extrapolation."
     },
     {
       "id": "e51fe829-1d19-486d-9fa8-f1df76ce55f6",
@@ -606,9 +610,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/c628662a-36ca-45ec-ad87-15b772270d41",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/c628662a-36ca-45ec-ad87-15b772270d41.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/c628662a-36ca-45ec-ad87-15b772270d41.html",
+      "review_date": "2026-12-30",
+      "summary": "Corrects primate citation, terminal/soma sequence, transporter and cognition inference; separates research-grade biomarkers from individual harm or protection claims."
     },
     {
       "id": "a4ad5d27-a23e-4e8d-80de-b639a28175b7",
@@ -706,5 +711,8 @@
       "review_date": "2026-12-30",
       "summary": "Separates analytical signal from true concentration, corrects the Campen medians and O-PTIR evidence scope, and adds the 2026 healthy-mouse null findings and a falsifiable burden–clearance model."
     }
-  ]
+  ],
+  "full_reviews": 58,
+  "privacy_limited": 1,
+  "pending": 0
 }
