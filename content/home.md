@@ -43,7 +43,7 @@ My core belief is that improving the human brain (by reducing all the “dumb fa
 - [Intelligence research bibliography](https://thealexkchen.github.io/intelligence-research.html)
 - [Games, cognitive ability & adaptive competence](https://thealexkchen.github.io/games-cognitive-ability.html)
 - [Dendrite & spine remodeling](https://thealexkchen.github.io/dendrite-spine-atlas.html)
-- [Genes encoding brain proteins](https://inquilinekea.github.io/genes-encoding-brain-proteins/)
+- [Human Cortical Neurons & Intelligence](https://inquilinekea.github.io/genes-encoding-brain-proteins/)
 - [Mitochondrial architecture and dynamics](https://thealexkchen.github.io/mitochondrial-atlas.html)
 - [Open-endedness & the ecology of discovery](https://thealexkchen.github.io/open-endedness.html)
 - [Selected forum posts (Rapamycin News, Longevity Base, CR Society)](https://thealexkchen.github.io/forum-posts-index.html)
