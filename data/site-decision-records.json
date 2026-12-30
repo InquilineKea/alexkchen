@@ -1,7 +1,7 @@
 {
   "schema_version": "site-decision-records-v1",
   "generated_date": "2026-12-30",
-  "record_count": 94,
+  "record_count": 97,
   "scope": "Public website and research-visualization decisions reconstructed from documented owner directions, explicit corrections, approved reviewer recommendations, known implementation reports and direct source-file checks. This is a bounded initial public ledger: not every decision or commit, not a reproduction of private conversation, not an exhaustive causal history. Dates refer to documented directions/approval (local calendar date), not necessarily code, deployment or source-publication dates. The current site files are corroborating artifacts, not proof of who conceived an idea. All private details, personal scores, credentials and private archives are excluded. No private prompt is quoted. Agent actions and reviewer interpretations are separately labeled; suggestions are not adopted unless documented.",
   "status_notes": {
     "implemented": "Implementation reported in available records and associated public source present; not a blanket claim of live deployment or verified scientific correctness.",
@@ -14,12 +14,12 @@
     "next_fork": "Only a clearly labeled editorial proposal; never inferred as the owner's historical intent."
   },
   "verification_summary": {
-    "records": 94,
-    "unique_public_source_files": 77,
-    "source_file_presence_checks": 77,
-    "representative_files_content_checked": 29,
+    "records": 97,
+    "unique_public_source_files": 80,
+    "source_file_presence_checks": 80,
+    "representative_files_content_checked": 32,
     "live_deployments_checked_by_this_dataset": 0,
-    "records_mapped_to_checked_source": 94,
+    "records_mapped_to_checked_source": 97,
     "additional_followup_live_checks": 4
   },
   "records": [
@@ -2603,6 +2603,75 @@
         "blob_sha": "9fe4ba345d484220997dce3e0efd7ff3de9e65a5",
         "checked_date": "2026-12-30",
         "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/desktop-companion-museum.html"
+      }
+    },
+    {
+      "id": "human-agent-tree",
+      "date": "2026-12-30",
+      "area": "Site and editorial",
+      "title": "Distinguish collaborative forums, attention and topology",
+      "origin": "user-directed",
+      "alternatives": [],
+      "next_fork": null,
+      "user_direction": "User asked for a thoughtful taxonomy with Savannah Feder, Giovanni D’Antonio, CoevCon, AI Village and OpenScienceInfra.",
+      "agent_action": "Classified 25 source-linked entries across six branches; separated pairwise channels, independent decisions and one tree traversal.",
+      "evidence_url": "https://thealexkchen.github.io/agent-human-collaboration-index.html",
+      "evidence_type": "public-repository-source and implementation check",
+      "status": "implemented",
+      "boundary": "A navigation tree is editorial; product claims are not measured effects.",
+      "verification": "Exact source readback; cumulative Pages workflow 52708212515 succeeded.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "agent-human-collaboration-index.html",
+        "blob_sha": "a087320127a905e06e7c2fb04eb2f389ce80b8a6",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/agent-human-collaboration-index.html"
+      }
+    },
+    {
+      "id": "operator-diversity-sep",
+      "date": "2026-12-30",
+      "area": "Mathematics and diversity",
+      "title": "Recover September presentations and build a research route",
+      "origin": "user-directed",
+      "alternatives": [],
+      "next_fork": null,
+      "user_direction": "User asked for the actual operator, spectra and diversity presentation context.",
+      "agent_action": "Reconstructed four deck themes, separated response diversity from response strength, connected six navigation pages and added interactive counterexamples; added Cultivarium as an accessibility example.",
+      "evidence_url": "https://thealexkchen.github.io/operator-diversity-research-map.html",
+      "evidence_type": "public-repository-source and implementation check",
+      "status": "implemented",
+      "boundary": "Does not claim publication or validation of every equation in the decks.",
+      "verification": "Initial map deployment succeeded, latest Cultivarium addition committed and source checked.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "operator-diversity-research-map.html",
+        "blob_sha": "39e0b0e3a2265900cf45183ea06258e39bf75bb9",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/operator-diversity-research-map.html"
+      }
+    },
+    {
+      "id": "ogg1-later-runs",
+      "date": "2026-12-30",
+      "area": "Molecular and protein research",
+      "title": "Reevaluate OGG1 later run evidence",
+      "origin": "user-directed",
+      "alternatives": [],
+      "next_fork": null,
+      "user_direction": "User asked to evaluate the complete subsequent OGG1 blog first.",
+      "agent_action": "Audited 18 source records and 19 non-deduplicated evidence bundles; distinguished historical input mismatch from later failed validation gates.",
+      "evidence_url": "https://thealexkchen.github.io/ogg1-run-evidence-atlas.html",
+      "evidence_type": "public-repository-source and implementation check",
+      "status": "implemented",
+      "boundary": "Public documentation is not proof of complete input provenance or experimental efficacy.",
+      "verification": "Initial page deployed and live verified; subsequent source screenshot work remains separate.",
+      "evidence": {
+        "repository": "thealexkchen/thealexkchen.github.io",
+        "path": "ogg1-run-evidence-atlas.html",
+        "blob_sha": "15a7810bde26c4119d837d3c421e49dcc1663d56",
+        "checked_date": "2026-12-30",
+        "source_url": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/ogg1-run-evidence-atlas.html"
       }
     }
   ]
