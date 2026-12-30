@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-28T20:49:08.802833+00:00",
-  "projectCount": 47,
+  "projectCount": 48,
   "families": [
     {
       "id": "molecular",
@@ -1278,6 +1278,25 @@
         "hours": 3.7,
         "first": "2026-12-12",
         "last": "2026-12-25"
+      }
+    },
+    {
+      "key": "galaxy-explorer",
+      "title": "Galaxy Explorer — The Radcliffe Wave",
+      "url": "https://claude.ai/artifact/7sCiDri5SnUUr9G856RaPm#radcliffe-wave",
+      "code": null,
+      "description": "An external Claude interactive galaxy explorer. Open its Radcliffe Wave view; artifact access may depend on Claude sharing settings.",
+      "extraLinks": [],
+      "family": "systems",
+      "kind": "Physical simulation",
+      "evidence": "External interactive artifact; underlying data and model not audited here.",
+      "status": "External / not checked",
+      "lastPush": null,
+      "showcaseTier": "selected",
+      "summary": "Explore the galaxy, starting at the Radcliffe Wave view. External Claude artifact; data and model not independently audited.",
+      "effort": {
+        "placed": 0,
+        "why": "External artifact; no public code history to count."
       }
     }
   ],
