@@ -1,0 +1,206 @@
+{
+  "sources": {
+    "morphology": "Konopaske et al., JAMA Psychiatry 2014 doi:10.1001/jamapsychiatry.2014.1582, abstract/Table 2",
+    "firing": "Stern et al., Molecular Psychiatry 2018 doi:10.1038/mp.2016.260, Fig. 2d/f and Results",
+    "spheroid": "Osete et al., Molecular Psychiatry 2023 doi:10.1038/s41380-023-01944-0, Fig. 3d/e caption"
+  },
+  "provenance": "Exact reported group summaries from primary publication text; no individual SWC reconstructions or raw waveforms. Some errors are simply reported plus/minus terms, not a confidence interval. Morphology error is expressly SD. All comparisons concern the stated preparations, not personal diagnosis.",
+  "morph": {
+    "length": {
+      "name": "Mean basal dendrite length",
+      "unit": "µm",
+      "precision": 1,
+      "err": "SD",
+      "source": "Konopaske 2014",
+      "category": [
+        "Control (19 donors)",
+        "Bipolar (9 donors)",
+        "Schizophrenia (14)"
+      ],
+      "values": [
+        301.8,
+        245.6,
+        246.5
+      ],
+      "errors": [
+        75.1,
+        29.8,
+        67.4
+      ],
+      "colors": [
+        "#70dec9",
+        "#f2b36f",
+        "#b5a7e6"
+      ],
+      "note": "Bipolar mean reported 18.6% lower than control. A selected reconstructed basal dendrite is not total arbor length."
+    },
+    "density": {
+      "name": "Spine density",
+      "unit": "spines/µm",
+      "precision": 2,
+      "err": "SD",
+      "source": "Konopaske 2014",
+      "category": [
+        "Control (19 donors)",
+        "Bipolar (9 donors)",
+        "Schizophrenia (14)"
+      ],
+      "values": [
+        0.31,
+        0.28,
+        0.29
+      ],
+      "errors": [
+        0.05,
+        0.04,
+        0.03
+      ],
+      "colors": [
+        "#70dec9",
+        "#f2b36f",
+        "#b5a7e6"
+      ],
+      "note": "Bipolar mean reported 10.5% lower (p=0.02). Schizophrenia difference did not reach significance (p=0.06)."
+    },
+    "number": {
+      "name": "Spines per basal dendrite",
+      "unit": "spines",
+      "precision": 1,
+      "err": "SD",
+      "source": "Konopaske 2014",
+      "category": [
+        "Control (19 donors)",
+        "Bipolar (9 donors)",
+        "Schizophrenia (14)"
+      ],
+      "values": [
+        92.8,
+        68.9,
+        72.8
+      ],
+      "errors": [
+        31.1,
+        12.9,
+        24.9
+      ],
+      "colors": [
+        "#70dec9",
+        "#f2b36f",
+        "#b5a7e6"
+      ],
+      "note": "Bipolar mean reported 25.8% lower (p=0.005). Length and density jointly contribute to the count."
+    }
+  },
+  "firing": {
+    "evoked": {
+      "name": "Evoked APs over 35 current steps",
+      "unit": "action potentials",
+      "precision": 1,
+      "err": "reported ±",
+      "source": "Stern 2018 Fig. 2d",
+      "category": [
+        "Control (95 cells)",
+        "BD LR (84 cells)",
+        "BD NR (63 cells)"
+      ],
+      "values": [
+        21.2,
+        48,
+        48.7
+      ],
+      "errors": [
+        2.4,
+        5.5,
+        8.3
+      ],
+      "colors": [
+        "#70dec9",
+        "#f2b36f",
+        "#b5a7e6"
+      ],
+      "note": "Both bipolar groups generated about 2.3× the control count. This is not a Hz value. LR vs control p<0.0001, NR vs control p=0.0002."
+    },
+    "spont": {
+      "name": "Spontaneous action-potential rate",
+      "unit": "Hz",
+      "precision": 2,
+      "err": "reported ±",
+      "source": "Stern 2018 Fig. 2f",
+      "category": [
+        "Control (4 donors)",
+        "BD LR (3 donors)",
+        "BD NR (3 donors)"
+      ],
+      "values": [
+        0.24,
+        0.71,
+        0.35
+      ],
+      "errors": [
+        0.06,
+        0.14,
+        0.08
+      ],
+      "colors": [
+        "#70dec9",
+        "#f2b36f",
+        "#b5a7e6"
+      ],
+      "note": "Only LR vs control achieved significance (p=0.0006); NR vs control p=0.28. The rate was recorded with cells typically held near −45 to −50 mV."
+    }
+  },
+  "spheroid": {
+    "voltage": {
+      "name": "Changes in threshold for peak whole-cell current",
+      "unit": "mV",
+      "precision": 2,
+      "err": "reported ±",
+      "source": "Osete 2023 Fig. 3e",
+      "category": [
+        "BD − control",
+        "BD + Li − BD",
+        "Li-N + Li − Li-N"
+      ],
+      "values": [
+        5.32,
+        -5.14,
+        -11.84
+      ],
+      "errors": [
+        2.93,
+        2.86,
+        5.62
+      ],
+      "colors": [
+        "#73b9f1",
+        "#70dec9",
+        "#f2b36f"
+      ],
+      "note": "Positive = higher threshold, less excitable by this readout. Negative = lowered threshold after lithium exposure; signs follow the stated directions in the figure caption. p=0.04, 0.02, 0.02 respectively."
+    },
+    "peak": {
+      "name": "Change in maximum evoked whole-cell current",
+      "unit": "pA",
+      "precision": 2,
+      "err": "reported ±",
+      "source": "Osete 2023 Fig. 3d",
+      "category": [
+        "BD + Li − BD",
+        "Li-R + Li − Li-R"
+      ],
+      "values": [
+        171.94,
+        209.34
+      ],
+      "errors": [
+        76.8,
+        102.42
+      ],
+      "colors": [
+        "#70dec9",
+        "#f2b36f"
+      ],
+      "note": "Mean current increase in all BD spheroids, p=0.01; among clinically responding donors, p=0.03. No unreported control or Li-N values fabricated."
+    }
+  }
+}
