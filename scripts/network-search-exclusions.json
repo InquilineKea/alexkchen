@@ -1,0 +1,10 @@
+{
+  "description": "SHA-256 of normalized HTTPS URLs held outside network search until explicit approval. Hashes avoid creating a directory of unlisted URLs. Remove only after approval; noindex still applies.",
+  "excluded_url_sha256": [
+    "01b853f4f7768e86d5b14d06f40428edced51f6ee2c60b7d140f18bce2c52d7b",
+    "628aa8bd12f3ad143f067e4dd85431a540a50521c4e2e1370aef7132405ed684",
+    "97539cf54a2bc35c4899df2777bc50af85fbcfd42dbe1eb3340d0a2e17aa420c",
+    "c760a05424bb50ee7b842240b9d4868d00acd07029aac5176b2d91cb41ec6902",
+    "e150b282981b0455323d066ba2b807c7bba2ec48cb6a2bb5714c660416f60c06"
+  ]
+}

@@ -8,6 +8,8 @@ on:
     paths:
       - '.github/workflows/refresh-network-search.yml'
       - 'scripts/refresh-network-search.py'
+      - 'scripts/network-search-exclusions.json'
+      - 'scripts/test-network-search.py'
 
 permissions:
   contents: write
@@ -32,6 +34,8 @@ jobs:
           ref: network-search-data
           path: index-data
           fetch-depth: 1
+      - name: Verify discovery and review-gate regressions
+        run: python3 source/scripts/test-network-search.py
       - name: Crawl published sites
         run: |
           python3 source/scripts/refresh-network-search.py --previous-dir index-data/data/network-search --output "$RUNNER_TEMP/network-search-refresh"
@@ -46,6 +50,15 @@ jobs:
           def count(m): return m['crawled']+m.get('additionalVerified',0)+m['sitemapOnly']
           assert count(after)>=count(before)*.85, 'Unexpected index coverage collapse; preserve prior data'
           assert after['shards'] and len(after['shards'])==len(set(after['shards']))
+          import runpy
+          crawler=runpy.run_path('source/scripts/refresh-network-search.py')
+          blocked=crawler['EXCLUDED']
+          def assert_not_blocked(url):
+              parsed=urllib.parse.urlsplit(url)
+              path=parsed.path or '/'
+              if path.endswith('/index.html'): path=path[:-10]
+              normalized=urllib.parse.urlunsplit(('https',parsed.hostname,path,'',''))
+              assert hashlib.sha256(normalized.encode()).hexdigest() not in blocked, 'Review-excluded URL in index'
           urls=set()
           for name in after['shards']:
               assert re.fullmatch(r'part-[0-9a-f]{24}\.json',name)
@@ -54,9 +67,16 @@ jobs:
               for entry in json.loads(payload):
                   u=urllib.parse.urlsplit(entry['url'])
                   assert u.scheme=='https' and u.hostname in ('thealexkchen.github.io','inquilinekea.github.io')
+                  assert_not_blocked(entry['url'])
+                  assert hashlib.sha256(entry['url'].encode()).hexdigest() not in after.get('negativeReceipts',{}), 'Previously rejected URL reappeared'
                   assert entry['url'] not in urls
                   urls.add(entry['url'])
           assert len(urls)==count(after)
+          # The static fallback must respect the same explicit review gate.
+          fallback=pathlib.Path('source/data/network-search')
+          seed=json.loads((fallback/'manifest.json').read_text())
+          for name in seed['shards']:
+              for entry in json.loads((fallback/name).read_text()): assert_not_blocked(entry['url'])
           # Retain the preceding generation too for browsers that cached its manifest.
           keep=set(after['shards'])|set(before['shards'])
           for name in after['shards']: shutil.copyfile(new/name,dest/name)

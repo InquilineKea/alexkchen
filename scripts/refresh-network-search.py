@@ -3,7 +3,8 @@
 Reads only public Pages hosts and GitHub's public repository inventory. Existing
 indexed URLs are revisited independently of sitemap membership; new links are
 discovered during page parsing. A transient network failure leaves old entries
-intact; explicit 404/410 or noindex removes the entry. Standard library only.
+intact; explicit 404/410 or noindex removes the entry and persists a negative receipt.
+New sitemap URLs require a successful fetch before publication. Standard library only.
 Run: python scripts/refresh-network-search.py --output /tmp/network-search-refresh
 Publish generated JSON shards and manifest atomically in data/network-search/.
 """
@@ -15,6 +16,18 @@ hosts={'thealexkchen.github.io','inquilinekea.github.io'}
 FALLBACK_NAMES = ['active-matter-lab', 'adaptive-world-engine', 'aldh5a1-qm', 'alex-k-chen', 'alexkchen', 'amazon-rainforest-macaw', 'bioadductomics-atlas', 'biologicalresilienceobservatory', 'biomolecule-atlas', 'cga-dopamine-semiquinone-hat', 'cognitive-phase-space-observatory', 'da-detox-qc', 'dopamine-lab', 'dopamine-neuron-sim', 'dopamine-quinone-detox-atlas', 'dopamine-redox-chemistry', 'ev-atlas', 'fedichev-aging-3d', 'freespace-twistronics', 'genes-encoding-brain-proteins', 'hugofail', 'hyp-pucker-benchmark-continuation', 'immune-simulator', 'intelligence-neuronal-complexity-atlas', 'jekyll-now', 'manifold-flight', 'mathogenesis-picbreeder', 'MicrobiomeSimulator', 'molecular-epistasis-lab-public', 'neuron-explorer', 'nqo1-molecular-rescue-atlas-public', 'oldgithub', 'planet-climate-lab', 'protein-policy-lab', 'ProtistAquarium', 'quinone-atlas', 'rejuvenation-landscape-public', 'rheos', 'scienceclaw-hackathon-2026', 'scienceclaw-responsive-atlas-2026', 'snc-msn-dopamine-simulator', 'StellarGCM', 'swarm-topology-atlas', 'thymus-sim']
 VALID={x.lower() for x in FALLBACK_NAMES}
 ROBOT_RULES={}
+EXCLUSION_PATH=Path(__file__).with_name('network-search-exclusions.json')
+def url_hash(url):
+ return hashlib.sha256(url.encode()).hexdigest()
+def load_exclusions(path=EXCLUSION_PATH):
+ data=json.loads(path.read_text())['excluded_url_sha256']
+ if not isinstance(data,list) or any(not re.fullmatch(r'[0-9a-f]{64}',x) for x in data):
+  raise ValueError('Invalid review exclusion list')
+ return set(data)
+EXCLUDED=load_exclusions()
+def may_retry(url,negative,today):
+ last=negative.get(url_hash(url))
+ return not last or (datetime.date.fromisoformat(today)-datetime.date.fromisoformat(last)).days>=7
 class OwnRedirect(urllib.request.HTTPRedirectHandler):
  def redirect_request(self, req, fp, code, msg, headers, newurl):
   src=urllib.parse.urlsplit(req.full_url).hostname
@@ -36,7 +49,8 @@ def norm(s,base='https://thealexkchen.github.io/'):
   if '/assets/' in path or '/data/' in path or '/node_modules/' in path:return None
   rules=ROBOT_RULES.get(u.hostname)
   if rules and not rules.can_fetch('Alex-Network-Search',urllib.parse.urlunsplit(('https',u.hostname,path,'',''))):return None
-  return urllib.parse.urlunsplit(('https',u.hostname,path,'',''))
+  normalized=urllib.parse.urlunsplit(('https',u.hostname,path,'',''))
+  return None if url_hash(normalized) in EXCLUDED else normalized
  except Exception:return None
 def get(url,limit=5_000_000):
  for repeat in range(2):
@@ -61,7 +75,7 @@ class Parser(HTMLParser):
   if t=='meta':
    name=a.get('name','').lower()
    if name=='description':self.desc=a.get('content','')
-   if name=='robots':self.robots=a.get('content','').lower()
+   if name in ('robots','alex-network-search'):self.robots+=' '+a.get('content','').lower()
    if a.get('http-equiv','').lower()=='refresh':self.refresh=a.get('content','')
   if t=='link' and a.get('rel','').lower()=='canonical':self.canonical=a.get('href','')
  def handle_endtag(self,t):
@@ -82,7 +96,7 @@ def extract(url):
  if status!=200:return (url,None,[],status)
  final=norm(final)
  if not final:return (url,None,[],status)
- if 'noindex' in xrobots.lower():return (url,None,[],status)
+ if re.search(r'\b(?:noindex|none)\b',xrobots,re.I):return (url,None,[],status)
  if not ('html' in ct or final.endswith('.md') or '<html' in raw[:2000].lower()):return (url,None,[],status)
  if final.endswith('.md') and 'html' not in ct:
   title=next((x.lstrip('# ').strip() for x in raw.splitlines() if x.startswith('# ')),final.split('/')[-1]);desc=' '.join(raw.split())[:450]
@@ -90,14 +104,16 @@ def extract(url):
  p=Parser()
  try:p.feed(raw)
  except Exception:pass
- links=[u for v in p.links if (u:=norm(v,final))]
+ if re.search(r'\b(?:noindex|none)\b',p.robots):return (url,None,[],status)
+ links=[] if re.search(r'\bnofollow\b',p.robots+' '+xrobots,re.I) else [u for v in p.links if (u:=norm(v,final))]
  if p.refresh:
   m=re.search(r'url\s*=\s*([^;]+)',p.refresh,re.I)
   if m and (u:=norm(m.group(1).strip("' \""),final)):links.append(u)
   return (url,None,links,status)
- if 'noindex' in p.robots:return (url,None,links,status)
  canon=norm(p.canonical,final) if p.canonical else None
- if canon and canon!=final:links.append(canon);return (url,None,links,status)
+ if p.canonical and canon!=final:
+  if canon:links.append(canon)
+  return (url,None,links,status)
  title=' '.join(p.title).strip() or (p.headings[0] if p.headings else '') or urllib.parse.unquote(final.rstrip('/').split('/')[-1]).replace('-',' ').title()
  if not title or title.lower() in ('404','page not found','site not found'):return (url,None,links,status)
  body=' '.join(p.main or p.parts)
@@ -145,6 +161,8 @@ def main():
  def read_previous(filename):
   return json.loads((prevdir/filename).read_text()) if prevdir else json_get(base+filename)
  manifest=read_previous('manifest.json')
+ negative=dict(manifest.get('negativeReceipts',{}))
+ if any(not re.fullmatch(r'[0-9a-f]{64}',k) or not re.fullmatch(r'\d{4}-\d{2}-\d{2}',v) for k,v in negative.items()):raise RuntimeError('Invalid negative receipt') 
  names=manifest.get('shards',[])
  if not names or any(not re.fullmatch(r'(?:part|seed)-[0-9a-f]+\.json',x) for x in names):raise RuntimeError('Invalid previous index manifest')
  with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:
@@ -177,20 +195,21 @@ def main():
  def canonical_alias(u):
   new=new_alias+u[len(old_alias):] if u.startswith(old_alias) else u
   return new if new in sitemap_urls or new in previous else u
- sitemap_urls={canonical_alias(u) for u in sitemap_urls}
- docs={canonical_alias(u):d for u,d in previous.items() if canonical_alias(u)==u}
- for u in sitemap_urls:
-  if u not in docs:docs[u]=metadata(u)
+ sitemap_urls={canonical_alias(u) for u in sitemap_urls if norm(u)}
+ docs={canonical_alias(u):d for u,d in previous.items() if canonical_alias(u)==u and url_hash(u) not in negative}
+ # No new titles or URLs are published until a successful content fetch.
+ # Existing title-only entries from the historical seed are retained and rotated.
+ new_sitemap_pages=sorted(u for u in sitemap_urls if u not in docs and may_retry(u,negative,today))
  for d in docs.values():d.setdefault('last_checked',manifest.get('generated',''))
  # Existing full-text pages plus a rotating sample of sitemap-only entries. New
  # discovered pages are crawled in later rounds; no sitemap changes needed for existing pages.
  old_pages=sorted((u for u,d in docs.items() if d.get('kind')!='sitemap'),key=lambda u:docs[u].get('last_checked',''))
  metadata_pages=sorted((u for u,d in docs.items() if d.get('kind')=='sitemap'),key=lambda u:docs[u].get('last_checked',''))
- initial=list(dict.fromkeys(roots+old_pages[:min(len(old_pages),max(0,args.max_pages-200))]+metadata_pages[:100]))
- initial=[u for u in initial if norm(u) and canonical_alias(u)==u and u!=home+'network-search.html']
+ initial=list(dict.fromkeys(roots+old_pages[:min(len(old_pages),max(0,args.max_pages-250))]+metadata_pages[:100]+new_sitemap_pages[:100]))
+ initial=[u for u in initial if norm(u) and canonical_alias(u)==u and u!=home+'network-search.html' and may_retry(u,negative,today)]
  seen=set();queue=initial;failures=0;checked=0
  for round_no in range(4):
-  wanted=[u for u in dict.fromkeys(queue) if u not in seen and norm(u) and canonical_alias(u)==u and u!=home+'network-search.html'][:max(0,args.max_pages-len(seen))]
+  wanted=[u for u in dict.fromkeys(queue) if u not in seen and norm(u) and canonical_alias(u)==u and u!=home+'network-search.html' and may_retry(u,negative,today)][:max(0,args.max_pages-len(seen))]
   if not wanted:break
   seen.update(wanted);discovered=[]
   with concurrent.futures.ThreadPoolExecutor(max_workers=12) as pool:
@@ -200,10 +219,11 @@ def main():
     discovered.extend(links);checked+=1
     if doc:
      if doc['url']!=u:docs.pop(u,None)
+     negative.pop(url_hash(u),None);negative.pop(url_hash(doc['url']),None)
      doc['last_checked']=today;docs[doc['url']]=doc
     elif status in (404,410,200):
      # 200 with no document means detected nonindexable or canonical redirect.
-     docs.pop(u,None)
+     docs.pop(u,None);negative[url_hash(u)]=today
     elif u in docs:
      failures+=1
    # newly linked pages are prioritized over already known sitemap-only pages.
@@ -215,7 +235,7 @@ def main():
   d['text']=d.get('text','')[:1800];d['headings']=d.get('headings','')[:1600];d['terms']=' '.join(d.get('terms','').split()[:380])
  chunks=[];cur=[];size=0
  for d in sorted(docs.values(),key=lambda a:(a.get('kind')=='sitemap',a['url'])):
-  if not norm(d['url']):continue
+  if not norm(d['url']) or url_hash(d['url']) in negative:continue
   n=len(json.dumps(d,ensure_ascii=False).encode())
   if size+n>210000 and cur:chunks.append(cur);cur=[];size=0
   cur.append(d);size+=n
@@ -225,7 +245,7 @@ def main():
   body=json.dumps(chunk,ensure_ascii=False,separators=(',',':'))
   file='part-'+hashlib.sha256(body.encode()).hexdigest()[:24]+'.json';(out/file).write_text(body);newnames.append(file)
  packed=[d for x in chunks for d in x]
- result={'generated':today,'crawled':sum(d.get('kind') not in ('sitemap','metadata') for d in packed),'additionalVerified':sum(d.get('kind')=='metadata' for d in packed),'sitemapOnly':sum(d.get('kind')=='sitemap' for d in packed),'rootCount':len(roots),'rootNames':enabled,'shards':newnames,'checkedThisRefresh':checked,'transientFailures':failures,'note':'Existing pages are recrawled independent of their sitemap status, with new pages discovered via links and public sitemaps. A rotating budget covers large collections; some entries have title and URL coverage only.'}
+ result={'generated':today,'crawled':sum(d.get('kind') not in ('sitemap','metadata') for d in packed),'additionalVerified':sum(d.get('kind')=='metadata' for d in packed),'sitemapOnly':sum(d.get('kind')=='sitemap' for d in packed),'rootCount':len(roots),'rootNames':enabled,'shards':newnames,'checkedThisRefresh':checked,'transientFailures':failures,'negativeReceipts':negative,'note':'Existing pages are recrawled independent of their sitemap status, with new pages discovered via links and public sitemaps. A rotating budget covers large collections; historical title-only records persist until checked. New URLs require successful fetch; known negative receipts are retried after seven days if rediscovered.'}
  (out/'manifest.json').write_text(json.dumps(result,ensure_ascii=False))
  print('FINAL',json.dumps(result),flush=True)
 if __name__=='__main__':main()
