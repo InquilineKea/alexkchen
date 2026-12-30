@@ -1,0 +1,41 @@
+{
+  "schema_version": "1",
+  "versions": {
+    "repo": "thealexkchen/thealexkchen.github.io",
+    "main": "efa0d615baeb6d6d369f808716bf3603862da7e5",
+    "network": "5cfbfcbe858e2e2c0c636723b24e4e3e7ad41310",
+    "external": {
+      "InquilineKea/bioadductomics-atlas": "5fcc04fba89ad4c823473e26107306bb548b6bdb",
+      "InquilineKea/biomolecule-atlas": "391c92bf810aabb2bad0f5103d1610351278fdc3"
+    }
+  },
+  "network_count": 2287,
+  "network_manifest_generated": "2026-12-30",
+  "network_scope_counts": {
+    "crawled": 1280,
+    "sitemap-only": 1007,
+    "verified-url": 0,
+    "catalog-only": 27
+  },
+  "counts": {
+    "page": 2314,
+    "project": 48,
+    "project_page": 298,
+    "review_proposal": 15,
+    "review_target": 19,
+    "decision": 100,
+    "paper": 852,
+    "paper_selection": 868,
+    "attention_question": 8,
+    "attention_branch": 24,
+    "dataset": 12,
+    "evidence_record": 8383,
+    "search_ref": 11688
+  },
+  "caveat": "Public-source catalog and excerpts; no claim of comprehensive crawl or independently verified papers; dataset rows may repeat and are not commensurate. Private task state stored separately.",
+  "excluded_receipts": 5,
+  "sqlite_sha256": "f3e5f8b0c274802ecd5b4f556e11958eb31fec96bc043ea5c67448cbb6b2ccc0",
+  "sqlite_bytes": 19693568,
+  "gzip_sha256": "2d0fe759b213082bcf282ee0716e631b9becdf6fc9e78ca361cae14455846069",
+  "gzip_bytes": 4270591
+}

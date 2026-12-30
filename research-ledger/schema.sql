@@ -1,0 +1,22 @@
+-- Shared portable catalog. No task assignments, credentials or private records.
+CREATE TABLE meta (key TEXT PRIMARY KEY, value TEXT NOT NULL);
+CREATE TABLE page (page_id TEXT PRIMARY KEY, url TEXT NOT NULL UNIQUE, title TEXT NOT NULL, description TEXT NOT NULL, headings TEXT NOT NULL, excerpt TEXT NOT NULL, terms TEXT NOT NULL, scope TEXT NOT NULL CHECK(scope IN ('crawled','sitemap-only','verified-url','catalog-only')), source_kind TEXT NOT NULL, last_checked TEXT, group_name TEXT, artifact_kind TEXT, catalog_evidence TEXT, provenance TEXT NOT NULL);
+CREATE TABLE project (project_id TEXT PRIMARY KEY, title TEXT NOT NULL, root_url TEXT NOT NULL, repository_url TEXT, description TEXT, family TEXT, kind TEXT, evidence TEXT, source_status TEXT, priority_tier TEXT, source_json TEXT NOT NULL);
+CREATE TABLE project_page (project_id TEXT NOT NULL REFERENCES project(project_id), page_id TEXT NOT NULL REFERENCES page(page_id), relation TEXT NOT NULL, PRIMARY KEY(project_id,page_id,relation));
+CREATE TABLE review_proposal (review_id TEXT PRIMARY KEY, title TEXT NOT NULL, test_url TEXT NOT NULL, documented_direction TEXT, provenance_url TEXT, evidence_boundary TEXT, test TEXT, pass_criterion TEXT, reversal_condition TEXT, source_url TEXT, status TEXT NOT NULL);
+CREATE TABLE review_target (review_id TEXT NOT NULL REFERENCES review_proposal(review_id), page_id TEXT NOT NULL REFERENCES page(page_id), PRIMARY KEY(review_id,page_id));
+CREATE TABLE decision (decision_id TEXT PRIMARY KEY, date TEXT, title TEXT NOT NULL, area TEXT, origin TEXT, user_direction TEXT, agent_action TEXT, evidence_url TEXT, evidence_type TEXT, status TEXT, boundary TEXT, verification TEXT, evidence_json TEXT, alternatives_json TEXT, next_fork TEXT, page_id TEXT REFERENCES page(page_id));
+CREATE TABLE paper (paper_id TEXT PRIMARY KEY, url TEXT NOT NULL UNIQUE, title TEXT NOT NULL, doi TEXT, pmid TEXT, metadata_scope TEXT NOT NULL);
+CREATE TABLE paper_selection (selection_id TEXT PRIMARY KEY, paper_id TEXT NOT NULL REFERENCES paper(paper_id), tier TEXT NOT NULL, category TEXT, title_as_recorded TEXT, idea TEXT, selection TEXT, raw_json TEXT NOT NULL);
+CREATE TABLE attention_question (question_id TEXT PRIMARY KEY, area TEXT, question TEXT NOT NULL, documented_constraint TEXT, source_url TEXT NOT NULL);
+CREATE TABLE attention_branch (branch_id TEXT PRIMARY KEY, question_id TEXT NOT NULL REFERENCES attention_question(question_id), name TEXT, tag TEXT, kind TEXT, description TEXT, artifact TEXT, artifact_url TEXT, proof TEXT, boundary TEXT, proposed_test TEXT, raw_json TEXT NOT NULL);
+CREATE TABLE dataset (dataset_id TEXT PRIMARY KEY, title TEXT, repository TEXT, source_path TEXT, commit_sha TEXT, source_url TEXT, sha256 TEXT NOT NULL, row_count INTEGER NOT NULL, scope TEXT, columns_json TEXT);
+CREATE TABLE evidence_record (record_id TEXT PRIMARY KEY, dataset_id TEXT NOT NULL REFERENCES dataset(dataset_id), source_key TEXT, ordinal INTEGER NOT NULL, title TEXT, category TEXT, source_url TEXT, method TEXT, matrix TEXT, measurement TEXT, numeric_value REAL, unit TEXT, caveat TEXT, raw_json TEXT NOT NULL, UNIQUE(dataset_id,ordinal));
+CREATE INDEX idx_page_scope ON page(scope);
+CREATE INDEX idx_page_title ON page(title);
+CREATE INDEX idx_project_page ON project_page(page_id);
+CREATE INDEX idx_review_target ON review_target(page_id);
+CREATE INDEX idx_decision_page ON decision(page_id);
+CREATE INDEX idx_selection_tier ON paper_selection(tier,category);
+CREATE INDEX idx_selection_paper ON paper_selection(paper_id);
+CREATE INDEX idx_evidence_dataset ON evidence_record(dataset_id,category);
