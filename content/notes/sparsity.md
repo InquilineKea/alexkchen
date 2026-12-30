@@ -148,3 +148,8 @@ ADHD often means **low input sparsity** by default. Translation: you’ll natura
 the unseen is often present in the sparse (needle in a haystack
 
 - [sparsity and serendipity](https://www.alexkchen.com/242633681625806a8bb5cc8915164913)
+
+
+## Earlier Roam reading
+
+[Saved references and short notes](https://thealexkchen.github.io/roam-research-notes/sparsity.html) — an archival supplement, not a replacement for this note.

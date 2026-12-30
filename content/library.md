@@ -13,6 +13,9 @@
 
 ## Front shelf
 
+- [Roam research notes — older scientific reading collections](https://thealexkchen.github.io/roam-research-notes.html): Saved references and short original-note fragments across 28 topics, separate from audited atlases.
+- [Science YouTube channels](https://thealexkchen.github.io/science-youtube-channels.html): Collected channels and lectures, featuring the recovered May 12, 2022 favorites tweet.
+
 - [Original Notion notes](https://thealexkchen.github.io/notion-notes.html): The original public notes, including the six previously Notion-only core notes, and the existing note archive.
 
 - [Research Papers Atlas — papers I marked as salient](https://thealexkchen.github.io/research-papers.html): A searchable collection of papers I marked to myself as salient over the years, organized by field. Discussion, shared reading, saved citations and suggested context are kept distinct.

@@ -1,0 +1,1552 @@
+{
+  "date": "2026-12-30",
+  "topics": [
+    {
+      "slug": "long-lived-proteins",
+      "title": "Long-lived proteins",
+      "theme": "Cellular damage & proteostasis",
+      "kind": "Research note",
+      "caption": "Turnover over organismal and cellular lifetimes; nuclear pore scaffolds, lens proteins, myelin and ECM. Separate measured lifetime from presumed persistence.",
+      "related": [
+        "/biological-noise-atlas.html",
+        "/subcellular-ultrastructure-gallery.html"
+      ],
+      "annotations": [],
+      "links": [
+        {
+          "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/pmic.201800403",
+          "label": null
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5500981/",
+          "label": null
+        },
+        {
+          "url": "https://forum.longevitybase.org/t/articles-papers-videos-everyone-should-read-watch/264",
+          "label": "Alex’s public reading thread: Articles/papers/videos EVERYONE should read/watch",
+          "context": true
+        }
+      ],
+      "sourceTitle": "long-lived proteins"
+    },
+    {
+      "slug": "protein-localization",
+      "title": "Protein localization and neuronal membrane proteasomes",
+      "theme": "Cellular damage & proteostasis",
+      "kind": "Research note",
+      "caption": "Compartment-specific protein localization; neuronal membrane-associated proteasomes rather than just a bulk abundance measurement.",
+      "related": [
+        "/synaptic-protein-nanomap.html",
+        "/subcellular-ultrastructure-gallery.html"
+      ],
+      "annotations": [
+        "proteasome localization to neuronal membranes via GPM6"
+      ],
+      "links": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5383508/",
+          "label": "A mammalian nervous system-specific plasma membrane proteasome complex that modulates neuronal function"
+        }
+      ],
+      "sourceTitle": "protein localization"
+    },
+    {
+      "slug": "quantum-biology-magnetic-fields",
+      "title": "Quantum biology and magnetic fields",
+      "theme": "Physics & molecular structure",
+      "kind": "Research note",
+      "caption": "Saved leads on magnetosensitivity, radical-pair and spin-dependent chemistry. Hypotheses, in vitro effects, animal magnetoreception and clinical claims are distinct.",
+      "related": [
+        "/exotic-chemistry.html"
+      ],
+      "annotations": [
+        "what is the optimal B-field frequency/direction/intensity to cause this chemical reaction to favor A over B"
+      ],
+      "links": [
+        {
+          "url": "https://www.biorxiv.org/content/10.1101/2021.10.24.465632v1.full",
+          "label": null
+        },
+        {
+          "url": "https://foresight.org/salon/clarice-d-aiello-from-nanotech-to-living-sensors",
+          "label": null
+        },
+        {
+          "url": "https://physoc.onlinelibrary.wiley.com/doi/10.14814/phy2.15189",
+          "label": null
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6168118/",
+          "label": null
+        },
+        {
+          "url": "https://inference-review.com/article/spin-in-quantum-biology",
+          "label": "Spin in Quantum Biology | Ron Naaman & David Waldeck | Inference"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=NW7VUFgwqg8",
+          "label": null
+        },
+        {
+          "url": "https://pages.vassar.edu/magnes/2019/01/04/photobleaching-of-methylene-blue",
+          "label": "Photobleaching of Methylene Blue | Modeling and Experimental Tools with Prof. Magnes"
+        },
+        {
+          "url": "https://www.physics.utoronto.ca/~aephraim",
+          "label": null
+        },
+        {
+          "url": "https://link.springer.com/referenceworkentry/10.1007/978-3-319-27282-5_29",
+          "label": "Spin-Orbit Coupling in Enzymatic Reactions and the Role of Spin in Biochemistry | Springer Nature Link"
+        },
+        {
+          "url": "https://www.worldscientific.com/doi/pdf/10.1142/9789812795830_0019",
+          "label": null
+        },
+        {
+          "url": "https://www.asbmb.org/asbmb-today/science/010116/quantum-biology-continues-to-intrigue",
+          "label": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Triplet_state",
+          "label": "triplets"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Electron_spin_resonance",
+          "label": "electron spin resonance"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Spin_quantum_number",
+          "label": "spin quantum number"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Paramagnetic",
+          "label": "paramagnetic"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Diradical",
+          "label": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Diamagnetic",
+          "label": "diamagnetic"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Singlet_oxygen",
+          "label": "singlet oxygen"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Triplet_oxygen",
+          "label": "triplet oxygen"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Carbene",
+          "label": "carbenes"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Nitrene",
+          "label": "nitrenes"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Nitrenium_ion",
+          "label": "nitrenium ions"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Non-Kekul%C3%A9_molecule",
+          "label": "non-Kekulé molecules"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Homoleptic",
+          "label": "homoleptic"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Heteroleptic",
+          "label": "heteroleptic"
+        },
+        {
+          "url": "https://bio.libretexts.org/Bookshelves/Biochemistry/Book%3A_Biochemistry_Online_(Jakubowski",
+          "label": null
+        },
+        {
+          "url": "https://royalsocietypublishing.org/images/eqs/null",
+          "label": null
+        },
+        {
+          "url": "https://royalsocietypublishing.org/doi/10.1098/rspb.2018.0590",
+          "label": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Paramagnetism",
+          "label": "paramagnetic"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Electron_paramagnetic_resonance",
+          "label": "electron paramagnetic resonance"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Reduced_Planck_constant",
+          "label": "ħ"
+        }
+      ],
+      "sourceTitle": "quantum biology (B fields)"
+    },
+    {
+      "slug": "dna-supercoiling-topoisomerases",
+      "title": "DNA supercoiling and topoisomerases",
+      "theme": "Physics & molecular structure",
+      "kind": "Research note",
+      "caption": "Topological distinction between linking number, twist and writhe; do not equate superhelical density with writhe/twist.",
+      "related": [
+        "/biological-noise-atlas.html",
+        "/roam-research-notes/chromatin-architecture.html"
+      ],
+      "annotations": [
+        "Lk = twist + writhe"
+      ],
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=PZmRPGD1XAQ",
+          "label": "Topoisomerase Inhibitors Part 1"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=5hwaDamU-jo",
+          "label": "Supercoiling"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=_y2lZb1k33Q",
+          "label": "DNA Topology twist and writhe"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=yL7DXzpMmig",
+          "label": "DNA Topology"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=DxREU4puGyc",
+          "label": "\\n            \\n            DNA Topology || Linking number || Twist || Writhe\\n"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=HyP0cEbqKTc",
+          "label": "DNA Topology"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=3QWA-tFdGN8",
+          "label": "Mechanism of Action of Topoisomerase UCSD Chem 114c"
+        }
+      ],
+      "sourceTitle": "supercoiling + topoisomerases"
+    },
+    {
+      "slug": "e3-ligases",
+      "title": "E3 ubiquitin ligases and selective protein clearance",
+      "theme": "Cellular damage & proteostasis",
+      "kind": "Research note",
+      "caption": "Protein quality control, ubiquitination machinery, E3 classes and selective substrate clearance; context-specific mechanisms rather than universal linkage assignments.",
+      "related": [
+        "/subcellular-ultrastructure-gallery.html",
+        "/biological-noise-atlas.html"
+      ],
+      "annotations": [
+        "CHIP E3 for misfolded proteins",
+        "Multiple cycles of ubiquitinated E2 must be recruited to E3 surface"
+      ],
+      "links": [
+        {
+          "url": "https://www.nature.com/articles/s41580-018-0001-6",
+          "label": "(HIF1α)"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1084164/",
+          "label": "CHIP is a chaperone-dependent E3 ligase that ubiquitylates unfolded protein"
+        },
+        {
+          "url": "https://www.biorxiv.org/content/10.1101/2021.12.22.473789v1.full",
+          "label": "Hickey et al., 2021"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3078489/",
+          "label": null
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=DXz2p_WrKHU",
+          "label": "Stuart Schreiber - Dana-Farber Targeted Degradation Webinar Series"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Bcr-Abl_tyrosine-kinase_inhibitor",
+          "label": "Bcr-Abl tyrosine-kinase inhibitor"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=ILdEOXCfgUc",
+          "label": "Deshaies (Amgen) 1: A primer on the ubiquitin-proteasome system"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/F-box_protein",
+          "label": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Scaffold_protein",
+          "label": "scaffold proteins"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ubiquitin_ligase",
+          "label": "ubiquitin ligases"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Eukaryote",
+          "label": "eukaryotes"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/RING_finger_domain",
+          "label": "RING proteins"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=-5WbCdbNMKo",
+          "label": "Deshaies (Amgen) 2: Cullin-RING ubiquitin ligases: structure, mechanism, and regulation"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/DDB1",
+          "label": "DDB1"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/CUL4A",
+          "label": "CUL4A"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/RBX1",
+          "label": "ROC1"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Cereblon",
+          "label": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ubiquitin",
+          "label": "ubiquitinates"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/FGF8",
+          "label": "FGF8"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/FGF10",
+          "label": "FGF10"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Human_development_%28biology%29",
+          "label": "developmental"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Auditory_vesicle",
+          "label": "auditory vesicle"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Embryo",
+          "label": "embryos"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/DDB2",
+          "label": "DDB2"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/DNA_damage-binding_protein",
+          "label": "DNA damage-binding protein"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Elongin_B",
+          "label": "elongin B"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Elongin_C",
+          "label": "elongin C"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Cullin-2",
+          "label": "cullin-2"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Hypoxia-inducible_factors",
+          "label": "hypoxia-inducible factors"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Von_Hippel%E2%80%93Lindau_tumor_suppressor",
+          "label": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/KDa",
+          "label": "kDa"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Tumor_suppressor_gene",
+          "label": "tumor suppressor"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Angiogenic",
+          "label": "angiogenic"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Vascular_endothelial_growth_factor",
+          "label": "VEGF"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/PDGF",
+          "label": "PDGF"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Blood_vessel",
+          "label": "blood vessel"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Tumor",
+          "label": "tumor"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=HtSOgo8maH8",
+          "label": "PROTAC — Developing New Therapies through Targeted Protein Degradation"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=RSG-DcPh9Cg",
+          "label": null
+        },
+        {
+          "url": "https://www.frontiersin.org/articles/10.3389/fphar.2019.01597/full",
+          "label": "Niture et al., 2014"
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0167488913000864",
+          "label": null
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4354423/",
+          "label": "​(Table1)1"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4109693/",
+          "label": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/SKP2",
+          "label": null
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=SfSL8ai7Dcw",
+          "label": "Preview"
+        },
+        {
+          "url": "https://www.frontiersin.org/articles/10.3389/fmolb.2020.00021/full",
+          "label": "Metzger et al., 2012"
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S2589004219301701",
+          "label": "Table S7"
+        },
+        {
+          "url": "https://www.sciencedirect.com/topics/biochemistry-genetics-and-molecular-biology/proteomics",
+          "label": "proteomic"
+        },
+        {
+          "url": "https://cellandbioscience.biomedcentral.com/articles/10.1186/s13578-020-0380-1",
+          "label": null
+        }
+      ],
+      "sourceTitle": "E3 ligases"
+    },
+    {
+      "slug": "perturb-seq",
+      "title": "Perturb-seq: cell-type-specific perturbation responses",
+      "theme": "Regulation & molecular evidence",
+      "kind": "Research note",
+      "caption": "Pooled single-cell perturbations, animal experimental design, target-cell versus organism-level interpretation. Saved papers are not clinical evidence.",
+      "related": [
+        "/whole-cell-models.html",
+        "https://inquilinekea.github.io/molecular-epistasis-lab-public/"
+      ],
+      "annotations": [
+        "DID THEY JUST PERTURB ALL 35 GENES IN DIFFERENT CELLS OF ALL 163 EMBRYOS?? Like, doesn't this prevent you from seeing the effect of ONE knockout on the entire mouse?"
+      ],
+      "links": [
+        {
+          "url": "https://www.science.org/doi/10.1126/science.aaz6063",
+          "label": null
+        },
+        {
+          "url": "https://www.rna-seqblog.com/direct-capture-perturb-seq-crispr-meets-single-cell-rna-sequencing-to-offer-unprecedented-detail-and-depth-of-insight-from-such-genetic-disruption-studies",
+          "label": null
+        },
+        {
+          "url": "https://scipio.bio/blogs/perturb-seq-single-cell",
+          "label": null
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5315571/",
+          "label": null
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=NWNbJbIOeKw",
+          "label": null
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=erLZcs3RCQA",
+          "label": null
+        },
+        {
+          "url": "https://www.biorxiv.org/content/10.64898/2026.02.26.708253v3.full.pdf+html",
+          "label": null
+        },
+        {
+          "url": "https://www.genomeweb.com/sequencing/gordian-biotechnology-targets-age-related-disorders-novel-gene-perturbation-platform",
+          "label": null
+        }
+      ],
+      "sourceTitle": "perturb-seq"
+    },
+    {
+      "slug": "chromatin-architecture",
+      "title": "Chromatin architecture and long-range regulation",
+      "theme": "Regulation & molecular evidence",
+      "kind": "Research note",
+      "caption": "Cohesin, regulatory contacts and chromatin organization; contact maps do not by themselves establish transcriptional causality.",
+      "related": [
+        "/biological-noise-atlas.html",
+        "https://inquilinekea.github.io/intelligence-neuronal-complexity-atlas/cis-trans-regulation.html"
+      ],
+      "annotations": [],
+      "links": [
+        {
+          "url": "https://www.pnas.org/doi/10.1073/pnas.1317788111",
+          "label": null
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=8qSG2k0wkSM",
+          "label": null
+        },
+        {
+          "url": "https://x.com/EllenbergLab/status/1381961753530015744",
+          "label": null
+        }
+      ],
+      "sourceTitle": "chromatin architecture/long range interactions"
+    },
+    {
+      "slug": "platonic-representation-hypothesis",
+      "title": "Platonic representation hypothesis",
+      "theme": "Intelligence & discovery",
+      "kind": "Research note",
+      "caption": "Representational alignment across models and modalities as a research hypothesis; alignment is not evidence of a universal unique representation.",
+      "related": [
+        "/operator-diversity-research-map.html",
+        "/epiplexity.html"
+      ],
+      "annotations": [
+        "across modalities and towards an optimal encoding"
+      ],
+      "links": [
+        {
+          "url": "https://www.biorxiv.org/content/10.1101/2024.12.26.629294v1",
+          "label": "Saved cross-modality preprint (original link)"
+        },
+        {
+          "url": "https://proceedings.mlr.press/v235/huh24a.html",
+          "label": "Huh et al. (2024), Position: The Platonic Representation Hypothesis",
+          "context": true
+        }
+      ],
+      "sourceTitle": "platonic representation hypothesis"
+    },
+    {
+      "slug": "open-ended-rl-novelty-search",
+      "title": "Maximum-entropy and open-ended reinforcement learning",
+      "theme": "Intelligence & discovery",
+      "kind": "Research note",
+      "caption": "Curiosity, novelty search, diversity and the question of how to reward learnable surprise without collapsing into repetitive or unstructured outputs.",
+      "related": [
+        "/open-endedness.html",
+        "/epiplexity.html"
+      ],
+      "annotations": [],
+      "links": [
+        {
+          "url": "https://www.cogneurosociety.org/poster/?id=6331",
+          "label": "Cognitive Neuroscience Society poster (saved lead)"
+        },
+        {
+          "url": "https://www.oreilly.com/radar/open-endedness-the-last-grand-challenge-youve-never-heard-of",
+          "label": "Open-endedness: The last grand challenge you’ve never heard of – O’Reilly"
+        },
+        {
+          "url": "https://ccolas.github.io/blog/curious",
+          "label": null
+        },
+        {
+          "url": "https://conwaylife.com/wiki/Novelty_generator",
+          "label": null
+        },
+        {
+          "url": "https://x.com/no_reward_for_u/status/1598780531063238656",
+          "label": null
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Fh1e4sKh3Vs",
+          "label": "ActInf ModelStream #008.1 ~ Tom Ringstrom ~ Reward is Not Necessary"
+        },
+        {
+          "url": "https://kvfrans.com/kvfrans-thoughts-nov-15",
+          "label": "A Mathematical Definition of Interestingness"
+        },
+        {
+          "url": "https://www.nature.com/articles/s41598-020-62362-8",
+          "label": null
+        },
+        {
+          "url": "https://flowers.inria.fr/",
+          "label": "Home - Flowers AI & CogSci Lab"
+        },
+        {
+          "url": "https://ieeexplore.ieee.org/document/151641",
+          "label": null
+        },
+        {
+          "url": "https://www.frontiersin.org/articles/10.3389/frobt.2016.00040/full",
+          "label": "Mouret and Doncieux, 2009"
+        }
+      ],
+      "sourceTitle": "maximum-entropy/open-ended RL/\"diversity is all you need\"/novelty-search"
+    },
+    {
+      "slug": "metascience",
+      "title": "Metascience and scientific branch creation",
+      "theme": "Intelligence & discovery",
+      "kind": "Research note",
+      "caption": "How funding, institutions and discovery systems create scientific fields; separate essays from empirical evidence.",
+      "related": [
+        "/open-endedness.html",
+        "/agent-human-collaboration-index.html"
+      ],
+      "annotations": [],
+      "links": [
+        {
+          "url": "https://scienceplusplus.org/metascience",
+          "label": "A Vision of Metascience"
+        },
+        {
+          "url": "https://parpa.substack.com/p/systems-research",
+          "label": "Whence Systems Research?"
+        },
+        {
+          "url": "https://progressforum.org/posts/qamKuYPfYXgWjrE6C/something-is-getting-harder-to-find-but-it-s-not-ideas",
+          "label": null
+        },
+        {
+          "url": "https://www.spec.tech/library/introducing-speculative-technologies",
+          "label": "Introducing Speculative Technologies"
+        },
+        {
+          "url": "https://cell.substack.com/p/science-ai",
+          "label": "AI for Science: Dreams of Progress"
+        },
+        {
+          "url": "https://freaktakes.substack.com/p/a-report-on-scientific-branch-creation",
+          "label": "A Report on Scientific Branch-Creation: How the Rockefeller Foundation helped bootstrap the field of molecular biology"
+        }
+      ],
+      "sourceTitle": "metascience"
+    },
+    {
+      "slug": "rl-environments",
+      "title": "RL environments and agent training grounds",
+      "theme": "Intelligence & discovery",
+      "kind": "Research note",
+      "caption": "Saved public builders and training-environment resources; discovery directory, not endorsement or verification of claims.",
+      "related": [
+        "/agent-human-collaboration-index.html",
+        "https://inquilinekea.github.io/swarm-topology-atlas/"
+      ],
+      "annotations": [
+        "some emerging RL environment / agent training-ground labs + builders worth following :"
+      ],
+      "links": [
+        {
+          "url": "https://x.com/MechanizeWork",
+          "label": null
+        },
+        {
+          "url": "https://x.com/tamaybes",
+          "label": null
+        },
+        {
+          "url": "https://x.com/MatthewJBar",
+          "label": null
+        },
+        {
+          "url": "https://x.com/EgeErdil2",
+          "label": null
+        },
+        {
+          "url": "https://x.com/PrimeIntellect",
+          "label": null
+        },
+        {
+          "url": "https://x.com/vincentweisser",
+          "label": null
+        },
+        {
+          "url": "https://x.com/johannes_hage",
+          "label": null
+        },
+        {
+          "url": "https://x.com/GenReasoning",
+          "label": null
+        },
+        {
+          "url": "https://x.com/rosstaylor90",
+          "label": null
+        },
+        {
+          "url": "https://x.com/ChengxiTaylor",
+          "label": null
+        },
+        {
+          "url": "https://x.com/HalluminateAI",
+          "label": null
+        },
+        {
+          "url": "https://x.com/Jerr_Wu",
+          "label": null
+        },
+        {
+          "url": "https://x.com/wgm752",
+          "label": null
+        },
+        {
+          "url": "https://x.com/bespokelabsai",
+          "label": null
+        },
+        {
+          "url": "https://x.com/madiator",
+          "label": null
+        },
+        {
+          "url": "https://x.com/AlexGDimakis",
+          "label": null
+        },
+        {
+          "url": "https://x.com/browserbase",
+          "label": null
+        },
+        {
+          "url": "https://x.com/pk_iv",
+          "label": null
+        },
+        {
+          "url": "https://x.com/trycua",
+          "label": null
+        },
+        {
+          "url": "https://x.com/francedot",
+          "label": null
+        },
+        {
+          "url": "https://x.com/e2b",
+          "label": null
+        },
+        {
+          "url": "https://x.com/mlejva",
+          "label": null
+        },
+        {
+          "url": "https://x.com/co_valenta",
+          "label": null
+        },
+        {
+          "url": "https://x.com/PatronusAI",
+          "label": null
+        },
+        {
+          "url": "https://x.com/anandnk24",
+          "label": null
+        },
+        {
+          "url": "https://x.com/rebeccatqian",
+          "label": null
+        },
+        {
+          "url": "https://x.com/idler_ai",
+          "label": null
+        },
+        {
+          "url": "https://x.com/chubivan",
+          "label": null
+        },
+        {
+          "url": "https://x.com/naluconcepcion",
+          "label": null
+        },
+        {
+          "url": "https://x.com/cha0sg0d_",
+          "label": null
+        }
+      ],
+      "sourceTitle": "RL environment"
+    },
+    {
+      "slug": "inhibitory-synapses",
+      "title": "Inhibitory synapses and oscillations",
+      "theme": "Neurons & synapses",
+      "kind": "Atlas reading supplement",
+      "caption": "Saved research on how inhibition changes oscillator dynamics; distinguish frequency shifts, regime switches and evidence across preparations.",
+      "related": [
+        "/neuron-spike-sorting.html",
+        "/biological-noise-atlas.html"
+      ],
+      "annotations": [],
+      "links": [
+        {
+          "url": "https://x.com/SaeedTaghaviV/status/2063944214870630814",
+          "label": null
+        },
+        {
+          "url": "https://x.com/SaeedTaghaviV/status/2063944536846487858",
+          "label": null
+        },
+        {
+          "url": "https://x.com/SaeedTaghaviV/status/2063944629116891613",
+          "label": null
+        },
+        {
+          "url": "https://x.com/SaeedTaghaviV/status/2063944926031696171",
+          "label": null
+        },
+        {
+          "url": "https://x.com/SaeedTaghaviV/status/2063945219796619758",
+          "label": null
+        },
+        {
+          "url": "https://x.com/SaeedTaghaviV/status/2063945271130632407",
+          "label": null
+        },
+        {
+          "url": "https://journals.aps.org/prresearch/abstract/10.1103/zmn7-7kf6",
+          "label": null
+        },
+        {
+          "url": "https://doi.org/10.1103/zmn7-7kf6",
+          "label": null
+        },
+        {
+          "url": "https://x.com/SaeedTaghaviV/status/2063946723253268761",
+          "label": null
+        }
+      ],
+      "sourceTitle": "inhibitory synapses"
+    },
+    {
+      "slug": "dendrites",
+      "title": "Dendrites and postsynaptic structures",
+      "theme": "Neurons & synapses",
+      "kind": "Atlas reading supplement",
+      "caption": "Dendrites, spine molecular architecture and postsynaptic density references.",
+      "related": [
+        "/dendrite-spine-atlas.html",
+        "/synaptic-protein-nanomap.html"
+      ],
+      "annotations": [],
+      "links": [
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S095943882300137X",
+          "label": null
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6197488/",
+          "label": "DeFelipe, 2011"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8665137/",
+          "label": null
+        },
+        {
+          "url": "https://www.frontiersin.org/articles/10.3389/fnsyn.2016.00023/full",
+          "label": "The Postsynaptic Density: There Is More than Meets the Eye"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2680917/",
+          "label": "Sala et al., 2001"
+        }
+      ],
+      "sourceTitle": "dendrites"
+    },
+    {
+      "slug": "synaptic-vesicles",
+      "title": "Synaptic vesicles and plasticity",
+      "theme": "Neurons & synapses",
+      "kind": "Atlas reading supplement",
+      "caption": "Presynaptic vesicle distribution and ultrastructure during plasticity; source measurements and modeling are separate.",
+      "related": [
+        "/vesicle-ultrastructure.html",
+        "/synaptic-protein-nanomap.html"
+      ],
+      "annotations": [],
+      "links": [
+        {
+          "url": "https://www.pnas.org/doi/10.1073/pnas.2522754123",
+          "label": "Proceedings of the National Academy of Sciences"
+        },
+        {
+          "url": "https://www.salk.edu/scientist/terrence-sejnowski",
+          "label": "Terrence Sejnowski, PhD"
+        }
+      ],
+      "sourceTitle": "synaptic vesicles"
+    },
+    {
+      "slug": "proteasomes",
+      "title": "Proteasome structure, activity and regulation",
+      "theme": "Cellular damage & proteostasis",
+      "kind": "Atlas reading supplement",
+      "caption": "20S/26S distinction, substrate recognition, turnover and localization; avoid extrapolating interventions across organisms.",
+      "related": [
+        "/subcellular-ultrastructure-gallery.html",
+        "/biological-noise-atlas.html"
+      ],
+      "annotations": [
+        "Nrf1 recovers proteasome activity after covalent inhibition"
+      ],
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=RL5Z_-7k6uU",
+          "label": "Can Proteasome Upregulation Extend Health and Lifespan?"
+        },
+        {
+          "url": "https://www.frontiersin.org/articles/10.3389/fmolb.2019.00048/full",
+          "label": "Regulation of Proteasome Activity by (Post-)transcriptional Mechanisms"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=dtxCswTGeCc",
+          "label": "Functions of the Proteasome From Protein Degradation to Disease Therapy"
+        },
+        {
+          "url": "https://www.frontiersin.org/articles/10.3389/fmolb.2019.00040/full",
+          "label": "Dynamic Regulation of the 26S Proteasome: From Synthesis to Degradation"
+        },
+        {
+          "url": "https://www.pnas.org/doi/10.1073/pnas.1716305114",
+          "label": "Fig. 5"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/PSMD2",
+          "label": "Rpn1"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/PSMD1",
+          "label": "Rpn2"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/PSMD4",
+          "label": "Rpn10"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/ADRM1",
+          "label": null
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4314225/",
+          "label": null
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=NTy9rWPUC3A",
+          "label": "Carolyn Bertozzi - Dana-Farber Targeted Degradation Webinar Series"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=ILdEOXCfgUc",
+          "label": "Deshaies (Amgen) 1: A primer on the ubiquitin-proteasome system"
+        },
+        {
+          "url": "https://doi.org/10.1016/j.devcel.2019.06.009",
+          "label": "proteasome transportation system"
+        },
+        {
+          "url": "https://www.fightaging.org/archives/2019/07/overexpression-of-proteasome-%CE%B25-subunit-in-neurons-slows-aging-in-flies",
+          "label": "increasing expression of some component proteins"
+        },
+        {
+          "url": "https://www.fightaging.org/archives/2019/12/proteasomal-failure-as-a-contributing-cause-of-protein-aggregation-in-neurodegenerative-disease",
+          "label": "impairment of the ability of proteasomes to move around the cell"
+        },
+        {
+          "url": "https://www.biorxiv.org/content/10.1101/577478v1.full",
+          "label": "Figure 2E"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22727424/",
+          "label": null
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0021925820363109",
+          "label": "Fig. 1"
+        }
+      ],
+      "sourceTitle": "proteasomes"
+    },
+    {
+      "slug": "lysosomes",
+      "title": "Lysosomes: repair, channels and maturation",
+      "theme": "Cellular damage & proteostasis",
+      "kind": "Atlas reading supplement",
+      "caption": "Membrane repair, acidification, ion channels and axonal transport in different cellular contexts.",
+      "related": [
+        "/cellular-compartment-microscopy.html",
+        "/vesicle-ultrastructure.html"
+      ],
+      "annotations": [],
+      "links": [
+        {
+          "url": "https://www.nature.com/articles/s41586-022-05164-4",
+          "label": "A phosphoinositide signalling pathway mediates rapid lysosomal repair | Nature"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6066426/",
+          "label": "Axonal Transport and Maturation of Lysosomes"
+        },
+        {
+          "url": "https://www.frontiersin.org/articles/10.3389/fcell.2022.817877/full",
+          "label": "Role of Lysosomal Acidification Dysfunction in Mesenchymal Stem Cell Senescence"
+        },
+        {
+          "url": "https://biorxiv.org/content/10.1101/2022.07.10.499468v1",
+          "label": null
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9130654/",
+          "label": null
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S1568163716300666",
+          "label": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Mannose_6-phosphate_receptor",
+          "label": "Mannose 6-phosphate receptor"
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0167488908003455",
+          "label": null
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5716293/",
+          "label": "Korolchuk et al., 2011"
+        },
+        {
+          "url": "https://www.frontiersin.org/articles/10.3389/fimmu.2018.02334/full",
+          "label": null
+        }
+      ],
+      "sourceTitle": "lysosomes"
+    },
+    {
+      "slug": "early-late-endosomes",
+      "title": "Early and late endosomes",
+      "theme": "Vesicles & membranes",
+      "kind": "Atlas reading supplement",
+      "caption": "Endosomal maturation and cargo sorting; distinguish origin, marker and function.",
+      "related": [
+        "/vesicle-ultrastructure.html",
+        "https://inquilinekea.github.io/ev-atlas/"
+      ],
+      "annotations": [],
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=Tep5IPBtDuU",
+          "label": "Metabolism of low-density lipoproteins (LDLs)"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3078489/",
+          "label": null
+        },
+        {
+          "url": "https://x.com/CGAlmeidaG/status/1394356427783876617",
+          "label": null
+        },
+        {
+          "url": "https://translationalneurodegeneration.biomedcentral.com/articles/10.1186/s40035-015-0041-1",
+          "label": null
+        },
+        {
+          "url": "https://www.aatbio.com/resources/faq-frequently-asked-questions/What-s-the-difference-between-an-early-and-late-endosome",
+          "label": "What's the difference between an early and late endosome? | AAT Bioquest"
+        },
+        {
+          "url": "https://www.nature.com/articles/s41467-022-29552-6",
+          "label": null
+        }
+      ],
+      "sourceTitle": "early/late-endosome"
+    },
+    {
+      "slug": "mitochondrial-membrane",
+      "title": "Mitochondrial membrane dynamics",
+      "theme": "Vesicles & membranes",
+      "kind": "Atlas reading supplement",
+      "caption": "Membrane potential, crista heterogeneity, protein targeting and mitophagy. Inner-membrane gradient terminology is essential.",
+      "related": [
+        "/mitochondrial-atlas.html",
+        "/mitochondrial-multiverse.html"
+      ],
+      "annotations": [],
+      "links": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6721602/",
+          "label": null
+        },
+        {
+          "url": "https://www.biorxiv.org/content/10.1101/2021.10.28.466310v2.full",
+          "label": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ubiquitin_ligase",
+          "label": "E3 ubiquitin ligase"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Mitophagy",
+          "label": null
+        },
+        {
+          "url": "https://www.intechopen.com/chapters/72594",
+          "label": "Getting Charged for the Mitochondrial Uptake | IntechOpen"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5460897/",
+          "label": "Protein charge distribution in proteomes and its impact on translation"
+        },
+        {
+          "url": "https://www.biorxiv.org/content/10.1101/2021.10.28.466310v1.full",
+          "label": null
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2570889/",
+          "label": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Succinate_dehydrogenase",
+          "label": "succinate dehydrogenase"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Glycerol-3-phosphate_dehydrogenase",
+          "label": "glycerol-3-phosphate dehydrogenase"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Electron-transferring_flavoprotein",
+          "label": "electron-transferring flavoprotein"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Dihydroorotate_dehydrogenase",
+          "label": "dihydroorotate dehydrogenase"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Succinate",
+          "label": "succinate"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Oxaloacetate",
+          "label": "oxaloacetate"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Malate",
+          "label": "malate"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Respiratory_complex_I",
+          "label": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Proton-motive_force",
+          "label": "proton-motive force"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Electron_transport_chain",
+          "label": null
+        }
+      ],
+      "sourceTitle": "mitochondrial membrane"
+    },
+    {
+      "slug": "extracellular-vesicles",
+      "title": "Extracellular vesicles: historical reading",
+      "theme": "Vesicles & membranes",
+      "kind": "Atlas reading supplement",
+      "caption": "Saved work on isolation and age-associated or cell-specific EV findings, with MISEV quality caveats; animal results not clinical efficacy.",
+      "related": [
+        "https://inquilinekea.github.io/ev-atlas/",
+        "/vesicle-ultrastructure.html"
+      ],
+      "annotations": [],
+      "links": [
+        {
+          "url": "https://www.science.org/doi/full/10.1126/sciadv.adh1168",
+          "label": null
+        },
+        {
+          "url": "https://www.mdpi.com/1422-0067/24/16/12550",
+          "label": "Extracellular Vesicles in Young Serum Contribute to the Restoration of Age-Related Brain Transcriptomes and Cognition in Old Mice"
+        },
+        {
+          "url": "https://www.pnas.org/doi/10.1073/pnas.1605146113",
+          "label": null
+        },
+        {
+          "url": "https://www.mdpi.com/1422-0067/22/3/1365",
+          "label": "Brain-Derived Extracellular Vesicles in Health and Disease: A Methodological Perspective"
+        },
+        {
+          "url": "https://www.lifespan.io/news/extracellular-vesicles-from-stem-cells-reverse-senescence",
+          "label": null
+        },
+        {
+          "url": "https://biosignaling.biomedcentral.com/articles/10.1186/s12964-023-01121-4",
+          "label": "Migrasomes, a new mode of intercellular communication | Cell Communication and Signaling | Springer Nature Link"
+        },
+        {
+          "url": "https://www.mdpi.com/2073-4409/12/4/527",
+          "label": "Extracellular Vesicles in Aging: An Emerging Hallmark?"
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0171933522000292",
+          "label": "van der Pol et al., 2013)"
+        },
+        {
+          "url": "https://www.sciencedirect.com/topics/biochemistry-genetics-and-molecular-biology/copurification",
+          "label": "purification"
+        },
+        {
+          "url": "https://www.mdpi.com/1422-0067/17/2/170/htm",
+          "label": "Focus on Extracellular Vesicles: Introducing the Next Small Big Thing"
+        },
+        {
+          "url": "https://www.frontiersin.org/articles/10.3389/fcell.2020.00107/full",
+          "label": "Lehmann et al., 2008"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6713086/",
+          "label": "Extracellular vesicles circulating in young organisms promote healthy longevity"
+        },
+        {
+          "url": "https://www.mdpi.com/1422-0067/23/14/7554/htm",
+          "label": "Extracellular Vesicles—Oral Therapeutics of the Future"
+        }
+      ],
+      "sourceTitle": "EVs (extracellular vesicles)"
+    },
+    {
+      "slug": "msc-extracellular-vesicles",
+      "title": "Stem-cell-derived extracellular vesicles",
+      "theme": "Vesicles & membranes",
+      "kind": "Atlas reading supplement",
+      "caption": "MSC-EV evidence, fractionation and CNS research; isolation and biological activity are distinct.",
+      "related": [
+        "https://inquilinekea.github.io/ev-atlas/",
+        "/vesicle-ultrastructure.html"
+      ],
+      "annotations": [],
+      "links": [
+        {
+          "url": "https://www.science.org/doi/10.1126/sciadv.abq2226",
+          "label": null
+        },
+        {
+          "url": "https://www.nature.com/articles/s41596-023-00811-0",
+          "label": null
+        },
+        {
+          "url": "https://www.frontiersin.org/articles/10.3389/fphys.2020.604274/full",
+          "label": "Keerthikumar et al., 2015"
+        },
+        {
+          "url": "https://www.frontiersin.org/articles/10.3389/fcell.2020.00455/full",
+          "label": "Use of Stem Cell Extracellular Vesicles as a “Holistic” Approach to CNS Repair"
+        },
+        {
+          "url": "https://www.frontiersin.org/articles/10.3389/fcell.2020.00107/full",
+          "label": "Lunyak et al., 2017"
+        }
+      ],
+      "sourceTitle": "MSC-EVs (stem cell extracellular vesicles)"
+    },
+    {
+      "slug": "microplastics",
+      "title": "Microplastics: earlier saved sources",
+      "theme": "Environmental measurement",
+      "kind": "Atlas reading supplement",
+      "caption": "Earlier measurement, exposure and environmental sources; retain historical leads, not an audited concentration table.",
+      "related": [
+        "/microplastics-atlas.html",
+        "/microplastics-quality.html"
+      ],
+      "annotations": [],
+      "links": [
+        {
+          "url": "https://theconversation.com/microplastics-may-pose-a-greater-threat-to-the-base-of-marine-food-webs-184527",
+          "label": "Microplastics may pose a greater threat to the base of marine food webs"
+        },
+        {
+          "url": "https://www.sccwrp.org/about/research-areas/additional-research-areas/trash-pollution/measuring-microplastics-workshop",
+          "label": "Measuring Microplastics Workshop - Southern California Coastal Water Research Project"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=1PlK9oGQvzA",
+          "label": null
+        },
+        {
+          "url": "https://news.flinders.edu.au/blog/2022/10/31/not-so-tough-teflon",
+          "label": "Not-so-tough Teflon – News"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7585297/",
+          "label": "Nanopolystyrene translocation and fetal deposition after acute lung exposure during late-stage pregnancy"
+        },
+        {
+          "url": "https://particleandfibretoxicology.biomedcentral.com/articles/10.1186/s12989-020-00358-y",
+          "label": "The plastic brain: neurotoxicity of micro- and nanoplastics | Particle and Fibre Toxicology | Springer Nature Link"
+        },
+        {
+          "url": "https://x.com/BrianTHeligman/status/1374130075818414086",
+          "label": null
+        },
+        {
+          "url": "https://x.com/BrianTHeligman/status/1319038520976166913",
+          "label": null
+        },
+        {
+          "url": "https://x.com/wolftivy/status/1370417073948557313",
+          "label": null
+        },
+        {
+          "url": "https://x.com/ToughSf/status/1344689778021851137",
+          "label": null
+        },
+        {
+          "url": "https://x.com/alexeyguzey/status/1206277491796647939",
+          "label": null
+        }
+      ],
+      "sourceTitle": "microplastics"
+    },
+    {
+      "slug": "lipid-peroxidation",
+      "title": "Lipid peroxidation measurement",
+      "theme": "Cellular damage & proteostasis",
+      "kind": "Atlas reading supplement",
+      "caption": "Assay readouts, chemical specificity and oxidation; distinguish TBARS-style indirect measurements from structure-identified oxidized lipids.",
+      "related": [
+        "/oxidized-lipids.html",
+        "/redox-ladder.html"
+      ],
+      "annotations": [
+        "HOW IS IT MEASURED?"
+      ],
+      "links": [
+        {
+          "url": "https://www.frontiersin.org/articles/10.3389/fneur.2019.00642/full",
+          "label": null
+        }
+      ],
+      "sourceTitle": "lipid peroxidation"
+    },
+    {
+      "slug": "epistasis",
+      "title": "Epistasis and high-throughput protein interaction measurements",
+      "theme": "Regulation & molecular evidence",
+      "kind": "Atlas reading supplement",
+      "caption": "Saved APB-Display lead and public research accounts. Interaction in binding assay is not equivalent to genetic interaction in cognition.",
+      "related": [
+        "https://inquilinekea.github.io/molecular-epistasis-lab-public/",
+        "https://inquilinekea.github.io/intelligence-neuronal-complexity-atlas/epistasis-evidence.html"
+      ],
+      "annotations": [],
+      "links": [
+        {
+          "url": "https://www.biorxiv.org/content/10.64898/2026.05.28.728566v2",
+          "label": "Amplicon/Protein Bead Display enables quantitative in vitro biochemistry at scale (preprint)",
+          "context": true
+        },
+        {
+          "url": "https://x.com/avgupta_me",
+          "label": null
+        },
+        {
+          "url": "https://x.com/fordycelab",
+          "label": null
+        },
+        {
+          "url": "https://x.com/anshulkundaje",
+          "label": null
+        }
+      ],
+      "sourceTitle": "epistasis"
+    },
+    {
+      "slug": "sparsity",
+      "title": "Sparsity across domains",
+      "theme": "Intelligence & discovery",
+      "kind": "Atlas reading supplement",
+      "caption": "Compressed sensing, sparse coding and interpretation; distinguish real distributed support from inactive/dead features.",
+      "related": [
+        "/notes/sparsity",
+        "/operator-diversity-research-map.html"
+      ],
+      "annotations": [],
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Compressed_sensing",
+          "label": "Compressed sensing"
+        },
+        {
+          "url": "https://bzolang.blog/p/neural-computing-pt-2-sparse-bit",
+          "label": "Neural Computing pt 2: Sparse Distributed Representations"
+        },
+        {
+          "url": "https://www.lesswrong.com/posts/iaJFJ5Qm29ixtrWsn/sparse-coding-for-mechanistic-interpretability-and",
+          "label": null
+        },
+        {
+          "url": "https://mlst.substack.com/p/agentialism-and-the-free-energy-principle",
+          "label": null
+        }
+      ],
+      "sourceTitle": "sparsity"
+    },
+    {
+      "slug": "noise",
+      "title": "Noise shaping and biological noise",
+      "theme": "Intelligence & discovery",
+      "kind": "Atlas reading supplement",
+      "caption": "Saved comparisons of noise, accuracy and transcriptional variability; distinguish spectral shape, correlated noise and noise effects.",
+      "related": [
+        "/biological-noise-atlas.html",
+        "/neuron-spike-sorting.html"
+      ],
+      "annotations": [],
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Noise_shaping",
+          "label": "Noise shaping"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2631351/",
+          "label": null
+        },
+        {
+          "url": "https://www.lesswrong.com/posts/peBQda3PiW4iyZ9Bh/introduction-to-thermal-conductivity-and-noise-management",
+          "label": null
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9966367/",
+          "label": "Progress in Discovering Transcriptional Noise in Aging"
+        },
+        {
+          "url": "https://nanoscale.blogspot.com/2023/11/noise-in-strange-metal-pushing.html",
+          "label": null
+        }
+      ],
+      "sourceTitle": "noise"
+    },
+    {
+      "slug": "information-theory",
+      "title": "Information theory across aging, language and emergence",
+      "theme": "Intelligence & discovery",
+      "kind": "Atlas reading supplement",
+      "caption": "Saved debate about information in aging and other domains; analogies are not validated common mechanisms.",
+      "related": [
+        "/connected-correlations-information.html",
+        "/biological-noise-atlas.html"
+      ],
+      "annotations": [],
+      "links": [
+        {
+          "url": "https://crowbio.wordpress.com/2024/07/24/has-the-information-theory-of-ageing-indeed-been-tested",
+          "label": "Has the information theory of ageing, indeed, been tested? –"
+        },
+        {
+          "url": "https://www.frontiersin.org/articles/10.3389/fcomm.2022.657725/full",
+          "label": "Information Theory as a Bridge Between Language Function and Language Form"
+        },
+        {
+          "url": "https://link.springer.com/article/10.1007/s12551-020-00665-w",
+          "label": null
+        },
+        {
+          "url": "https://erikhoel.substack.com/p/a-primer-on-causal-emergence",
+          "label": null
+        }
+      ],
+      "sourceTitle": "information theory"
+    },
+    {
+      "slug": "spatial-transcriptomics",
+      "title": "Spatial transcriptomics and regulatory co-localization",
+      "theme": "Regulation & molecular evidence",
+      "kind": "Atlas reading supplement",
+      "caption": "Saved diagrams and methods for spatial transcription and molecular localization; modality and resolution matter.",
+      "related": [
+        "/cellular-world-models.html",
+        "/roam-research-notes/chromatin-architecture.html"
+      ],
+      "annotations": [
+        "DIAGRAMS HERE ARE AMAZING"
+      ],
+      "links": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4079469/",
+          "label": "Dynamic Trans-Acting Factor Co-localization in Human Cells"
+        },
+        {
+          "url": "https://www.nature.com/articles/s41592-022-01409-2",
+          "label": null
+        },
+        {
+          "url": "https://www.biorxiv.org/content/10.64898/2026.07.29.741565v1.full",
+          "label": null
+        }
+      ],
+      "sourceTitle": "spatial transcriptomics"
+    },
+    {
+      "slug": "morphogenesis",
+      "title": "Morphogenesis and pattern-boundary questions",
+      "theme": "Regulation & molecular evidence",
+      "kind": "Atlas reading supplement",
+      "caption": "Reciprocal signalling and developmental boundaries; compare stability and order of feedback, not assumed causality.",
+      "related": [
+        "/whole-cell-models.html",
+        "/notes/calculus-of-morphogenetic-possibility"
+      ],
+      "annotations": [
+        "WINGLESS (WNT) SIGNALS FIRST AND THEN SIGNALS HEDGEHOG IN ADJACENT CELLS. IS THIS MORE STABLE THAN HEDGEHOG FIRST AND THEN WINGLESS?",
+        "Engrailed is rarer but SHARPER morphological boundaires?"
+      ],
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hedgehog_signaling_pathway",
+          "label": "Hedgehog signaling pathway"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Transcription_factor",
+          "label": "transcription factor"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Engrailed_%28gene%29",
+          "label": "engrailed"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Paracrine_signalling",
+          "label": "paracrine"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Hedgehog",
+          "label": "hedgehogs"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Decapentaplegic",
+          "label": null
+        }
+      ],
+      "sourceTitle": "morphogenesis"
+    }
+  ],
+  "source_scope": "selected original research reading topics; references not evidence ratings"
+}

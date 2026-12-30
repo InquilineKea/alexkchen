@@ -222,3 +222,8 @@ Copied from Notion. Each one also opens as a page: https://thealexkchen.github.i
 
 ## Historical online communities / AI-assisted archival research
 - [HeavenGames and Matei Zaharia](https://thealexkchen.github.io/heavengames-matei-zaharia.html): 126 recovered posts in 37 threads, dated chronology, Woad Creations, Norse Wars, MapGen, and a hypothesis about online technical apprenticeship. AI-assisted, not a first-person account or established causal claim.
+
+## Older research reading and viewing
+- [Roam research notes](https://thealexkchen.github.io/roam-research-notes.html): 28 curated collection pages; historical saved links and short note fragments, not new evidence validation.
+- [Machine-readable public Roam reading catalog](https://thealexkchen.github.io/roam-research-notes/catalog.json): only screened citation records.
+- [Science YouTube channels](https://thealexkchen.github.io/science-youtube-channels.html): collected public channels and lectures, including the original 2022 favorites tweet.

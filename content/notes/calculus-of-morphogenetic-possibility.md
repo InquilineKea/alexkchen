@@ -364,3 +364,8 @@ This brings the earlier idea of a calculus of interventions upon possible future
 **Unifying research question:** how can systems use geometry to solve problems, and how can their problem-solving processes construct geometries that make previously inaccessible solutions possible?
 
 Revision note: this section synthesizes the latest discussion as the conceptual umbrella for the existing atlas. Earlier chapters remain intact; the illustrative regular-versus-modular network diagram and five-level hierarchy are preserved in textual form.
+
+
+## Earlier Roam reading
+
+[Saved references and short notes](https://thealexkchen.github.io/roam-research-notes/morphogenesis.html) — an archival supplement, not a replacement for this note.
