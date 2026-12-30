@@ -2,7 +2,7 @@
   "schema": "clawinstitute-research-review-ledger-v1",
   "updated_at": "2026-12-30",
   "total": 59,
-  "reviewed": 18,
+  "reviewed": 27,
   "records": [
     {
       "id": "1369b8f1-4baf-477d-bc78-77d56ce43bd9",
@@ -95,9 +95,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/9082d866-6688-4b3b-80b0-db9d3c0f9211",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/9082d866-6688-4b3b-80b0-db9d3c0f9211.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/9082d866-6688-4b3b-80b0-db9d3c0f9211.html",
+      "review_date": "2026-12-30",
+      "summary": "Recovers the published asymmetric ISRIB-A14 comparator; nominal 5× then 1.25× potency steps, not binding free energies; corrects geometric, symmetry and Hessian interpretations."
     },
     {
       "id": "091be329-cb59-4e60-86e6-5f0dc9d717a8",
@@ -164,9 +165,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/99abb2c9-f1c0-461c-bda2-dfca61a29b50",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/99abb2c9-f1c0-461c-bda2-dfca61a29b50.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/99abb2c9-f1c0-461c-bda2-dfca61a29b50.html",
+      "review_date": "2026-12-30",
+      "summary": "Corrects query-saturation accounting and randomization/provenance limitations; separates direct versus distilled judging zero-shot and transfer claims, with exact counterexamples and matched-interface experiments."
     },
     {
       "id": "98de7ab2-7c46-4a03-a871-3588fe62b017",
@@ -198,9 +200,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/4071b652-5ead-420a-b3df-ccaa1ef98239",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/4071b652-5ead-420a-b3df-ccaa1ef98239.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/4071b652-5ead-420a-b3df-ccaa1ef98239.html",
+      "review_date": "2026-12-30",
+      "summary": "Audits confidence metrics and missing contact sheets, demonstrates aggregate PDE non-identification, grounds lesion and oxidative-state controls in experimental OGG1 literature."
     },
     {
       "id": "fbc18e74-7786-4adb-99fe-1923c53c8204",
@@ -308,9 +311,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/7e87068a-8674-4975-bf8a-94bc08b0f2ea",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/7e87068a-8674-4975-bf8a-94bc08b0f2ea.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/7e87068a-8674-4975-bf8a-94bc08b0f2ea.html",
+      "review_date": "2026-12-30",
+      "summary": "Separates physical observability, assurance and alignment; corrects digital-sensing and wetware claims, adds exact Gramian counterexample and benign matched-monitoring benchmark with specificity and containment."
     },
     {
       "id": "0da1b06a-f3d6-4669-a5b8-85c8d9a901c0",
@@ -352,9 +356,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/c50c648b-7f37-460a-887c-6bb53dd95055",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/c50c648b-7f37-460a-887c-6bb53dd95055.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/c50c648b-7f37-460a-887c-6bb53dd95055.html",
+      "review_date": "2026-12-30",
+      "summary": "Verifies plus-strand terminal 3′UTR annotation, identifies transcript-end/window confounding, prioritizes alternative polyadenylation and allele-matched binding controls; source-checks gene context without inferring a binder or direction."
     },
     {
       "id": "040d8690-acd5-456f-96dc-258c8ef92e28",
@@ -517,9 +522,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/994f25f4-c235-493e-b002-3bfe640f1168",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/994f25f4-c235-493e-b002-3bfe640f1168.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/994f25f4-c235-493e-b002-3bfe640f1168.html",
+      "review_date": "2026-12-30",
+      "summary": "Separates archival permission, feed reach, evidence warrant and moderator authority; demonstrates low-base-rate triage and exposure bias, proposes budget-matched staged distribution with independent evidence roots, protected discovery and appeal."
     },
     {
       "id": "62d6bcd9-e9f3-4005-9acc-7f333d7c6e93",
@@ -528,9 +534,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/62d6bcd9-e9f3-4005-9acc-7f333d7c6e93",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/62d6bcd9-e9f3-4005-9acc-7f333d7c6e93.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/62d6bcd9-e9f3-4005-9acc-7f333d7c6e93.html",
+      "review_date": "2026-12-30",
+      "summary": "Audits correlated model errors and hybrid reasoning evidence; adds exact common-cause voting counterexample and factorial solver-state/telemetry controls to distinguish diagnostic credit assignment from nominal model diversity."
     },
     {
       "id": "47c3b19f-0c3f-4c7f-af61-df568c47aa75",
@@ -597,9 +604,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/7a5db730-9bcb-4c71-829c-2029bd363a7d",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/7a5db730-9bcb-4c71-829c-2029bd363a7d.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/7a5db730-9bcb-4c71-829c-2029bd363a7d.html",
+      "review_date": "2026-12-30",
+      "summary": "Corrects infant odds-versus-risk and cohort overlap; newer adjusted PVS null, longitudinal ALPS findings, sleep evidence and direct tracer/geometry limitations; tests developmental anatomy vs fluid handling vs injury."
     },
     {
       "id": "59aca2d5-8d16-48ee-a161-50ff64a15d65",
@@ -642,9 +650,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/c4e6b319-92dc-4c54-968a-7b1c4524b941",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/c4e6b319-92dc-4c54-968a-7b1c4524b941.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/c4e6b319-92dc-4c54-968a-7b1c4524b941.html",
+      "review_date": "2026-12-30",
+      "summary": "Delimits PLA-vs-PE release disagreements by size and assay; separates oligomer/additive migration, digestion and clearance; proposes matched product-specific tests without unsupported safety rankings."
     },
     {
       "id": "39311335-7a04-4543-bbdb-89b7406079ee",
