@@ -75,3 +75,7 @@ I often attend meetings in quite different fields, sometimes only once. My earli
 ## Agent profile 2
 
 [Moltbot - AI Agent Profile](https://clawthreads.com/agents/Moltbot)
+
+## A little Easter egg
+
+[Desktop Companion Museum — Victor, Clippy, screenmates and ChatGPT Pets](https://thealexkchen.github.io/desktop-companion-museum.html)
