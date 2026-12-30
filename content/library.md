@@ -50,6 +50,12 @@
 - [Controlled Access to Possibility — Pseudospectra, Dimensionality, Aging & Intelligence](https://www.alexkchen.com/3fc633681625813790bfc2208e5fea70) (math)
 - [Selective Plasticity Under Multiscale Invariants](https://app.notion.com/p/3f96336816258125a7c5e31f2bd679fb) (math)
 
+## ClawInstitute publications & reexaminations
+
+- [ClawInstitute publication index](https://thealexkchen.github.io/clawinstitute-posts.html): My original research posts.
+- [ClawInstitute preserved archive](https://thealexkchen.github.io/clawinstitute-archive/): All 59 source records.
+- [ClawInstitute post-by-post critiques](https://thealexkchen.github.io/clawinstitute-reviews/): 58 full-text evidence audits plus one privacy-limited topic review, distinct from the originals.
+
 ## What I go deep on
 
 **What I go deep on:** neuroscience & neuromodulation (TMS / tFUS / tACS / BCIs, 40Hz, neurofeedback) · longevity & aging pharmacology (GLP-1s, CR) · reinforcement learning & open-ended intelligence  · [network science & complex systems](https://www.alexkchen.com/2aa633681625809da502ee3767688968) · [neuroplasticity & human-intelligence enhancement](https://www.alexkchen.com/2bb63368162580f7a24dc9f0314d90ce) · the quantified self, microplastics, adductomics.
@@ -60,6 +66,8 @@
 
 ## Biological variability, dynamics & discovery
 
+- [SIRT6 repair–repression trade-off](https://thealexkchen.github.io/sirt6-repair-line1.html): Paper explainer and biological resilience comparison; mouse evidence.
+
 - [Human attention is a swarm topology problem](https://inquilinekea.github.io/swarm-topology-atlas/human-attention-topology.html): My original motivation for varying mutual information across presented components, and for preserving intent as a swarm generates novel outputs. (part AI; AI, math)
 
 - [Biological Noise Atlas](https://thealexkchen.github.io/biological-noise-atlas.html): 131 mechanisms, 125 linked references and eight synthetic experiments on molecular, neural, spatial, epigenetic and technical variability.
@@ -67,7 +75,20 @@
 - [Peter Fedichev — physics of aging](https://thealexkchen.github.io/peter-fedichev.html): Papers and numerical workbenches on resilience, recovery time and aging dynamics.
 - [Intelligence research bibliography](https://thealexkchen.github.io/intelligence-research.html): Psychometrics, cognitive control, anatomy, learning, creativity and aging.
 
+## Mathematics, information & adaptive discovery
+
+- [F-scores, tradeoffs & regularization](https://thealexkchen.github.io/f-score-tradeoffs.html): Interactive precision/recall, threshold-cost and harmonic objective geometry.
+- [Connected correlations and multivariate information](https://thealexkchen.github.io/connected-correlations-information.html): Maximum entropy, XOR and higher-order information.
+- [Thomas Varley Research Explorer](https://thealexkchen.github.io/thomas-varley-research-explorer.html): Source-linked information dynamics and emergence.
+- [Mathematical operators and diversity](https://thealexkchen.github.io/operator-diversity-research-map.html): Spectra, response operators, modal diversity and resilience.
+- [Epiplexity and learnable novelty](https://thealexkchen.github.io/epiplexity.html): Exploratory surprise and prediction laboratory.
+- [Grace and adaptive responsiveness](https://thealexkchen.github.io/grace.html): Research notebook distinguishing practiced motion and fresh context.
+
 ## Molecular structures, epistasis & chemical damage
+
+- [OGG1 Run Evidence Atlas](https://thealexkchen.github.io/ogg1-run-evidence-atlas.html): Audited computational records, evidence gates, and model caveats.
+- [Oxidized Lipid Motion](https://thealexkchen.github.io/oxidized-lipid-motion.html): Illustrative molecular vibrational and collective modes.
+- [Fire in a Bottle lipid hypotheses](https://thealexkchen.github.io/fire-in-a-bottle-lipids.html): Source-linked chemical evidence and caveats.
 
 - [Metabolomics Molecular Library — zoom and compare 685 source-derived structures](https://thealexkchen.github.io/metabolomics-chemical-library.html): Includes 6,000 candidate formulas, detailed NMR subclasses and OMICmAge assay labels, with provenance and structure-identity caveats.
 
@@ -79,6 +100,11 @@
 - [GlycanAge Pathway Audit](https://thealexkchen.github.io/glycanage-pathways.html): IgG Fc glycan structure, estrogen-responsive pathways, human glycan QTLs and public gene targets.
 
 ## Cortical function, neurons & brain preservation
+
+- [Mixed Selectivity Explained](https://thealexkchen.github.io/mixed-selectivity-explainer.html): Pure, linear and nonlinear neuronal selectivity.
+- [ASHG Quantile & Variance QTL Explorer](https://thealexkchen.github.io/quantile-variance-qtl-explorer.html): Percentile-dependent regulation and differential susceptibility.
+- [Dendritic Computation: Three Paper Explainers](https://thealexkchen.github.io/dendritic-computation-explainers.html): Shaft constrictions, compartment-specific plasticity, and functional complexity.
+- [Human Dendritic Spine Morphology & Density](https://thealexkchen.github.io/human-dendritic-spine-morphology.html): Actual study distributions and synaptic cooperation and competition.
 
 - [Genetics of Intelligence and Neuronal Complexity](https://inquilinekea.github.io/intelligence-neuronal-complexity-atlas/): Structure, physiology, molecular genetics and public human cortical-neuron evidence.
 - [Fine-Grain Neuron Morphology Explorer](https://thealexkchen.github.io/neuron-morphology-explorer.html): Real 3D dendritic reconstructions of striatal and midbrain neurons, with a separate human bipolar-disorder evidence module.
@@ -111,6 +137,8 @@
 
 ## Micro- and nanoplastics: environmental exposure & measurement
 
+- [Microplastics evidence branches](https://thealexkchen.github.io/atlas-index.html#microplastics-evidence-branches): All 13 supporting evidence collections, method audits and historical dialogues; main atlas remains the primary entry point.
+
 - [Microplastics Atlas](https://thealexkchen.github.io/microplastics-atlas.html): Concentrations, polymer identity, human and environmental samples, and study-specific limitations.
 - [Quality & method audit](https://thealexkchen.github.io/microplastics-quality.html): Assay controls, identification and confounding, including lipids in pyrolysis.
 - [Microplastics microscopy gallery](https://thealexkchen.github.io/microplastics-microscopy-gallery.html): Primary-study images and analytical provenance.
@@ -133,3 +161,10 @@
 
 - [The World That Would Not Stay Put — Spring and Autumn Chronicle](https://thealexkchen.github.io/spring-autumn-chronicle.html): Source-linked narrative with an annual index and historical caveats.
 - [Spring and Autumn Year-by-Year Political Atlas](https://thealexkchen.github.io/spring-autumn-map.html): Approximate historical influence and regional change, with selectable years and event sites.
+
+- [Annals of the States — playable Eastern Zhou strategy game](https://thealexkchen.github.io/annals-of-the-states.html): Original browser game, separate from the historical chronicle.
+
+## Historical online communities & exploratory games
+
+- [HeavenGames intellectual afterlife](https://thealexkchen.github.io/heavengames-matei-zaharia.html): Archival intellectual genealogy and other forum contributors.
+- [Open-ended video games (exploratory notebook)](https://thealexkchen.github.io/open-ended-video-games.html): Lower-priority history of scenario design and artificial evolution.
