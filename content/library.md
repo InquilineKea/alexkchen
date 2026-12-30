@@ -108,10 +108,10 @@
 ## Micro- and nanoplastics: environmental exposure & measurement
 
 - [Microplastics Atlas](https://thealexkchen.github.io/microplastics-atlas.html): Concentrations, polymer identity, human and environmental samples, and study-specific limitations.
-- [Quality & method audit](https://thealexkchen.github.io/mnp-quality.html): Assay controls, identification and confounding, including lipids in pyrolysis.
-- [Microplastics microscopy gallery](https://thealexkchen.github.io/mnp-microscopy-gallery.html): Primary-study images and analytical provenance.
-- [Microplastics validation lab](https://thealexkchen.github.io/mnp-validation-lab.html): Concrete examples of what different measurement methods can establish.
-- [Food packaging, soil & exposure](https://thealexkchen.github.io/mnp-exposure-lab.html): Packaging, agriculture and exposure studies; incomparable quantities remain separate.
+- [Quality & method audit](https://thealexkchen.github.io/microplastics-quality.html): Assay controls, identification and confounding, including lipids in pyrolysis.
+- [Microplastics microscopy gallery](https://thealexkchen.github.io/microplastics-microscopy-gallery.html): Primary-study images and analytical provenance.
+- [Microplastics validation lab](https://thealexkchen.github.io/microplastics-validation-lab.html): Concrete examples of what different measurement methods can establish.
+- [Food packaging, soil & exposure](https://thealexkchen.github.io/microplastics-exposure-lab.html): Packaging, agriculture and exposure studies; incomparable quantities remain separate.
 
 ## Chemical evolution & unusual molecular architectures
 

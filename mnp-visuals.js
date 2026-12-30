@@ -54,7 +54,7 @@ async function brains(root) {
     const lab = ra.url === rb.url; big.className = 'mv-big' + (same === judged ? ' ok' : '');
     big.innerHTML = `<b>${sig(x, x < 10 ? 2 : 2)}×</b><span>apart as printed, with ${same} of ${judged} conditions matching${miss ? ` and ${miss} unknown` : ''}.</span>`;
     say.innerHTML = lab ? (A === 3 || B === 3 ? 'One lab, one method, different people. The dementia samples may differ in shrinkage, barrier leakage or clearance, so this gap says nothing yet about cause.' : 'One lab and one method, but different people whose tissue was stored for different lengths of time. It is a contrast between groups, not a rise measured in anyone.') : same < judged ? 'The coral planks are missing, so the ratio cannot be carried across. A different region, tissue treatment, statistic or polymer list could each move the number, and how much brain lipid reads as polyethylene in this assay is still argued over.' : '';
-    say.innerHTML += ` <a href="mnp-workbench.html?a=${encodeURIComponent(ra.id)}&amp;b=${encodeURIComponent(rb.id)}#compare">Open this pair in the workbench</a>`;
+    say.innerHTML += ` <a href="microplastics-workbench.html?a=${encodeURIComponent(ra.id)}&amp;b=${encodeURIComponent(rb.id)}#compare">Open this pair in the workbench</a>`;
     chips.querySelectorAll('button').forEach((c, i) => c.setAttribute('aria-pressed', String((PAIRS[i][1] === A && PAIRS[i][2] === B) || (PAIRS[i][1] === B && PAIRS[i][2] === A))));
   }
   draw(); let w = box.clientWidth; addEventListener('resize', () => { if (box.clientWidth !== w) { w = box.clientWidth; draw(); } });
