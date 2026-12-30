@@ -60,6 +60,8 @@
 
 ## Biological variability, dynamics & discovery
 
+- [Human attention is a swarm topology problem](https://inquilinekea.github.io/swarm-topology-atlas/human-attention-topology.html): My original motivation for varying mutual information across presented components, and for preserving intent as a swarm generates novel outputs. (part AI; AI, math)
+
 - [Biological Noise Atlas](https://thealexkchen.github.io/biological-noise-atlas.html): 131 mechanisms, 125 linked references and eight synthetic experiments on molecular, neural, spatial, epigenetic and technical variability.
 - [Open-endedness & the Ecology of Discovery](https://thealexkchen.github.io/open-endedness.html): Creativity, novelty search, cognitive styles and the psychology of scientific discovery.
 - [Peter Fedichev — physics of aging](https://thealexkchen.github.io/peter-fedichev.html): Papers and numerical workbenches on resilience, recovery time and aging dynamics.
