@@ -67,6 +67,8 @@
 
 ## Molecular structures, epistasis & chemical damage
 
+- [Metabolomics Molecular Library — zoom and compare 685 source-derived structures](https://thealexkchen.github.io/metabolomics-chemical-library.html): Includes 6,000 candidate formulas, detailed NMR subclasses and OMICmAge assay labels, with provenance and structure-identity caveats.
+
 - [Adductome Atlas — Molecular Damage Encyclopedia](https://inquilinekea.github.io/bioadductomics-atlas/): Source-linked protein, DNA and RNA covalent modifications; chemistry, evidence and damage categories are kept distinct.
 - [Molecular Epistasis Laboratory](https://inquilinekea.github.io/molecular-epistasis-lab-public/): Public factorial interaction landscapes, model residuals, higher-order terms and splice interpretation.
 - [NQO1 Molecular Rescue Atlas](https://inquilinekea.github.io/nqo1-molecular-rescue-atlas-public/full/): Structures, FAD chemistry, ligand hypotheses and computational trajectories; not clinical efficacy.
