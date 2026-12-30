@@ -866,9 +866,9 @@
     },
     {
       "key": "da-detox-qc",
-      "title": "Quinone Catchers",
-      "url": "https://inquilinekea.github.io/da-detox-qc/",
-      "code": "https://github.com/InquilineKea/da-detox-qc",
+      "title": "Dopamine Quinone Detoxification Atlas",
+      "url": "https://inquilinekea.github.io/dopamine-quinone-detox-atlas/",
+      "code": "https://github.com/InquilineKea/dopamine-quinone-detox-atlas",
       "description": "A lab notebook of quantum chemistry runs on what could intercept reactive dopamine products. Interim, and its failures are listed too.",
       "extraLinks": [
         {
