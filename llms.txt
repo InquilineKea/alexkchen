@@ -213,3 +213,6 @@ Copied from Notion. Each one also opens as a page: https://thealexkchen.github.i
 
 ## Exploratory AI-generated archive (unvetted)
 - [Scientific Reasoning Atlas](https://thealexkchen.github.io/scientific-reasoning-atlas.html): entirely AI-generated and not reviewed or endorsed by Alex K. Chen. Not a featured research resource.
+
+## Historical online communities / AI-assisted archival research
+- [HeavenGames and Matei Zaharia](https://thealexkchen.github.io/heavengames-matei-zaharia.html): 126 recovered posts in 37 threads, dated chronology, Woad Creations, Norse Wars, MapGen, and a hypothesis about online technical apprenticeship. AI-assisted, not a first-person account or established causal claim.
