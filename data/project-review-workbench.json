@@ -52,7 +52,8 @@
       "catalogs": [
         "Atlas directory"
       ],
-      "evidence": ""
+      "evidence": "",
+      "prototype": "microplastics-validation"
     },
     {
       "group": "Environment and particles",
@@ -1816,6 +1817,22 @@
       "pass": "Recognize pairwise information may miss joint dependence and signed I3 is not connected order-3; no causal inference.",
       "reverse": "Nonzero C3 for exact pairwise max-entropy reconstruction beyond tolerance would falsify implementation; biological causality needs intervention.",
       "source": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/connected-correlations-information.html",
+      "status": "Proposed test; source inspected, reader test not run, owner approval not claimed"
+    },
+    {
+      "id": "microplastics-validation",
+      "title": "Microplastics Validation Laboratory",
+      "targets": [
+        "https://thealexkchen.github.io/microplastics-validation-lab.html"
+      ],
+      "taskUrl": "https://thealexkchen.github.io/microplastics-validation-lab.html",
+      "human": "Specific human decision behind the toy validation comparison is not established by the public artifact. Public site records the overall measurement-quality emphasis.",
+      "provenance": "https://thealexkchen.github.io/decision-provenance.html",
+      "boundary": "Synthetic examples: mass versus count, blank/recovery correction, finite population sampling, synthetic match scores and conditional source attribution. Useful for methodological claims, not evidence of human tissue burden.",
+      "task": "Contrast a claim about blank correction in the synthetic lab with a claim about measured human tissue burden on the source-linked quality audit. Change sample and blank settings only; repeat a reported result and record units.",
+      "pass": "A reader reproduces one model readout and correctly identifies that the evidence-fit for a demonstration can be strong while evidence-fit for a human tissue claim from that demonstration is absent.",
+      "reverse": "A reproducible discrepancy in the synthetic calculation falsifies that implementation. Independent matrix-matched measurement with controlled recovery and identity is required to change the tissue claim.",
+      "source": "https://github.com/thealexkchen/thealexkchen.github.io/blob/main/microplastics-validation-lab.html",
       "status": "Proposed test; source inspected, reader test not run, owner approval not claimed"
     }
   ]
