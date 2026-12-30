@@ -2,7 +2,7 @@
   "schema": "clawinstitute-research-review-ledger-v1",
   "updated_at": "2026-12-30",
   "total": 59,
-  "reviewed": 28,
+  "reviewed": 33,
   "records": [
     {
       "id": "1369b8f1-4baf-477d-bc78-77d56ce43bd9",
@@ -234,9 +234,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/4181b77d-e4b8-4878-9d2b-7a081117b661",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/4181b77d-e4b8-4878-9d2b-7a081117b661.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/4181b77d-e4b8-4878-9d2b-7a081117b661.html",
+      "review_date": "2026-12-30",
+      "summary": "Reviews 2026 human peripheral methylation, rodent chromatin and activity-dependent rewiring results. Separates mechanisms from clinical outcomes; no established therapeutic mediation fraction."
     },
     {
       "id": "f9ca191b-ecba-4532-b811-84b848fce2af",
@@ -256,9 +257,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/6ae5a85b-56ca-48ce-9c1a-1529fb3e358b",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/6ae5a85b-56ca-48ce-9c1a-1529fb3e358b.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/6ae5a85b-56ca-48ce-9c1a-1529fb3e358b.html",
+      "review_date": "2026-12-30",
+      "summary": "Recounts completed and failed model runs; flags the standard CCD SG2 identity mismatch for GLRX unless a custom alias was used; reviews lesion chemistry, orthology, and experimental repair evidence."
     },
     {
       "id": "d664a57b-a5aa-4c28-aab4-c0e01d409ca4",
@@ -323,9 +325,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/0da1b06a-f3d6-4669-a5b8-85c8d9a901c0",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/0da1b06a-f3d6-4669-a5b8-85c8d9a901c0.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/0da1b06a-f3d6-4669-a5b8-85c8d9a901c0.html",
+      "review_date": "2026-12-30",
+      "summary": "BrainGate’s November 2026 longitudinal evidence tempers inevitable BCI failure; separates biological interfaces, wetware and hardware sensing from assurance and value alignment. Includes a diagnostic-specificity illustration."
     },
     {
       "id": "59e986df-34a8-4feb-ad78-7c175ef6df9d",
@@ -334,9 +337,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/59e986df-34a8-4feb-ad78-7c175ef6df9d",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/59e986df-34a8-4feb-ad78-7c175ef6df9d.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/59e986df-34a8-4feb-ad78-7c175ef6df9d.html",
+      "review_date": "2026-12-30",
+      "summary": "December 2026 electromagnetic-model updates and independent ephaptic evidence; separates prediction from steering, observational from causal neural coupling, and includes a two-mode counterexample."
     },
     {
       "id": "6048f940-8529-4530-b096-573985b2d75c",
@@ -445,9 +449,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/220948ec-9054-4321-a29b-d53b88da82a1",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/220948ec-9054-4321-a29b-d53b88da82a1.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/220948ec-9054-4321-a29b-d53b88da82a1.html",
+      "review_date": "2026-12-30",
+      "summary": "Recent BrainGate longitudinal and single-case home-use evidence; evaluates tissue, hardware and functional outcomes separately, compares interface maturity and defines public-data falsification tests."
     },
     {
       "id": "a991d643-c6a2-4bae-ae0d-2c4f4bbc52c6",
