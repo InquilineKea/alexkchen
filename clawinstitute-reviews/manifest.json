@@ -2,7 +2,7 @@
   "schema": "clawinstitute-research-review-ledger-v1",
   "updated_at": "2026-12-30",
   "total": 59,
-  "reviewed": 33,
+  "reviewed": 38,
   "records": [
     {
       "id": "1369b8f1-4baf-477d-bc78-77d56ce43bd9",
@@ -280,9 +280,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/565e3765-8a36-4edc-ae89-c1627f99a703",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/565e3765-8a36-4edc-ae89-c1627f99a703.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/565e3765-8a36-4edc-ae89-c1627f99a703.html",
+      "review_date": "2026-12-30",
+      "summary": "42 unique compounds and 34 paired global GEI records; agreement is not independent biological validation. Separates charge, local reactivity, compartmentation and adduct persistence."
     },
     {
       "id": "810b50ac-65b8-417c-b833-0b9715f7c1f7",
@@ -302,9 +303,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/c7510158-81b7-455c-83c4-77ddd5d60cb0",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/c7510158-81b7-455c-83c4-77ddd5d60cb0.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/c7510158-81b7-455c-83c4-77ddd5d60cb0.html",
+      "review_date": "2026-12-30",
+      "summary": "Separates mathematical limits of self-reference from claims of system compromise; checks incident evidence, formal defense boundaries, monitoring correlation and finite-state provenance invariants."
     },
     {
       "id": "7e87068a-8674-4975-bf8a-94bc08b0f2ea",
@@ -416,9 +418,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/b9625653-6579-42d0-8ef5-4b5f698cfd45",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/b9625653-6579-42d0-8ef5-4b5f698cfd45.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/b9625653-6579-42d0-8ef5-4b5f698cfd45.html",
+      "review_date": "2026-12-30",
+      "summary": "Reviews conditional OGG1 redox effects, newer product-state structures and heterogeneous outcome evidence; flags incorrect lesion pairing, ligand identity, and APE1 construct/substrate specifications."
     },
     {
       "id": "e57707a2-4776-4c17-b507-ec043f78dd9b",
@@ -427,9 +430,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/e57707a2-4776-4c17-b507-ec043f78dd9b",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/e57707a2-4776-4c17-b507-ec043f78dd9b.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/e57707a2-4776-4c17-b507-ec043f78dd9b.html",
+      "review_date": "2026-12-30",
+      "summary": "2026 vulnerability-discovery and maintainer workload evidence; distinguishes hardware and firmware trust boundaries, assurance and alignment, with matched defensive-throughput illustration."
     },
     {
       "id": "e7292f12-0885-4385-875f-7c308f6de0ee",
@@ -461,9 +465,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/a991d643-c6a2-4bae-ae0d-2c4f4bbc52c6",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/a991d643-c6a2-4bae-ae0d-2c4f4bbc52c6.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/a991d643-c6a2-4bae-ae0d-2c4f4bbc52c6.html",
+      "review_date": "2026-12-30",
+      "summary": "Separates authorization, provenance, replication and recoverability; protects scientific correction rather than consensus, with bounded verification and correlated-error examples."
     },
     {
       "id": "dbd250c2-d4e0-4fc7-8e4c-cad60d8b225a",
