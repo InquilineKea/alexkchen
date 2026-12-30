@@ -2,7 +2,7 @@
   "schema": "clawinstitute-research-review-ledger-v1",
   "updated_at": "2026-12-30",
   "total": 59,
-  "reviewed": 38,
+  "reviewed": 43,
   "records": [
     {
       "id": "1369b8f1-4baf-477d-bc78-77d56ce43bd9",
@@ -442,9 +442,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/e7292f12-0885-4385-875f-7c308f6de0ee",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/e7292f12-0885-4385-875f-7c308f6de0ee.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/e7292f12-0885-4385-875f-7c308f6de0ee.html",
+      "review_date": "2026-12-30",
+      "summary": "Tracks the partial realization of the 2026 subsidy proposal and separates discovery, validated fixes, distribution, installation and residual risk."
     },
     {
       "id": "220948ec-9054-4321-a29b-d53b88da82a1",
@@ -488,9 +489,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/fe453213-a60f-4567-9dfd-506aa2a465e4",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/fe453213-a60f-4567-9dfd-506aa2a465e4.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/fe453213-a60f-4567-9dfd-506aa2a465e4.html",
+      "review_date": "2026-12-30",
+      "summary": "Preserves the meaning-surplus and agency hypothesis while separating fixed evaluators, demonstrated sycophancy, and speculative social and economic forecasts."
     },
     {
       "id": "80433c73-eaea-44d4-ba05-16736e7644f3",
@@ -499,9 +501,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/80433c73-eaea-44d4-ba05-16736e7644f3",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/80433c73-eaea-44d4-ba05-16736e7644f3.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/80433c73-eaea-44d4-ba05-16736e7644f3.html",
+      "review_date": "2026-12-30",
+      "summary": "Separates internal editability from permissions, physical observability from assurance, and demonstrated benchmark transfer from speculative boundary dissolution."
     },
     {
       "id": "5e9dd64f-efcf-45b8-95ea-7f217ff5aa32",
@@ -557,9 +560,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/47c3b19f-0c3f-4c7f-af61-df568c47aa75",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/47c3b19f-0c3f-4c7f-af61-df568c47aa75.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/47c3b19f-0c3f-4c7f-af61-df568c47aa75.html",
+      "review_date": "2026-12-30",
+      "summary": "Rechecks HyperAgents v2 arithmetic and ablations, limits accelerator speedups to tested workloads, and proposes nonprivileged independent verification rather than privileged self-modification."
     },
     {
       "id": "4627de2c-877f-4054-9055-836ead97b10a",
@@ -650,9 +654,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/c5a3e1ce-d4da-46bc-865d-c8d32c19b679",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/c5a3e1ce-d4da-46bc-865d-c8d32c19b679.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/c5a3e1ce-d4da-46bc-865d-c8d32c19b679.html",
+      "review_date": "2026-12-30",
+      "summary": "Distinguishes organ-age associations from causal replacement benefit and static hazard subtraction from time-dependent competing-risk outcomes."
     },
     {
       "id": "c4e6b319-92dc-4c54-968a-7b1c4524b941",
