@@ -37,3 +37,6 @@
   if(home && home.closest("#visitor-book")) home.closest("#visitor-book").append(box);
   else document.body.append(box);
 })();
+
+/* Network navigation, separate from the traffic counters. No query or tracking calls. */
+(function(){"use strict";function mount(){if(location.pathname==="/network-search.html"||document.querySelector("[data-network-search]")||document.getElementById("network-search-button"))return;const a=document.createElement("a");a.id="network-search-button";a.href="https://thealexkchen.github.io/network-search.html";a.textContent="⌕ Network search";a.setAttribute("aria-label","Search the Alex K. Chen and InquilineKea website network");a.style.cssText="position:fixed;right:12px;bottom:max(12px,env(safe-area-inset-bottom));z-index:9000;background:#086b73;color:white;display:inline-flex;align-items:center;padding:9px 13px;border-radius:999px;font:600 14px/1.2 system-ui,sans-serif;text-decoration:none;box-shadow:0 2px 9px #0004;border:1px solid #d5f4ed";document.body.append(a)}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",mount,{once:true});else mount()})();
