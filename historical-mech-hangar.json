@@ -1,5 +1,5 @@
 {
-  "scope": "Unofficial historical/game crossover; no harm or moral ranking; original and earlier alternate pairings preserved",
+  "scope": "Unofficial historical/game crossover; no harm or moral ranking; original and earlier alternate pairings preserved. Franchise-wide choices are optional interpretations; source game documents the chassis, not exclusive availability or in-game compatibility.",
   "entries": [
     {
       "name": "Liu Bei",
@@ -16,7 +16,14 @@
       "factionLabel": "Shu-Han",
       "color": "#62c599",
       "campaignStatus": "Also associated with AoE II: DE The Three Kingdoms campaign arcs; listed once in Three Kingdoms.",
-      "aoeCrossover": true
+      "aoeCrossover": true,
+      "franchiseChassis": "Templar",
+      "franchiseWeight": 85,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: upright, knightly assault silhouette rather than Cyclops.",
+      "franchiseSelection": "Individually reconsidered"
     },
     {
       "name": "Guan Yu",
@@ -36,7 +43,14 @@
       "originalWeight": 75,
       "originalDlc": null,
       "originalWhy": "Noble duelist aura, terrifying in direct combat, proud enough to overextend.",
-      "reconsidered": true
+      "reconsidered": true,
+      "franchiseChassis": "Warhammer IIC",
+      "franchiseWeight": 80,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: stately, symmetrical heavyweight profile rather than Highlander.",
+      "franchiseSelection": "Individually reconsidered"
     },
     {
       "name": "Zhang Fei",
@@ -51,7 +65,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Shu-Han",
-      "color": "#62c599"
+      "color": "#62c599",
+      "franchiseChassis": "Hellhound",
+      "franchiseWeight": 50,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: unusual, squat MW4 profile rather than Hunchback.",
+      "franchiseSelection": "Individually reconsidered"
     },
     {
       "name": "Zhao Yun",
@@ -71,7 +92,14 @@
       "originalWeight": 70,
       "originalDlc": null,
       "originalWhy": "Mobile elite survivor, heroic rescues, never quite where enemies want him.",
-      "reconsidered": true
+      "reconsidered": true,
+      "franchiseChassis": "Vapor Eagle",
+      "franchiseWeight": 55,
+      "franchiseGame": "MechWarrior Online",
+      "franchiseSource": "https://mwomercs.com/packages/vapor-eagle",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: birdlike, sharply drawn medium form rather than Griffin.",
+      "franchiseSelection": "Individually reconsidered"
     },
     {
       "name": "Ma Chao",
@@ -86,7 +114,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Shu-Han",
-      "color": "#62c599"
+      "color": "#62c599",
+      "franchiseChassis": "Summoner / Thor",
+      "franchiseWeight": 70,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: asymmetric, dramatic heavy silhouette rather than Dragon.",
+      "franchiseSelection": "Individually reconsidered"
     },
     {
       "name": "Huang Zhong",
@@ -101,7 +136,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Shu-Han",
-      "color": "#62c599"
+      "color": "#62c599",
+      "franchiseChassis": "Rifleman IIC",
+      "franchiseWeight": 65,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: recognizably upright specialist profile rather than Rifleman.",
+      "franchiseSelection": "Individually reconsidered"
     },
     {
       "name": "Wei Yan",
@@ -116,7 +158,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Shu-Han",
-      "color": "#62c599"
+      "color": "#62c599",
+      "franchiseChassis": "Stormcrow / Ryoken",
+      "franchiseWeight": 55,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: sleek, well-proportioned medium frame rather than Quickdraw.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Jiang Wei",
@@ -131,7 +180,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Shu-Han",
-      "color": "#62c599"
+      "color": "#62c599",
+      "franchiseChassis": "Night Gyr",
+      "franchiseWeight": 75,
+      "franchiseGame": "MechWarrior Online",
+      "franchiseSource": "https://mwomercs.com/packages/night-gyr",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: austere, angular heavy silhouette rather than Marauder.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Zhuge Liang",
@@ -151,7 +207,16 @@
       "originalWeight": 80,
       "originalDlc": null,
       "originalWhy": "The philosopher of control and geometry. The feather fan is apparently an operating system.",
-      "reconsidered": true
+      "reconsidered": true,
+      "franchiseChassis": "Sunder",
+      "franchiseWeight": 90,
+      "franchiseGame": "MechWarrior 3",
+      "franchiseSource": "https://www.youtube.com/watch?v=JtICs0t2yrI",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: command-console proportions rather than Cyclops.",
+      "franchiseSelection": "Individually reconsidered",
+      "franchiseMassSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchiseWitness": "Recorded original-game MechLab roster; nominal mass corroborated by linked MW4 manual or official MWO catalog."
     },
     {
       "name": "Pang Tong",
@@ -166,7 +231,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Shu-Han",
-      "color": "#62c599"
+      "color": "#62c599",
+      "franchiseChassis": "Chimera",
+      "franchiseWeight": 40,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: unconventionally shaped medium frame rather than Phoenix Hawk.",
+      "franchiseSelection": "Individually reconsidered"
     },
     {
       "name": "Fa Zheng",
@@ -181,7 +253,16 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Shu-Han",
-      "color": "#62c599"
+      "color": "#62c599",
+      "franchiseChassis": "Bushwacker",
+      "franchiseWeight": 55,
+      "franchiseGame": "MechWarrior 3",
+      "franchiseSource": "https://www.youtube.com/watch?v=JtICs0t2yrI",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: practical low-slung medium frame rather than Wolverine.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate",
+      "franchiseMassSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchiseWitness": "Recorded original-game MechLab roster; nominal mass corroborated by linked MW4 manual or official MWO catalog."
     },
     {
       "name": "Xu Shu",
@@ -196,7 +277,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Shu-Han",
-      "color": "#62c599"
+      "color": "#62c599",
+      "franchiseChassis": "Nova / Black Hawk",
+      "franchiseWeight": 50,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: wide-armed, unusually balanced medium profile rather than Shadow Hawk.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Cao Cao",
@@ -213,7 +301,14 @@
       "factionLabel": "Cao Wei / Jin",
       "color": "#7fb4ff",
       "campaignStatus": "Also associated with AoE II: DE The Three Kingdoms campaign arcs; listed once in Three Kingdoms.",
-      "aoeCrossover": true
+      "aoeCrossover": true,
+      "franchiseChassis": "Timber Wolf / Mad Cat",
+      "franchiseWeight": 75,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: classic broad command-frame presence rather than BattleMaster.",
+      "franchiseSelection": "Individually reconsidered"
     },
     {
       "name": "Xiahou Dun",
@@ -228,7 +323,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Cao Wei / Jin",
-      "color": "#7fb4ff"
+      "color": "#7fb4ff",
+      "franchiseChassis": "Ebon Jaguar / Cauldron-Born",
+      "franchiseWeight": 65,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": "Clan Mech Pak",
+      "franchiseWhy": "An alternate reading of the same character: sharp, angular heavy profile rather than Thunderbolt.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Xiahou Yuan",
@@ -243,7 +345,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Cao Wei / Jin",
-      "color": "#7fb4ff"
+      "color": "#7fb4ff",
+      "franchiseChassis": "Argus",
+      "franchiseWeight": 60,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: plainspoken, substantial frame rather than Dragon.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Cao Ren",
@@ -258,7 +367,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Cao Wei / Jin",
-      "color": "#7fb4ff"
+      "color": "#7fb4ff",
+      "franchiseChassis": "Thanatos",
+      "franchiseWeight": 75,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: tall, imposing humanoid heavy profile rather than Orion.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Cao Hong",
@@ -273,7 +389,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Cao Wei / Jin",
-      "color": "#7fb4ff"
+      "color": "#7fb4ff",
+      "franchiseChassis": "Uziel",
+      "franchiseWeight": 50,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: distinctive two-armed medium silhouette rather than Centurion.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Zhang Liao",
@@ -288,7 +411,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Cao Wei / Jin",
-      "color": "#7fb4ff"
+      "color": "#7fb4ff",
+      "franchiseChassis": "Nova Cat",
+      "franchiseWeight": 70,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: long-armed, composed heavyweight silhouette rather than Warhammer.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Xu Huang",
@@ -303,7 +433,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Cao Wei / Jin",
-      "color": "#7fb4ff"
+      "color": "#7fb4ff",
+      "franchiseChassis": "Sun Spider",
+      "franchiseWeight": 70,
+      "franchiseGame": "MechWarrior Online",
+      "franchiseSource": "https://mwomercs.com/packages/sun-spider",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: distinctive angular, wide-bodied form rather than Marauder.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Yu Jin",
@@ -318,7 +455,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Cao Wei / Jin",
-      "color": "#7fb4ff"
+      "color": "#7fb4ff",
+      "franchiseChassis": "Hellbringer / Loki",
+      "franchiseWeight": 65,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: angular, unconventional heavy frame rather than Thunderbolt.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Yue Jin",
@@ -333,7 +477,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Cao Wei / Jin",
-      "color": "#7fb4ff"
+      "color": "#7fb4ff",
+      "franchiseChassis": "Arctic Wolf",
+      "franchiseWeight": 40,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": "Clan Mech Pak",
+      "franchiseWhy": "An alternate reading of the same character: compact, distinctive angular profile rather than Wolverine.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Dian Wei",
@@ -348,7 +499,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Cao Wei / Jin",
-      "color": "#7fb4ff"
+      "color": "#7fb4ff",
+      "franchiseChassis": "Stone Rhino",
+      "franchiseWeight": 100,
+      "franchiseGame": "MechWarrior Online",
+      "franchiseSource": "https://mwomercs.com/packages/stone-rhino",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: ancient-looking, monolithic form rather than Atlas.",
+      "franchiseSelection": "Individually reconsidered"
     },
     {
       "name": "Xu Chu",
@@ -363,7 +521,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Cao Wei / Jin",
-      "color": "#7fb4ff"
+      "color": "#7fb4ff",
+      "franchiseChassis": "Kodiak",
+      "franchiseWeight": 100,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": "Clan Mech Pak",
+      "franchiseWhy": "An alternate reading of the same character: bearlike, oversized silhouette rather than Banshee.",
+      "franchiseSelection": "Individually reconsidered"
     },
     {
       "name": "Sima Yi",
@@ -378,7 +543,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Cao Wei / Jin",
-      "color": "#7fb4ff"
+      "color": "#7fb4ff",
+      "franchiseChassis": "Blood Asp",
+      "franchiseWeight": 90,
+      "franchiseGame": "MechWarrior Online",
+      "franchiseSource": "https://mwomercs.com/packages/blood-asp",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: elongated, imposing Clan silhouette rather than Stalker.",
+      "franchiseSelection": "Individually reconsidered"
     },
     {
       "name": "Deng Ai",
@@ -393,7 +565,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Cao Wei / Jin",
-      "color": "#7fb4ff"
+      "color": "#7fb4ff",
+      "franchiseChassis": "Gargoyle / Man O' War",
+      "franchiseWeight": 80,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: tall, solid assault-frame silhouette rather than Victor.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Zhong Hui",
@@ -408,7 +587,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Cao Wei / Jin",
-      "color": "#7fb4ff"
+      "color": "#7fb4ff",
+      "franchiseChassis": "Mad Dog / Vulture",
+      "franchiseWeight": 60,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: distinctive high-shouldered support silhouette rather than Catapult K2.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Guo Jia",
@@ -423,7 +609,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Cao Wei / Jin",
-      "color": "#7fb4ff"
+      "color": "#7fb4ff",
+      "franchiseChassis": "Owens",
+      "franchiseWeight": 35,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: small, practical specialist frame rather than Raven.",
+      "franchiseSelection": "Individually reconsidered"
     },
     {
       "name": "Jia Xu",
@@ -438,7 +631,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Cao Wei / Jin",
-      "color": "#7fb4ff"
+      "color": "#7fb4ff",
+      "franchiseChassis": "Kit Fox / Uller",
+      "franchiseWeight": 30,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: compact, angular scout-like silhouette rather than Raven.",
+      "franchiseSelection": "Individually reconsidered"
     },
     {
       "name": "Xun Yu",
@@ -453,7 +653,16 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Cao Wei / Jin",
-      "color": "#7fb4ff"
+      "color": "#7fb4ff",
+      "franchiseChassis": "Supernova",
+      "franchiseWeight": 90,
+      "franchiseGame": "MechWarrior 3",
+      "franchiseSource": "https://www.youtube.com/watch?v=JtICs0t2yrI",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: dramatically symmetrical assault silhouette rather than Cyclops.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate",
+      "franchiseMassSource": "https://mwomercs.com/packages/supernova",
+      "franchiseWitness": "Recorded original-game MechLab roster; nominal mass corroborated by linked MW4 manual or official MWO catalog."
     },
     {
       "name": "Cheng Yu",
@@ -468,7 +677,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Cao Wei / Jin",
-      "color": "#7fb4ff"
+      "color": "#7fb4ff",
+      "franchiseChassis": "Rifleman IIC",
+      "franchiseWeight": 65,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: recognizably upright specialist profile rather than Catapult.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Sun Jian",
@@ -485,7 +701,14 @@
       "factionLabel": "Eastern Wu",
       "color": "#ff806e",
       "campaignStatus": "Also associated with AoE II: DE The Three Kingdoms campaign arcs; listed once in Three Kingdoms.",
-      "aoeCrossover": true
+      "aoeCrossover": true,
+      "franchiseChassis": "Mad Cat Mk II",
+      "franchiseWeight": 90,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: grand, wide-shouldered interpretation of a classic rather than Victor.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Sun Ce",
@@ -502,7 +725,14 @@
       "factionLabel": "Eastern Wu",
       "color": "#ff806e",
       "campaignStatus": "Also associated with AoE II: DE The Three Kingdoms campaign arcs; listed once in Three Kingdoms.",
-      "aoeCrossover": true
+      "aoeCrossover": true,
+      "franchiseChassis": "Shadow Cat",
+      "franchiseWeight": 45,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: graceful, compact Clan frame rather than Phoenix Hawk.",
+      "franchiseSelection": "Individually reconsidered"
     },
     {
       "name": "Sun Quan",
@@ -519,7 +749,14 @@
       "factionLabel": "Eastern Wu",
       "color": "#ff806e",
       "campaignStatus": "Also associated with AoE II: DE The Three Kingdoms campaign arcs; listed once in Three Kingdoms.",
-      "aoeCrossover": true
+      "aoeCrossover": true,
+      "franchiseChassis": "Hauptmann",
+      "franchiseWeight": 95,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: boxy, ceremonial command presence rather than Cyclops.",
+      "franchiseSelection": "Individually reconsidered"
     },
     {
       "name": "Zhou Yu",
@@ -534,7 +771,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Eastern Wu",
-      "color": "#ff806e"
+      "color": "#ff806e",
+      "franchiseChassis": "Night Gyr",
+      "franchiseWeight": 75,
+      "franchiseGame": "MechWarrior Online",
+      "franchiseSource": "https://mwomercs.com/packages/night-gyr",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: austere, angular heavy silhouette rather than Marauder.",
+      "franchiseSelection": "Individually reconsidered"
     },
     {
       "name": "Lu Su",
@@ -549,7 +793,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Eastern Wu",
-      "color": "#ff806e"
+      "color": "#ff806e",
+      "franchiseChassis": "Sun Spider",
+      "franchiseWeight": 70,
+      "franchiseGame": "MechWarrior Online",
+      "franchiseSource": "https://mwomercs.com/packages/sun-spider",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: distinctive angular, wide-bodied form rather than Catapult.",
+      "franchiseSelection": "Individually reconsidered"
     },
     {
       "name": "Lü Meng",
@@ -564,7 +815,14 @@
       "dlc": null,
       "altDlc": "Rise of Rasalhague",
       "factionLabel": "Eastern Wu",
-      "color": "#ff806e"
+      "color": "#ff806e",
+      "franchiseChassis": "Vapor Eagle",
+      "franchiseWeight": 55,
+      "franchiseGame": "MechWarrior Online",
+      "franchiseSource": "https://mwomercs.com/packages/vapor-eagle",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: birdlike, sharply drawn medium form rather than Shadow Hawk.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Lu Xun",
@@ -579,7 +837,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Eastern Wu",
-      "color": "#ff806e"
+      "color": "#ff806e",
+      "franchiseChassis": "Warhawk / Masakari",
+      "franchiseWeight": 85,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: substantial, severe geometric form rather than Awesome.",
+      "franchiseSelection": "Individually reconsidered"
     },
     {
       "name": "Gan Ning",
@@ -594,7 +859,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Eastern Wu",
-      "color": "#ff806e"
+      "color": "#ff806e",
+      "franchiseChassis": "Stormcrow / Ryoken",
+      "franchiseWeight": 55,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: sleek, well-proportioned medium frame rather than Wolverine.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Taishi Ci",
@@ -609,7 +881,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Eastern Wu",
-      "color": "#ff806e"
+      "color": "#ff806e",
+      "franchiseChassis": "Nova / Black Hawk",
+      "franchiseWeight": 50,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: wide-armed, unusually balanced medium profile rather than Griffin.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Huang Gai",
@@ -624,7 +903,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Eastern Wu",
-      "color": "#ff806e"
+      "color": "#ff806e",
+      "franchiseChassis": "Adder / Puma",
+      "franchiseWeight": 35,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: square, substantial light frame rather than Hunchback.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Cheng Pu",
@@ -639,7 +925,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Eastern Wu",
-      "color": "#ff806e"
+      "color": "#ff806e",
+      "franchiseChassis": "Hellbringer / Loki",
+      "franchiseWeight": 65,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: angular, unconventional heavy frame rather than Thunderbolt.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Han Dang",
@@ -654,7 +947,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Eastern Wu",
-      "color": "#ff806e"
+      "color": "#ff806e",
+      "franchiseChassis": "Uziel",
+      "franchiseWeight": 50,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: distinctive two-armed medium silhouette rather than Centurion.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Zhu Ran",
@@ -669,7 +969,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Eastern Wu",
-      "color": "#ff806e"
+      "color": "#ff806e",
+      "franchiseChassis": "Timber Wolf / Mad Cat",
+      "franchiseWeight": 75,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: classic broad command-frame presence rather than Orion.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Ding Feng",
@@ -684,7 +991,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Eastern Wu",
-      "color": "#ff806e"
+      "color": "#ff806e",
+      "franchiseChassis": "Hellspawn",
+      "franchiseWeight": 45,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: asymmetrical agile-looking frame rather than Quickdraw.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Lü Bu",
@@ -704,7 +1018,14 @@
       "originalWeight": 100,
       "originalDlc": null,
       "originalWhy": "Final-boss presence, questionable party loyalty. Maximum drama per ton.",
-      "reconsidered": true
+      "reconsidered": true,
+      "franchiseChassis": "Kodiak",
+      "franchiseWeight": 100,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": "Clan Mech Pak",
+      "franchiseWhy": "An alternate reading of the same character: bearlike, oversized silhouette rather than Dire Wolf / Daishi.",
+      "franchiseSelection": "Individually reconsidered"
     },
     {
       "name": "Dong Zhuo",
@@ -724,7 +1045,14 @@
       "originalWeight": 80,
       "originalDlc": "Heroes of the Inner Sphere",
       "originalWhy": "A pompous, hulking reputation; the Charger is a deliberately unflattering comparison.",
-      "reconsidered": true
+      "reconsidered": true,
+      "franchiseChassis": "Fafnir",
+      "franchiseWeight": 100,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: massive, blocky profile rather than Annihilator.",
+      "franchiseSelection": "Individually reconsidered"
     },
     {
       "name": "Yuan Shao",
@@ -739,7 +1067,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Other warlords",
-      "color": "#edc16e"
+      "color": "#edc16e",
+      "franchiseChassis": "Mad Cat Mk II",
+      "franchiseWeight": 90,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: grand, wide-shouldered interpretation of a classic rather than Zeus.",
+      "franchiseSelection": "Individually reconsidered"
     },
     {
       "name": "Yuan Shu",
@@ -754,7 +1089,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Other warlords",
-      "color": "#edc16e"
+      "color": "#edc16e",
+      "franchiseChassis": "Gargoyle / Man O' War",
+      "franchiseWeight": 80,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: tall, solid assault-frame silhouette rather than Banshee.",
+      "franchiseSelection": "Individually reconsidered"
     },
     {
       "name": "Liu Biao",
@@ -769,7 +1111,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Other warlords",
-      "color": "#edc16e"
+      "color": "#edc16e",
+      "franchiseChassis": "Mad Dog / Vulture",
+      "franchiseWeight": 60,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: distinctive high-shouldered support silhouette rather than Catapult.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Liu Zhang",
@@ -784,7 +1133,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Other warlords",
-      "color": "#edc16e"
+      "color": "#edc16e",
+      "franchiseChassis": "Adder / Puma",
+      "franchiseWeight": 35,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: square, substantial light frame rather than UrbanMech.",
+      "franchiseSelection": "Individually reconsidered"
     },
     {
       "name": "Gongsun Zan",
@@ -799,7 +1155,14 @@
       "dlc": null,
       "altDlc": "Heroes of the Inner Sphere",
       "factionLabel": "Other warlords",
-      "color": "#edc16e"
+      "color": "#edc16e",
+      "franchiseChassis": "Argus",
+      "franchiseWeight": 60,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: plainspoken, substantial frame rather than Dragon.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Zhang Jiao",
@@ -814,7 +1177,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Other warlords",
-      "color": "#edc16e"
+      "color": "#edc16e",
+      "franchiseChassis": "Cougar",
+      "franchiseWeight": 35,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: compact, characterful silhouette rather than Raven.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Hua Xiong",
@@ -829,7 +1199,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Other warlords",
-      "color": "#edc16e"
+      "color": "#edc16e",
+      "franchiseChassis": "Hellhound",
+      "franchiseWeight": 50,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: unusual, squat MW4 profile rather than Hunchback.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Yan Liang",
@@ -844,7 +1221,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Other warlords",
-      "color": "#edc16e"
+      "color": "#edc16e",
+      "franchiseChassis": "Summoner / Thor",
+      "franchiseWeight": 70,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: asymmetric, dramatic heavy silhouette rather than Quickdraw.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Wen Chou",
@@ -859,7 +1243,16 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Other warlords",
-      "color": "#edc16e"
+      "color": "#edc16e",
+      "franchiseChassis": "Bushwacker",
+      "franchiseWeight": 55,
+      "franchiseGame": "MechWarrior 3",
+      "franchiseSource": "https://www.youtube.com/watch?v=JtICs0t2yrI",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: practical low-slung medium frame rather than Wolverine.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate",
+      "franchiseMassSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchiseWitness": "Recorded original-game MechLab roster; nominal mass corroborated by linked MW4 manual or official MWO catalog."
     },
     {
       "name": "Napoleon Bonaparte",
@@ -874,7 +1267,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Emperor",
-      "color": "#ffdb78"
+      "color": "#ffdb78",
+      "franchiseChassis": "Hauptmann",
+      "franchiseWeight": 95,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: boxy, ceremonial command presence rather than BattleMaster.",
+      "franchiseSelection": "Individually reconsidered"
     },
     {
       "name": "Louis-Nicolas Davout",
@@ -889,7 +1289,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "26 Marshals",
-      "color": "#a897ff"
+      "color": "#a897ff",
+      "franchiseChassis": "Night Gyr",
+      "franchiseWeight": 75,
+      "franchiseGame": "MechWarrior Online",
+      "franchiseSource": "https://mwomercs.com/packages/night-gyr",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: austere, angular heavy silhouette rather than Marauder.",
+      "franchiseSelection": "Individually reconsidered"
     },
     {
       "name": "Jean Lannes",
@@ -904,7 +1311,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "26 Marshals",
-      "color": "#a897ff"
+      "color": "#a897ff",
+      "franchiseChassis": "Warhammer IIC",
+      "franchiseWeight": 80,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: stately, symmetrical heavyweight profile rather than Warhammer.",
+      "franchiseSelection": "Individually reconsidered"
     },
     {
       "name": "Michel Ney",
@@ -924,7 +1338,14 @@
       "originalWeight": 100,
       "originalDlc": null,
       "originalWhy": "The famously courageous marshal, wonderfully dramatic and prone to overcommitment.",
-      "reconsidered": true
+      "reconsidered": true,
+      "franchiseChassis": "Executioner / Gladiator",
+      "franchiseWeight": 95,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: unusually upright assault-frame form rather than Victor.",
+      "franchiseSelection": "Individually reconsidered"
     },
     {
       "name": "André Masséna",
@@ -939,7 +1360,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "26 Marshals",
-      "color": "#a897ff"
+      "color": "#a897ff",
+      "franchiseChassis": "Marauder IIC",
+      "franchiseWeight": 85,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: sweeping, sober assault-frame geometry rather than Black Knight.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Jean-de-Dieu Soult",
@@ -954,7 +1382,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "26 Marshals",
-      "color": "#a897ff"
+      "color": "#a897ff",
+      "franchiseChassis": "Thanatos",
+      "franchiseWeight": 75,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: tall, imposing humanoid heavy profile rather than Orion.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Louis-Alexandre Berthier",
@@ -969,7 +1404,16 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "26 Marshals",
-      "color": "#a897ff"
+      "color": "#a897ff",
+      "franchiseChassis": "Sunder",
+      "franchiseWeight": 90,
+      "franchiseGame": "MechWarrior 3",
+      "franchiseSource": "https://www.youtube.com/watch?v=JtICs0t2yrI",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: command-console proportions rather than Cyclops.",
+      "franchiseSelection": "Individually reconsidered",
+      "franchiseMassSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchiseWitness": "Recorded original-game MechLab roster; nominal mass corroborated by linked MW4 manual or official MWO catalog."
     },
     {
       "name": "Joachim Murat",
@@ -989,7 +1433,14 @@
       "originalWeight": 60,
       "originalDlc": null,
       "originalWhy": "Cavalry prince, flamboyant and impossibly stylish. His paint job has its own budget.",
-      "reconsidered": true
+      "reconsidered": true,
+      "franchiseChassis": "Shadow Cat",
+      "franchiseWeight": 45,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: graceful, compact Clan frame rather than Phoenix Hawk.",
+      "franchiseSelection": "Individually reconsidered"
     },
     {
       "name": "Jean-Baptiste Bessières",
@@ -1004,7 +1455,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "26 Marshals",
-      "color": "#a897ff"
+      "color": "#a897ff",
+      "franchiseChassis": "Vapor Eagle",
+      "franchiseWeight": 55,
+      "franchiseGame": "MechWarrior Online",
+      "franchiseSource": "https://mwomercs.com/packages/vapor-eagle",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: birdlike, sharply drawn medium form rather than Griffin.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Auguste de Marmont",
@@ -1019,7 +1477,16 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "26 Marshals",
-      "color": "#a897ff"
+      "color": "#a897ff",
+      "franchiseChassis": "Supernova",
+      "franchiseWeight": 90,
+      "franchiseGame": "MechWarrior 3",
+      "franchiseSource": "https://www.youtube.com/watch?v=JtICs0t2yrI",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: dramatically symmetrical assault silhouette rather than Zeus.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate",
+      "franchiseMassSource": "https://mwomercs.com/packages/supernova",
+      "franchiseWitness": "Recorded original-game MechLab roster; nominal mass corroborated by linked MW4 manual or official MWO catalog."
     },
     {
       "name": "Étienne Macdonald",
@@ -1034,7 +1501,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "26 Marshals",
-      "color": "#a897ff"
+      "color": "#a897ff",
+      "franchiseChassis": "Ebon Jaguar / Cauldron-Born",
+      "franchiseWeight": 65,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": "Clan Mech Pak",
+      "franchiseWhy": "An alternate reading of the same character: sharp, angular heavy profile rather than Thunderbolt.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Nicolas Oudinot",
@@ -1049,7 +1523,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "26 Marshals",
-      "color": "#a897ff"
+      "color": "#a897ff",
+      "franchiseChassis": "Arctic Wolf",
+      "franchiseWeight": 40,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": "Clan Mech Pak",
+      "franchiseWhy": "An alternate reading of the same character: compact, distinctive angular profile rather than Wolverine.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Laurent de Gouvion Saint-Cyr",
@@ -1064,7 +1545,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "26 Marshals",
-      "color": "#a897ff"
+      "color": "#a897ff",
+      "franchiseChassis": "Warhawk / Masakari",
+      "franchiseWeight": 85,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: substantial, severe geometric form rather than Awesome.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Claude Victor-Perrin",
@@ -1079,7 +1567,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "26 Marshals",
-      "color": "#a897ff"
+      "color": "#a897ff",
+      "franchiseChassis": "Nova / Black Hawk",
+      "franchiseWeight": 50,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: wide-armed, unusually balanced medium profile rather than Centurion.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Édouard Mortier",
@@ -1094,7 +1589,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "26 Marshals",
-      "color": "#a897ff"
+      "color": "#a897ff",
+      "franchiseChassis": "Nova Cat",
+      "franchiseWeight": 70,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: long-armed, composed heavyweight silhouette rather than Thunderbolt.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "François Lefebvre",
@@ -1109,7 +1611,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "26 Marshals",
-      "color": "#a897ff"
+      "color": "#a897ff",
+      "franchiseChassis": "Hellhound",
+      "franchiseWeight": 50,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: unusual, squat MW4 profile rather than Hunchback.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Jean-Baptiste Jourdan",
@@ -1124,7 +1633,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "26 Marshals",
-      "color": "#a897ff"
+      "color": "#a897ff",
+      "franchiseChassis": "Rifleman IIC",
+      "franchiseWeight": 65,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: recognizably upright specialist profile rather than Catapult.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Guillaume Brune",
@@ -1139,7 +1655,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "26 Marshals",
-      "color": "#a897ff"
+      "color": "#a897ff",
+      "franchiseChassis": "Stormcrow / Ryoken",
+      "franchiseWeight": 55,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: sleek, well-proportioned medium frame rather than Shadow Hawk.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Jean-Mathieu Sérurier",
@@ -1154,7 +1677,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "26 Marshals",
-      "color": "#a897ff"
+      "color": "#a897ff",
+      "franchiseChassis": "Kit Fox / Uller",
+      "franchiseWeight": 30,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: compact, angular scout-like silhouette rather than UrbanMech.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Bon-Adrien Jeannot de Moncey",
@@ -1169,7 +1699,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "26 Marshals",
-      "color": "#a897ff"
+      "color": "#a897ff",
+      "franchiseChassis": "Timber Wolf / Mad Cat",
+      "franchiseWeight": 75,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: classic broad command-frame presence rather than Orion.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Emmanuel de Grouchy",
@@ -1184,7 +1721,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "26 Marshals",
-      "color": "#a897ff"
+      "color": "#a897ff",
+      "franchiseChassis": "Hellspawn",
+      "franchiseWeight": 45,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: asymmetrical agile-looking frame rather than Quickdraw.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Catherine-Dominique de Pérignon",
@@ -1199,7 +1743,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "26 Marshals",
-      "color": "#a897ff"
+      "color": "#a897ff",
+      "franchiseChassis": "Sun Spider",
+      "franchiseWeight": 70,
+      "franchiseGame": "MechWarrior Online",
+      "franchiseSource": "https://mwomercs.com/packages/sun-spider",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: distinctive angular, wide-bodied form rather than Catapult.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "François Christophe Kellermann",
@@ -1214,7 +1765,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "26 Marshals",
-      "color": "#a897ff"
+      "color": "#a897ff",
+      "franchiseChassis": "Templar",
+      "franchiseWeight": 85,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: upright, knightly assault silhouette rather than Cyclops.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Jean-Baptiste Bernadotte",
@@ -1229,7 +1787,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "26 Marshals",
-      "color": "#a897ff"
+      "color": "#a897ff",
+      "franchiseChassis": "Mad Cat Mk II",
+      "franchiseWeight": 90,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: grand, wide-shouldered interpretation of a classic rather than Cyclops.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Joseph Poniatowski",
@@ -1244,7 +1809,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "26 Marshals",
-      "color": "#a897ff"
+      "color": "#a897ff",
+      "franchiseChassis": "Jenner IIC",
+      "franchiseWeight": 35,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: thin, restless light-frame profile rather than Phoenix Hawk.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Louis-Gabriel Suchet",
@@ -1259,7 +1831,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "26 Marshals",
-      "color": "#a897ff"
+      "color": "#a897ff",
+      "franchiseChassis": "Marauder IIC",
+      "franchiseWeight": 85,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: sweeping, sober assault-frame geometry rather than Marauder.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Duke of Wellington",
@@ -1274,7 +1853,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Coalition guests",
-      "color": "#90d8dd"
+      "color": "#90d8dd",
+      "franchiseChassis": "Warhawk / Masakari",
+      "franchiseWeight": 85,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: substantial, severe geometric form rather than Awesome.",
+      "franchiseSelection": "Individually reconsidered"
     },
     {
       "name": "Gebhard Leberecht von Blücher",
@@ -1289,7 +1875,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Coalition guests",
-      "color": "#90d8dd"
+      "color": "#90d8dd",
+      "franchiseChassis": "Stone Rhino",
+      "franchiseWeight": 100,
+      "franchiseGame": "MechWarrior Online",
+      "franchiseSource": "https://mwomercs.com/packages/stone-rhino",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: ancient-looking, monolithic form rather than Atlas.",
+      "franchiseSelection": "Individually reconsidered"
     },
     {
       "name": "Gerhard von Scharnhorst",
@@ -1304,7 +1897,16 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Coalition guests",
-      "color": "#90d8dd"
+      "color": "#90d8dd",
+      "franchiseChassis": "Supernova",
+      "franchiseWeight": 90,
+      "franchiseGame": "MechWarrior 3",
+      "franchiseSource": "https://www.youtube.com/watch?v=JtICs0t2yrI",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: dramatically symmetrical assault silhouette rather than Cyclops.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate",
+      "franchiseMassSource": "https://mwomercs.com/packages/supernova",
+      "franchiseWitness": "Recorded original-game MechLab roster; nominal mass corroborated by linked MW4 manual or official MWO catalog."
     },
     {
       "name": "August von Gneisenau",
@@ -1319,7 +1921,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Coalition guests",
-      "color": "#90d8dd"
+      "color": "#90d8dd",
+      "franchiseChassis": "Thanatos",
+      "franchiseWeight": 75,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: tall, imposing humanoid heavy profile rather than Marauder.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Barclay de Tolly",
@@ -1334,7 +1943,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Coalition guests",
-      "color": "#90d8dd"
+      "color": "#90d8dd",
+      "franchiseChassis": "Mad Dog / Vulture",
+      "franchiseWeight": 60,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: distinctive high-shouldered support silhouette rather than Catapult.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Mikhail Kutuzov",
@@ -1349,7 +1965,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Coalition guests",
-      "color": "#90d8dd"
+      "color": "#90d8dd",
+      "franchiseChassis": "Blood Asp",
+      "franchiseWeight": 90,
+      "franchiseGame": "MechWarrior Online",
+      "franchiseSource": "https://mwomercs.com/packages/blood-asp",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: elongated, imposing Clan silhouette rather than Stalker.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Pyotr Bagration",
@@ -1364,7 +1987,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Coalition guests",
-      "color": "#90d8dd"
+      "color": "#90d8dd",
+      "franchiseChassis": "Summoner / Thor",
+      "franchiseWeight": 70,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: asymmetric, dramatic heavy silhouette rather than Warhammer.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Alexander Suvorov",
@@ -1379,7 +2009,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Era guests",
-      "color": "#c6cada"
+      "color": "#c6cada",
+      "franchiseChassis": "Gargoyle / Man O' War",
+      "franchiseWeight": 80,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: tall, solid assault-frame silhouette rather than Victor.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Archduke Charles",
@@ -1394,7 +2031,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Coalition guests",
-      "color": "#90d8dd"
+      "color": "#90d8dd",
+      "franchiseChassis": "Nova Cat",
+      "franchiseWeight": 70,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: long-armed, composed heavyweight silhouette rather than Orion.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Karl Philipp von Schwarzenberg",
@@ -1409,7 +2053,16 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Coalition guests",
-      "color": "#90d8dd"
+      "color": "#90d8dd",
+      "franchiseChassis": "Sunder",
+      "franchiseWeight": 90,
+      "franchiseGame": "MechWarrior 3",
+      "franchiseSource": "https://www.youtube.com/watch?v=JtICs0t2yrI",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: command-console proportions rather than Cyclops.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate",
+      "franchiseMassSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchiseWitness": "Recorded original-game MechLab roster; nominal mass corroborated by linked MW4 manual or official MWO catalog."
     },
     {
       "name": "Jean Victor Moreau",
@@ -1424,7 +2077,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Era guests",
-      "color": "#c6cada"
+      "color": "#c6cada",
+      "franchiseChassis": "Ebon Jaguar / Cauldron-Born",
+      "franchiseWeight": 65,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": "Clan Mech Pak",
+      "franchiseWhy": "An alternate reading of the same character: sharp, angular heavy profile rather than Marauder.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Prince Eugene of Württemberg",
@@ -1439,7 +2099,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Coalition guests",
-      "color": "#90d8dd"
+      "color": "#90d8dd",
+      "franchiseChassis": "Uziel",
+      "franchiseWeight": 50,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: distinctive two-armed medium silhouette rather than Griffin.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Józef Chłopicki",
@@ -1454,7 +2121,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Era guests",
-      "color": "#c6cada"
+      "color": "#c6cada",
+      "franchiseChassis": "Hellbringer / Loki",
+      "franchiseWeight": 65,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: angular, unconventional heavy frame rather than Thunderbolt.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Miguel de Álava",
@@ -1469,7 +2143,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Coalition guests",
-      "color": "#90d8dd"
+      "color": "#90d8dd",
+      "franchiseChassis": "Osiris",
+      "franchiseWeight": 30,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: lean, birdlike silhouette rather than Raven.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "William Beresford",
@@ -1484,7 +2165,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Coalition guests",
-      "color": "#90d8dd"
+      "color": "#90d8dd",
+      "franchiseChassis": "Night Gyr",
+      "franchiseWeight": 75,
+      "franchiseGame": "MechWarrior Online",
+      "franchiseSource": "https://mwomercs.com/packages/night-gyr",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: austere, angular heavy silhouette rather than Orion.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Zhang He",
@@ -1500,7 +2188,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Cao Wei / Jin",
-      "color": "#7fb4ff"
+      "color": "#7fb4ff",
+      "franchiseChassis": "Jenner IIC",
+      "franchiseWeight": 35,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: thin, restless light-frame profile rather than Phoenix Hawk.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Ma Teng",
@@ -1516,7 +2211,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Other warlords",
-      "color": "#edc16e"
+      "color": "#edc16e",
+      "franchiseChassis": "Hellspawn",
+      "franchiseWeight": 45,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: asymmetrical agile-looking frame rather than Dragon.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Han Sui",
@@ -1532,7 +2234,14 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "Other warlords",
-      "color": "#edc16e"
+      "color": "#edc16e",
+      "franchiseChassis": "Chimera",
+      "franchiseWeight": 40,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: unconventionally shaped medium frame rather than Quickdraw.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Meng Huo",
@@ -1548,7 +2257,14 @@
       "dlc": "Heroes of the Inner Sphere",
       "altDlc": null,
       "factionLabel": "Other warlords",
-      "color": "#edc16e"
+      "color": "#edc16e",
+      "franchiseChassis": "Executioner / Gladiator",
+      "franchiseWeight": 95,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: unusually upright assault-frame form rather than Hatamoto-Chi.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Pierre Augereau",
@@ -1564,7 +2280,16 @@
       "dlc": null,
       "altDlc": null,
       "factionLabel": "26 Marshals",
-      "color": "#a897ff"
+      "color": "#a897ff",
+      "franchiseChassis": "Bushwacker",
+      "franchiseWeight": 55,
+      "franchiseGame": "MechWarrior 3",
+      "franchiseSource": "https://www.youtube.com/watch?v=JtICs0t2yrI",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: practical low-slung medium frame rather than Hunchback.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate",
+      "franchiseMassSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchiseWitness": "Recorded original-game MechLab roster; nominal mass corroborated by linked MW4 manual or official MWO catalog."
     },
     {
       "name": "Dwight D. Eisenhower",
@@ -1580,7 +2305,16 @@
       "dlc": null,
       "altDlc": null,
       "color": "#78b8f2",
-      "source": "New fictional command-roster comparison"
+      "source": "New fictional command-roster comparison",
+      "franchiseChassis": "Sunder",
+      "franchiseWeight": 90,
+      "franchiseGame": "MechWarrior 3",
+      "franchiseSource": "https://www.youtube.com/watch?v=JtICs0t2yrI",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: command-console proportions rather than BattleMaster.",
+      "franchiseSelection": "Individually reconsidered",
+      "franchiseMassSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchiseWitness": "Recorded original-game MechLab roster; nominal mass corroborated by linked MW4 manual or official MWO catalog."
     },
     {
       "name": "George C. Marshall",
@@ -1596,7 +2330,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#78b8f2",
-      "source": "New fictional command-roster comparison"
+      "source": "New fictional command-roster comparison",
+      "franchiseChassis": "Templar",
+      "franchiseWeight": 85,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: upright, knightly assault silhouette rather than Cyclops.",
+      "franchiseSelection": "Individually reconsidered"
     },
     {
       "name": "George S. Patton",
@@ -1612,7 +2353,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#78b8f2",
-      "source": "New fictional command-roster comparison"
+      "source": "New fictional command-roster comparison",
+      "franchiseChassis": "Executioner / Gladiator",
+      "franchiseWeight": 95,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: unusually upright assault-frame form rather than Victor.",
+      "franchiseSelection": "Individually reconsidered"
     },
     {
       "name": "Omar Bradley",
@@ -1628,7 +2376,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#78b8f2",
-      "source": "New fictional command-roster comparison"
+      "source": "New fictional command-roster comparison",
+      "franchiseChassis": "Timber Wolf / Mad Cat",
+      "franchiseWeight": 75,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: classic broad command-frame presence rather than Orion.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Douglas MacArthur",
@@ -1644,7 +2399,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#78b8f2",
-      "source": "New fictional command-roster comparison"
+      "source": "New fictional command-roster comparison",
+      "franchiseChassis": "Warhammer IIC",
+      "franchiseWeight": 80,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: stately, symmetrical heavyweight profile rather than Black Knight.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Matthew Ridgway",
@@ -1660,7 +2422,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#78b8f2",
-      "source": "New fictional command-roster comparison"
+      "source": "New fictional command-roster comparison",
+      "franchiseChassis": "Arctic Wolf",
+      "franchiseWeight": 40,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": "Clan Mech Pak",
+      "franchiseWhy": "An alternate reading of the same character: compact, distinctive angular profile rather than Wolverine.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Joseph Stilwell",
@@ -1676,7 +2445,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#78b8f2",
-      "source": "New fictional command-roster comparison"
+      "source": "New fictional command-roster comparison",
+      "franchiseChassis": "Argus",
+      "franchiseWeight": 60,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: plainspoken, substantial frame rather than Shadow Hawk.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Henry H. Arnold",
@@ -1692,7 +2468,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#78b8f2",
-      "source": "New fictional command-roster comparison"
+      "source": "New fictional command-roster comparison",
+      "franchiseChassis": "Hauptmann",
+      "franchiseWeight": 95,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: boxy, ceremonial command presence rather than Cyclops.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Claire Lee Chennault",
@@ -1708,7 +2491,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#78b8f2",
-      "source": "New fictional command-roster comparison"
+      "source": "New fictional command-roster comparison",
+      "franchiseChassis": "Owens",
+      "franchiseWeight": 35,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: small, practical specialist frame rather than Raven.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Chester W. Nimitz",
@@ -1724,7 +2514,16 @@
       "dlc": null,
       "altDlc": null,
       "color": "#4ab5cc",
-      "source": "New fictional command-roster comparison"
+      "source": "New fictional command-roster comparison",
+      "franchiseChassis": "Supernova",
+      "franchiseWeight": 90,
+      "franchiseGame": "MechWarrior 3",
+      "franchiseSource": "https://www.youtube.com/watch?v=JtICs0t2yrI",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: dramatically symmetrical assault silhouette rather than Cyclops.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate",
+      "franchiseMassSource": "https://mwomercs.com/packages/supernova",
+      "franchiseWitness": "Recorded original-game MechLab roster; nominal mass corroborated by linked MW4 manual or official MWO catalog."
     },
     {
       "name": "Raymond A. Spruance",
@@ -1740,7 +2539,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#4ab5cc",
-      "source": "New fictional command-roster comparison"
+      "source": "New fictional command-roster comparison",
+      "franchiseChassis": "Marauder IIC",
+      "franchiseWeight": 85,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: sweeping, sober assault-frame geometry rather than Awesome.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "William Halsey Jr.",
@@ -1756,7 +2562,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#4ab5cc",
-      "source": "New fictional command-roster comparison"
+      "source": "New fictional command-roster comparison",
+      "franchiseChassis": "Vapor Eagle",
+      "franchiseWeight": 55,
+      "franchiseGame": "MechWarrior Online",
+      "franchiseSource": "https://mwomercs.com/packages/vapor-eagle",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: birdlike, sharply drawn medium form rather than Dragon.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Ernest J. King",
@@ -1772,7 +2585,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#4ab5cc",
-      "source": "New fictional command-roster comparison"
+      "source": "New fictional command-roster comparison",
+      "franchiseChassis": "Thanatos",
+      "franchiseWeight": 75,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: tall, imposing humanoid heavy profile rather than Orion.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Frank Jack Fletcher",
@@ -1788,7 +2608,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#4ab5cc",
-      "source": "New fictional command-roster comparison"
+      "source": "New fictional command-roster comparison",
+      "franchiseChassis": "Sun Spider",
+      "franchiseWeight": 70,
+      "franchiseGame": "MechWarrior Online",
+      "franchiseSource": "https://mwomercs.com/packages/sun-spider",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: distinctive angular, wide-bodied form rather than Catapult.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Bernard Montgomery",
@@ -1804,7 +2631,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#d9bb80",
-      "source": "New fictional command-roster comparison"
+      "source": "New fictional command-roster comparison",
+      "franchiseChassis": "Warhawk / Masakari",
+      "franchiseWeight": 85,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: substantial, severe geometric form rather than Awesome.",
+      "franchiseSelection": "Individually reconsidered"
     },
     {
       "name": "William Slim",
@@ -1820,7 +2654,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#d9bb80",
-      "source": "New fictional command-roster comparison"
+      "source": "New fictional command-roster comparison",
+      "franchiseChassis": "Timber Wolf / Mad Cat",
+      "franchiseWeight": 75,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: classic broad command-frame presence rather than Marauder.",
+      "franchiseSelection": "Individually reconsidered"
     },
     {
       "name": "Harold Alexander",
@@ -1836,7 +2677,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#d9bb80",
-      "source": "New fictional command-roster comparison"
+      "source": "New fictional command-roster comparison",
+      "franchiseChassis": "Mad Cat Mk II",
+      "franchiseWeight": 90,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: grand, wide-shouldered interpretation of a classic rather than Cyclops.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Archibald Wavell",
@@ -1852,7 +2700,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#d9bb80",
-      "source": "New fictional command-roster comparison"
+      "source": "New fictional command-roster comparison",
+      "franchiseChassis": "Nova Cat",
+      "franchiseWeight": 70,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: long-armed, composed heavyweight silhouette rather than Black Knight.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Claude Auchinleck",
@@ -1868,7 +2723,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#d9bb80",
-      "source": "New fictional command-roster comparison"
+      "source": "New fictional command-roster comparison",
+      "franchiseChassis": "Hellbringer / Loki",
+      "franchiseWeight": 65,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: angular, unconventional heavy frame rather than Thunderbolt.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Alan Brooke",
@@ -1884,7 +2746,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#d9bb80",
-      "source": "New fictional command-roster comparison"
+      "source": "New fictional command-roster comparison",
+      "franchiseChassis": "Templar",
+      "franchiseWeight": 85,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: upright, knightly assault silhouette rather than Cyclops.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Hugh Dowding",
@@ -1900,7 +2769,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#d9bb80",
-      "source": "New fictional command-roster comparison"
+      "source": "New fictional command-roster comparison",
+      "franchiseChassis": "Cougar",
+      "franchiseWeight": 35,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: compact, characterful silhouette rather than Raven.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Keith Park",
@@ -1916,7 +2792,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#d9bb80",
-      "source": "New fictional command-roster comparison"
+      "source": "New fictional command-roster comparison",
+      "franchiseChassis": "Shadow Cat",
+      "franchiseWeight": 45,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: graceful, compact Clan frame rather than Griffin.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Andrew Cunningham",
@@ -1932,7 +2815,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#d9bb80",
-      "source": "New fictional command-roster comparison"
+      "source": "New fictional command-roster comparison",
+      "franchiseChassis": "Blood Asp",
+      "franchiseWeight": 90,
+      "franchiseGame": "MechWarrior Online",
+      "franchiseSource": "https://mwomercs.com/packages/blood-asp",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: elongated, imposing Clan silhouette rather than BattleMaster.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Louis Mountbatten",
@@ -1948,7 +2838,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#d9bb80",
-      "source": "New fictional command-roster comparison"
+      "source": "New fictional command-roster comparison",
+      "franchiseChassis": "Hauptmann",
+      "franchiseWeight": 95,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: boxy, ceremonial command presence rather than Cyclops.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Bernard Freyberg",
@@ -1964,7 +2861,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#d9bb80",
-      "source": "New fictional command-roster comparison"
+      "source": "New fictional command-roster comparison",
+      "franchiseChassis": "Rifleman IIC",
+      "franchiseWeight": 65,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: recognizably upright specialist profile rather than Thunderbolt.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Thomas Blamey",
@@ -1980,7 +2884,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#d9bb80",
-      "source": "New fictional command-roster comparison"
+      "source": "New fictional command-roster comparison",
+      "franchiseChassis": "Night Gyr",
+      "franchiseWeight": 75,
+      "franchiseGame": "MechWarrior Online",
+      "franchiseSource": "https://mwomercs.com/packages/night-gyr",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: austere, angular heavy silhouette rather than Orion.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Charles de Gaulle",
@@ -1996,7 +2907,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#b6a5f7",
-      "source": "New fictional command-roster comparison"
+      "source": "New fictional command-roster comparison",
+      "franchiseChassis": "Hauptmann",
+      "franchiseWeight": 95,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: boxy, ceremonial command presence rather than Atlas.",
+      "franchiseSelection": "Individually reconsidered"
     },
     {
       "name": "Philippe Leclerc",
@@ -2012,7 +2930,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#b6a5f7",
-      "source": "New fictional command-roster comparison"
+      "source": "New fictional command-roster comparison",
+      "franchiseChassis": "Osiris",
+      "franchiseWeight": 30,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: lean, birdlike silhouette rather than Phoenix Hawk.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Alphonse Juin",
@@ -2028,7 +2953,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#b6a5f7",
-      "source": "New fictional command-roster comparison"
+      "source": "New fictional command-roster comparison",
+      "franchiseChassis": "Ebon Jaguar / Cauldron-Born",
+      "franchiseWeight": 65,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": "Clan Mech Pak",
+      "franchiseWhy": "An alternate reading of the same character: sharp, angular heavy profile rather than Marauder.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Władysław Anders",
@@ -2044,7 +2976,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#b6a5f7",
-      "source": "New fictional command-roster comparison"
+      "source": "New fictional command-roster comparison",
+      "franchiseChassis": "Argus",
+      "franchiseWeight": 60,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: plainspoken, substantial frame rather than Thunderbolt.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Stanisław Maczek",
@@ -2060,7 +2999,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#b6a5f7",
-      "source": "New fictional command-roster comparison"
+      "source": "New fictional command-roster comparison",
+      "franchiseChassis": "Stormcrow / Ryoken",
+      "franchiseWeight": 55,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: sleek, well-proportioned medium frame rather than Shadow Hawk.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Georgy Zhukov",
@@ -2076,7 +3022,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#e7897e",
-      "source": "New fictional command-roster comparison"
+      "source": "New fictional command-roster comparison",
+      "franchiseChassis": "Stone Rhino",
+      "franchiseWeight": 100,
+      "franchiseGame": "MechWarrior Online",
+      "franchiseSource": "https://mwomercs.com/packages/stone-rhino",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: ancient-looking, monolithic form rather than Atlas.",
+      "franchiseSelection": "Individually reconsidered"
     },
     {
       "name": "Konstantin Rokossovsky",
@@ -2092,7 +3045,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#e7897e",
-      "source": "New fictional command-roster comparison"
+      "source": "New fictional command-roster comparison",
+      "franchiseChassis": "Marauder IIC",
+      "franchiseWeight": 85,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: sweeping, sober assault-frame geometry rather than Marauder.",
+      "franchiseSelection": "Individually reconsidered"
     },
     {
       "name": "Ivan Konev",
@@ -2108,7 +3068,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#e7897e",
-      "source": "New fictional command-roster comparison"
+      "source": "New fictional command-roster comparison",
+      "franchiseChassis": "Thanatos",
+      "franchiseWeight": 75,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: tall, imposing humanoid heavy profile rather than Orion.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Aleksandr Vasilevsky",
@@ -2124,7 +3091,16 @@
       "dlc": null,
       "altDlc": null,
       "color": "#e7897e",
-      "source": "New fictional command-roster comparison"
+      "source": "New fictional command-roster comparison",
+      "franchiseChassis": "Supernova",
+      "franchiseWeight": 90,
+      "franchiseGame": "MechWarrior 3",
+      "franchiseSource": "https://www.youtube.com/watch?v=JtICs0t2yrI",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: dramatically symmetrical assault silhouette rather than Cyclops.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate",
+      "franchiseMassSource": "https://mwomercs.com/packages/supernova",
+      "franchiseWitness": "Recorded original-game MechLab roster; nominal mass corroborated by linked MW4 manual or official MWO catalog."
     },
     {
       "name": "Boris Shaposhnikov",
@@ -2140,7 +3116,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#e7897e",
-      "source": "New fictional command-roster comparison"
+      "source": "New fictional command-roster comparison",
+      "franchiseChassis": "Mad Dog / Vulture",
+      "franchiseWeight": 60,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: distinctive high-shouldered support silhouette rather than Catapult.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Semyon Timoshenko",
@@ -2156,7 +3139,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#e7897e",
-      "source": "New fictional command-roster comparison"
+      "source": "New fictional command-roster comparison",
+      "franchiseChassis": "Blood Asp",
+      "franchiseWeight": 90,
+      "franchiseGame": "MechWarrior Online",
+      "franchiseSource": "https://mwomercs.com/packages/blood-asp",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: elongated, imposing Clan silhouette rather than BattleMaster.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Vasily Chuikov",
@@ -2172,7 +3162,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#e7897e",
-      "source": "New fictional command-roster comparison"
+      "source": "New fictional command-roster comparison",
+      "franchiseChassis": "Nova / Black Hawk",
+      "franchiseWeight": 50,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: wide-armed, unusually balanced medium profile rather than Hunchback.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Leonid Govorov",
@@ -2188,7 +3185,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#e7897e",
-      "source": "New fictional command-roster comparison"
+      "source": "New fictional command-roster comparison",
+      "franchiseChassis": "Sun Spider",
+      "franchiseWeight": 70,
+      "franchiseGame": "MechWarrior Online",
+      "franchiseSource": "https://mwomercs.com/packages/sun-spider",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: distinctive angular, wide-bodied form rather than Catapult.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Kirill Meretskov",
@@ -2204,7 +3208,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#e7897e",
-      "source": "New fictional command-roster comparison"
+      "source": "New fictional command-roster comparison",
+      "franchiseChassis": "Warhammer IIC",
+      "franchiseWeight": 80,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: stately, symmetrical heavyweight profile rather than Thunderbolt.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Chiang Kai-shek",
@@ -2220,7 +3231,16 @@
       "dlc": null,
       "altDlc": null,
       "color": "#85cf9d",
-      "source": "New fictional command-roster comparison"
+      "source": "New fictional command-roster comparison",
+      "franchiseChassis": "Sunder",
+      "franchiseWeight": 90,
+      "franchiseGame": "MechWarrior 3",
+      "franchiseSource": "https://www.youtube.com/watch?v=JtICs0t2yrI",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: command-console proportions rather than Cyclops.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate",
+      "franchiseMassSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchiseWitness": "Recorded original-game MechLab roster; nominal mass corroborated by linked MW4 manual or official MWO catalog."
     },
     {
       "name": "Zhu De",
@@ -2236,7 +3256,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#85cf9d",
-      "source": "New fictional command-roster comparison"
+      "source": "New fictional command-roster comparison",
+      "franchiseChassis": "Mad Cat Mk II",
+      "franchiseWeight": 90,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: grand, wide-shouldered interpretation of a classic rather than BattleMaster.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Peng Dehuai",
@@ -2252,7 +3279,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#85cf9d",
-      "source": "New fictional command-roster comparison"
+      "source": "New fictional command-roster comparison",
+      "franchiseChassis": "Hellbringer / Loki",
+      "franchiseWeight": 65,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: angular, unconventional heavy frame rather than Thunderbolt.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Li Zongren",
@@ -2268,7 +3302,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#85cf9d",
-      "source": "New fictional command-roster comparison"
+      "source": "New fictional command-roster comparison",
+      "franchiseChassis": "Nova Cat",
+      "franchiseWeight": 70,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: long-armed, composed heavyweight silhouette rather than Orion.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Bai Chongxi",
@@ -2284,7 +3325,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#85cf9d",
-      "source": "New fictional command-roster comparison"
+      "source": "New fictional command-roster comparison",
+      "franchiseChassis": "Night Gyr",
+      "franchiseWeight": 75,
+      "franchiseGame": "MechWarrior Online",
+      "franchiseSource": "https://mwomercs.com/packages/night-gyr",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: austere, angular heavy silhouette rather than Marauder.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Sun Li-jen",
@@ -2300,7 +3348,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#85cf9d",
-      "source": "New fictional command-roster comparison"
+      "source": "New fictional command-roster comparison",
+      "franchiseChassis": "Uziel",
+      "franchiseWeight": 50,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: distinctive two-armed medium silhouette rather than Griffin.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Xue Yue",
@@ -2316,7 +3371,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#85cf9d",
-      "source": "New fictional command-roster comparison"
+      "source": "New fictional command-roster comparison",
+      "franchiseChassis": "Ebon Jaguar / Cauldron-Born",
+      "franchiseWeight": 65,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": "Clan Mech Pak",
+      "franchiseWhy": "An alternate reading of the same character: sharp, angular heavy profile rather than Orion.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Erwin Rommel",
@@ -2332,7 +3394,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#a9aeb4",
-      "source": "New fictional command-roster comparison"
+      "source": "New fictional command-roster comparison",
+      "franchiseChassis": "Summoner / Thor",
+      "franchiseWeight": 70,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "Alternate fictional form only: asymmetric, dramatic heavy silhouette. The historical context below remains unchanged.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Heinz Guderian",
@@ -2348,7 +3417,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#a9aeb4",
-      "source": "New fictional command-roster comparison"
+      "source": "New fictional command-roster comparison",
+      "franchiseChassis": "Jenner IIC",
+      "franchiseWeight": 35,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "Alternate fictional form only: thin, restless light-frame profile. The historical context below remains unchanged.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Walter Model",
@@ -2364,7 +3440,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#a9aeb4",
-      "source": "New fictional command-roster comparison"
+      "source": "New fictional command-roster comparison",
+      "franchiseChassis": "Timber Wolf / Mad Cat",
+      "franchiseWeight": 75,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "Alternate fictional form only: classic broad command-frame presence. The historical context below remains unchanged.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Isoroku Yamamoto",
@@ -2380,7 +3463,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#a9aeb4",
-      "source": "New fictional command-roster comparison"
+      "source": "New fictional command-roster comparison",
+      "franchiseChassis": "Templar",
+      "franchiseWeight": 85,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "Alternate fictional form only: upright, knightly assault silhouette. The historical context below remains unchanged.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Jisaburō Ozawa",
@@ -2396,7 +3486,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#a9aeb4",
-      "source": "New fictional command-roster comparison"
+      "source": "New fictional command-roster comparison",
+      "franchiseChassis": "Rifleman IIC",
+      "franchiseWeight": 65,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "Alternate fictional form only: recognizably upright specialist profile. The historical context below remains unchanged.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Carl Gustaf Emil Mannerheim",
@@ -2412,7 +3509,16 @@
       "dlc": null,
       "altDlc": null,
       "color": "#c7deef",
-      "source": "New fictional command-roster comparison"
+      "source": "New fictional command-roster comparison",
+      "franchiseChassis": "Supernova",
+      "franchiseWeight": 90,
+      "franchiseGame": "MechWarrior 3",
+      "franchiseSource": "https://www.youtube.com/watch?v=JtICs0t2yrI",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: dramatically symmetrical assault silhouette rather than Cyclops.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate",
+      "franchiseMassSource": "https://mwomercs.com/packages/supernova",
+      "franchiseWitness": "Recorded original-game MechLab roster; nominal mass corroborated by linked MW4 manual or official MWO catalog."
     },
     {
       "name": "Otto Skorzeny",
@@ -2430,7 +3536,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#a9aeb4",
-      "source": "New fictional roster comparison; historical biography"
+      "source": "New fictional roster comparison; historical biography",
+      "franchiseChassis": "Owens",
+      "franchiseWeight": 35,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "Alternate fictional form only: small, practical specialist frame. The historical context below remains unchanged.",
+      "franchiseSelection": "Individually reconsidered"
     },
     {
       "name": "Hans-Ulrich Rudel",
@@ -2448,7 +3561,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#a9aeb4",
-      "source": "Recovered earlier aviator roster; historically contextualized"
+      "source": "Recovered earlier aviator roster; historically contextualized",
+      "franchiseChassis": "Hellhound",
+      "franchiseWeight": 50,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "Alternate fictional form only: unusual, squat MW4 profile. The historical context below remains unchanged.",
+      "franchiseSelection": "Individually reconsidered"
     },
     {
       "name": "Hermann Balck",
@@ -2466,7 +3586,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#a9aeb4",
-      "source": "New fictional roster comparison; historical biography"
+      "source": "New fictional roster comparison; historical biography",
+      "franchiseChassis": "Thanatos",
+      "franchiseWeight": 75,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "Alternate fictional form only: tall, imposing humanoid heavy profile. The historical context below remains unchanged.",
+      "franchiseSelection": "Individually reconsidered"
     },
     {
       "name": "Richard Bong",
@@ -2482,7 +3609,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#e3bd73",
-      "source": "Recovered earlier aviator roster"
+      "source": "Recovered earlier aviator roster",
+      "franchiseChassis": "Summoner / Thor",
+      "franchiseWeight": 70,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: asymmetric, dramatic heavy silhouette rather than Warhammer.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Francis Gabreski",
@@ -2498,7 +3632,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#e3bd73",
-      "source": "Recovered earlier aviator roster"
+      "source": "Recovered earlier aviator roster",
+      "franchiseChassis": "Argus",
+      "franchiseWeight": 60,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: plainspoken, substantial frame rather than Thunderbolt.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Chuck Yeager",
@@ -2514,7 +3655,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#e3bd73",
-      "source": "Recovered earlier aviator roster"
+      "source": "Recovered earlier aviator roster",
+      "franchiseChassis": "Vapor Eagle",
+      "franchiseWeight": 55,
+      "franchiseGame": "MechWarrior Online",
+      "franchiseSource": "https://mwomercs.com/packages/vapor-eagle",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: birdlike, sharply drawn medium form rather than Griffin.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Robin Olds",
@@ -2530,7 +3678,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#e3bd73",
-      "source": "Recovered earlier aviator roster"
+      "source": "Recovered earlier aviator roster",
+      "franchiseChassis": "Warhammer IIC",
+      "franchiseWeight": 80,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: stately, symmetrical heavyweight profile rather than Black Knight.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Johnnie Johnson",
@@ -2546,7 +3701,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#e3bd73",
-      "source": "Recovered earlier aviator roster"
+      "source": "Recovered earlier aviator roster",
+      "franchiseChassis": "Marauder IIC",
+      "franchiseWeight": 85,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: sweeping, sober assault-frame geometry rather than Marauder.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Douglas Bader",
@@ -2562,7 +3724,16 @@
       "dlc": null,
       "altDlc": null,
       "color": "#e3bd73",
-      "source": "Recovered earlier aviator roster"
+      "source": "Recovered earlier aviator roster",
+      "franchiseChassis": "Bushwacker",
+      "franchiseWeight": 55,
+      "franchiseGame": "MechWarrior 3",
+      "franchiseSource": "https://www.youtube.com/watch?v=JtICs0t2yrI",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: practical low-slung medium frame rather than Wolverine.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate",
+      "franchiseMassSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchiseWitness": "Recorded original-game MechLab roster; nominal mass corroborated by linked MW4 manual or official MWO catalog."
     },
     {
       "name": "Sailor Malan",
@@ -2578,7 +3749,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#e3bd73",
-      "source": "Recovered earlier aviator roster"
+      "source": "Recovered earlier aviator roster",
+      "franchiseChassis": "Shadow Cat",
+      "franchiseWeight": 45,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: graceful, compact Clan frame rather than Griffin.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Pierre Clostermann",
@@ -2594,7 +3772,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#e3bd73",
-      "source": "Recovered earlier aviator roster"
+      "source": "Recovered earlier aviator roster",
+      "franchiseChassis": "Stormcrow / Ryoken",
+      "franchiseWeight": 55,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: sleek, well-proportioned medium frame rather than Shadow Hawk.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Ivan Kozhedub",
@@ -2610,7 +3795,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#e3bd73",
-      "source": "Recovered earlier aviator roster"
+      "source": "Recovered earlier aviator roster",
+      "franchiseChassis": "Sun Spider",
+      "franchiseWeight": 70,
+      "franchiseGame": "MechWarrior Online",
+      "franchiseSource": "https://mwomercs.com/packages/sun-spider",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: distinctive angular, wide-bodied form rather than Marauder.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Alexander Pokryshkin",
@@ -2626,7 +3818,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#e3bd73",
-      "source": "Recovered earlier aviator roster"
+      "source": "Recovered earlier aviator roster",
+      "franchiseChassis": "Blood Asp",
+      "franchiseWeight": 90,
+      "franchiseGame": "MechWarrior Online",
+      "franchiseSource": "https://mwomercs.com/packages/blood-asp",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: elongated, imposing Clan silhouette rather than BattleMaster.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Lydia Litvyak",
@@ -2642,7 +3841,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#e3bd73",
-      "source": "Recovered earlier aviator roster"
+      "source": "Recovered earlier aviator roster",
+      "franchiseChassis": "Chimera",
+      "franchiseWeight": 40,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: unconventionally shaped medium frame rather than Phoenix Hawk.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Marmaduke Pattle",
@@ -2658,7 +3864,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#e3bd73",
-      "source": "Recovered earlier aviator roster"
+      "source": "Recovered earlier aviator roster",
+      "franchiseChassis": "Kit Fox / Uller",
+      "franchiseWeight": 30,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: compact, angular scout-like silhouette rather than Jenner.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "William Wallace",
@@ -2675,7 +3888,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#d5b46c",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Arctic Wolf",
+      "franchiseWeight": 40,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": "Clan Mech Pak",
+      "franchiseWhy": "An alternate reading of the same character: compact, distinctive angular profile rather than Centurion.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Joan of Arc",
@@ -2692,7 +3912,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#d5b46c",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Vapor Eagle",
+      "franchiseWeight": 55,
+      "franchiseGame": "MechWarrior Online",
+      "franchiseSource": "https://mwomercs.com/packages/vapor-eagle",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: birdlike, sharply drawn medium form rather than Phoenix Hawk.",
+      "franchiseSelection": "Individually reconsidered"
     },
     {
       "name": "Saladin",
@@ -2709,7 +3936,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#d5b46c",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Night Gyr",
+      "franchiseWeight": 75,
+      "franchiseGame": "MechWarrior Online",
+      "franchiseSource": "https://mwomercs.com/packages/night-gyr",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: austere, angular heavy silhouette rather than Marauder.",
+      "franchiseSelection": "Individually reconsidered"
     },
     {
       "name": "Genghis Khan",
@@ -2726,7 +3960,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#d5b46c",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Timber Wolf / Mad Cat",
+      "franchiseWeight": 75,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: classic broad command-frame presence rather than Cyclops.",
+      "franchiseSelection": "Individually reconsidered"
     },
     {
       "name": "Frederick Barbarossa",
@@ -2743,7 +3984,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#d5b46c",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Kodiak",
+      "franchiseWeight": 100,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": "Clan Mech Pak",
+      "franchiseWhy": "An alternate reading of the same character: bearlike, oversized silhouette rather than Highlander.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Attila the Hun",
@@ -2760,7 +4008,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#7dc3a1",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Hellspawn",
+      "franchiseWeight": 45,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: asymmetrical agile-looking frame rather than Dragon.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "El Cid",
@@ -2777,7 +4032,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#7dc3a1",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Templar",
+      "franchiseWeight": 85,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: upright, knightly assault silhouette rather than Black Knight.",
+      "franchiseSelection": "Individually reconsidered"
     },
     {
       "name": "Montezuma II",
@@ -2794,7 +4056,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#7dc3a1",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Blood Asp",
+      "franchiseWeight": 90,
+      "franchiseGame": "MechWarrior Online",
+      "franchiseSource": "https://mwomercs.com/packages/blood-asp",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: elongated, imposing Clan silhouette rather than BattleMaster.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Cuauhtémoc",
@@ -2811,7 +4080,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#7dc3a1",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Summoner / Thor",
+      "franchiseWeight": 70,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: asymmetric, dramatic heavy silhouette rather than Grasshopper.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Alaric I",
@@ -2828,7 +4104,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#c392e8",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Hellbringer / Loki",
+      "franchiseWeight": 65,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: angular, unconventional heavy frame rather than Thunderbolt.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Vlad III Dracula",
@@ -2845,7 +4128,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#c392e8",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Warhammer IIC",
+      "franchiseWeight": 80,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: stately, symmetrical heavyweight profile rather than Black Knight.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Francesco Sforza",
@@ -2862,7 +4152,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#c392e8",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Nova Cat",
+      "franchiseWeight": 70,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: long-armed, composed heavyweight silhouette rather than Orion.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Prithviraj Chauhan",
@@ -2879,7 +4176,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#c392e8",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Nova / Black Hawk",
+      "franchiseWeight": 50,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: wide-armed, unusually balanced medium profile rather than Griffin.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Pachacuti",
@@ -2896,7 +4200,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#f7a06d",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Marauder IIC",
+      "franchiseWeight": 85,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: sweeping, sober assault-frame geometry rather than BattleMaster.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Tariq ibn Ziyad",
@@ -2913,7 +4224,16 @@
       "dlc": null,
       "altDlc": null,
       "color": "#7fc7d8",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Bushwacker",
+      "franchiseWeight": 55,
+      "franchiseGame": "MechWarrior 3",
+      "franchiseSource": "https://www.youtube.com/watch?v=JtICs0t2yrI",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: practical low-slung medium frame rather than Wolverine.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate",
+      "franchiseMassSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchiseWitness": "Recorded original-game MechLab roster; nominal mass corroborated by linked MW4 manual or official MWO catalog."
     },
     {
       "name": "Sundjata Keita",
@@ -2930,7 +4250,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#7fc7d8",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Executioner / Gladiator",
+      "franchiseWeight": 95,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: unusually upright assault-frame form rather than Highlander.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Yodit",
@@ -2947,7 +4274,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#7fc7d8",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Osiris",
+      "franchiseWeight": 30,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: lean, birdlike silhouette rather than Phoenix Hawk.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Francisco de Almeida",
@@ -2964,7 +4298,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#7fc7d8",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Warhawk / Masakari",
+      "franchiseWeight": 85,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: substantial, severe geometric form rather than Awesome.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Gajah Mada",
@@ -2981,7 +4322,16 @@
       "dlc": null,
       "altDlc": null,
       "color": "#bcc47d",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Sunder",
+      "franchiseWeight": 90,
+      "franchiseGame": "MechWarrior 3",
+      "franchiseSource": "https://www.youtube.com/watch?v=JtICs0t2yrI",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: command-console proportions rather than Cyclops.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate",
+      "franchiseMassSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchiseWitness": "Recorded original-game MechLab roster; nominal mass corroborated by linked MW4 manual or official MWO catalog."
     },
     {
       "name": "Suryavarman I",
@@ -2998,7 +4348,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#bcc47d",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Mad Cat Mk II",
+      "franchiseWeight": 90,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: grand, wide-shouldered interpretation of a classic rather than BattleMaster.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Bayinnaung",
@@ -3015,7 +4372,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#bcc47d",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Ebon Jaguar / Cauldron-Born",
+      "franchiseWeight": 65,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": "Clan Mech Pak",
+      "franchiseWhy": "An alternate reading of the same character: sharp, angular heavy profile rather than Orion.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Lê Lợi",
@@ -3032,7 +4396,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#bcc47d",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Sun Spider",
+      "franchiseWeight": 70,
+      "franchiseGame": "MechWarrior Online",
+      "franchiseSource": "https://mwomercs.com/packages/sun-spider",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: distinctive angular, wide-bodied form rather than Grasshopper.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Tamerlane",
@@ -3049,7 +4420,16 @@
       "dlc": null,
       "altDlc": null,
       "color": "#b1a3ef",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Supernova",
+      "franchiseWeight": 90,
+      "franchiseGame": "MechWarrior 3",
+      "franchiseSource": "https://www.youtube.com/watch?v=JtICs0t2yrI",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: dramatically symmetrical assault silhouette rather than Stalker.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate",
+      "franchiseMassSource": "https://mwomercs.com/packages/supernova",
+      "franchiseWitness": "Recorded original-game MechLab roster; nominal mass corroborated by linked MW4 manual or official MWO catalog."
     },
     {
       "name": "Ivaylo",
@@ -3066,7 +4446,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#b1a3ef",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Adder / Puma",
+      "franchiseWeight": 35,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: square, substantial light frame rather than Hunchback.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Kotyan Khan",
@@ -3083,7 +4470,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#b1a3ef",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Uziel",
+      "franchiseWeight": 50,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: distinctive two-armed medium silhouette rather than Griffin.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Edward I Longshanks",
@@ -3100,7 +4494,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#8fc5f4",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Hauptmann",
+      "franchiseWeight": 95,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: boxy, ceremonial command presence rather than Stalker.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Philip the Good",
@@ -3117,7 +4518,16 @@
       "dlc": null,
       "altDlc": null,
       "color": "#8fc5f4",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Sunder",
+      "franchiseWeight": 90,
+      "franchiseGame": "MechWarrior 3",
+      "franchiseSource": "https://www.youtube.com/watch?v=JtICs0t2yrI",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: command-console proportions rather than Cyclops.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate",
+      "franchiseMassSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchiseWitness": "Recorded original-game MechLab roster; nominal mass corroborated by linked MW4 manual or official MWO catalog."
     },
     {
       "name": "Robert Guiscard",
@@ -3134,7 +4544,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#8fc5f4",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Thanatos",
+      "franchiseWeight": 75,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: tall, imposing humanoid heavy profile rather than Marauder.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Roger I of Sicily",
@@ -3151,7 +4568,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#8fc5f4",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Hellhound",
+      "franchiseWeight": 50,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: unusual, squat MW4 profile rather than Wolverine.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Bohemond of Taranto",
@@ -3168,7 +4592,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#8fc5f4",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Warhammer IIC",
+      "franchiseWeight": 80,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: stately, symmetrical heavyweight profile rather than Black Knight.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Roger II of Sicily",
@@ -3185,7 +4616,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#8fc5f4",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Mad Cat Mk II",
+      "franchiseWeight": 90,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: grand, wide-shouldered interpretation of a classic rather than Cyclops.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Algirdas",
@@ -3202,7 +4640,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#f097b6",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Marauder IIC",
+      "franchiseWeight": 85,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: sweeping, sober assault-frame geometry rather than Marauder.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Kęstutis",
@@ -3219,7 +4664,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#f097b6",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Kodiak",
+      "franchiseWeight": 100,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": "Clan Mech Pak",
+      "franchiseWhy": "An alternate reading of the same character: bearlike, oversized silhouette rather than Highlander.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Jadwiga",
@@ -3236,7 +4688,16 @@
       "dlc": null,
       "altDlc": null,
       "color": "#f097b6",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Supernova",
+      "franchiseWeight": 90,
+      "franchiseGame": "MechWarrior 3",
+      "franchiseSource": "https://www.youtube.com/watch?v=JtICs0t2yrI",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: dramatically symmetrical assault silhouette rather than Cyclops.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate",
+      "franchiseMassSource": "https://mwomercs.com/packages/supernova",
+      "franchiseWitness": "Recorded original-game MechLab roster; nominal mass corroborated by linked MW4 manual or official MWO catalog."
     },
     {
       "name": "Jan Žižka",
@@ -3253,7 +4714,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#f097b6",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Adder / Puma",
+      "franchiseWeight": 35,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: square, substantial light frame rather than Hunchback.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Jogaila",
@@ -3270,7 +4738,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#f097b6",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Night Gyr",
+      "franchiseWeight": 75,
+      "franchiseGame": "MechWarrior Online",
+      "franchiseSource": "https://mwomercs.com/packages/night-gyr",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: austere, angular heavy silhouette rather than Orion.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Vytautas the Great",
@@ -3287,7 +4762,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#f097b6",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Summoner / Thor",
+      "franchiseWeight": 70,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: asymmetric, dramatic heavy silhouette rather than Warhammer.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Babur",
@@ -3304,7 +4786,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#c9cf77",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Stormcrow / Ryoken",
+      "franchiseWeight": 55,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: sleek, well-proportioned medium frame rather than Dragon.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Rajendra Chola",
@@ -3321,7 +4810,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#c9cf77",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Blood Asp",
+      "franchiseWeight": 90,
+      "franchiseGame": "MechWarrior Online",
+      "franchiseSource": "https://mwomercs.com/packages/blood-asp",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: elongated, imposing Clan silhouette rather than BattleMaster.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Devapala",
@@ -3338,7 +4834,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#c9cf77",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Warhawk / Masakari",
+      "franchiseWeight": 85,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: substantial, severe geometric form rather than Awesome.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Tamar of Georgia",
@@ -3355,7 +4858,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#d5a189",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Marauder IIC",
+      "franchiseWeight": 85,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: sweeping, sober assault-frame geometry rather than Highlander.",
+      "franchiseSelection": "Individually reconsidered"
     },
     {
       "name": "Thoros II",
@@ -3372,7 +4882,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#d5a189",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Arctic Wolf",
+      "franchiseWeight": 40,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": "Clan Mech Pak",
+      "franchiseWhy": "An alternate reading of the same character: compact, distinctive angular profile rather than Wolverine.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Ismail I",
@@ -3389,7 +4906,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#d5a189",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Jenner IIC",
+      "franchiseWeight": 35,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: thin, restless light-frame profile rather than Phoenix Hawk.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Sargon of Akkad",
@@ -3406,7 +4930,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#91ccb2",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Templar",
+      "franchiseWeight": 85,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: upright, knightly assault silhouette rather than Cyclops.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Pyrrhus of Epirus",
@@ -3423,7 +4954,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#91ccb2",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Gargoyle / Man O' War",
+      "franchiseWeight": 80,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: tall, solid assault-frame silhouette rather than Victor.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Trajan",
@@ -3440,7 +4978,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#91ccb2",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Hauptmann",
+      "franchiseWeight": 95,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: boxy, ceremonial command presence rather than BattleMaster.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Ragnar Lothbrok",
@@ -3457,7 +5002,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#70cfe3",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Hellbringer / Loki",
+      "franchiseWeight": 65,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: angular, unconventional heavy frame rather than Warhammer.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Charlemagne",
@@ -3474,7 +5026,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#70cfe3",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Executioner / Gladiator",
+      "franchiseWeight": 95,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: unusually upright assault-frame form rather than Highlander.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Otto the Great",
@@ -3491,7 +5050,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#70cfe3",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Sun Spider",
+      "franchiseWeight": 70,
+      "franchiseGame": "MechWarrior Online",
+      "franchiseSource": "https://mwomercs.com/packages/sun-spider",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: distinctive angular, wide-bodied form rather than Cyclops.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Oda Nobunaga",
@@ -3508,7 +5074,14 @@
       "dlc": "Heroes of the Inner Sphere",
       "altDlc": null,
       "color": "#70cfe3",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Warhammer IIC",
+      "franchiseWeight": 80,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: stately, symmetrical heavyweight profile rather than Hatamoto-Chi.",
+      "franchiseSelection": "Individually reconsidered"
     },
     {
       "name": "Lautaro",
@@ -3525,7 +5098,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#d0a1f1",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Chimera",
+      "franchiseWeight": 40,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: unconventionally shaped medium frame rather than Phoenix Hawk.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Pacanchique",
@@ -3542,7 +5122,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#d0a1f1",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Shadow Cat",
+      "franchiseWeight": 45,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: graceful, compact Clan frame rather than Griffin.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Arariboia",
@@ -3559,7 +5146,14 @@
       "dlc": null,
       "altDlc": null,
       "color": "#d0a1f1",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Nova Cat",
+      "franchiseWeight": 70,
+      "franchiseGame": "MechWarrior 4: Mercenaries",
+      "franchiseSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: long-armed, composed heavyweight silhouette rather than Orion.",
+      "franchiseSelection": "Archetype-matched, diversity-balanced alternate"
     },
     {
       "name": "Alexander the Great",
@@ -3576,7 +5170,400 @@
       "dlc": "Heroes of the Inner Sphere",
       "altDlc": null,
       "color": "#d5b46c",
-      "source": "AoE II: DE campaign scenario character / fictional matchup"
+      "source": "AoE II: DE campaign scenario character / fictional matchup",
+      "franchiseChassis": "Dire Wolf / Daishi",
+      "franchiseWeight": 100,
+      "franchiseGame": "MechWarrior 2",
+      "franchiseSource": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "franchisePack": null,
+      "franchiseWhy": "An alternate reading of the same character: monumental assault-frame silhouette rather than Marauder II.",
+      "franchiseSelection": "Individually reconsidered"
+    }
+  ],
+  "franchiseCatalog": [
+    {
+      "name": "Kit Fox / Uller",
+      "w": 30,
+      "game": "MechWarrior 2",
+      "desc": "compact, angular scout-like silhouette",
+      "src": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "pack": null,
+      "assignments": 3
+    },
+    {
+      "name": "Jenner IIC",
+      "w": 35,
+      "game": "MechWarrior 2",
+      "desc": "thin, restless light-frame profile",
+      "src": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "pack": null,
+      "assignments": 4
+    },
+    {
+      "name": "Nova / Black Hawk",
+      "w": 50,
+      "game": "MechWarrior 2",
+      "desc": "wide-armed, unusually balanced medium profile",
+      "src": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "pack": null,
+      "assignments": 5
+    },
+    {
+      "name": "Stormcrow / Ryoken",
+      "w": 55,
+      "game": "MechWarrior 2",
+      "desc": "sleek, well-proportioned medium frame",
+      "src": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "pack": null,
+      "assignments": 6
+    },
+    {
+      "name": "Mad Dog / Vulture",
+      "w": 60,
+      "game": "MechWarrior 2",
+      "desc": "distinctive high-shouldered support silhouette",
+      "src": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "pack": null,
+      "assignments": 4
+    },
+    {
+      "name": "Hellbringer / Loki",
+      "w": 65,
+      "game": "MechWarrior 2",
+      "desc": "angular, unconventional heavy frame",
+      "src": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "pack": null,
+      "assignments": 7
+    },
+    {
+      "name": "Rifleman IIC",
+      "w": 65,
+      "game": "MechWarrior 2",
+      "desc": "recognizably upright specialist profile",
+      "src": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "pack": null,
+      "assignments": 5
+    },
+    {
+      "name": "Summoner / Thor",
+      "w": 70,
+      "game": "MechWarrior 2",
+      "desc": "asymmetric, dramatic heavy silhouette",
+      "src": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "pack": null,
+      "assignments": 7
+    },
+    {
+      "name": "Timber Wolf / Mad Cat",
+      "w": 75,
+      "game": "MechWarrior 2",
+      "desc": "classic broad command-frame presence",
+      "src": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "pack": null,
+      "assignments": 7
+    },
+    {
+      "name": "Gargoyle / Man O' War",
+      "w": 80,
+      "game": "MechWarrior 2",
+      "desc": "tall, solid assault-frame silhouette",
+      "src": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "pack": null,
+      "assignments": 4
+    },
+    {
+      "name": "Warhammer IIC",
+      "w": 80,
+      "game": "MechWarrior 2",
+      "desc": "stately, symmetrical heavyweight profile",
+      "src": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "pack": null,
+      "assignments": 8
+    },
+    {
+      "name": "Warhawk / Masakari",
+      "w": 85,
+      "game": "MechWarrior 2",
+      "desc": "substantial, severe geometric form",
+      "src": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "pack": null,
+      "assignments": 6
+    },
+    {
+      "name": "Marauder IIC",
+      "w": 85,
+      "game": "MechWarrior 2",
+      "desc": "sweeping, sober assault-frame geometry",
+      "src": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "pack": null,
+      "assignments": 8
+    },
+    {
+      "name": "Dire Wolf / Daishi",
+      "w": 100,
+      "game": "MechWarrior 2",
+      "desc": "monumental assault-frame silhouette",
+      "src": "https://www.sarna.net/files/docs/products/manuals/mechwarrior_2.pdf",
+      "pack": null,
+      "assignments": 1
+    },
+    {
+      "name": "Cougar",
+      "w": 35,
+      "game": "MechWarrior 4: Mercenaries",
+      "desc": "compact, characterful silhouette",
+      "src": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "pack": null,
+      "assignments": 2
+    },
+    {
+      "name": "Osiris",
+      "w": 30,
+      "game": "MechWarrior 4: Mercenaries",
+      "desc": "lean, birdlike silhouette",
+      "src": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "pack": null,
+      "assignments": 3
+    },
+    {
+      "name": "Owens",
+      "w": 35,
+      "game": "MechWarrior 4: Mercenaries",
+      "desc": "small, practical specialist frame",
+      "src": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "pack": null,
+      "assignments": 3
+    },
+    {
+      "name": "Adder / Puma",
+      "w": 35,
+      "game": "MechWarrior 4: Mercenaries",
+      "desc": "square, substantial light frame",
+      "src": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "pack": null,
+      "assignments": 4
+    },
+    {
+      "name": "Bushwacker",
+      "w": 55,
+      "game": "MechWarrior 3",
+      "desc": "practical low-slung medium frame",
+      "src": "https://www.youtube.com/watch?v=JtICs0t2yrI",
+      "pack": null,
+      "assignments": 5,
+      "massSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "witness": "Recorded original-game MechLab roster; nominal mass corroborated by MW4 manual or official MWO catalog."
+    },
+    {
+      "name": "Chimera",
+      "w": 40,
+      "game": "MechWarrior 4: Mercenaries",
+      "desc": "unconventionally shaped medium frame",
+      "src": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "pack": null,
+      "assignments": 4
+    },
+    {
+      "name": "Arctic Wolf",
+      "w": 40,
+      "game": "MechWarrior 4: Mercenaries",
+      "desc": "compact, distinctive angular profile",
+      "src": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "pack": "Clan Mech Pak",
+      "assignments": 5
+    },
+    {
+      "name": "Hellhound",
+      "w": 50,
+      "game": "MechWarrior 4: Mercenaries",
+      "desc": "unusual, squat MW4 profile",
+      "src": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "pack": null,
+      "assignments": 5
+    },
+    {
+      "name": "Hellspawn",
+      "w": 45,
+      "game": "MechWarrior 4: Mercenaries",
+      "desc": "asymmetrical agile-looking frame",
+      "src": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "pack": null,
+      "assignments": 4
+    },
+    {
+      "name": "Shadow Cat",
+      "w": 45,
+      "game": "MechWarrior 4: Mercenaries",
+      "desc": "graceful, compact Clan frame",
+      "src": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "pack": null,
+      "assignments": 5
+    },
+    {
+      "name": "Uziel",
+      "w": 50,
+      "game": "MechWarrior 4: Mercenaries",
+      "desc": "distinctive two-armed medium silhouette",
+      "src": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "pack": null,
+      "assignments": 5
+    },
+    {
+      "name": "Argus",
+      "w": 60,
+      "game": "MechWarrior 4: Mercenaries",
+      "desc": "plainspoken, substantial frame",
+      "src": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "pack": null,
+      "assignments": 5
+    },
+    {
+      "name": "Ebon Jaguar / Cauldron-Born",
+      "w": 65,
+      "game": "MechWarrior 4: Mercenaries",
+      "desc": "sharp, angular heavy profile",
+      "src": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "pack": "Clan Mech Pak",
+      "assignments": 6
+    },
+    {
+      "name": "Nova Cat",
+      "w": 70,
+      "game": "MechWarrior 4: Mercenaries",
+      "desc": "long-armed, composed heavyweight silhouette",
+      "src": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "pack": null,
+      "assignments": 7
+    },
+    {
+      "name": "Thanatos",
+      "w": 75,
+      "game": "MechWarrior 4: Mercenaries",
+      "desc": "tall, imposing humanoid heavy profile",
+      "src": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "pack": null,
+      "assignments": 7
+    },
+    {
+      "name": "Fafnir",
+      "w": 100,
+      "game": "MechWarrior 4: Mercenaries",
+      "desc": "massive, blocky profile",
+      "src": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "pack": null,
+      "assignments": 1
+    },
+    {
+      "name": "Executioner / Gladiator",
+      "w": 95,
+      "game": "MechWarrior 4: Mercenaries",
+      "desc": "unusually upright assault-frame form",
+      "src": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "pack": null,
+      "assignments": 5
+    },
+    {
+      "name": "Hauptmann",
+      "w": 95,
+      "game": "MechWarrior 4: Mercenaries",
+      "desc": "boxy, ceremonial command presence",
+      "src": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "pack": null,
+      "assignments": 7
+    },
+    {
+      "name": "Kodiak",
+      "w": 100,
+      "game": "MechWarrior 4: Mercenaries",
+      "desc": "bearlike, oversized silhouette",
+      "src": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "pack": "Clan Mech Pak",
+      "assignments": 4
+    },
+    {
+      "name": "Mad Cat Mk II",
+      "w": 90,
+      "game": "MechWarrior 4: Mercenaries",
+      "desc": "grand, wide-shouldered interpretation of a classic",
+      "src": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "pack": null,
+      "assignments": 7
+    },
+    {
+      "name": "Sunder",
+      "w": 90,
+      "game": "MechWarrior 3",
+      "desc": "command-console proportions",
+      "src": "https://www.youtube.com/watch?v=JtICs0t2yrI",
+      "pack": null,
+      "assignments": 7,
+      "massSource": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "witness": "Recorded original-game MechLab roster; nominal mass corroborated by MW4 manual or official MWO catalog."
+    },
+    {
+      "name": "Templar",
+      "w": 85,
+      "game": "MechWarrior 4: Mercenaries",
+      "desc": "upright, knightly assault silhouette",
+      "src": "https://cf.sarna.net/docs/products/manuals/mechwarrior_4_mercs.pdf",
+      "pack": null,
+      "assignments": 7
+    },
+    {
+      "name": "Vapor Eagle",
+      "w": 55,
+      "game": "MechWarrior Online",
+      "desc": "birdlike, sharply drawn medium form",
+      "src": "https://mwomercs.com/packages/vapor-eagle",
+      "pack": null,
+      "assignments": 6
+    },
+    {
+      "name": "Night Gyr",
+      "w": 75,
+      "game": "MechWarrior Online",
+      "desc": "austere, angular heavy silhouette",
+      "src": "https://mwomercs.com/packages/night-gyr",
+      "pack": null,
+      "assignments": 8
+    },
+    {
+      "name": "Stone Rhino",
+      "w": 100,
+      "game": "MechWarrior Online",
+      "desc": "ancient-looking, monolithic form",
+      "src": "https://mwomercs.com/packages/stone-rhino",
+      "pack": null,
+      "assignments": 3
+    },
+    {
+      "name": "Supernova",
+      "w": 90,
+      "game": "MechWarrior 3",
+      "desc": "dramatically symmetrical assault silhouette",
+      "src": "https://www.youtube.com/watch?v=JtICs0t2yrI",
+      "pack": null,
+      "assignments": 8,
+      "massSource": "https://mwomercs.com/packages/supernova",
+      "witness": "Recorded original-game MechLab roster; nominal mass corroborated by MW4 manual or official MWO catalog."
+    },
+    {
+      "name": "Sun Spider",
+      "w": 70,
+      "game": "MechWarrior Online",
+      "desc": "distinctive angular, wide-bodied form",
+      "src": "https://mwomercs.com/packages/sun-spider",
+      "pack": null,
+      "assignments": 8
+    },
+    {
+      "name": "Blood Asp",
+      "w": 90,
+      "game": "MechWarrior Online",
+      "desc": "elongated, imposing Clan silhouette",
+      "src": "https://mwomercs.com/packages/blood-asp",
+      "pack": null,
+      "assignments": 7
     }
   ]
 }
