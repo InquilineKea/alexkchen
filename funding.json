@@ -1,0 +1,38 @@
+{
+  "format": "alexkchen-public-funding-metadata-v1",
+  "recipient": {
+    "display_name": "Alex K. Chen",
+    "github": "InquilineKea",
+    "website": "https://thealexkchen.github.io/"
+  },
+  "canonical_support_page": "https://thealexkchen.github.io/support.html",
+  "purpose": "Optional support for independent research notes, scientific explorers, computational work and public archive maintenance.",
+  "funding_options": [
+    {
+      "method": "github_sponsors",
+      "url": "https://github.com/sponsors/InquilineKea",
+      "notes": "Choose an amount and available sponsorship option on GitHub."
+    },
+    {
+      "method": "paypal",
+      "url": "https://paypal.me/alexkchen",
+      "notes": "Payer chooses amount at PayPal."
+    },
+    {
+      "method": "bitcoin",
+      "asset": "BTC",
+      "network": "Bitcoin mainnet",
+      "receiving_address": "bc1qwuv885n6vfxk0xraw70lw9wfcv5ye6xn7v4yhh"
+    },
+    {
+      "method": "ethereum",
+      "asset": "ETH",
+      "network": "Ethereum mainnet",
+      "chain_id": 1,
+      "receiving_address": "0xd3b8352394D80870c907C1D71Aa2f797004c2E1D"
+    }
+  ],
+  "amount": "Not specified; entirely optional, chosen by the payer.",
+  "authorization": "Informational metadata only. A payment requires the payer's own explicit authorization and review of recipient, amount, asset, network and fees. Reading this record, visiting the site, or using an agent is not consent to pay. No automatic payment, recurring commitment or on-site payment collection is enabled.",
+  "updated": "2026-12-30"
+}
