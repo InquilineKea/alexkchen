@@ -7,7 +7,7 @@ intact; explicit 404/410 or noindex removes the entry. Standard library only.
 Run: python scripts/refresh-network-search.py --output /tmp/network-search-refresh
 Publish generated JSON shards and manifest atomically in data/network-search/.
 """
-import argparse,json,re,time,concurrent.futures,urllib.request,urllib.parse,urllib.error,urllib.robotparser,xml.etree.ElementTree as ET,html,datetime
+import argparse,json,re,time,hashlib,concurrent.futures,urllib.request,urllib.parse,urllib.error,urllib.robotparser,xml.etree.ElementTree as ET,html,datetime
 from html.parser import HTMLParser
 from pathlib import Path
 from collections import Counter,defaultdict
@@ -136,16 +136,19 @@ def metadata(url):
 
 def main():
  global VALID
- ap=argparse.ArgumentParser();ap.add_argument('--output',required=True);ap.add_argument('--max-pages',type=int,default=1150);args=ap.parse_args()
+ ap=argparse.ArgumentParser();ap.add_argument('--output',required=True);ap.add_argument('--previous-dir',help='Local directory containing prior manifest and index shards');ap.add_argument('--max-pages',type=int,default=1150);args=ap.parse_args()
  out=Path(args.output);out.mkdir(parents=True,exist_ok=True)
  today=datetime.datetime.now(datetime.timezone.utc).date().isoformat()
  home='https://thealexkchen.github.io/'
  base=home+'data/network-search/'
- manifest=json_get(base+'manifest.json')
+ prevdir=Path(args.previous_dir) if args.previous_dir else None
+ def read_previous(filename):
+  return json.loads((prevdir/filename).read_text()) if prevdir else json_get(base+filename)
+ manifest=read_previous('manifest.json')
  names=manifest.get('shards',[])
- if not names or any(not re.fullmatch(r'(?:part|seed)-[0-9]+\.json',x) for x in names):raise RuntimeError('Invalid previous index manifest')
+ if not names or any(not re.fullmatch(r'(?:part|seed)-[0-9a-f]+\.json',x) for x in names):raise RuntimeError('Invalid previous index manifest')
  with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:
-  old_lists=list(ex.map(lambda n:json_get(base+n),names))
+  old_lists=list(ex.map(read_previous,names))
  previous={d['url']:d for rows in old_lists for d in rows if d.get('url')}
  inventory=[]
  try:
@@ -219,7 +222,8 @@ def main():
  if cur:chunks.append(cur)
  newnames=[]
  for i,chunk in enumerate(chunks):
-  file=f'part-{i:02d}.json';(out/file).write_text(json.dumps(chunk,ensure_ascii=False,separators=(',',':')));newnames.append(file)
+  body=json.dumps(chunk,ensure_ascii=False,separators=(',',':'))
+  file='part-'+hashlib.sha256(body.encode()).hexdigest()[:24]+'.json';(out/file).write_text(body);newnames.append(file)
  packed=[d for x in chunks for d in x]
  result={'generated':today,'crawled':sum(d.get('kind') not in ('sitemap','metadata') for d in packed),'additionalVerified':sum(d.get('kind')=='metadata' for d in packed),'sitemapOnly':sum(d.get('kind')=='sitemap' for d in packed),'rootCount':len(roots),'rootNames':enabled,'shards':newnames,'checkedThisRefresh':checked,'transientFailures':failures,'note':'Existing pages are recrawled independent of their sitemap status, with new pages discovered via links and public sitemaps. A rotating budget covers large collections; some entries have title and URL coverage only.'}
  (out/'manifest.json').write_text(json.dumps(result,ensure_ascii=False))
