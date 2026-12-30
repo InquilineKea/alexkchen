@@ -1,0 +1,309 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Private decision fork event",
+  "description": "Proposed interoperability schema. No private events belong in a public repo. This schema does not authenticate owner approval.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "event_id",
+    "fork_key",
+    "recorded_at",
+    "observer",
+    "event_type",
+    "question",
+    "context",
+    "alternatives",
+    "branch_state",
+    "basis",
+    "owner_reason",
+    "agent_interpretation",
+    "scope",
+    "source_pointers",
+    "review_state",
+    "visibility",
+    "pattern_tags"
+  ],
+  "properties": {
+    "event_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 120
+    },
+    "fork_key": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 160
+    },
+    "recorded_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "observer": {
+      "type": "string",
+      "minLength": 1
+    },
+    "event_type": {
+      "enum": [
+        "proposal",
+        "owner-steering",
+        "owner-correction",
+        "observed-outcome",
+        "policy-candidate"
+      ]
+    },
+    "project_url": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "uri"
+    },
+    "question": {
+      "type": "string",
+      "minLength": 1
+    },
+    "context": {
+      "type": "object",
+      "required": [
+        "stage",
+        "constraints"
+      ],
+      "properties": {
+        "stage": {
+          "type": "string"
+        },
+        "constraints": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "question_type": {
+          "type": "string"
+        },
+        "risk": {
+          "enum": [
+            "low",
+            "material",
+            "high",
+            "unknown"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "alternatives": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "branch_id",
+          "description",
+          "disposition"
+        ],
+        "properties": {
+          "branch_id": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "disposition": {
+            "enum": [
+              "considered",
+              "chosen",
+              "rejected",
+              "parked",
+              "unknown"
+            ]
+          },
+          "basis": {
+            "enum": [
+              "owner-stated",
+              "source-supported",
+              "agent-inferred",
+              "unknown"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "selected_branch_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "branch_state": {
+      "enum": [
+        "open",
+        "chosen",
+        "parked",
+        "rejected",
+        "superseded",
+        "unknown"
+      ]
+    },
+    "basis": {
+      "enum": [
+        "owner-stated",
+        "source-supported",
+        "agent-inferred",
+        "unknown"
+      ]
+    },
+    "owner_reason": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Null unless the owner actually stated a reason. Never populate by inference."
+    },
+    "agent_interpretation": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "scope": {
+      "type": "string"
+    },
+    "source_pointers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "kind",
+          "locator"
+        ],
+        "properties": {
+          "kind": {
+            "enum": [
+              "authorized-message",
+              "public-decision-record",
+              "artifact",
+              "other-authorized-source"
+            ]
+          },
+          "locator": {
+            "type": "string",
+            "minLength": 1
+          },
+          "version": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "review_state": {
+      "enum": [
+        "needs-review",
+        "explicit-source-located",
+        "owner-confirmed",
+        "disputed",
+        "not-confirmed"
+      ],
+      "description": "An owner-confirmed event must be independently authenticated; a value in this field is not proof."
+    },
+    "visibility": {
+      "enum": [
+        "private",
+        "authorized-agents-only",
+        "cleared-public-summary"
+      ],
+      "default": "private",
+      "description": "A label, not an ACL or publication authorization."
+    },
+    "pattern_tags": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "outcome_or_falsifier": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "supersedes_event_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "review_after": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "event_type": {
+            "const": "owner-correction"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "supersedes_event_id"
+        ],
+        "properties": {
+          "supersedes_event_id": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "basis": {
+            "enum": [
+              "owner-stated",
+              "source-supported"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "source_pointers": {
+            "minItems": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "basis": {
+            "enum": [
+              "unknown",
+              "agent-inferred"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "owner_reason": {
+            "type": "null"
+          }
+        }
+      }
+    }
+  ]
+}

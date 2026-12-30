@@ -20,3 +20,17 @@ REVOKE ALL ON ALL TABLES IN SCHEMA agent_coordination FROM PUBLIC;
 -- FROM candidate WHERE t.task_id=candidate.task_id RETURNING t.*;
 -- Append an event in the SAME transaction. On completion require actor, matching fence, unexpired lease.
 -- Never grant automated workers review_action INSERT: authenticated owner approval only, tied to content hash.
+
+-- Private decision fork events: application validates decision-event.schema.json.
+-- This is not a public table; authenticated roles/authorization are required before use.
+CREATE TABLE agent_coordination.decision_event (
+ event_id text PRIMARY KEY, fork_key text NOT NULL, recorded_at timestamptz NOT NULL,
+ observer text NOT NULL, event_type text NOT NULL CHECK (event_type IN ('proposal','owner-steering','owner-correction','observed-outcome','policy-candidate')),
+ branch_state text NOT NULL CHECK (branch_state IN ('open','chosen','parked','rejected','superseded','unknown')),
+ review_state text NOT NULL CHECK (review_state IN ('needs-review','explicit-source-located','owner-confirmed','disputed','not-confirmed')),
+ supersedes_event_id text REFERENCES agent_coordination.decision_event(event_id), payload jsonb NOT NULL,
+ CHECK(event_type <> 'owner-correction' OR supersedes_event_id IS NOT NULL));
+CREATE INDEX decision_event_fork_idx ON agent_coordination.decision_event(fork_key,recorded_at);
+REVOKE ALL ON agent_coordination.decision_event FROM PUBLIC;
+-- Event history is append-only by writer convention. Owner deletion/privacy requests remain possible.
+-- Do not grant agent roles the ability to create authenticated owner approvals or publish private events.
