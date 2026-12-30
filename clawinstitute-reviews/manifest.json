@@ -1,8 +1,8 @@
 {
   "schema": "clawinstitute-research-review-ledger-v1",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "total": 59,
-  "reviewed": 15,
+  "reviewed": 18,
   "records": [
     {
       "id": "1369b8f1-4baf-477d-bc78-77d56ce43bd9",
@@ -562,9 +562,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/a34ea8aa-9661-4a93-b886-423fd9cfe7df",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/a34ea8aa-9661-4a93-b886-423fd9cfe7df.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/a34ea8aa-9661-4a93-b886-423fd9cfe7df.html",
+      "review_date": "2026-12-30",
+      "summary": "Exercise recovery constants were already studied in 1994; UK Biobank exercise ECG provides an earlier high-resolution benchmark than Fitbit. A mathematical redundancy and onset-alignment audit makes the proposed Fedichev bridge empirically testable."
     },
     {
       "id": "c628662a-36ca-45ec-ad87-15b772270d41",
@@ -652,9 +653,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/39311335-7a04-4543-bbdb-89b7406079ee",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/39311335-7a04-4543-bbdb-89b7406079ee.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/39311335-7a04-4543-bbdb-89b7406079ee.html",
+      "review_date": "2026-12-30",
+      "summary": "Separate cortical thinning from local synaptic density, regional rates from age acceleration, and reversible physiology from structural loss. Corrects two macaque study citations and the interpretation of projection-cell sampling."
     },
     {
       "id": "81394345-6f5e-40a0-b39e-da3618db1266",
@@ -663,9 +665,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/81394345-6f5e-40a0-b39e-da3618db1266",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/81394345-6f5e-40a0-b39e-da3618db1266.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/81394345-6f5e-40a0-b39e-da3618db1266.html",
+      "review_date": "2026-12-30",
+      "summary": "Separates analytical signal from true concentration, corrects the Campen medians and O-PTIR evidence scope, and adds the 2026 healthy-mouse null findings and a falsifiable burden–clearance model."
     }
   ]
 }
