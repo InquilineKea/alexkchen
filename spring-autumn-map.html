@@ -3668,4 +3668,6 @@ $("sources").innerHTML=primarySources.map(([t,u])=>'<li><a href="'+u+'" target="
 stats();renderYear();refreshProfile();renderIndex();if(query.has("event")&&eventPoints().length){const i=query.has("site")?Number(query.get("site")):null;focusEvent(Number.isInteger(i)&&i>=0&&i<eventPoints().length?i:null);}else if(query.has("state")&&!["chen","cai"].includes(selected))fitState();else if(query.has("state")&&["chen","cai"].includes(selected))fitFront();else fitAll();window.addEventListener("resize",()=>{if(v.w<W||v.h<H)v=normalize(v);drawView()});
 root.SpringAutumnMap={compute,events,reigns,annualSource,footprint,edges,getState:()=>({year:y,phase,selected,district,view:{...v},owners:{...owners}}),setYear,select,fitFront,fitAll,focusEvent,project:P,geography:G};
 })(window);
-</script></body></html>
+</script>
+<script defer src="/assets/site-traffic.js" data-counter-path="spring-autumn-map.html"></script>
+</body></html>

@@ -41,4 +41,6 @@ byId('search').addEventListener('input',filter);byId('catalogBasis').addEventLis
 document.querySelectorAll('.load').forEach(b=>b.addEventListener('click',()=>{basis.value='all';refill();select.value=b.dataset.id;draw();byId('compare').scrollIntoView({behavior:'smooth'})}));
 function model(){const m=+byId('mass').value,e=+byId('edible').value,s=+byId('sugar').value;byId('massOut').textContent=m+' g';byId('edibleOut').textContent=e+'%';byId('sugarOut').textContent=s+' g/100 g';byId('massResult').textContent=(m*e*s/10000).toFixed(1)+' g'}
 for(const id of ['mass','edible','sugar'])byId(id).addEventListener('input',model);model();
-</script></body></html>
+</script>
+<script defer src="/assets/site-traffic.js" data-counter-path="wild-fruit-atlas.html"></script>
+</body></html>

@@ -135,4 +135,6 @@ const preset={low:[.08,.08,8,1,.12,.2],mid:[.45,.18,5,1,.08,.65],sat:[1.8,.18,5,
 document.querySelectorAll('[data-npp]').forEach(b=>b.addEventListener('click',()=>{let p=preset[b.dataset.npp];ids1.forEach((k,i)=>$('np'+k).value=p[i]);render1()}));document.querySelectorAll('[data-npa]').forEach(b=>b.addEventListener('click',()=>{$('npang').value=b.dataset.npa;render2()}));
 [[ids1,render1],[ids2,render2],[ids3,render3]].forEach(([ids,render])=>{ids.forEach(k=>$('np'+k).addEventListener('input',render));render()});
 function search(){let q=$('npSearch').value.trim().toLowerCase(),rows=[...document.querySelectorAll('#npTax tbody tr')];let count=0;rows.forEach(r=>{r.hidden=!r.textContent.toLowerCase().includes(q);if(!r.hidden)count++});$('npRows').textContent=count+' / '+rows.length+' neural mechanisms shown.'}$('npSearch').addEventListener('input',search);search();
-})();</script></body></html>
+})();</script>
+<script defer src="/assets/site-traffic.js" data-counter-path="biological-noise-atlas.html"></script>
+</body></html>

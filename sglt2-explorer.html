@@ -62,4 +62,6 @@ const met=[[-2.05,-1.19,-1.35],[-1.98,-1.45,-1.44]];
 function metplot(){let a=met[+el('mettrial').value];el('metgraph').innerHTML=['Combination','Dapa only','Metformin only'].map((n,i)=>'<div class="uge-row"><strong>'+n+'</strong><div class="uge-bar"><span style="--w:'+Math.abs(a[i])/2.2*100+'%;background:'+[ '#6cddda','#ffc881','#a2b5ff'][i]+'"></span><b>'+a[i].toFixed(2)+' pp</b></div></div>').join('')}
 el('mettrial').addEventListener('change',metplot);metplot();
 el('drugsearch').addEventListener('input',()=>{let s=el('drugsearch').value.trim().toLowerCase();document.querySelectorAll('#drugtable tbody tr').forEach(r=>r.hidden=!r.textContent.toLowerCase().includes(s))});
-</script></body></html>
+</script>
+<script defer src="/assets/site-traffic.js" data-counter-path="sglt2-explorer.html"></script>
+</body></html>

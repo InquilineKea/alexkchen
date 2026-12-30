@@ -44,4 +44,6 @@ const rows=[
 ];
 function drawEvidence(){const d=$('domain').value,l=$('loc').value,q=$('search').value.toLowerCase().trim(),a=rows.filter(r=>(d==='all'||r[0]===d)&&(l==='all'||r[1]===l)&&r.join(' ').toLowerCase().includes(q));$('results').textContent=a.length+' readouts, overlapping studies explicitly labeled';$('studyTable').querySelector('tbody').innerHTML=a.map(r=>'<tr><td><a href="'+r[3]+'">'+r[2]+'</a></td><td>'+r[1]+' · '+r[4]+'</td><td>'+r[5]+'</td><td>'+r[6]+'</td></tr>').join('');const p=x=>100*(Math.log(x)-Math.log(.5))/(Math.log(25)-Math.log(.5));let b=a.filter(r=>r.length===10);$('forest').innerHTML=(b.length?b.map(r=>'<div class="plotrow"><div>'+r[2]+' · '+r[4]+'<br><small>'+r[5]+'</small></div><div class="track"><span class="null" style="left:'+p(1)+'%"></span><span class="ci" style="left:'+p(r[8])+'%;width:'+(p(r[9])-p(r[8]))+'%"></span><span class="point" style="left:'+p(r[7])+'%"></span></div></div>').join('')+'<div class="axis" style="position:relative;height:22px"><span style="position:absolute;left:0">0.5</span><span style="position:absolute;left:17.72%;transform:translateX(-50%)">1</span><span style="position:absolute;right:0">25</span></div>':'No reported ratio and confidence interval in this selection.');}
 for(let id of ['domain','loc','search'])$(id).addEventListener('input',drawEvidence);drawScore();volume();drawEvidence();
-</script></body></html>
+</script>
+<script defer src="/assets/site-traffic.js" data-counter-path="perivascular-spaces-atlas.html"></script>
+</body></html>

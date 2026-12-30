@@ -245,4 +245,6 @@ search.addEventListener('input',applyFilters);category.addEventListener('change'
 (()=>{const table=document.querySelector('#metabolite-inventory table'),rows=[...table.tBodies[0].rows],search=document.getElementById('inventory-search'),platform=document.getElementById('inventory-platform'),count=document.getElementById('inventory-count');
 function filter(){const q=search.value.trim().toLowerCase(),p=platform.value;let n=0;for(const row of rows){row.hidden=!(row.textContent.toLowerCase().includes(q)&&(!p||row.dataset.platform===p));if(!row.hidden)n++}count.textContent='Showing '+n+' of '+rows.length+' source records'}
 search.addEventListener('input',filter);platform.addEventListener('change',filter);document.getElementById('inventory-clear').addEventListener('click',()=>{search.value='';platform.value='';filter();search.focus()});document.getElementById('inventory-download').addEventListener('click',()=>{const visible=[table.tHead.rows[0],...rows.filter(r=>!r.hidden)];let csv=visible.map(r=>[...r.cells].map(c=>'"'+(c.querySelector('a')?.href||c.textContent.trim()).replaceAll('"','""')+'"').join(',')).join('\r\n');const url=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='metabolite-source-reference.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),500)});filter()})();
-</script></body></html>
+</script>
+<script defer src="/assets/site-traffic.js" data-counter-path="omicm-age-metabolites.html"></script>
+</body></html>

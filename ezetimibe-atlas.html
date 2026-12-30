@@ -18,4 +18,6 @@ function renderLipid(){let idx=+q('lipidMetric').value;let rows=lipids.filter(x=
 q('lipidMetric').addEventListener('change',renderLipid);
 function renderTrial(){const r=outcomes[+q('outcomeTrial').value], diff=r[4]-r[3],pos=v=>(v-.4)/.8*100;const max=Math.ceil(Math.max(r[3],r[4])/10)*10;q('trialDetail').innerHTML='<div class="label">'+e(r[0])+' · randomized trial</div><h3>'+e(r[9])+'</h3><div class="compare"><div class="plot">'+bar(r[1],r[3],max)+bar(r[2],r[4],max,true)+'<small>Observed rates, common 0–'+max+'% scale within trial.</small><div class="big">'+diff.toFixed(1)+' pp</div><p>Comparator minus active arm</p></div><div class="plot"><h3>'+r[5]+' '+r[6]+' (95% CI '+r[7]+'–'+r[8]+')</h3><div class="ci" aria-label="Ratio axis from 0.4 to 1.2; null 1"><div class="null" style="left:'+pos(1)+'%"></div><div class="line" style="left:'+pos(r[7])+'%;width:'+(pos(r[8])-pos(r[7]))+'%"></div><div class="dot" style="left:'+pos(r[6])+'%"></div></div><div class="ci-label"><span>.4</span><span>.8</span><span>1.0 null</span><span>1.2</span></div><p>Ratio &lt;1 favors study intervention; confidence interval represents sampling uncertainty, not all biases.</p></div></div><p>'+e(r[10])+'</p><p>'+e(r[11])+'</p><a href="'+e(r[12])+'">Original study ↗</a>'}
 q('outcomeTrial').addEventListener('change',renderTrial);renderMechanism(0);renderTrial();renderLipid();
-</script></body></html>
+</script>
+<script defer src="/assets/site-traffic.js" data-counter-path="ezetimibe-atlas.html"></script>
+</body></html>

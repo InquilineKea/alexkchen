@@ -133,4 +133,6 @@ $('cx-search').addEventListener('input',filterCatalog);$('cx-catalog-filter').ad
 $('cx-share').addEventListener('click',async()=>{const url=shareURL();try{await navigator.clipboard.writeText(url.href);$('cx-share-status').textContent='Route link copied.';}catch(_){$('cx-share-status').replaceChildren(anchor('Open this shareable link ↗',url.href));}});
 function readURL(){const u=new URL(location.href),a=u.searchParams.get('from'),b=u.searchParams.get('to'),t=u.searchParams.get('type'),j=u.searchParams.get('journey'),path=Number(u.searchParams.get('path'))-1;if(j&&data.journeys.some(x=>x.id===j)){selectJourney(j,false);return;}if(data.nodes[a]&&data.nodes[b]){$('cx-from').value=a;$('cx-to').value=b;$('cx-filter').value=data.labels[t]?t:'';find(false,Number.isInteger(path)?path:0);return;}selectJourney('redox-chain',false);}
 readURL();window.addEventListener('popstate',readURL);
-})();</script></body></html>
+})();</script>
+<script defer src="/assets/site-traffic.js" data-counter-path="research-connections.html"></script>
+</body></html>

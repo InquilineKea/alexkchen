@@ -74,4 +74,6 @@
 (function(){const ids=['q','account','category','month','sort'], byId=id=>document.getElementById(id), posts=byId('posts'), cards=Array.from(posts.children);
 function update(){const q=byId('q').value.trim().toLowerCase(), a=byId('account').value,c=byId('category').value,m=byId('month').value,s=byId('sort').value; let n=0;const sorted=cards.slice().sort((x,y)=>{const dx=x.dataset.date,dy=y.dataset.date;if(s==='title')return x.querySelector('h2').textContent.localeCompare(y.querySelector('h2').textContent);if(!dx||!dy)return dx?-1:dy?1:+x.dataset.index-+y.dataset.index;return (s==='asc'?dx.localeCompare(dy):dy.localeCompare(dx))||+x.dataset.index-+y.dataset.index});for(const card of sorted){const haystack=(card.textContent+' '+card.dataset.category).toLowerCase();card.hidden=!( (!q||q.split(/\s+/).every(word=>haystack.includes(word)))&&(!a||card.dataset.account===a)&&(!c||card.dataset.category===c)&&(!m||card.dataset.month===m));if(!card.hidden)n++;posts.appendChild(card)}byId('count').textContent='Showing '+n+' of '+cards.length+' posts'+(n===0?' — try clearing filters':'')}
 for(const id of ids){byId(id).addEventListener(id==='q'?'input':'change',update)}byId('reset').addEventListener('click',()=>{for(const id of ids)byId(id).value=id==='sort'?'desc':'';update();byId('q').focus()});update()})();
-</script></body></html>
+</script>
+<script defer src="/assets/site-traffic.js" data-counter-path="clawinstitute-posts.html"></script>
+</body></html>

@@ -255,4 +255,6 @@ document.querySelector('#results').addEventListener('click',ev=>{let key=ev.targ
 const params=new URLSearchParams(location.search),a=(params.get('chain')||'').split('.').map(Number),k=Number(params.get('copies'));
 if(params.get('chain')&&a.length<=16&&a.every(i=>Number.isInteger(i)&&blocks[i]&&blocks[i].kind===blocks[a[0]].kind)&&Number.isInteger(k)&&k>0)change(a,0,k,false);else render();
 })();
-</script></body></html>
+</script>
+<script defer src="/assets/site-traffic.js" data-counter-path="exotic-molecular-architectures.html"></script>
+</body></html>

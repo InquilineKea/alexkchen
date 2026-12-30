@@ -99,4 +99,6 @@ $("json").onclick=()=>download(JSON.stringify(exportRows(),null,2),"research-pap
 $("csv").onclick=()=>{let rows=exportRows(),keys=["tier","selection","category","tags","label","authors","labelType","id","url","proposedExplorer"];const quote=v=>'"'+String(v??"").replaceAll('"','""')+'"';const csv=[keys.map(quote).join(","),...rows.map(r=>keys.map(k=>quote(r[k])).join(","))].join("\r\n");download(csv,"research-papers-"+state.tier+".csv","text/csv;charset=utf-8")};
 render();
 </script>
+
+<script defer src="/assets/site-traffic.js" data-counter-path="research-papers.html"></script>
 </body></html>

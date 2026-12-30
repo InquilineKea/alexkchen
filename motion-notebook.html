@@ -86,4 +86,6 @@ $("phase").addEventListener("input",()=>{stop();draw();});$("focus").addEventLis
 $("reset").addEventListener("click",()=>{stop();$("phase").value="0";draw();});
 for(const r of document.querySelectorAll('input[name="mode"]'))r.addEventListener("change",()=>{stop();mode=Number(r.value);draw();});
 document.addEventListener("visibilitychange",()=>{if(document.hidden)stop();});draw(); if(preview&&!matchMedia("(prefers-reduced-motion: reduce)").matches){let started=false;const observer=new IntersectionObserver(entries=>{if(entries[0].isIntersecting&&!started){started=true;$("play").click();}else if(!entries[0].isIntersecting&&playing)stop();},{threshold:0.25});observer.observe($("mol"));}
-</script></body></html>
+</script>
+<script defer src="/assets/site-traffic.js" data-counter-path="motion-notebook.html"></script>
+</body></html>

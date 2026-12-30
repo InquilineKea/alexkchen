@@ -29,4 +29,6 @@ $('trialTable').innerHTML=data.prevention.map(r=>'<tr><td>'+link(r[11],r[0])+'</
 $('trialSel').addEventListener('change',trialPlot);
 $('micePlot').innerHTML=data.mice.map(r=>'<div class="card" style="margin:.5rem 0"><b>'+link(r[4],r[0])+'</b> <small>start '+r[3]+'</small><div class="barrow"><span>Male</span>'+meter([r[1]],40)+'<strong>+'+r[1]+'%</strong></div><div class="barrow"><span>Female</span>'+meter([0,r[2]],40)+'<strong>+'+r[2]+'%</strong></div></div>').join('');
 fruitPlot();glyPlot();trialPlot();
-</script></body></html>
+</script>
+<script defer src="/assets/site-traffic.js" data-counter-path="acarbose-atlas.html"></script>
+</body></html>

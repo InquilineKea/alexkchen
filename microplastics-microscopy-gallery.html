@@ -62,4 +62,6 @@ function drawResolution(){
 function relativeSignal(d){if(d<130||d>670)return null;return (d/130)**2.98}
 function drawSignal(){let d=+by('ps-size').value,sig=relativeSignal(d);by('ps-value').textContent=d+' nm';by('ps-relative').textContent=sig.toPrecision(3)+'×';by('ps-res').textContent=(d/365).toFixed(2);by('ps-note').textContent=d<365?'Under the reported apparent optical width: signal may be detectable, but a true diameter is not recovered from image outline alone.':'Above the reported apparent optical width: shape information improves, but chemical assignment and size calibration still require validation.'}
 by('ps-size').oninput=drawSignal;drawSignal();
-</script></body></html>
+</script>
+<script defer src="/assets/site-traffic.js" data-counter-path="microplastics-microscopy-gallery.html"></script>
+</body></html>

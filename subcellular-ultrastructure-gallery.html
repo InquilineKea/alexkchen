@@ -38,4 +38,6 @@ $('crossReset').addEventListener('click',reset);$('crossSwap').addEventListener(
 reset();$('crossStatus').textContent=docs.size+' distinct local plate paths from provenance snapshot; refreshing live manifests…';
 Promise.allSettled(specs.map(async spec=>{const r=await fetch(spec[1],{cache:'no-cache'});if(!r.ok)throw Error('HTTP '+r.status);const rows=normal(spec,await r.json());if(!rows.length)throw Error('No recognized figure records');return {spec,rows}})).then(results=>{let refreshed=0,failures=[];results.forEach((r,i)=>{if(r.status==='fulfilled'){const {spec,rows}=r.value;for(const [key,val] of docs)if(val.manifest===spec[1])docs.delete(key);for(const row of rows)docs.set(row.path,row);refreshed++}else failures.push(specs[i][0])});filter('A');filter('B');summary();$('crossStatus').textContent=docs.size+' distinct local plate paths · '+refreshed+'/'+specs.length+' live provenance manifests refreshed'+(failures.length?' · using cached snapshot for '+failures.join(', '):'');});
 })();
-</script></body></html>
+</script>
+<script defer src="/assets/site-traffic.js" data-counter-path="subcellular-ultrastructure-gallery.html"></script>
+</body></html>

@@ -63,4 +63,6 @@ for(const id of ['scenario','time','drive','energy','recover','block','overlay']
 $('reset').onclick=()=>{active=false;$('play').textContent='Play time';$('scenario').value='ltd';$('drive').value=65;$('energy').value=65;$('recover').value=20;$('time').value=55;$('block').checked=false;$('overlay').checked=true;selected=0;draw()};
 $('play').onclick=()=>{active=!active;$('play').textContent=active?'Pause time':'Play time';if(active){$('time').value=0;last=0;requestAnimationFrame(run)}};function run(ts){if(!active)return;if(ts-last>77){last=ts;$('time').value=+($('time').value)+1;draw();if(+$('time').value>=100){active=false;$('play').textContent='Play time';return}}requestAnimationFrame(run)}
 function filter(){const term=$('query').value.toLowerCase().trim(),cat=$('category').value;let count=0;document.querySelectorAll('.paper').forEach(el=>{const vis=(cat==='all'||el.dataset.cat===cat)&&(!term||el.textContent.toLowerCase().includes(term));el.hidden=!vis;if(vis)count++});$('resultcount').textContent=count+' '+(count===1?'study':'studies')};$('query').addEventListener('input',filter);$('category').addEventListener('change',filter);draw();
-})();</script></body></html>
+})();</script>
+<script defer src="/assets/site-traffic.js" data-counter-path="dendrite-spine-atlas.html"></script>
+</body></html>

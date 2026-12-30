@@ -115,4 +115,6 @@ names.forEach(id=>el(id).addEventListener('input',update));document.querySelecto
 function filter(){const q=el('find').value.trim().toLowerCase(),f=el('family').value;let n=0;document.querySelectorAll('#lipids tr').forEach(r=>{const show=(f==='all'||r.dataset.family===f)&&r.textContent.toLowerCase().includes(q);r.hidden=!show;if(show)n++});el('shown').textContent=n+' matching molecules / groups'}
 el('find').addEventListener('input',filter);el('family').addEventListener('change',filter);el('resetFilters').addEventListener('click',()=>{el('find').value='';el('family').value='all';filter()});update();filter();
 })();
-</script></body></html>
+</script>
+<script defer src="/assets/site-traffic.js" data-counter-path="oxidized-lipids.html"></script>
+</body></html>

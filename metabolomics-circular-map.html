@@ -46,4 +46,6 @@ cv.addEventListener('wheel',e=>{e.preventDefault();let [x,y]=coords(e), old=scal
 cv.onpointerdown=e=>{let [x,y]=coords(e);down={x,y,ox,oy};cv.setPointerCapture(e.pointerId)};cv.onpointermove=e=>{if(!down){let [x,y]=coords(e),nearest=null,best=20;for(let p of points){let a=pos(p),dist=Math.hypot(a[0]-x,a[1]-y);if(dist<best){nearest=p;best=dist}}$('chart-preview').textContent=nearest?fullLabel(nearest)+' · '+nearest.formula+' · '+nearest.class:'Hover any point or click a result for its label.';return}let [x,y]=coords(e);ox=down.ox+x-down.x;oy=down.oy+y-down.y;draw()};cv.onpointerup=e=>{if(!down)return;let [x,y]=coords(e);if(Math.hypot(x-down.x,y-down.y)<8){let close=points.map(p=>{let xy=pos(p);return [Math.hypot(x-xy[0],y-xy[1]),p]}).sort((a,b)=>a[0]-b[0]);if(close.length&&close[0][0]<25){select(close[0][1]);list(close.filter(z=>z[0]<25).map(z=>z[1]))}}down=null};cv.addEventListener('pointercancel',()=>{down=null});
 $('download').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(D)],{type:'application/json'}));a.download='csm-circular-map-release-v1.6.2-extract.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
 refresh();
-</script></html>
+</script>
+<script defer src="/assets/site-traffic.js" data-counter-path="metabolomics-circular-map.html"></script>
+</html>
