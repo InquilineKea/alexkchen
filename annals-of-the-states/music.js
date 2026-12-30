@@ -1,0 +1,14 @@
+
+(function(root){"use strict";
+let ctx=null,gain=null,on=false,timer=null,next=0,count=0,volume=.28,mode="court",realm="zheng",era="spring";
+let notes=[0,2,4,7,9],motifs=[[0,2,1,3,2,0,4,3],[2,3,4,2,1,0,1,2],[0,1,3,4,2,3,1,0],[3,2,4,1,2,0,2,1]];
+function hz(n){return 440*Math.pow(2,(n-69)/12)}
+function voice(t,n,d,v,kind){let f=hz(n),env=ctx.createGain();env.gain.setValueAtTime(.0001,t);env.gain.exponentialRampToValueAtTime(Math.max(.001,v),t+(kind==="flute"?.07:.008));env.gain.exponentialRampToValueAtTime(.0001,t+d);env.connect(gain);let partials=kind==="bell"?[[1,.8],[2.47,.3],[3.84,.14],[5.18,.07]]:kind==="flute"?[[1,1],[2,.11],[3,.06]]:[[1,.86],[2,.23],[3,.12],[4,.05]];
+for(let [m,a] of partials){const o=ctx.createOscillator(),g=ctx.createGain();o.type="sine";o.frequency.setValueAtTime(f*m,t);g.gain.value=a;g.connect(env);o.connect(g);o.start(t);o.stop(t+d+.02)}}
+function drum(t,v){let o=ctx.createOscillator(),e=ctx.createGain();o.type="sine";o.frequency.setValueAtTime(103,t);o.frequency.exponentialRampToValueAtTime(46,t+.19);e.gain.setValueAtTime(.001,t);e.gain.exponentialRampToValueAtTime(v,t+.008);e.gain.exponentialRampToValueAtTime(.0001,t+.28);o.connect(e);e.connect(gain);o.start(t);o.stop(t+.31)}
+function schedule(){if(!on||ctx.state!=="running")return;const tempo=mode==="campaign"?112:era==="warring"?88:73,beat=60/tempo,root=48+([...realm].reduce((a,b)=>a+b.charCodeAt(0),0)%5),variant=(Math.floor(count/16)+realm.length)%motifs.length;while(next<ctx.currentTime+.3){let i=count%8,phrase=motifs[variant],degree=phrase[i],n=root+12+notes[degree%5];if(i===7&&Math.floor(count/8)%2===1)n=root+notes[0];if(i!==5||mode==="campaign")voice(next,n,beat*(mode==="campaign"?.9:1.5),.1, i%2?"pluck":"bell");if(i%4===0)voice(next,root+notes[(degree+2)%5],beat*2.6,.075,"bell");if(i===2||i===6)voice(next+.06,n+12,beat*1.3,.048,"flute");if(mode==="campaign"&&(i%2===0||i===7))drum(next,.14);else if(i===0)drum(next,.07);count++;next+=beat}}
+async function toggle(){if(!ctx){const C=root.AudioContext||root.webkitAudioContext;if(!C)return false;ctx=new C();gain=ctx.createGain();gain.gain.value=volume;gain.connect(ctx.destination)}if(on){on=false;clearInterval(timer);gain.gain.setTargetAtTime(.0001,ctx.currentTime,.12);return false}await ctx.resume();on=true;gain.gain.setTargetAtTime(volume,ctx.currentTime,.12);next=ctx.currentTime+.12;timer=setInterval(schedule,80);schedule();return true}
+function set(v){mode=v.mode||mode;era=v.era||era;realm=v.realm||realm}
+function setVolume(v){volume=Math.max(.001,Math.min(.5,v));if(gain&&on)gain.gain.setTargetAtTime(volume,ctx.currentTime,.12)}
+root.AnnalsMusic={toggle,set,setVolume,get playing(){return on}};
+})(window);
