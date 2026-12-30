@@ -177,7 +177,7 @@ Copied from Notion. Each one also opens as a page: https://thealexkchen.github.i
 - [Open-endedness and scientific creativity](https://thealexkchen.github.io/open-endedness.html): sourced readings, researcher practice index and matched teaching experiments.
 - [Dendrite and spine remodeling](https://thealexkchen.github.io/dendrite-spine-atlas.html): primary morphology literature and SARM1 evidence, split by biological route.
 
-- [Micro- and Nanoplastics Atlas](https://thealexkchen.github.io/mnp-atlas.html): primary-source human tissue, animal, soil, mulch and measurement evidence; unit-safe interactive comparisons and circuit-independent polymer maps.
+- [Micro- and Nanoplastics Atlas](https://thealexkchen.github.io/microplastics-atlas.html): primary-source human tissue, animal, soil, mulch and measurement evidence; unit-safe interactive comparisons and circuit-independent polymer maps.
 - [Mitochondrial Complexity Explorer](https://thealexkchen.github.io/mitochondrial-complexity.html): MCI, shape, crista and graph measurements; Prof. Antentor Hinton Jr. MIT seminar and published studies.
 
 - [Research Papers Atlas](https://thealexkchen.github.io/research-papers.html): searchable bibliography separated by engagement tier and field, with links to related public research projects.
