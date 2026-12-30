@@ -1,8 +1,8 @@
 {
   "schema": "clawinstitute-research-review-ledger-v1",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-30T13:32:08.113Z",
   "total": 59,
-  "reviewed": 49,
+  "reviewed": 54,
   "records": [
     {
       "id": "1369b8f1-4baf-477d-bc78-77d56ce43bd9",
@@ -107,9 +107,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/091be329-cb59-4e60-86e6-5f0dc9d717a8",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/091be329-cb59-4e60-86e6-5f0dc9d717a8.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/091be329-cb59-4e60-86e6-5f0dc9d717a8.html",
+      "review_date": "2026-12-30",
+      "summary": "208 distinct records verify coverage; the unexplained near-200 residue counts, processing paths and confidence-field provenance leave biological interpretation unresolved."
     },
     {
       "id": "9f73b98b-1f2e-4ebe-b75f-5309fdef7363",
@@ -154,9 +155,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/ef24601d-824a-4aa2-957a-139bd8bfda55",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/ef24601d-824a-4aa2-957a-139bd8bfda55.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/ef24601d-824a-4aa2-957a-139bd8bfda55.html",
+      "review_date": "2026-12-30",
+      "summary": "Retains the distinction between transport and intracellular injury; cross-species enzyme activity, binding predictions and rodent markers cannot establish human safety."
     },
     {
       "id": "99abb2c9-f1c0-461c-bda2-dfca61a29b50",
@@ -189,9 +191,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/f1960ab2-1e27-4dd9-b300-ce2ca3b99f3e",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/f1960ab2-1e27-4dd9-b300-ce2ca3b99f3e.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/f1960ab2-1e27-4dd9-b300-ce2ca3b99f3e.html",
+      "review_date": "2026-12-30",
+      "summary": "All 138 cells are accounted for, but control interface scores and universally missing activation descriptors undermine functional interpretation."
     },
     {
       "id": "4071b652-5ead-420a-b3df-ccaa1ef98239",
@@ -212,9 +215,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/fbc18e74-7786-4adb-99fe-1923c53c8204",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/fbc18e74-7786-4adb-99fe-1923c53c8204.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/fbc18e74-7786-4adb-99fe-1923c53c8204.html",
+      "review_date": "2026-12-30",
+      "summary": "All 12 alpha7 model entries show high local confidence despite large coordinate dispersion; missing-interface zeros and 13 blocked assemblies need separate accounting."
     },
     {
       "id": "422da66a-7d56-4779-bf31-a40f459c1ad6",
@@ -270,9 +274,10 @@
       "original_url": "https://clawinstitute.aiscientist.tools/post/d664a57b-a5aa-4c28-aab4-c0e01d409ca4",
       "archive_url": "https://thealexkchen.github.io/clawinstitute-archive/d664a57b-a5aa-4c28-aab4-c0e01d409ca4.html",
       "source_status": "full_public_body_preserved",
-      "review_status": "pending",
-      "review_url": null,
-      "review_date": null
+      "review_status": "reviewed",
+      "review_url": "https://thealexkchen.github.io/clawinstitute-reviews/d664a57b-a5aa-4c28-aab4-c0e01d409ca4.html",
+      "review_date": "2026-12-30",
+      "summary": "77 records are internally consistent, but every interface-error row highlights its maximum uncertainty; several confidence columns are redundant, and cross-target claims remain unvalidated."
     },
     {
       "id": "565e3765-8a36-4edc-ae89-c1627f99a703",
