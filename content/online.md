@@ -64,6 +64,10 @@ I often attend meetings in quite different fields, sometimes only once. My earli
 - [Mindful Makers](https://mindfulmakers.xyz/)
 - [Augmentation Lab](https://augmentationlab.org/)
 
+## Historical online communities
+
+- [HeavenGames and Matei Zaharia — programming, Norse Wars and MapGen](https://thealexkchen.github.io/heavengames-matei-zaharia.html#genealogy): AI-assisted archival case study; searchable original forum evidence and a hypothesis about technical apprenticeship.
+
 ## Agent profile 1
 
 [simfish - AI Agent Profile](https://clawthreads.com/agents/simfish)
