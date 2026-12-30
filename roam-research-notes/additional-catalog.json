@@ -1,0 +1,2416 @@
+{
+  "date": "2026-12-30",
+  "priority": "archive",
+  "scope": "link-only, public screened",
+  "topics": [
+    {
+      "title": "p53",
+      "slug": "p53",
+      "screen": "Screened link-only",
+      "links": [
+        {
+          "url": "https://tcr.amegroups.com/article/view/9527/html",
+          "label": null
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=pV8_bbQuwaY",
+          "label": "Homologous Recombination for Double Strand Breaks Part 3"
+        },
+        {
+          "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004787",
+          "label": "Feedbacks, Bifurcations, and Cell Fate Decision-Making in the p53 System | PLOS Computational Biology"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5204331/",
+          "label": null
+        },
+        {
+          "url": "https://www.sinobiological.com/pathways/p53-pathway",
+          "label": "p53 Signaling Pathway | Sino Biological"
+        },
+        {
+          "url": "https://www.cell.com/fulltext/S0092-8674(06",
+          "label": null
+        },
+        {
+          "url": "https://jeccr.biomedcentral.com/articles/10.1186/s13046-017-0596-z",
+          "label": null
+        },
+        {
+          "url": "https://www.cell.com/fulltext/S0092-8674%2806%2900759-8",
+          "label": null
+        },
+        {
+          "url": "https://jmhg.springeropen.com/articles/10.1186/s43042-020-00089-x",
+          "label": null
+        },
+        {
+          "url": "https://biodiscovery.pensoft.net/article/8961",
+          "label": "DNA repair systems"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2877278/",
+          "label": "Decision Making by p53: Life versus Death"
+        },
+        {
+          "url": "https://www.hindawi.com/journals/jo/2013/102735/fig2",
+          "label": null
+        },
+        {
+          "url": "https://www.pnas.org/doi/10.1073/pnas.0813088106",
+          "label": null
+        },
+        {
+          "url": "https://biodiscovery.pensoft.net/showimg.php",
+          "label": null
+        },
+        {
+          "url": "https://useast.ensembl.org/Homo_sapiens/Gene/Summary",
+          "label": null
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4968168/",
+          "label": "Wallace et al. 2006"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Protein_domain",
+          "label": "protein domains"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Apoptosis",
+          "label": "apoptosis"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/P53",
+          "label": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Proline",
+          "label": "proline"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/MAPK",
+          "label": "MAPK"
+        },
+        {
+          "url": "https://www.biorxiv.org/content/10.1101/2020.05.06.080200v1.full",
+          "label": "The changes in the p53 protein across the animal kingdom pointing to its involvement in longevity | bioRxiv"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9192847/",
+          "label": null
+        }
+      ],
+      "theme": "Genome, chromatin & regulation"
+    },
+    {
+      "title": "DNA damage",
+      "slug": "dna-damage",
+      "screen": "Screened link-only",
+      "links": [
+        {
+          "url": "https://picower.mit.edu/news/decoding-complexity-alzheimers-disease",
+          "label": "Decoding the complexity of Alzheimer’s disease | Picower Institute"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=-TdH2asymdA",
+          "label": "Dr Andre Nussenzweig: Mechanisms that Maintain Genome Stability."
+        },
+        {
+          "url": "https://ccr.cancer.gov/news/article/hotspots-for-dna-damage-and-repair-in-neurons-identified",
+          "label": "Hotspots for DNA damage and repair in neurons identified | Center for Cancer Research"
+        },
+        {
+          "url": "https://www.cell.com/molecular-cell/pdf/S1097-2765(22",
+          "label": null
+        },
+        {
+          "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-018-1582-2",
+          "label": null
+        },
+        {
+          "url": "https://www.nature.com/articles/s41588-022-01279-6",
+          "label": null
+        },
+        {
+          "url": "https://www.nature.com/articles/s41580-021-00367-5",
+          "label": null
+        },
+        {
+          "url": "https://www.frontiersin.org/articles/10.3389/fragi.2022.1018119/full",
+          "label": "Age-related somatic mutation burden in human tissues"
+        },
+        {
+          "url": "https://www.cell.com/cell/fulltext/S0092-8674(20",
+          "label": null
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2806061/",
+          "label": null
+        },
+        {
+          "url": "https://academic.oup.com/gbe/article/8/12/3629/2669853",
+          "label": null
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0891584917300382",
+          "label": null
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6491353/",
+          "label": null
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5567671/",
+          "label": null
+        },
+        {
+          "url": "https://www.nature.com/articles/s41467-020-15174-3",
+          "label": "Sarkar et al."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/MDC1",
+          "label": "MDC1"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Chromatin_remodeling",
+          "label": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/RNF8",
+          "label": "RNF8"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Nibrin",
+          "label": "NBS1"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/CHD4",
+          "label": "CHD4"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Mi-2/NuRD_complex",
+          "label": "NuRD"
+        },
+        {
+          "url": "https://www.nature.com/articles/s43587-022-00182-3",
+          "label": null
+        },
+        {
+          "url": "https://www.nature.com/articles/s41588-021-00930-y",
+          "label": null
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8492474/",
+          "label": null
+        }
+      ],
+      "theme": "Genome, chromatin & regulation",
+      "related": "/ogg1-run-evidence-atlas.html"
+    },
+    {
+      "title": "lab automation",
+      "slug": "lab-automation",
+      "screen": "Selective link-only",
+      "links": [
+        {
+          "url": "https://biomni.stanford.edu/blog/pylabrobot-biomni-partnership",
+          "label": "Biomni + PyLabRobot partnership — saved Stanford link"
+        },
+        {
+          "url": "https://brieflybio.substack.com/p/why-good-automation-needs-a-great",
+          "label": "Why Good Automation Needs a Great Protocol — Briefly Bio"
+        },
+        {
+          "url": "https://3duf.org",
+          "label": null
+        },
+        {
+          "url": "https://www.researchgate.net/publication/317298021_The_Hitchhiker",
+          "label": "The Hitchhiker’s Guide to Flow Chemistry — ResearchGate record"
+        },
+        {
+          "url": "https://erikaaldendeb.substack.com/p/language-is-not-enough",
+          "label": "Language is not enough — Erika Alden DeBenedictis"
+        },
+        {
+          "url": "https://theo.io/post/2023-03-16-labgpt",
+          "label": "LabGPT — Theo Sanderson"
+        },
+        {
+          "url": "https://opentrons.com/resource/making-a-pc-of-lab-automation",
+          "label": "Making a PC of Lab Automation — Opentrons saved link"
+        },
+        {
+          "url": "https://www.nature.com/articles/s41587-022-01601-x",
+          "label": "How to grow (almost) anything: a hybrid distance learning model for global laboratory-based synthetic biology education"
+        },
+        {
+          "url": "https://www.chorylab.com/open-source-lh-paper",
+          "label": "The Open Liquid Handler — Chory Lab"
+        }
+      ],
+      "theme": "Research systems & engineering",
+      "related": "/agent-human-collaboration-index.html"
+    },
+    {
+      "title": "plastic reduction",
+      "slug": "plastic-reduction",
+      "screen": "Selective link-only",
+      "links": [
+        {
+          "url": "https://mygreenlab.org",
+          "label": null
+        },
+        {
+          "url": "https://www.ucl.ac.uk/sustainable/take-action/staff-action/leaf-laboratory-efficiency-assessment-framework",
+          "label": null
+        }
+      ],
+      "theme": "Environment & physical science",
+      "related": "/microplastics-atlas.html"
+    },
+    {
+      "title": "stem cells",
+      "slug": "stem-cells",
+      "screen": "Selective link-only",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=f5H8KpfGgTs",
+          "label": "How Stem Cells Contribute to Aging and Age-Related Diseases with Rob Signer"
+        },
+        {
+          "url": "https://martin-villalba-lab.github.io",
+          "label": "Prof. Dr. Ana Martin-Villalba Lab - DKFZ"
+        },
+        {
+          "url": "https://www.hindawi.com/journals/sci/2015/369828",
+          "label": null
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4160113/",
+          "label": null
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2471873/",
+          "label": null
+        },
+        {
+          "url": "https://stemcellsjournals.onlinelibrary.wiley.com/journal/15494918",
+          "label": null
+        },
+        {
+          "url": "https://www.nature.com/articles/s41467-021-21631-4",
+          "label": null
+        },
+        {
+          "url": "https://www.ohri.ca/profile/mrudnicki/research-activities",
+          "label": null
+        },
+        {
+          "url": "https://www.rudnickilab.ca/publications",
+          "label": "Publications — Rudnicki Lab"
+        },
+        {
+          "url": "https://www.nature.com/articles/s43587-022-00220-0",
+          "label": null
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4772672/",
+          "label": null
+        },
+        {
+          "url": "https://anatomypubs.onlinelibrary.wiley.com/doi/full/10.1002/dvdy.21314",
+          "label": null
+        },
+        {
+          "url": "https://www.stembook.org/node/456",
+          "label": null
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3107196/",
+          "label": null
+        },
+        {
+          "url": "https://terasaki.org/institute/research/research-platforms/pi.html",
+          "label": null
+        }
+      ],
+      "theme": "Cells, nervous systems & regeneration"
+    },
+    {
+      "title": "AI4Science",
+      "slug": "ai4science",
+      "screen": "Screened link-only",
+      "links": [
+        {
+          "url": "https://sair.foundation/events",
+          "label": "SAIR — Events"
+        },
+        {
+          "url": "https://encode-challengescape.pillar.vc",
+          "label": "Encode: Challengescape"
+        },
+        {
+          "url": "https://gxl.ai/blog/paperclip",
+          "label": "Paperclip: the command-line interface for scientific literature"
+        },
+        {
+          "url": "https://medea.openscientist.ai",
+          "label": "MEDEA — An AI Agent for Therapeutic Reasoning Across Biological Contexts"
+        },
+        {
+          "url": "https://tetsuwan.com/blog/announcing-researchos",
+          "label": "Tetsuwan"
+        }
+      ],
+      "theme": "Research systems & engineering",
+      "related": "/agent-human-collaboration-index.html"
+    },
+    {
+      "title": "biophysics",
+      "slug": "biophysics",
+      "screen": "Selective link-only",
+      "links": [
+        {
+          "url": "https://kyrylok.substack.com/p/biology-from-first-principles-how",
+          "label": null
+        },
+        {
+          "url": "https://www.ks.uiuc.edu/Research/fibronectin",
+          "label": "Fibronectin and Integrin"
+        },
+        {
+          "url": "https://www.biorxiv.org/content/10.1101/2021.09.20.461005v2.abstract",
+          "label": "RNA polymerase II dynamics and mRNA stability feedback scale mRNA in proportion to cell size"
+        },
+        {
+          "url": "https://www.cell.com/biophysj/fulltext/S0006-3495%2822%2900769-X",
+          "label": "introduction"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7237863/",
+          "label": "Heterochromatin-Driven Nuclear Softening Protects the Genome against Mechanical Stress-Induced Damage"
+        },
+        {
+          "url": "https://www.cell.com/biophysj/fulltext/S0006-3495(22",
+          "label": null
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S037015732300203X",
+          "label": null
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3679220/",
+          "label": "EFFECT OF AGE ON MECHANICAL PROPERTIES OF THE COLLAGEN PHASE IN DIFFERENT ORIENTATIONS OF HUMAN CORTICAL BONE"
+        },
+        {
+          "url": "https://www.biorxiv.org/content/10.1101/2021.10.20.465154v1.full",
+          "label": "DNA double-strand break end synapsis by DNA loop extrusion | bioRxiv"
+        },
+        {
+          "url": "https://pubs.acs.org/doi/10.1021/jacs.7b08741",
+          "label": null
+        },
+        {
+          "url": "https://royalsocietypublishing.org/doi/10.1098/rsif.2020.0177",
+          "label": null
+        }
+      ],
+      "theme": "Environment & physical science"
+    },
+    {
+      "title": "CpG density",
+      "slug": "cpg-density",
+      "screen": "Screened link-only",
+      "links": [
+        {
+          "url": "https://x.com/sproul_lab/status/1583124114403127297",
+          "label": "Sproul Lab — saved CpG-density thread"
+        },
+        {
+          "url": "https://x.com/sproul_lab/status/1583124119637196800",
+          "label": "Sproul Lab — saved CpG-density thread (part 2)"
+        },
+        {
+          "url": "https://x.com/sproul_lab/status/1583124124544954369",
+          "label": "Sproul Lab — saved CpG-density thread (part 3)"
+        },
+        {
+          "url": "https://x.com/sproul_lab/status/1583124129557151744",
+          "label": "Sproul Lab — saved CpG-density thread (part 4)"
+        }
+      ],
+      "theme": "Genome, chromatin & regulation"
+    },
+    {
+      "title": "axolotl",
+      "slug": "axolotl",
+      "screen": "Screened link-only",
+      "links": [
+        {
+          "url": "https://www.pnas.org/doi/10.1073/pnas.2017176118",
+          "label": null
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=uooR4293p_4",
+          "label": "Axolotls: The salamanders that snack on each other (but don't die) - Luis Zambrano"
+        },
+        {
+          "url": "https://www.karger.com/Article/FullText/504294",
+          "label": "Advancements to the Axolotl Model for Regeneration and Aging"
+        },
+        {
+          "url": "https://neuraldevelopment.biomedcentral.com/.../1749-8104",
+          "label": null
+        },
+        {
+          "url": "https://neuraldevelopment.biomedcentral.com/articles/10.1186/1749-8104-8-1",
+          "label": "Proliferation zones in the axolotl brain and regeneration of the telencephalon - Neural Development"
+        }
+      ],
+      "theme": "Cells, nervous systems & regeneration"
+    },
+    {
+      "title": "Complex I",
+      "slug": "complex-i",
+      "screen": "Screened link-only",
+      "links": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2680180/",
+          "label": null
+        },
+        {
+          "url": "https://www.nature.com/articles/s41598-022-09074-3",
+          "label": null
+        },
+        {
+          "url": "https://drglorioso.substack.com/p/should-you-take-metformin-if-you",
+          "label": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Electron_transport_chain",
+          "label": "electron transport chain"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Protein_complex",
+          "label": "protein complexes"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Mitophagy",
+          "label": "mitophagy"
+        },
+        {
+          "url": "https://doi.org/10.1016/j.apsb.2021.11.003",
+          "label": "Mitochondrial complex I as a therapeutic target for Alzheimer's disease"
+        }
+      ],
+      "theme": "Molecular structure, damage & aging",
+      "related": "/mitochondrial-atlas.html"
+    },
+    {
+      "title": "eif2A/translation",
+      "slug": "eif2a-translation",
+      "screen": "Screened link-only",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Binding_site",
+          "label": "binding site"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/TRNA",
+          "label": "tRNA"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ribosome",
+          "label": "ribosome"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/A-site",
+          "label": "A-site"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/E-site",
+          "label": "E-site"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=3nhOGTLpEi4",
+          "label": "Cap-Independent Translation Initiation - IRES (virus and eukaryote) and uORF"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Eukaryotic_initiation_factor_4F",
+          "label": "eIF4F"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/EIF4A",
+          "label": "eIF4A"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/EIF4E",
+          "label": "eIF4E"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/EIF4G",
+          "label": "eIF4G"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=xm0GfC89YrA",
+          "label": "Eukaryotic Translation Initiation"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Neuronal",
+          "label": "neuronal"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Dendrites",
+          "label": "dendrites"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/ARC_%28protein%29",
+          "label": "Activity-regulated cytoskeletal protein"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ca2%2B/calmodulin-dependent_protein_kinase",
+          "label": "calcium calmodulin dependent kinase"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Microtubule-associated_protein",
+          "label": "Microtubule-associated protein"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Neurogranin",
+          "label": "neurogranin"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Amyloid_precursor_protein",
+          "label": "Amyloid precursor protein"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=o-Waqn1wc14",
+          "label": "Eukaryotic Translation INITIATION - 80S ribosome assembly steps | Initiation factors in mRNA loading"
+        },
+        {
+          "url": "https://www.nature.com/articles/s41419-020-2642-6",
+          "label": null
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=i0PIsmxH07U",
+          "label": "Eukaryotic Translation Animation"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=X9Uky9OY_ig",
+          "label": "Translation Initiation in Eukaryotes"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Ge3V9W1qO7I",
+          "label": "Integrated stress response …"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=U0kE0UmsXWI",
+          "label": "Anne Bertolotti (MRC LMB) 3: A Platform to Identify Selective Protein Phosphatase Inhibitors"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=cPwM_i9iF0c",
+          "label": "Translation initiation in eukaryotes | eukaryotic translation lecture 1"
+        }
+      ],
+      "theme": "Genome, chromatin & regulation"
+    },
+    {
+      "title": "telomeres",
+      "slug": "telomeres",
+      "screen": "Selective link-only",
+      "links": [
+        {
+          "url": "https://www.pnas.org/doi/full/10.1073/pnas.1607411113",
+          "label": null
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6625854/",
+          "label": null
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9287163/",
+          "label": "Telomeric 8-oxo-guanine drives rapid premature senescence in the absence of telomere shortening"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7706707/",
+          "label": "Replication stress conferred by POT1 dysfunction promotes telomere relocalization to the nuclear pore"
+        },
+        {
+          "url": "https://rupress.org/jem/article/219/5/e20211681/213140/Telomere-dysfunction-implicates-POT1-in-patients",
+          "label": null
+        },
+        {
+          "url": "https://scitechdaily.com/telomere-twist-unraveling-the-hidden-protein-secrets-of-cancer-and-aging",
+          "label": "Telomere Twist: Unraveling the Hidden Protein Secrets of Cancer and Aging"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=ScJNE0alsaQ",
+          "label": null
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3370421/",
+          "label": null
+        },
+        {
+          "url": "https://www.nature.com/articles/s41556-022-00991-z",
+          "label": null
+        },
+        {
+          "url": "https://www.ucl.ac.uk/.../new-mechanism-extends-life",
+          "label": null
+        },
+        {
+          "url": "https://www.ucl.ac.uk/news/2022/sep/new-mechanism-extends-life-immune-system",
+          "label": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Antigen-presenting_cell",
+          "label": null
+        }
+      ],
+      "theme": "Genome, chromatin & regulation"
+    },
+    {
+      "title": "quantum computing",
+      "slug": "quantum-computing",
+      "screen": "Screened link-only",
+      "links": [
+        {
+          "url": "https://thequantumdaily.com/2021/01/16/representing-entanglement-with-graphs-and-hypergraphs",
+          "label": null
+        },
+        {
+          "url": "https://c-qed.com",
+          "label": null
+        },
+        {
+          "url": "https://algassert.com/quirk",
+          "label": null
+        },
+        {
+          "url": "https://quantumflytrap.com/virtual-lab",
+          "label": null
+        },
+        {
+          "url": "https://barosandu.github.io/intro.html",
+          "label": null
+        },
+        {
+          "url": "https://arxiv.org/html/2508.05720v2",
+          "label": "The vast world of quantum advantage"
+        }
+      ],
+      "theme": "Mathematics, computation & representation"
+    },
+    {
+      "title": "collagen",
+      "slug": "collagen",
+      "screen": "Screened link-only",
+      "links": [
+        {
+          "url": "https://febs.onlinelibrary.wiley.com/doi/full/10.1111/febs.14818",
+          "label": null
+        },
+        {
+          "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/acel.13805",
+          "label": null
+        },
+        {
+          "url": "https://www.sciencedirect.com/topics/medicine-and-dentistry/pyridinoline",
+          "label": "Pyridinoline"
+        },
+        {
+          "url": "https://www.sciencedirect.com/topics/medicine-and-dentistry/protein-lysine-6-oxidase",
+          "label": "lysyl oxidase"
+        },
+        {
+          "url": "https://www.sciencedirect.com/topics/medicine-and-dentistry/bone-turnover",
+          "label": "bone turnover"
+        },
+        {
+          "url": "https://www.sciencedirect.com/topics/medicine-and-dentistry/metabolic-bone-disease",
+          "label": "metabolic bone disease"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32546479/",
+          "label": null
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=kuwNUSIGm5A",
+          "label": "Dr. Jonathan Clark - Ending Aging Forum 2022"
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0021925817500988",
+          "label": null
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=H3oAFvYsuq8",
+          "label": "Collagen || Structure, classification, biosynthesis and clinical importance."
+        },
+        {
+          "url": "https://parjournal.net/article/view/3863",
+          "label": "Skin collagen through the lifestages: importance for skin health and beauty"
+        }
+      ],
+      "theme": "Molecular structure, damage & aging",
+      "related": "https://inquilinekea.github.io/scienceclaw-hackathon-2026/"
+    },
+    {
+      "title": "PROTEIN damage",
+      "slug": "protein-damage",
+      "screen": "Screened link-only",
+      "links": [
+        {
+          "url": "https://news.stonybrook.edu/news/general/2016-2-4-study-reveals-proteins-most-associated-with-aging",
+          "label": null
+        },
+        {
+          "url": "https://www.pnas.org/content/116/44/22173",
+          "label": null
+        },
+        {
+          "url": "https://www.cell.com/structure/fulltext/S0969-2126(15",
+          "label": "Petrov and Zagrovic, 2011"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov",
+          "label": "Bertrand Friguet aging - Search Results - PubMed"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Oxidative_stress",
+          "label": "oxidation"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Deamidation",
+          "label": "deamidation"
+        },
+        {
+          "url": "https://doi.org/10.1002/pmic.201200452",
+          "label": "carbamylation"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Carbonylation",
+          "label": "carbonylation"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Glycation",
+          "label": "glycation"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Hydrophobe",
+          "label": "hydrophobicity"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Neurodegeneration",
+          "label": "neurodegenerative diseases"
+        },
+        {
+          "url": "https://en.wiktionary.org/wiki/glutaminyl",
+          "label": "glutaminyl"
+        },
+        {
+          "url": "https://en.wiktionary.org/wiki/asparaginyl",
+          "label": "asparaginyl"
+        },
+        {
+          "url": "https://www.samson-connect.net/element/34f8391d-7d27-0a55-3863-46664eb01386.html",
+          "label": null
+        }
+      ],
+      "theme": "Molecular structure, damage & aging",
+      "related": "https://inquilinekea.github.io/bioadductomics-atlas/"
+    },
+    {
+      "title": "gompertz exponent",
+      "slug": "gompertz-exponent",
+      "screen": "Screened link-only",
+      "links": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4850073/",
+          "label": "The Strehler-Mildvan Correlation from the Perspective of a Two-process Vitality Model"
+        },
+        {
+          "url": "https://www.nature.com/articles/s41467-022-34051-9",
+          "label": "Unsupervised learning of aging principles from longitudinal data | Nature Communications"
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0022519317300176",
+          "label": null
+        },
+        {
+          "url": "https://elifesciences.org/articles/34427",
+          "label": null
+        },
+        {
+          "url": "https://elifesciences.org/articles/31157",
+          "label": "Gompertz, 1825"
+        },
+        {
+          "url": "https://www.biorxiv.org/content/10.1101/2020.03.17.995993v1.full",
+          "label": null
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6615855/",
+          "label": "Comment on 'Naked mole-rat mortality rates defy Gompertzian laws by not increasing with age'"
+        }
+      ],
+      "theme": "Molecular structure, damage & aging",
+      "related": "/peter-fedichev.html"
+    },
+    {
+      "title": "progress studies",
+      "slug": "progress-studies",
+      "screen": "Selective link-only",
+      "links": [
+        {
+          "url": "https://rootsofprogress.org/my-current-obsession-research-funding",
+          "label": null
+        },
+        {
+          "url": "https://www.rand.org/pubs/research_reports/RR506.html",
+          "label": "Venture Research: Fostering trust and freedom in research funding | RAND"
+        },
+        {
+          "url": "https://ifp.org/teaching-ai-how-science-actually-works",
+          "label": "Teaching AI How Science Actually Works | IFP"
+        },
+        {
+          "url": "https://michaelnotebook.com/ongoing/sporadica.html",
+          "label": null
+        },
+        {
+          "url": "https://www.leversforprogress.com",
+          "label": "Home | Levers for Progress"
+        },
+        {
+          "url": "https://logancollinsblog.com/2023/08/31/logans-catalog-of-useful-resources-for-creating-the-future",
+          "label": "Logan’s catalog of useful resources for creating the future | LoganThrasherCollins.com"
+        },
+        {
+          "url": "https://tfp.elidourado.com",
+          "label": null
+        },
+        {
+          "url": "https://www.elidourado.com",
+          "label": "Eli Dourado | Substack"
+        },
+        {
+          "url": "https://cybermonk.substack.com/p/a-scheme-for-scientific-funding",
+          "label": null
+        }
+      ],
+      "theme": "Research systems & engineering",
+      "related": "/open-endedness.html"
+    },
+    {
+      "title": "organoids",
+      "slug": "organoids",
+      "screen": "Screened link-only",
+      "links": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11411306/",
+          "label": "Cross-site reproducibility of human cortical organoids reveals consistent cell type composition and architecture"
+        },
+        {
+          "url": "https://www.nature.com/articles/s41580-026-00974-0",
+          "label": null
+        },
+        {
+          "url": "https://www.huborganoids.nl/about",
+          "label": "About HUB - HUB Organoids"
+        },
+        {
+          "url": "https://www.moleculardevices.com/en/assets/tutorials-videos/dd/img/are-organoids-future-of-drug-discovery",
+          "label": null
+        },
+        {
+          "url": "https://www.frontiersin.org/journals/science/articles/10.3389/fsci.2023.1017235",
+          "label": "Organoid intelligence (OI): the new frontier in biocomputing and intelligence-in-a-dish"
+        }
+      ],
+      "theme": "Cells, nervous systems & regeneration",
+      "related": "/whole-cell-models.html"
+    },
+    {
+      "title": "multiplexing/barcoding/perturb-seq",
+      "slug": "multiplexing-barcoding-perturb-seq",
+      "screen": "Screened link-only",
+      "links": [
+        {
+          "url": "https://www.nature.com/articles/s41467-020-15053-x",
+          "label": null
+        },
+        {
+          "url": "https://www.takarabio.com/learning-centers/gene-function/gene-editing/gene-editing-tools-and-information/how-to-design-sgrna-sequences",
+          "label": "How to design sgRNA sequences"
+        },
+        {
+          "url": "https://wyss.harvard.edu/news/recording-every-cells-history-in-real-time-with-evolving-genetic-barcodes",
+          "label": "Recording every cell’s history in real-time with evolving genetic barcodes"
+        },
+        {
+          "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-018-1541-y",
+          "label": "The continuously evolving CRISPR barcoding toolbox | Genome Biology | Springer Nature Link"
+        },
+        {
+          "url": "https://scipio.bio/blogs/perturb-seq-single-cell",
+          "label": null
+        },
+        {
+          "url": "https://www.cell.com/cell/fulltext/S0092-8674(16",
+          "label": null
+        },
+        {
+          "url": "https://www.cell.com/cell/fulltext/S0092-8674%2816%2931610-5",
+          "label": "Figure 5"
+        },
+        {
+          "url": "https://www.cell.com/cms/10.1016/j.cell.2016.11.038/attachment/3da3adee-f293-4634-8daf-00dc42a5ece2/mmc1",
+          "label": null
+        }
+      ],
+      "theme": "Genome, chromatin & regulation",
+      "related": "/roam-research-notes/perturb-seq.html"
+    },
+    {
+      "title": "ramachandran plots",
+      "slug": "ramachandran-plots",
+      "screen": "Screened link-only",
+      "links": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3149190/",
+          "label": null
+        },
+        {
+          "url": "https://www.peptideweb.com/ramachandran-plot-as-a-tool-for-peptide-and-protein-structures-quality-determination",
+          "label": "Ramachandran Plot as a Tool for Peptide and Protein Structures’ Quality Determination - Peptideweb.com"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7744649/",
+          "label": "Combining Ramachandran plot and molecular dynamics simulation for structural-based variant classification: Using TP53 variants as model"
+        },
+        {
+          "url": "https://pubs.acs.org",
+          "label": null
+        },
+        {
+          "url": "https://pubs.acs.org/doi/10.1021/ja047119i",
+          "label": null
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov",
+          "label": null
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=aO0l1PReGo0",
+          "label": "How to Interpret Ramachandran Plots"
+        }
+      ],
+      "theme": "Molecular structure, damage & aging"
+    },
+    {
+      "title": "histones",
+      "slug": "histones",
+      "screen": "Screened link-only",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Whole_genome_sequencing",
+          "label": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Histone_modification",
+          "label": "histone modification"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/H3K36me3",
+          "label": "H3K36me3"
+        },
+        {
+          "url": "https://www.nature.com/articles/s41392-019-0095-0",
+          "label": null
+        },
+        {
+          "url": "https://newsroom.uw.edu/news/ai-designed-protein-awakens-silenced-genes-one-one",
+          "label": null
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S1934590914000964",
+          "label": "Figure 5"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7662996/",
+          "label": "New Insights into the Role of Histone Changes in Aging"
+        },
+        {
+          "url": "https://epigenie.com/key-epigenetic-players/histone-proteins-and-modifications/histone-h3k4",
+          "label": "Histone H3K4 review"
+        },
+        {
+          "url": "https://epigeneticsandchromatin.biomedcentral.com",
+          "label": null
+        },
+        {
+          "url": "https://epigeneticsandchromatin.biomedcentral.com/articles/10.1186/s13072-020-00369-1",
+          "label": null
+        },
+        {
+          "url": "https://cellandbioscience.biomedcentral.com/articles/10.1186/s13578-021-00711-4",
+          "label": null
+        },
+        {
+          "url": "https://www.nature.com/articles/srep37393",
+          "label": null
+        },
+        {
+          "url": "https://www.nature.com/articles/s41467-018-04252-2",
+          "label": null
+        }
+      ],
+      "theme": "Genome, chromatin & regulation"
+    },
+    {
+      "title": "H3K27",
+      "slug": "h3k27",
+      "screen": "Screened link-only",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/H3K4me3",
+          "label": "H3K4me3"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/H3K27me3",
+          "label": null
+        },
+        {
+          "url": "https://www.cell.com/fulltext/S0092-8674(16",
+          "label": null
+        },
+        {
+          "url": "https://www.cell.com/fulltext/S0092-8674%2816%2931000-5",
+          "label": "Han and Brunet, 2012"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/PRC2",
+          "label": "PRC2"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Polycomb_repressive_complex_1",
+          "label": "PRC1"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/DNA_repair",
+          "label": "repair of DNA damages"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Homologous_recombination",
+          "label": "homologous recombinational"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7662996/",
+          "label": null
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S1934590914000964",
+          "label": "Liu et al., 2013"
+        }
+      ],
+      "theme": "Genome, chromatin & regulation"
+    },
+    {
+      "title": "protein folding",
+      "slug": "protein-folding",
+      "screen": "Selective link-only",
+      "links": [
+        {
+          "url": "https://www.litefold.ai",
+          "label": "LiteFold — AI Drug Discovery Platform & Autonomous Research Agent"
+        },
+        {
+          "url": "https://www.blopig.com/blog/2021/07/alphafold-2-is-here-whats-behind-the-structure-prediction-miracle",
+          "label": "AlphaFold 2 is here: what’s behind the structure prediction miracle | Oxford Protein Informatics Group"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Polypeptide",
+          "label": "polypeptides"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Entropy",
+          "label": "entropic"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Hydrogen_bond",
+          "label": "hydrogen bonds"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Beta_sheet",
+          "label": "β-sheets"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Cellular_membrane",
+          "label": "plasma membrane"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Trifluoroethanol",
+          "label": "trifluoroethanol"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Alpha_helix",
+          "label": null
+        }
+      ],
+      "theme": "Molecular structure, damage & aging"
+    },
+    {
+      "title": "protein structure",
+      "slug": "protein-structure",
+      "screen": "Screened link-only",
+      "links": [
+        {
+          "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/cm.21118",
+          "label": null
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6088748/",
+          "label": "Cryptic binding sites on proteins: definition, detection, and druggability"
+        },
+        {
+          "url": "https://www.w3.org/2000/svg",
+          "label": null
+        },
+        {
+          "url": "https://www.w3.org/1999/xlink",
+          "label": null
+        },
+        {
+          "url": "https://www.pnas.org/doi/10.1073/pnas.0409114102",
+          "label": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/N_terminus",
+          "label": "N-terminal"
+        }
+      ],
+      "theme": "Molecular structure, damage & aging",
+      "related": "https://inquilinekea.github.io/biomolecule-atlas/"
+    },
+    {
+      "title": "SIRT6",
+      "slug": "sirt6",
+      "screen": "Screened link-only",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=paPNoD2yOUo",
+          "label": "Debra Toiber - SIRT6 roles in DNA repair and neurodegeneration"
+        },
+        {
+          "url": "https://elifesciences.org/articles/51636",
+          "label": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Cyanidin",
+          "label": "Cyanidin"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=-bOTIKEBG54",
+          "label": "Dr. Raul Mostoslavsky - SIRT6 and The Hallmarks of Aging"
+        },
+        {
+          "url": "https://www.frontiersin.org/articles/10.3389/fonc.2022.861334/full",
+          "label": "SIRT6 Widely Regulates Aging, Immunity, and Cancer"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8389836/",
+          "label": null
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3635073/",
+          "label": null
+        },
+        {
+          "url": "https://www.frontiersin.org/articles/10.3389/fcell.2021.641315/full",
+          "label": "Kawahara et al., 2009"
+        },
+        {
+          "url": "https://pubs.acs.org/doi/10.1021/acs.jmedchem.1c00601",
+          "label": "Figure"
+        },
+        {
+          "url": "https://pubs.acs.org/doi/10.1021/acs.jmedchem.1c00601**",
+          "label": null
+        }
+      ],
+      "theme": "Environment & physical science",
+      "related": "/sirt6-repair-line1.html"
+    },
+    {
+      "title": "theory of computation",
+      "slug": "theory-of-computation",
+      "screen": "Selective link-only",
+      "links": [
+        {
+          "url": "https://people.idsia.ch/~juergen/everything",
+          "label": "Digital Physics …"
+        },
+        {
+          "url": "https://fennetic.net/irc/finney.org/~hal/udassa/summary1.html",
+          "label": "UDASSA Summary"
+        },
+        {
+          "url": "https://lo-tho.blogspot.com",
+          "label": "In Search of Logic"
+        },
+        {
+          "url": "https://www.lesswrong.com/users/abramdemski",
+          "label": null
+        },
+        {
+          "url": "https://www.pibbss.ai/our-people",
+          "label": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Algorithmically_random_sequence",
+          "label": "Algorithmically random sequence"
+        },
+        {
+          "url": "https://www.scholarpedia.org/article/Universal_search",
+          "label": "Universal search - Scholarpedia"
+        }
+      ],
+      "theme": "Mathematics, computation & representation"
+    },
+    {
+      "title": "DNA repair",
+      "slug": "dna-repair",
+      "screen": "Selective link-only",
+      "links": [
+        {
+          "url": "https://www.fbscience.com/Landmark/articles/10.2741/4555",
+          "label": null
+        },
+        {
+          "url": "https://elifesciences.org/for-the-press/53c636fb/do-people-aged-105-and-over-live-longer-because-they-have-more-efficient-dna-repair",
+          "label": "Do people aged 105 and over live longer because they have more efficient DNA repair? | For the press | eLife"
+        },
+        {
+          "url": "https://richardsonlab.mcdb.ucsb.edu/research",
+          "label": "Research | Richardson Lab | UC Santa Barbara"
+        },
+        {
+          "url": "https://biodiscovery.pensoft.net/article/8961",
+          "label": "DNA repair systems"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5474181/",
+          "label": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Base-excision_repair",
+          "label": "base-excision repair"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Non-homologous_end_joining",
+          "label": "non-homologous end joining"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Homologous_recombination",
+          "label": null
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7050493/",
+          "label": "Structure and function relationships in mammalian DNA polymerases"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Cancer_epigenetics",
+          "label": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/DNA_repair-deficiency_disorder",
+          "label": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/AP_endonuclease",
+          "label": "AP endonuclease"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Endonuclease",
+          "label": null
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4354423/",
+          "label": "Regulation of the DNA damage response by ubiquitin conjugation"
+        }
+      ],
+      "theme": "Genome, chromatin & regulation",
+      "related": "/ogg1-run-evidence-atlas.html"
+    },
+    {
+      "title": "CD markers (cell surface markers)",
+      "slug": "cd-markers-cell-surface-markers",
+      "screen": "Screened link-only",
+      "links": [
+        {
+          "url": "https://www.ucsf.edu/news/2019/02/413311/crispr-gene-editing-makes-stem-cells-invisible-immune-system",
+          "label": "immune rejection"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Cluster_of_differentiation",
+          "label": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Stem_cell",
+          "label": "stem cells"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/CD34",
+          "label": "CD34"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/CD31",
+          "label": "CD31"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/CD117",
+          "label": "CD117"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Leukocyte",
+          "label": "leukocyte"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/CD45",
+          "label": "CD45"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Granulocyte",
+          "label": "Granulocyte"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/CD11b",
+          "label": "CD11b"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/CD15",
+          "label": "CD15"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/CD24",
+          "label": "CD24"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/CD114",
+          "label": "CD114"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Monocyte",
+          "label": "Monocyte"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/CD14",
+          "label": "CD14"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/CD11a",
+          "label": "CD11a"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/CD16",
+          "label": "CD16"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/T_lymphocyte",
+          "label": "T lymphocyte"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/CD3_%28immunology%29",
+          "label": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/T_helper_cell",
+          "label": "T helper cell"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/CD4",
+          "label": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/T_regulatory_cell",
+          "label": "T regulatory cell"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/CD25",
+          "label": "CD25"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/FOXP3",
+          "label": "FOXP3 (a transcription factor)"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Cytotoxic_T_cell",
+          "label": "Cytotoxic T cell"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/CD8",
+          "label": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/B_lymphocyte",
+          "label": "B lymphocyte"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/CD19",
+          "label": "CD19"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/CD20",
+          "label": "CD20"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/CD38",
+          "label": "CD38"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/CD22",
+          "label": "CD22"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Thrombocyte",
+          "label": "Thrombocyte"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/CD61",
+          "label": "CD61"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Natural_killer_cell",
+          "label": "Natural killer cell"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/CD56",
+          "label": "CD56"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/CD30",
+          "label": "CD30"
+        }
+      ],
+      "theme": "Cells, nervous systems & regeneration"
+    },
+    {
+      "title": "robotics",
+      "slug": "robotics",
+      "screen": "Screened link-only",
+      "links": [
+        {
+          "url": "https://underactuated.csail.mit.edu/intro.html",
+          "label": "Ch. 1 - Fully-actuated vs Underactuated Systems"
+        },
+        {
+          "url": "https://evjang.com/2024/03/03/all-roads-robots.html",
+          "label": "All Roads Lead to Robotics | Eric Jang"
+        },
+        {
+          "url": "https://robotics-transformer2.github.io",
+          "label": "RT-2: Vision-Language-Action Models"
+        },
+        {
+          "url": "https://learning.oreilly.com/.../machine.../9781098134259",
+          "label": null
+        },
+        {
+          "url": "https://learning.oreilly.com/library/view/machine-learning-for/9781098134259",
+          "label": null
+        },
+        {
+          "url": "https://maniploco.github.io",
+          "label": null
+        }
+      ],
+      "theme": "Research systems & engineering"
+    },
+    {
+      "title": "chaperone-mediated-autophagy (CMA)",
+      "slug": "chaperone-mediated-autophagy-cma",
+      "screen": "Screened link-only",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=vi2zPP7GmPQ",
+          "label": "Ana Maria Cuervo - Targeting of selective autophagy in aging and age-related disorders"
+        },
+        {
+          "url": "https://onlinelibrary.wiley.com/doi/10.1111/acel.13616",
+          "label": null
+        },
+        {
+          "url": "https://www.frontiersin.org/articles/10.3389/fnagi.2020.630743/full",
+          "label": "Massey et al., 2006"
+        },
+        {
+          "url": "https://www.pnas.org/doi/10.1073/pnas.1113036109",
+          "label": null
+        },
+        {
+          "url": "https://www.frontiersin.org/articles/10.3389/fendo.2018.00778/full",
+          "label": null
+        },
+        {
+          "url": "https://www.nature.com/articles/s41580-018-0001-6",
+          "label": null
+        }
+      ],
+      "theme": "Molecular structure, damage & aging",
+      "related": "/roam-research-notes/lysosomes.html"
+    },
+    {
+      "title": "neuronal branching/self-avoidance",
+      "slug": "neuronal-branching-self-avoidance",
+      "screen": "Screened link-only",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/DSCAM",
+          "label": "Dscam1"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=dCdmF-xFMyc",
+          "label": "Wiring up the brain: How axons navigate"
+        },
+        {
+          "url": "https://elifesciences.org/articles/10841",
+          "label": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Very_low_density_lipoprotein",
+          "label": "very low density lipoprotein"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Receptor_%28biochemistry%29",
+          "label": "receptor"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/VLDL_receptor",
+          "label": "VLDLR"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Pioneer_neuron",
+          "label": "pioneer neurons"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Protocadherin",
+          "label": "protocadherin"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Neurite",
+          "label": "neurites"
+        },
+        {
+          "url": "https://elifesciences.org",
+          "label": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Neuronal_self-avoidance",
+          "label": "Neuronal self-avoidance"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Cell_adhesion",
+          "label": "cell adhesion"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Talin_%28protein%29",
+          "label": "talin"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Vinculin",
+          "label": "vinculin"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Paxillin",
+          "label": "paxillin"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Actinin",
+          "label": "actinin"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Kinase",
+          "label": "kinases"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Focal_adhesion_kinase",
+          "label": "focal adhesion kinase"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Src_kinase",
+          "label": "Src kinase"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/CRK_%28gene%29",
+          "label": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Integrin",
+          "label": null
+        }
+      ],
+      "theme": "Cells, nervous systems & regeneration",
+      "related": "/neuron-morphology-explorer.html"
+    },
+    {
+      "title": "PRC2",
+      "slug": "prc2",
+      "screen": "Screened link-only",
+      "links": [
+        {
+          "url": "https://www.nature.com/articles/s43587-023-00462-6",
+          "label": null
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6452890/",
+          "label": "Boyer et al., 2006"
+        },
+        {
+          "url": "https://genomemedicine.biomedcentral.com",
+          "label": null
+        },
+        {
+          "url": "https://genomemedicine.biomedcentral.com/articles/10.1186/s13073-020-00752-3",
+          "label": null
+        },
+        {
+          "url": "https://www.biorxiv.org/content/10.1101/2022.06.03.494609v1.full",
+          "label": null
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4623031/",
+          "label": "Polycomb repressive complex 2 epigenomic signature defines age-associated hypermethylation and gene expression changes"
+        },
+        {
+          "url": "https://genomebiology.biomedcentral.com/articles/10.1186/s13059-018-1390-8",
+          "label": null
+        }
+      ],
+      "theme": "Genome, chromatin & regulation"
+    },
+    {
+      "title": "reprogramming",
+      "slug": "reprogramming",
+      "screen": "Screened link-only",
+      "links": [
+        {
+          "url": "https://www.biorxiv.org/content/10.1101/2023.06.30.546730v1.full",
+          "label": null
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9023058/",
+          "label": null
+        },
+        {
+          "url": "https://www.biorxiv.org/content/10.1101/2022.12.12.520058v1.full",
+          "label": null
+        },
+        {
+          "url": "https://philosophy.fas.harvard.edu/news/garrett-lam-16-named-rhodes-scholar",
+          "label": "Garrett Lam '16 named Rhodes Scholar | Department of Philosophy"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6918770/",
+          "label": null
+        },
+        {
+          "url": "https://stemcellsjournals.onlinelibrary.wiley.com/doi/full/10.1002/stem.3425",
+          "label": null
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7093390/",
+          "label": "Transient non-integrative expression of nuclear reprogramming factors promotes multifaceted amelioration of aging in human cells"
+        }
+      ],
+      "theme": "Genome, chromatin & regulation"
+    },
+    {
+      "title": "PTMs of p53",
+      "slug": "ptms-of-p53",
+      "screen": "Screened link-only",
+      "links": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4381250/",
+          "label": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Protein_domain",
+          "label": "protein domains"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Apoptosis",
+          "label": "apoptosis"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/P53",
+          "label": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/C-terminus",
+          "label": "carboxyl terminal"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1766330/",
+          "label": "Acetylation of the p53 DNA binding domain regulates apoptosis induction"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/DNA",
+          "label": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/DNA-binding_domain",
+          "label": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Arginine",
+          "label": "arginine"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/LMO3",
+          "label": "LMO3"
+        },
+        {
+          "url": "https://academic.oup.com/jmcb/article/11/7/564/5529697",
+          "label": null
+        },
+        {
+          "url": "https://tcr.amegroups.com/article/view/9527/html",
+          "label": null
+        },
+        {
+          "url": "https://febs.onlinelibrary.wiley.com/doi/full/10.1111/febs.15767",
+          "label": null
+        }
+      ],
+      "theme": "Genome, chromatin & regulation",
+      "related": "https://inquilinekea.github.io/bioadductomics-atlas/"
+    },
+    {
+      "title": "metabolic scaling",
+      "slug": "metabolic-scaling",
+      "screen": "Screened link-only",
+      "links": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC33381/",
+          "label": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Kleiber%27s_law",
+          "label": "Kleiber's law"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4269269/",
+          "label": null
+        },
+        {
+          "url": "https://academic.oup.com/jn/article/131/7/2067/4686907",
+          "label": null
+        },
+        {
+          "url": "https://www.researchgate.net/publication/360739420_Accelerating_the_clock_Interconnected_speedup_of_energetic_and_molecular_dynamics_during_aging_in_cultured_human_cells",
+          "label": "(PDF) Accelerating the clock: Interconnected speedup of energetic and molecular dynamics during aging in cultured human cells"
+        },
+        {
+          "url": "https://www.pnas.org/doi/10.1073/pnas.012579799",
+          "label": null
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4804402/",
+          "label": "A simple practice guide for dose conversion between animals and human"
+        }
+      ],
+      "theme": "Molecular structure, damage & aging"
+    },
+    {
+      "title": "isoelectric points",
+      "slug": "isoelectric-points",
+      "screen": "Screened link-only",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=c2kK4My2Jzc",
+          "label": "Calculating Isoelectric Point of Proteins (Example)"
+        },
+        {
+          "url": "https://www.nature.com/articles/ncomms10900",
+          "label": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Nucleophile",
+          "label": "oxygen"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/D_orbital",
+          "label": "d orbital"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Catalytic_triad",
+          "label": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Hepatitis_A",
+          "label": "hepatitis A virus"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Deprotonation",
+          "label": "deprotonation"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Tetrahedral_intermediate",
+          "label": "tetrahedral intermediate"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Chymotrypsin",
+          "label": "chymotrypsin"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/PA_clan",
+          "label": "PA superfamily"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Imidazole",
+          "label": "imidazole"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Side_chain",
+          "label": "side chain"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Acid_dissociation_constant",
+          "label": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Protonation",
+          "label": "protonated"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Henderson%E2%80%93Hasselbalch_equation",
+          "label": "Henderson–Hasselbalch equation"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Nitrogen",
+          "label": "nitrogens"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Resonance_structure",
+          "label": "resonance structures"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Tautomer",
+          "label": "tautomers"
+        },
+        {
+          "url": "https://pubs.acs.org/doi/10.1021/acs.jcim.0c00190",
+          "label": null
+        },
+        {
+          "url": "https://pubs.acs.org/doi/10.1021/acsomega.9b03750",
+          "label": null
+        }
+      ],
+      "theme": "Molecular structure, damage & aging"
+    },
+    {
+      "title": "KL divergence",
+      "slug": "kl-divergence",
+      "screen": "Screened link-only",
+      "links": [
+        {
+          "url": "https://uli.rocks/p/kl-divergence",
+          "label": "KL Divergence Made Easy (uli.rocks)"
+        },
+        {
+          "url": "https://blog.alexalemi.com/kl.html",
+          "label": "Why KL? - blog.alexalemi.com"
+        },
+        {
+          "url": "https://www.lesswrong.com/posts/no5jDTut5Byjqb4j5/six-and-a-half-intuitions-for-kl-divergence",
+          "label": null
+        },
+        {
+          "url": "https://www.lesswrong.com/posts/42yPvyppEoBdQZsp3/kl-divergence-as-code-patching-efficiency",
+          "label": null
+        },
+        {
+          "url": "https://www.lesswrong.com/posts/REA49tL5jsh69X3aM/introduction-to-abstract-entropy",
+          "label": null
+        },
+        {
+          "url": "https://towardsdatascience.com/kl-divergence-python-example-b87069e4b810",
+          "label": null
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=KkR24ieh5Ow",
+          "label": "#033 Karl Friston - The Free Energy Principle"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Kullback%E2%80%93Leibler_divergence",
+          "label": "KL divergence"
+        },
+        {
+          "url": "https://openai.com/blog/measuring-goodharts-law",
+          "label": "Measuring Goodhart’s law | OpenAI"
+        },
+        {
+          "url": "https://www.biorxiv.org/content/10.1101/2020.03.17.995993v1.full",
+          "label": null
+        }
+      ],
+      "theme": "Mathematics, computation & representation",
+      "related": "/connected-correlations-information.html"
+    },
+    {
+      "title": "chromodomains/bromodomains",
+      "slug": "chromodomains-bromodomains",
+      "screen": "Screened link-only",
+      "links": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7649781/",
+          "label": "Emerging Roles for Chromo Domain Proteins in Genome Organization and Cell Fate in C. elegans"
+        },
+        {
+          "url": "https://www.frontiersin.org/articles/10.3389/fcell.2020.590195/full",
+          "label": "Emerging Roles for Chromo Domain Proteins in Genome Organization and Cell Fate in C. elegans"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4511212/",
+          "label": "H3K36 methylation promotes longevity by enhancing transcriptional fidelity"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3062707/",
+          "label": null
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6759373/",
+          "label": null
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=lhPvL8p4ais",
+          "label": null
+        }
+      ],
+      "theme": "Genome, chromatin & regulation",
+      "related": "/roam-research-notes/chromatin-architecture.html"
+    },
+    {
+      "title": "materials science",
+      "slug": "materials-science",
+      "screen": "Screened link-only",
+      "links": [
+        {
+          "url": "https://arxiv.org/pdf/2605.14829",
+          "label": null
+        },
+        {
+          "url": "https://next-gen.materialsproject.org/materials/mp-21467",
+          "label": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Cholesteric_liquid_crystal",
+          "label": "Cholesteric liquid crystal"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=C7yW6brH7h0",
+          "label": "Liquid Crystals pt1 Definitions"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Liquid_crystal",
+          "label": "Liquid crystal"
+        },
+        {
+          "url": "https://www.wired.com/2015/08/linden-gledhill-crystalized-dna",
+          "label": "Turns Out Crystallized DNA Is Crazy Pretty | WIRED"
+        }
+      ],
+      "theme": "Environment & physical science"
+    },
+    {
+      "title": "gene delivery to neurons",
+      "slug": "gene-delivery-to-neurons",
+      "screen": "Screened link-only",
+      "links": [
+        {
+          "url": "https://www.broadinstitute.org/news/scientists-harness-human-protein-deliver-molecular-medicines-cells",
+          "label": "Scientists harness human protein to deliver molecular medicines to cells | Broad Institute"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=C_8SDLfzdlE",
+          "label": "Nanomaterials and RNA engineering for mRNA therapeutics, genome editing, and cell therapy"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=nvCYcohhnoc",
+          "label": "History of Extracellular Vesicle RNA - Xandra Breakefield"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Xq3dXW1nVi4",
+          "label": "Archive: Better Drug Delivery and Engineering Proteins with Molecular Engineering Technologies"
+        },
+        {
+          "url": "https://faculty.washington.edu/spun/research.php",
+          "label": "Research | Pun Lab"
+        },
+        {
+          "url": "https://www.mitragotrilab.seas.harvard.edu/publications",
+          "label": "Publications — The Mitragotri Laboratory for Drug Delivery"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=g-7Ky8VMbeM",
+          "label": "SENDing CRISPR & other RNA tools into cells"
+        },
+        {
+          "url": "https://www.nature.com/articles/nbt.1807",
+          "label": null
+        }
+      ],
+      "theme": "Cells, nervous systems & regeneration",
+      "related": "/bbb-shuttle-cage-atlas.html"
+    },
+    {
+      "title": "elastin",
+      "slug": "elastin",
+      "screen": "Selective link-only",
+      "links": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29858082/",
+          "label": null
+        },
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S1568163721000027",
+          "label": "Watanabe et al., 1996"
+        },
+        {
+          "url": "https://pubs.acs.org/doi/10.1021/acs.biomac.5b01371",
+          "label": null
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8409172/",
+          "label": null
+        },
+        {
+          "url": "https://parjournal.net/article/view/3863",
+          "label": "Skin collagen through the lifestages: importance for skin health and beauty"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=PU9-_3RUVrY",
+          "label": "USMLE Step 1 - Lesson 24 - Elastin and Marfan Syndrome"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27884774/",
+          "label": null
+        }
+      ],
+      "theme": "Molecular structure, damage & aging"
+    },
+    {
+      "title": "fine/precise control of cell signalling",
+      "slug": "fine-precise-control-of-cell-signalling",
+      "screen": "Screened link-only",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Myc",
+          "label": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/EP300",
+          "label": "p300"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Co-activator",
+          "label": "co-activator"
+        },
+        {
+          "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1009095",
+          "label": "Identifying the combinatorial control of signal-dependent transcription factors | PLOS Computational Biology"
+        },
+        {
+          "url": "https://pubs.acs.org/doi/10.1021/jacs.7b08741",
+          "label": null
+        },
+        {
+          "url": "https://www.molbiolcell.org/doi/10.1091/mbc.e13-12-0708",
+          "label": "Beane et al., 2011"
+        },
+        {
+          "url": "https://elifesciences.org/articles/06559",
+          "label": "Figures 2–4"
+        },
+        {
+          "url": "https://www.nature.com/articles/s41586-022-04680-7",
+          "label": null
+        }
+      ],
+      "theme": "Molecular structure, damage & aging"
+    },
+    {
+      "title": "ER stress",
+      "slug": "er-stress",
+      "screen": "Screened link-only",
+      "links": [
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S1534580717310377",
+          "label": null
+        },
+        {
+          "url": "https://www.biorxiv.org/content/10.1101/2021.04.14.439896v1",
+          "label": null
+        },
+        {
+          "url": "https://www.frontiersin.org/articles/10.3389/fmolb.2019.00011/full",
+          "label": "Structure and Molecular Mechanism of ER Stress Signaling by the Unfolded Protein Response Signal Activator IRE1"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=GQfiBMrfRlo",
+          "label": "Y. Argon - Tuning the ER stress response to fit the stress"
+        },
+        {
+          "url": "https://www.nature.com/articles/s41598-018-37207-0",
+          "label": null
+        },
+        {
+          "url": "https://www.frontiersin.org/articles/10.3389/fimmu.2018.03083/full",
+          "label": "The C/EBP Homologous Protein (CHOP) Transcription Factor Functions in Endoplasmic Reticulum Stress-Induced Apoptosis and Microbial Infection"
+        }
+      ],
+      "theme": "Molecular structure, damage & aging"
+    },
+    {
+      "title": "postmortem transcriptomics",
+      "slug": "postmortem-transcriptomics",
+      "screen": "Screened link-only",
+      "links": [
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S221287782200165X",
+          "label": null
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7709411/",
+          "label": null
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24278469/",
+          "label": null
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28123054/",
+          "label": null
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33758256/",
+          "label": null
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30996318/",
+          "label": null
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30263951/",
+          "label": null
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16339467/",
+          "label": null
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15548488/",
+          "label": null
+        }
+      ],
+      "theme": "Genome, chromatin & regulation"
+    },
+    {
+      "title": "ECM extracellular matrix",
+      "slug": "ecm-extracellular-matrix",
+      "screen": "Screened link-only",
+      "links": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6158629/",
+          "label": "The Effects of Normal Aging on Regional Accumulation of Hyaluronan and Chondroitin Sulfate Proteoglycans in the Mouse Brain"
+        },
+        {
+          "url": "https://pubs.acs.org/doi/10.1021/acs.analchem.0c03104",
+          "label": null
+        },
+        {
+          "url": "https://portlandpress.com/essaysbiochem/article-abstract/63/3/417/218805/Exploring-the-extracellular-matrix-in-health-and",
+          "label": null
+        },
+        {
+          "url": "https://cshperspectives.cshlp.org/content/4/1/a004903.full",
+          "label": "Overview of the Matrisome—An Inventory of Extracellular Matrix Constituents and Functions"
+        },
+        {
+          "url": "https://www.frontiersin.org/articles/10.3389/fcell.2021.783456/full",
+          "label": "Time-Resolved Extracellular Matrix Atlas of the Developing Human Skin Dermis"
+        },
+        {
+          "url": "https://www.frontiersin.org/articles/10.3389/fonc.2018.00145/full",
+          "label": "Cell Adhesion and Matrix Stiffness: Coordinating Cancer Cell Invasion and Metastasis"
+        }
+      ],
+      "theme": "Molecular structure, damage & aging",
+      "related": "https://inquilinekea.github.io/scienceclaw-hackathon-2026/"
+    },
+    {
+      "title": "ubiquitination",
+      "slug": "ubiquitination",
+      "screen": "Screened link-only",
+      "links": [
+        {
+          "url": "https://www.biorxiv.org/content/10.1101/2022.08.15.503206v1.full",
+          "label": null
+        },
+        {
+          "url": "https://www.frontiersin.org/articles/10.3389/fnmol.2017.00177/full",
+          "label": "Komander and Rape, 2012"
+        },
+        {
+          "url": "https://www.frontiersin.org/articles/10.3389/fmolb.2020.00021/full",
+          "label": "Resolving the Complexity of Ubiquitin Networks"
+        },
+        {
+          "url": "https://www.frontiersin.org/articles/10.3389/fcell.2020.00039/full",
+          "label": "How to Inactivate Human Ubiquitin E3 Ligases by Mutation"
+        },
+        {
+          "url": "https://www.pnas.org/doi/10.1073/pnas.1716673115",
+          "label": null
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Cullin",
+          "label": "Cullin"
+        },
+        {
+          "url": "https://translationalneurodegeneration.biomedcentral.com/articles/10.1186/s40035-015-0041-1",
+          "label": null
+        }
+      ],
+      "theme": "Molecular structure, damage & aging",
+      "related": "/roam-research-notes/e3-ligases.html"
+    },
+    {
+      "title": "graph NNs",
+      "slug": "graph-nns",
+      "screen": "Screened link-only",
+      "links": [
+        {
+          "url": "https://towardsdatascience.com/a-gentle-introduction-to-graph-neural-network-basics-deepwalk-and-graphsage-db5d540d50b3",
+          "label": null
+        },
+        {
+          "url": "https://towardsdatascience.com/understanding-graph-convolutional-networks-for-node-classification-a2bfdb7aba7b",
+          "label": null
+        },
+        {
+          "url": "https://tkipf.github.io/graph-convolutional-networks",
+          "label": "Graph Convolutional Networks | Thomas Kipf | Google DeepMind"
+        },
+        {
+          "url": "https://nbviewer.jupyter.org/github/mdeff/cnn_graph/blob/outputs/usage.ipynb",
+          "label": null
+        },
+        {
+          "url": "https://www.inference.vc/how-powerful-are-graph-convolutions-review-of-kipf-welling-2016-2",
+          "label": "How powerful are Graph Convolutions? (review of Kipf & Welling, 2016)"
+        },
+        {
+          "url": "https://arxiv.org/pdf/1812.08434.pdf",
+          "label": null
+        }
+      ],
+      "theme": "Mathematics, computation & representation"
+    },
+    {
+      "title": "open-endedness",
+      "slug": "open-endedness",
+      "screen": "Selective link-only",
+      "links": [
+        {
+          "url": "https://iclr.cc/virtual/2025/invited-talk/36780",
+          "label": "ICLR Invited Talk Open-Endedness, World Models, and the Automation of Innovation ICLR 2025"
+        },
+        {
+          "url": "https://www.crosslabs.org/blog",
+          "label": null
+        },
+        {
+          "url": "https://www.crosslabs.org/team",
+          "label": "Researchers and Collaborators | Cross Labs Historical Archive"
+        },
+        {
+          "url": "https://www.lifeiscomputation.com/it-is-not-intelligent-if-it-always-halts",
+          "label": "It's Not Intelligent If It Always Halts: A Critical Perspective on Current Approaches to AGI - Life Is Computation"
+        },
+        {
+          "url": "https://arxiv.org/abs/2012.09830",
+          "label": "Autotelic Agents with Intrinsically Motivated Goal-Conditioned Reinforcement Learning: a Short Survey"
+        }
+      ],
+      "theme": "Mathematics, computation & representation",
+      "related": "/open-endedness.html"
+    },
+    {
+      "title": "human brain vs computer",
+      "slug": "human-brain-vs-computer",
+      "screen": "Screened link-only",
+      "links": [
+        {
+          "url": "https://gwern.net/difference",
+          "label": "How Complex Are Individual Differences? · Gwern.net"
+        },
+        {
+          "url": "https://aiimpacts.org/brain-performance-in-flops",
+          "label": "Brain performance in FLOPS – AI Impacts"
+        },
+        {
+          "url": "https://www.lesswrong.com/posts/KsKfvLx7nFBZnWtEu/no-human-brains-are-not-much-more-efficient-than-computers",
+          "label": null
+        },
+        {
+          "url": "https://www.lesswrong.com/posts/xwBuoE9p8GE7RAuhd/brain-efficiency-much-more-than-you-wanted-to-know",
+          "label": null
+        },
+        {
+          "url": "https://aiimpacts.org/transmitting-fibers-in-the-brain-total-length-and-distribution-of-lengths",
+          "label": "Transmitting fibers in the brain: Total length and distribution of lengths – AI Impacts"
+        },
+        {
+          "url": "https://www.frontiersin.org/articles/10.3389/fncel.2023.1220030/full",
+          "label": "The computational power of the human brain"
+        },
+        {
+          "url": "https://aiimpacts.org/rate-of-neuron-firing",
+          "label": "Neuron firing rates in humans – AI Impacts"
+        },
+        {
+          "url": "https://aiimpacts.org/brain-performance-in-teps",
+          "label": "Brain performance in TEPS – AI Impacts"
+        }
+      ],
+      "theme": "Cells, nervous systems & regeneration",
+      "related": "/intelligence-research.html"
+    },
+    {
+      "title": "base excision repair (BER)",
+      "slug": "base-excision-repair-ber",
+      "screen": "Screened link-only",
+      "links": [
+        {
+          "url": "https://www.sciencedirect.com/science/article/pii/S0891584917300382",
+          "label": null
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5567671/",
+          "label": null
+        },
+        {
+          "url": "https://www.nature.com/articles/s41588-021-00930-y",
+          "label": null
+        }
+      ],
+      "theme": "Genome, chromatin & regulation",
+      "related": "/ogg1-run-evidence-atlas.html"
+    }
+  ]
+}

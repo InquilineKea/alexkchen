@@ -13,8 +13,6 @@
 
 ## Front shelf
 
-- [Roam research notes — older scientific reading collections](https://thealexkchen.github.io/roam-research-notes.html): Saved references and short original-note fragments across 28 topics, separate from audited atlases.
-- [Science YouTube channels](https://thealexkchen.github.io/science-youtube-channels.html): Collected channels and lectures, featuring the recovered May 12, 2022 favorites tweet.
 
 - [Original Notion notes](https://thealexkchen.github.io/notion-notes.html): The original public notes, including the six previously Notion-only core notes, and the existing note archive.
 
@@ -173,3 +171,8 @@
 
 - [HeavenGames intellectual afterlife](https://thealexkchen.github.io/heavengames-matei-zaharia.html): Archival intellectual genealogy and other forum contributors.
 - [Open-ended video games (exploratory notebook)](https://thealexkchen.github.io/open-ended-video-games.html): Lower-priority history of scenario design and artificial evolution.
+
+## Earlier reading archives (lower priority)
+
+- [Roam research notes](https://thealexkchen.github.io/roam-research-notes.html): Older saved-source collections; 28 earlier notes, with 50 additional link-only topics. Archival reference material, not original projects or research atlases.
+- [Science YouTube channels](https://thealexkchen.github.io/science-youtube-channels.html): Historical channel and lecture bookmarks, including the recovered 2022 favorites tweet.
