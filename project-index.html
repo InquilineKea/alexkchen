@@ -11,6 +11,7 @@ a:hover{color:#953a0b}
 :focus-visible{outline:3px solid #c15a22;outline-offset:3px}
 [hidden]{display:none!important}
 .frame{width:min(90%,1240px);margin-inline:auto}
+.mast .lede a{color:#9adfe2}
 .mast{background:radial-gradient(ellipse at 80% 125%,#11485b,transparent 56%),linear-gradient(110deg,#080e23,#11223f);color:#fffaf1;overflow:hidden}
 .site-nav,.signature,.tools,#layout,#layout button,.links,.statusline{display:flex;align-items:center}
 .site-nav{gap:clamp(20px,2.6vw,44px);height:69px;border-bottom:1px solid #ffffff29;position:relative;z-index:2}
@@ -207,12 +208,12 @@ h4{font-size:1.38rem}
       <a href="#neural">Brain &amp; cells</a>
       <a href="#systems">Math &amp; systems</a>
       <a href="#atlases">Atlases &amp; notebooks</a>
-      <a href="#group-microplastics-evidence">Microplastics evidence</a>
       <a href="#antigravity">Antigravity experiments</a>
       <a href="#hackathons">Hackathons</a>
       <a href="#more">Games</a>
     </nav>
     <select id="jump-picker" aria-label="Jump to section"><option value="">Jump to section</option></select>
+    <a href="research-reviews.html#microplastics" class="trails">Microplastics evidence →</a>
     <a href="research-workflows.html" class="trails">Research workflows →</a>
   </aside>
   <div class="sections">
@@ -245,6 +246,7 @@ h4{font-size:1.38rem}
 <a id="to-filters" href="#filters" hidden>↑ Filters</a>
 <footer class="foot"><p>Featured projects reflect build history and editorial choices. Inclusion does not establish scientific validity. Check each project’s evidence before interpreting model results. No personal genome data appears here.</p><p><a href="guided-experiments.html">Research Fieldbook</a> · <a href="research-connections.html">See how the projects connect</a> · <a href="research-connections.html#research-notebooks">Notebooks</a> · <a href="research-evidence.html">Compare the evidence</a> · <a href="visualizations.html">Visualizations by other people</a> · <a href="project-index.json">This list as data</a> · <a href="./#machine">Machine room</a></p><details><summary>Exploratory AI-generated archive (not vetted)</summary><p><a href="scientific-reasoning-atlas.html">Scientific Reasoning Atlas</a> · entirely AI-generated; not reviewed by Alex K. Chen.</p></details></footer>
 </main>
+<script id="moved-links" type="application/json">{"group-aging-dynamics":"#project-biologicalresilienceobservatory","group-chemistry-and-surroundings":"research-reviews.html#chemistry","group-dopamine-chemistry":"#project-dopamine-redox-chemistry","group-hackathon-builds":"#hackathons","group-living-collagen":"#project-scienceclaw-hackathon-2026","group-microplastics-evidence":"research-reviews.html#microplastics","group-molecular-architecture":"research-reviews.html#chemistry","group-twisted-lattices":"#project-kagome-bands","page-chemical-bias-atlas":"research-reviews.html#chemistry","page-collective-physics":"research-reviews.html#discovery","page-dendrite-spine-atlas":"research-reviews.html#cognition","page-exotic-chemistry":"research-reviews.html#chemistry","page-mitochondrial-atlas":"research-reviews.html#mitochondria","page-mitochondrial-complexity":"research-reviews.html#mitochondria","page-mitochondrial-molecular-map":"research-reviews.html#mitochondria","page-mnp-atlas":"research-reviews.html#microplastics","page-mnp-microscopy-gallery":"research-reviews.html#microplastics","page-mnp-physiological-function":"research-reviews.html#microplastics","page-mnp-quality":"research-reviews.html#microplastics","page-mnp-validation-lab":"research-reviews.html#microplastics","page-open-endedness":"research-reviews.html#discovery","page-spiroligomers":"research-reviews.html#chemistry","project-ev-atlas":"research-reviews.html#evs","project-genes-encoding-brain-proteins":"research-reviews.html#cognition"}</script>
 <script>
 (() => {
   const $ = s => document.querySelector(s), all = s => [...document.querySelectorAll(s)];
@@ -322,9 +324,11 @@ h4{font-size:1.38rem}
     if(sync)save(false);
     highlight();
   }
+  const moved = JSON.parse($('#moved-links').textContent);
   function reveal(){
-    let el;
-    try{ el=document.getElementById(decodeURIComponent(location.hash.slice(1))) }catch{}
+    let el, id='';
+    try{ id=decodeURIComponent(location.hash.slice(1)); el=document.getElementById(id) }catch{}
+    if(!el && Object.hasOwn(moved,id)){ location.replace(moved[id]); return }
     if(!el)return;
     if(el.closest('[hidden]') && list.contains(el)){
       for(const c of Object.values(controls)) c.value='';
