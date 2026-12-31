@@ -703,11 +703,19 @@
     },
     {
       "key": "scienceclaw-hackathon-2026",
-      "title": "Collagen ScienceClaw",
+      "title": "Architected Flexible Networks & Collagen Mechanics — ScienceClaw",
       "url": "https://inquilinekea.github.io/scienceclaw-hackathon-2026/",
       "code": "https://github.com/InquilineKea/scienceclaw-hackathon-2026",
-      "description": "ScienceClaw hackathon research connecting collagen crosslink chemistry and hydroxyproline simulations to fibril architecture, network mechanics, cell hypotheses and experimental validation.",
+      "description": "Engineering study of architecture-dependent load transfer, damage and recovery in flexible networks, with collagen as a separate experimental and molecular validation target.",
       "extraLinks": [
+        {
+          "label": "Saved mechanical results studio",
+          "url": "https://inquilinekea.github.io/scienceclaw-hackathon-2026/mechanical-results-studio.html"
+        },
+        {
+          "label": "Engineering research report",
+          "url": "https://inquilinekea.github.io/scienceclaw-hackathon-2026/research-run-evidence.html"
+        },
         {
           "label": "Research pathway",
           "url": "https://inquilinekea.github.io/scienceclaw-hackathon-2026/research-pathway.html"
@@ -755,7 +763,7 @@
       "status": "Page reachable",
       "lastPush": "2026-11-01",
       "showcaseTier": "selected",
-      "summary": "Earlier responsive implementation of the Fracture Atlas, a component of Collagen ScienceClaw.",
+      "summary": "Earlier responsive implementation of the Fracture Atlas, a component of Architected Flexible Networks & Collagen Mechanics — ScienceClaw.",
       "effort": {
         "commits": 2,
         "days": 2,
