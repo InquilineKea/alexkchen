@@ -36,3 +36,7 @@
 
 **🤖 Unverified Claude visual sketch — [Twisted Kagome Moiré Bands sketch](https://claude.ai/artifact/7p7v4DmRRdQBzQqwxQBfxV)** — exploratory Claude-generated JS sketch (not verified condensed-matter physics).
 
+
+## Cockatoo Atlas
+
+**[The Cockatoo Atlas](https://inquilinekea.github.io/alexkchen/cockatoo-atlas.html)** — a living research atlas on cockatoo evolution, convergent and parallel evolution, tool manufacture, animal cognition, social learning, ecology, species comparisons and conservation. Its motivating thesis connects the perspectives of Romeo Stevens and Michael Nielsen with the scientific literature on cockatoo evolution.
