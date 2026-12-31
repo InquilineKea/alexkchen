@@ -4,7 +4,7 @@
   "sourceCounts": {
     "atlasDirectory": 100,
     "projectIndex": 48,
-    "illustratedPages": 7,
+    "illustratedPages": 8,
     "recentExplainers": 7
   },
   "records": [
@@ -1586,6 +1586,17 @@
       "desc": "Public source-linked explainer; individual review not yet established.",
       "catalogs": [
         "Recent research-paper explainers"
+      ],
+      "evidence": ""
+    },
+    {
+      "group": "Neuroscience and cognition",
+      "kind": "Interactive",
+      "url": "https://thealexkchen.github.io/neural-mechanisms-explorer.html",
+      "title": "Neural Mechanisms Explorer",
+      "desc": "Teaching model; individual review not yet established.",
+      "catalogs": [
+        "Project index illustrated pages"
       ],
       "evidence": ""
     }

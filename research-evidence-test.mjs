@@ -1,7 +1,9 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 const file=n=>readFileSync(new URL(n,import.meta.url),'utf8');
-const html=file('research-evidence.html'), evidence=JSON.parse(file('research-evidence.json')),graph=JSON.parse(file('research-evidence-bridges.json')), projects=JSON.parse(file('project-index.json'));
+const html=file('scientific-reasoning-atlas.html'), evidence=JSON.parse(file('research-evidence.json')),graph=JSON.parse(file('research-evidence-bridges.json'));
+// The bridge buttons open research-connections.html?from=<key>&to=<key>, so the keys have to exist there.
+const projects=JSON.parse(file('research-connections.html').match(/<script id="project-data" type="application\/json">([\s\S]*?)<\/script>/)[1]);
 const embedded=id=>JSON.parse(html.match(new RegExp('<script id="'+id+'" type="application/json">([\\s\\S]*?)</script>'))[1]);
 assert.deepEqual(embedded('bridge-data'),graph);
 assert.deepEqual(embedded('evidence-data'),evidence);
@@ -14,7 +16,7 @@ for(const b of graph.bridges){
  assert.ok(b.transfer&&b.falsify&&b.boundary&&b.math&&graph.lenses[b.lens]);
  for(const side of ['a','b']){
   const item=evidence.find(x=>x.id===b[side]);assert.ok(item);
-  assert.ok(projects.projects.some(p=>p.key===graph.keys[item.id]));
+  assert.ok(projects[graph.keys[item.id]],graph.keys[item.id]);
   assert.ok((b[side+'Endpoint']||0)<=(item.secondary||[]).length);
   assert.ok(item.source.startsWith('https://'));
  }
@@ -34,7 +36,7 @@ function mockEntry(query){
  }
  ids['evidence-data'].textContent=JSON.stringify(evidence);
  ids['bridge-data'].textContent=JSON.stringify(graph);
- const location={href:'https://thealexkchen.github.io/research-evidence.html'+query,
+ const location={href:'https://thealexkchen.github.io/scientific-reasoning-atlas.html'+query,
   get search(){return new URL(this.href).search},get pathname(){return new URL(this.href).pathname},get hash(){return new URL(this.href).hash}};
  const initial=location.href;
  const caseButtons=evidence.map(x=>({dataset:{case:x.id},setAttribute(){}}));
