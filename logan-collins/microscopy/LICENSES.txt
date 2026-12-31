@@ -1,0 +1,5 @@
+Experimental and theoretical figure excerpts: Logan Thrasher Collins, A First Step for Expansion X-Ray Microscopy, arXiv:2601.13370v1, https://arxiv.org/abs/2601.13370, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/. Figures rendered from PDF; 2A–D isolated by cropping; JPEG encoding. No changes to depicted data.
+
+Comparative figures: Logan Thrasher Collins, Todd Huffman, Randal Koene, Comparative prospects of imaging methods for whole-brain mammalian connectomics, arXiv:2405.10488v4 (2025), https://arxiv.org/abs/2405.10488v4, CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/. Figure assets are distributed under that same license. Isolated from source PDF and JPEG-encoded; no annotation or data changes. Figure 1 includes data images by Shapson-Coe et al. and Tavakoli et al. as depicted in Collins et al.; consult original data sources for separate reuse conditions.
+
+Author-hosted images are linked directly, not republished in this repository. The reference gallery cites the studies as credited in Collins’s public original neuroengineering timeline. No additional rights are asserted.
