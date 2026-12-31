@@ -703,7 +703,7 @@
     },
     {
       "key": "scienceclaw-hackathon-2026",
-      "title": "ScienceClaw collagen research",
+      "title": "ScienceClaw Fracture Atlas (hackathon mini-project)",
       "url": "https://inquilinekea.github.io/scienceclaw-hackathon-2026/",
       "code": "https://github.com/InquilineKea/scienceclaw-hackathon-2026",
       "description": "A multiscale model of oxidative collagen crosslinks, connecting molecular chemistry to network, cell and tissue mechanics.",
@@ -738,7 +738,7 @@
       "status": "Page reachable",
       "lastPush": "2026-11-01",
       "showcaseTier": "selected",
-      "summary": "An earlier version of the Fracture Atlas in ScienceClaw collagen research.",
+      "summary": "An earlier version of the Fracture Atlas in ScienceClaw Fracture Atlas (hackathon mini-project).",
       "effort": {
         "commits": 2,
         "days": 2,
@@ -1418,5 +1418,31 @@
       ]
     }
   ],
-  "effortChecked": "2026-12-28"
+  "effortChecked": "2026-12-28",
+  "movedLinks": {
+    "group-aging-dynamics": "#project-biologicalresilienceobservatory",
+    "group-chemistry-and-surroundings": "research-reviews.html#chemistry",
+    "group-dopamine-chemistry": "#project-dopamine-redox-chemistry",
+    "group-hackathon-builds": "#hackathons",
+    "group-living-collagen": "#project-scienceclaw-hackathon-2026",
+    "group-microplastics-evidence": "research-reviews.html#microplastics",
+    "group-molecular-architecture": "research-reviews.html#chemistry",
+    "group-twisted-lattices": "#project-kagome-bands",
+    "page-chemical-bias-atlas": "research-reviews.html#chemistry",
+    "page-collective-physics": "research-reviews.html#discovery",
+    "page-dendrite-spine-atlas": "research-reviews.html#cognition",
+    "page-exotic-chemistry": "research-reviews.html#chemistry",
+    "page-mitochondrial-atlas": "research-reviews.html#mitochondria",
+    "page-mitochondrial-complexity": "research-reviews.html#mitochondria",
+    "page-mitochondrial-molecular-map": "research-reviews.html#mitochondria",
+    "page-mnp-atlas": "research-reviews.html#microplastics",
+    "page-mnp-microscopy-gallery": "research-reviews.html#microplastics",
+    "page-mnp-physiological-function": "research-reviews.html#microplastics",
+    "page-mnp-quality": "research-reviews.html#microplastics",
+    "page-mnp-validation-lab": "research-reviews.html#microplastics",
+    "page-open-endedness": "research-reviews.html#discovery",
+    "page-spiroligomers": "research-reviews.html#chemistry",
+    "project-ev-atlas": "research-reviews.html#evs",
+    "project-genes-encoding-brain-proteins": "research-reviews.html#cognition"
+  }
 }

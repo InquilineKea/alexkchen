@@ -3,7 +3,8 @@
 // showcaseTier: flagship and spotlight (the ten most worked on, with a picture), selected (its subject), antigravity, hackathon, game (their own sections).
 // In a subject, the first six that open in a browser are cards; the rest, and code-only ones, sit in the fold under them.
 // atlases lists the pages hosted on this site itself, in groups; they are searchable but not counted as projects.
-// Every project keeps its own #project-<key> link.
+// Every project keeps its own #project-<key> link. When a card or group leaves this page, add its old address to movedLinks
+// in the JSON (a section of another page, or a place still on this one), so links people saved keep working.
 import { readFileSync, writeFileSync } from 'node:fs'
 const root = new URL('../', import.meta.url), at = f => new URL(f, root)
 const data = JSON.parse(readFileSync(at('project-index.json'), 'utf8')), P = data.projects, N = P.length
@@ -50,6 +51,7 @@ a:hover{color:#953a0b}
 :focus-visible{outline:3px solid #c15a22;outline-offset:3px}
 [hidden]{display:none!important}
 .frame{width:min(90%,1240px);margin-inline:auto}
+.mast .lede a{color:#9adfe2}
 .mast{background:radial-gradient(ellipse at 80% 125%,#11485b,transparent 56%),linear-gradient(110deg,#080e23,#11223f);color:#fffaf1;overflow:hidden}
 .site-nav,.signature,.tools,#layout,#layout button,.links,.statusline{display:flex;align-items:center}
 .site-nav{gap:clamp(20px,2.6vw,44px);height:69px;border-bottom:1px solid #ffffff29;position:relative;z-index:2}
@@ -268,9 +270,11 @@ const js = String.raw`(() => {
     if(sync)save(false);
     highlight();
   }
+  const moved = JSON.parse($('#moved-links').textContent);
   function reveal(){
-    let el;
-    try{ el=document.getElementById(decodeURIComponent(location.hash.slice(1))) }catch{}
+    let el, id='';
+    try{ id=decodeURIComponent(location.hash.slice(1)); el=document.getElementById(id) }catch{}
+    if(!el && Object.hasOwn(moved,id)){ location.replace(moved[id]); return }
     if(!el)return;
     if(el.closest('[hidden]') && list.contains(el)){
       for(const c of Object.values(controls)) c.value='';
@@ -383,12 +387,12 @@ ${css}
       <a href="#neural">Brain &amp; cells</a>
       <a href="#systems">Math &amp; systems</a>
       <a href="#atlases">Atlases &amp; notebooks</a>
-      <a href="#group-microplastics-evidence">Microplastics evidence</a>
       <a href="#antigravity">Antigravity experiments</a>
       <a href="#hackathons">Hackathons</a>
       <a href="#more">Games</a>
     </nav>
     <select id="jump-picker" aria-label="Jump to section"><option value="">Jump to section</option></select>
+    <a href="research-reviews.html#microplastics" class="trails">Microplastics evidence →</a>
     <a href="research-workflows.html" class="trails">Research workflows →</a>
   </aside>
   <div class="sections">
@@ -406,6 +410,7 @@ ${data.families.map(family).join('\n')}
 <a id="to-filters" href="#filters" hidden>↑ Filters</a>
 <footer class="foot"><p>Featured projects reflect build history and editorial choices. Inclusion does not establish scientific validity. Check each project’s evidence before interpreting model results. No personal genome data appears here.</p><p><a href="guided-experiments.html">Research Fieldbook</a> · <a href="research-connections.html">See how the projects connect</a> · <a href="research-connections.html#research-notebooks">Notebooks</a> · <a href="research-evidence.html">Compare the evidence</a> · <a href="visualizations.html">Visualizations by other people</a> · <a href="project-index.json">This list as data</a> · <a href="./#machine">Machine room</a></p><details><summary>Exploratory AI-generated archive (not vetted)</summary><p><a href="scientific-reasoning-atlas.html">Scientific Reasoning Atlas</a> · entirely AI-generated; not reviewed by Alex K. Chen.</p></details></footer>
 </main>
+<script id="moved-links" type="application/json">${JSON.stringify(data.movedLinks || {})}</script>
 <script>
 ${js}
 </script></body></html>

@@ -25,6 +25,10 @@ const [notes, asked = ''] = list.split(/^## Questions above the notes\s*$/m)
 const asks = new Map([...asked.matchAll(/^[-*+]\s+`?([\w-]+)\.md`?\s*:\s*(\S.*)$/gm)].map((m) => [m[1], m[2].trim()]))
 const all = [...notes.matchAll(/^- \[.*\]\((\S+)\): ([\w-]+)\.md.*$/gm)].map((m) => ({ slug: m[2], who: who(m[1].match(/[0-9a-f]{32}/)[0], m[0]) }))
 
+// links kept beside "Read this note as plain text" on one note's page: [address, words]
+const BESIDE = { dopamine: [['dopamine-workbenches.html', 'Dopamine workbenches by scale'], ['network-search.html', 'Search all sites']] }
+const beside = (slug) => (BESIDE[slug] || []).map(([u, t]) => `<a href="${SITE}${u}" style="margin-left:1em">${esc(t)}</a>`).join('')
+
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
 const short = (s, n) => (s.length > n ? s.slice(0, n).replace(/[\s·,;:(–—-]+\S*$/, '').replace(/(?<![.!?…])$/, '…') : s)
 const make = ({ slug, who }) => {
@@ -57,7 +61,7 @@ const make = ({ slug, who }) => {
 <noscript><style>.first a { display:inline-block; }</style></noscript>
 </head>
 <body>
-<section class="first"><div>${q ? `<h1 class="t">${esc(title)}</h1><p class="${size(q.length)}">${esc(q)}</p>` : `<h1 class="${h1}">${esc(title)}</h1>`}<a href="${SITE}content/notes/${slug}.md">Read this note as plain text</a></div></section>
+<section class="first"><div>${q ? `<h1 class="t">${esc(title)}</h1><p class="${size(q.length)}">${esc(q)}</p>` : `<h1 class="${h1}">${esc(title)}</h1>`}<a href="${SITE}content/notes/${slug}.md">Read this note as plain text</a>${beside(slug)}</div></section>
 </body>
 </html>
 `
