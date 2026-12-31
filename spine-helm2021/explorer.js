@@ -1,7 +1,7 @@
 'use strict';
 const $=id=>document.getElementById(id), E=s=>String(s??'—').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])), fmt=(x,n=3)=>Number.isFinite(x)?Number(x.toPrecision(n)).toLocaleString('en-US',{maximumFractionDigits:8}):'—', val=s=>typeof s==='number'?s:typeof s==='string'&&s.includes('±')?Number(s.split('±')[0]):NaN, C=['#51d7ce','#ffa879','#a78bfa'], option=(v,t)=>'<option value="'+E(v)+'">'+E(t)+'</option>', median=a=>{let q=a.filter(Number.isFinite).sort((x,y)=>x-y),i=q.length>>1;return q.length%2?q[i]:(q[i-1]+q[i])/2};
 const labels=['Mushroom','Stubby','Other']; let data,models,rx=-.45,ry=.4,drag=null,pointCache={};
-const fetchj=p=>fetch('spine-helm2021/'+p).then(r=>{if(!r.ok)throw Error(p+' '+r.status);return r.json()});
+const fetchj=p=>fetch('spine-helm2021/'+p+'?v=spatialmaps2').then(r=>{if(!r.ok)throw Error(p+' '+r.status);return r.json()});
 function color(t){t=Math.min(1,Math.max(0,t));let stops=[[20,32,62],[56,94,192],[70,214,200],[255,220,113]],v=t*3,i=Math.min(2,Math.floor(v)),f=v-i;return 'rgb('+stops[i].map((n,j)=>Math.round(n+(stops[i+1][j]-n)*f)).join(',')+')'}
 function colorVal(v,max){return color($('scale').value==='log'?Math.log1p(Math.max(0,v))/Math.log1p(max||1):Math.max(0,v)/(max||1))}
 function decode(s,bytes){let raw=atob(s),a=new Uint8Array(raw.length);for(let i=0;i<raw.length;i++)a[i]=raw.charCodeAt(i);let d=new DataView(a.buffer),out=[];for(let i=0;i<a.length;i+=bytes)out.push(bytes===2?d.getUint16(i,true):d.getUint32(i,true));return out}
