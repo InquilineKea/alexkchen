@@ -65,6 +65,18 @@ test('running the documented generators changes nothing and leaves the forwardin
   } finally { fs.rmSync(dir, { recursive: true, force: true }) }
 })
 
+test('the three research pages keep the shared links in their top menu', () => {
+  // On 30 December these moved into the Explore box only, so the top menu stopped matching the site's other main pages.
+  const SHARED = ['./', 'project-index.html', 'research-navigator.html', 'guided-experiments.html', 'research-workflows.html', 'research-connections.html']
+  for (const f of ['research-connections.html', 'research-navigator.html', 'research-workflows.html']) {
+    const html = read(f), menu = html.match(/<nav\b[^>]*>[\s\S]*?<\/nav>/)[0], links = [...menu.matchAll(/href="([^"]+)"/g)].map(m => m[1])
+    assert.deepEqual(links.filter(l => SHARED.includes(l)), SHARED, f)
+    assert.ok(menu.includes(`href="${f}" aria-current="page"`), f + ' does not mark itself as the current page')
+    assert.ok(html.includes('class="shared-explore'), f + ' lost its Explore box')
+  }
+  assert.ok(read('research-navigator.html').match(/<nav\b[\s\S]*?<\/nav>/)[0].includes('data-network-search'), 'the later Search all sites link is gone')
+})
+
 test('the sitemap lists no page that asks not to be indexed', () => {
   for (const [, loc] of read('sitemap.xml').matchAll(/<loc>https:\/\/thealexkchen\.github\.io\/([^<]*)<\/loc>/g)) {
     const f = [loc, loc + '.html', loc + 'index.html', loc + '/index.html'].find(f => f && fs.existsSync(path.join(ROOT, f)) && fs.statSync(path.join(ROOT, f)).isFile()); if (!f || !f.endsWith('.html')) continue
