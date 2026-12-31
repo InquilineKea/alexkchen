@@ -703,18 +703,35 @@
     },
     {
       "key": "scienceclaw-hackathon-2026",
-      "title": "ScienceClaw Fracture Atlas (hackathon mini-project)",
+      "title": "Collagen ScienceClaw",
       "url": "https://inquilinekea.github.io/scienceclaw-hackathon-2026/",
       "code": "https://github.com/InquilineKea/scienceclaw-hackathon-2026",
-      "description": "A multiscale model of oxidative collagen crosslinks, connecting molecular chemistry to network, cell and tissue mechanics.",
-      "extraLinks": [],
+      "description": "ScienceClaw hackathon research connecting collagen crosslink chemistry and hydroxyproline simulations to fibril architecture, network mechanics, cell hypotheses and experimental validation.",
+      "extraLinks": [
+        {
+          "label": "Research pathway",
+          "url": "https://inquilinekea.github.io/scienceclaw-hackathon-2026/research-pathway.html"
+        },
+        {
+          "label": "Updated hydroxyproline simulations",
+          "url": "https://inquilinekea.github.io/scienceclaw-hackathon-2026/research-pathway.html#hydroxyproline"
+        },
+        {
+          "label": "Fracture Atlas simulator",
+          "url": "https://inquilinekea.github.io/scienceclaw-hackathon-2026/#fracture-atlas"
+        },
+        {
+          "label": "Complete research notebook",
+          "url": "https://inquilinekea.github.io/scienceclaw-hackathon-2026/notebook/"
+        }
+      ],
       "family": "molecular",
       "kind": "Research prototype",
       "evidence": "Research and computational model; see source methods.",
       "status": "Page reachable",
       "lastPush": "2026-12-24",
       "showcaseTier": "flagship",
-      "summary": "Pull on seven collagen networks and watch where each one breaks. The newest version of the Fracture Atlas, with the study behind it.",
+      "summary": "Follow collagen crosslink chemistry and hydroxyproline conformations through fibrils, network mechanics and measured validation. Fracture Atlas is one simulation tool within the project.",
       "effort": {
         "commits": 80,
         "days": 6,
@@ -738,7 +755,7 @@
       "status": "Page reachable",
       "lastPush": "2026-11-01",
       "showcaseTier": "selected",
-      "summary": "An earlier version of the Fracture Atlas in ScienceClaw Fracture Atlas (hackathon mini-project).",
+      "summary": "Earlier responsive implementation of the Fracture Atlas, a component of Collagen ScienceClaw.",
       "effort": {
         "commits": 2,
         "days": 2,

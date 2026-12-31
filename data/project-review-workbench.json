@@ -1271,8 +1271,8 @@
     },
     {
       "url": "https://inquilinekea.github.io/scienceclaw-hackathon-2026/",
-      "title": "ScienceClaw collagen research",
-      "desc": "Pull on seven collagen networks and watch where each one breaks. The newest version of the Fracture Atlas, with the study behind it.",
+      "title": "Collagen ScienceClaw",
+      "desc": "Follow collagen crosslink chemistry and hydroxyproline conformations through fibrils, network mechanics and measured validation. Fracture Atlas is one simulation tool within the project.",
       "evidence": "Research and computational model; see source methods.",
       "kind": "Research prototype",
       "group": "Molecular biology and interventions",
