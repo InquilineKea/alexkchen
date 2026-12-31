@@ -37,4 +37,5 @@ The [review the page cites](https://pmc.ncbi.nlm.nih.gov/articles/PMC4317059/#T1
 - Every internal link and anchor on 606 pages was checked.
 - 168 pages had their scripts run and their controls moved in a simulated browser, not a real one. No real script errors turned up.
 - 1,301 PubMed-numbered references were checked for retractions. About 1,100 references given only by DOI were not.
-- Numbers were compared with the source paper on a handful of pages, not on all of them.
+- Numbers were compared with their sources on a handful of pages, not on all of them. The SGLT2, ezetimibe and acarbose pages were spot-checked against ten PubMed abstracts and every number checked matched.
+- Three live pages were looked at in a real browser. The branch itself has not been, because it is not published anywhere.
